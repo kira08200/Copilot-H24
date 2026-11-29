@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T10:43:48Z",
+  "updatedAt": "2026-11-29T18:53:28Z",
   "upcomingEarnings": [
     {
       "id": "earn_NYSE:BLK_20270121",
@@ -8,7 +8,7 @@
       "weight": "3,9 %",
       "timestamp": 1800532800,
       "dateStr": "21/01/2027",
-      "daysLeft": 53
+      "daysLeft": 52
     },
     {
       "id": "earn_NASDAQ:MSFT_20270126",
@@ -17,7 +17,7 @@
       "weight": "2,7 %",
       "timestamp": 1800964800,
       "dateStr": "26/01/2027",
-      "daysLeft": 58
+      "daysLeft": 57
     },
     {
       "id": "earn_NASDAQ:AMD_20270202",
@@ -26,7 +26,7 @@
       "weight": "18,4 %",
       "timestamp": 1801569600,
       "dateStr": "02/02/2027",
-      "daysLeft": 65
+      "daysLeft": 64
     },
     {
       "id": "earn_NASDAQ:GOOGL_20270202",
@@ -35,7 +35,7 @@
       "weight": "0,1 %",
       "timestamp": 1801569600,
       "dateStr": "02/02/2027",
-      "daysLeft": 65
+      "daysLeft": 64
     },
     {
       "id": "earn_NASDAQ:QCOM_20270203",
@@ -44,7 +44,7 @@
       "weight": "0,3 %",
       "timestamp": 1801656000,
       "dateStr": "03/02/2027",
-      "daysLeft": 66
+      "daysLeft": 65
     },
     {
       "id": "earn_NASDAQ:AAPL_20270204",
@@ -53,7 +53,7 @@
       "weight": "0,4 %",
       "timestamp": 1801742400,
       "dateStr": "04/02/2027",
-      "daysLeft": 67
+      "daysLeft": 66
     },
     {
       "id": "earn_NASDAQ:AMZN_20270204",
@@ -62,7 +62,7 @@
       "weight": "0,3 %",
       "timestamp": 1801742400,
       "dateStr": "04/02/2027",
-      "daysLeft": 67
+      "daysLeft": 66
     },
     {
       "id": "earn_NASDAQ:MSTR_20270210",
@@ -71,7 +71,7 @@
       "weight": "2,0 %",
       "timestamp": 1802260800,
       "dateStr": "10/02/2027",
-      "daysLeft": 73
+      "daysLeft": 72
     },
     {
       "id": "earn_XETR:ENR_20270211",
@@ -80,7 +80,7 @@
       "weight": "4,8 %",
       "timestamp": 1802347200,
       "dateStr": "11/02/2027",
-      "daysLeft": 74
+      "daysLeft": 73
     },
     {
       "id": "earn_NYSE:KO_20270216",
@@ -89,11 +89,55 @@
       "weight": "0,1 %",
       "timestamp": 1802779200,
       "dateStr": "16/02/2027",
-      "daysLeft": 79
+      "daysLeft": 78
     }
   ],
   "majorMoves": [],
   "items": [
+    {
+      "id": "a1343f54427d860d",
+      "theme": "Microsoft, Alphabet (A)",
+      "tagCls": "b-blue",
+      "title": "Agents IA en entreprise : face à Microsoft et Google, le pari humain de l’éditeur français Ofelia (ex-Bonitasoft) - Challenges",
+      "excerpt": "PODCAST – Christophe Bouron, le CEO d’Ofelia, défend un modèle à rebours du tout automatique : encadrer les agents IA, hybrider processus et humains, et rassurer des entreprises…",
+      "source": "Challenges",
+      "pubDate": "Sun, 29 Nov 2026 17:00:00 GMT",
+      "pubTs": 1795971600,
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPOUZFRzNub1Raa2lQZk0xYW5SNTVKMjJYTzR4UUJuLU1KN2EyOVByTm5vMklpSVlwaUxabDFwbFJldWpTUDFJUFdvRUhMNVktSU5KUlNkV1BydTd0WndjZWJZR2VsZC1ON3B0ZFNOcW5ZVFlyTHRFSkhrWjJwMnVZOW5IVW40MVBPbjhmMmFhRE5lek4wd2V5cFAzZzNoUGdKOG1ZaUpWcmJPV2VaQkFSYTR3dU5sZm5SYjREZm5WZUtvdExIUnBjdkJSUGYyMWtCa3gwOXFmTXFtYUxpWjZYMUU4SU8tNUtuSVN0dzFjVEcyeHl3RUlEQ0pB?oc=5"
+    },
+    {
+      "id": "6f8eaaae66bd7cab",
+      "theme": "IPO & IA Mondiale",
+      "tagCls": "b-purple",
+      "title": "Investir dans Rippling | Comment acheter des actions avant l’introduction en bourse - Securities.io",
+      "excerpt": "",
+      "source": "Securities.io",
+      "pubDate": "Sun, 29 Nov 2026 13:00:00 GMT",
+      "pubTs": 1795957200,
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQ0tjeDZFVU5pYlF5aWNBc1lDWWMxSnJNTG5sRVVBOWRta3gzUmgtT25sVW1mcFd2OTNNcXpMeDNHZGxDQWVEWVB4WDV4bHRjQkR0SEg2V00zVm15RThpNGtMVV90Z2gwWGk2RUdkeUFiYWZwTjhTdWVIY0hEdEpuQ0J0TQ?oc=5"
+    },
+    {
+      "id": "10feb77091e9aa44",
+      "theme": "Xiaomi",
+      "tagCls": "b-green",
+      "title": "Numéro 1 des ventes en novembre, cette tablette Xiaomi voit son prix chuter sous les 150 € - Le Figaro",
+      "excerpt": "Quand on voit les tablettes tactiles hors de prix des plus grosses marques, on peut facilement se dire que cela est hors de notre portée, surtout pour un cadeau. Vous pouvez…",
+      "source": "Le Figaro",
+      "pubDate": "Sun, 29 Nov 2026 11:13:00 GMT",
+      "pubTs": 1795950780,
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNWU9NN0JfVy1XTFp2TC1rY0tYMDdWbHItc2dtbWhRSXJUVm52Y1N3S0pjNU95LUNxWE1fb0hjcUlIMGJzWXR1TEZrRllEM0lQQU5OMFctRDhBU3RxeGpBWTdzTFNUUXYwOElrakpJWmE0aGY5RF9SV1pIM0VxTmg2QzlWbEppQ0lNWG8wSmFPUHc2SWxsdmNGNmlsa1FxT3IzdW5yLWFESURoWE52VjZUZ1VMY01hN3dWS2EtMDU0RjZfekFhdlp3MzdjY0U4WWc2a2t5WG5jMVQ?oc=5"
+    },
+    {
+      "id": "3f5e982353f650c9",
+      "theme": "Macro & Wall Street",
+      "tagCls": "b-amber",
+      "title": "Hausse des taux de la Fed à 95 % : Cours Bitcoin menacé d'un krach en décembre ? - CryptoTicker.io",
+      "excerpt": "Les marchés estiment à 95 % la probabilité d'une hausse des taux de la Fed le 9 décembre. Ce qu'elle implique pour le cours du Bitcoin et les niveaux clés.",
+      "source": "CryptoTicker.io",
+      "pubDate": "Sun, 29 Nov 2026 10:53:06 GMT",
+      "pubTs": 1795949586,
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1sb0x2T2xpN2h0TFlnNjZuRk91US1GSVNkME1sNHRrM3BNQXJVZmgtVTEtRC0yWDQyZkFISThMWFlMS1hNY0FidmNwaFFjckpVUEhpRFJ0amdJMGlsdXFBU0JKVzMtbnJEXzJtZnFpakR4U0Iz?oc=5"
+    },
     {
       "id": "dfb1d67a73d497c1",
       "theme": "IPO & IA Mondiale",
@@ -104,17 +148,6 @@
       "pubDate": "Sun, 29 Nov 2026 08:00:00 GMT",
       "pubTs": 1795939200,
       "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPeUhlNDRnMC14QjlLOWt4U25OS1doQ3VzSTFiRlR2bzIxSkNHY2c2aENldFVSZWd3NHpHZFQ2UEtpU2M2T1Fqbl85UlZyekpZZUJHWUpUTy1pcl94MDZNYWhzY19jcnNtSks1TVJmRlBpMkFHbEpPOElyVHJodmhnVEkyTGZIQVFHazBiTHdaUE9OWmNQTFZ2TVg5U0hUbnp5NVY0RHFVdDhVT25nQVNSUUZ6M2E2dFFIbUlTMWNhS0xMczR3LWw5ZGRwUmZ2SjU3NFFoRE9tQW9OaC02NzFrSWZoTERaXzhQUDFZTHBxNEhydzBpVVpxMm5yOXhPMmU1WU10QnJsM1l6Zw?oc=5"
-    },
-    {
-      "id": "d130f071f52ff94b",
-      "theme": "Macro & Wall Street",
-      "tagCls": "b-amber",
-      "title": "Agenda Economique Zonebourse : dernière statistique sur l'emploi avant la décision de la Fed - Zonebourse",
-      "excerpt": "L'inflation européenne de novembre et les chiffres mensuels du chômage aux Etats-Unis seront sur le haut de la pile, juste avant la dernière décision de la Fed sur ses taux, la…",
-      "source": "Zonebourse",
-      "pubDate": "Sun, 29 Nov 2026 06:54:07 GMT",
-      "pubTs": 1795935247,
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOUVE3dzZiVlBweDFsUXViT3NsRHozTGswTzFwNnJhX3l0TlNPMTc2WUJiVDlWUGM2cUNNcHBJcTh4NzhMdWkzNjhFSkFrbVBxWFNYUHVDV0l3SWJlY083NF9iRUtheWgxLUU0QzJSbHl5R1hRYkpQRVQxWTdSVVZZVklSdENlX25Bbm90ZDZoaWY0ZllSSC1TYTRhLXBDV19YWHJSWlRFNWxId01wbUNpSWZybmRXRFlfX2d1dUpjN0VxaEM3SHhhaG5IbEpMQWQ0QWo4NXp4WWUzSUpBcnBxZ284T1FqaWUyRTZIX2ZpUXM?oc=5"
     },
     {
       "id": "78b3f0b733491399",
@@ -128,55 +161,18 @@
       "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOYy1nLWQxTkp5aG5SQkZieFVsMktuejhfZEFGLWNmdlRXM1Y2QllYNXZLY0xQdVlZYlBVZjF3M1NtSXMxUWRZeXJ4OUdkeENlOC1qTDZ0aHpSRmNkMnlhbHFYSmxiczdvSU5XTXdOU2FtUEV2MWdBc082ZVFBemhIYmRLWFFORk0ySzdLNE1IazdUc1JtV096WDdvbWVyY0RvMFpKYVpUeDZxWi14VEw4T2V4dFQ4cGx3N1RYdzFwcG1QLVNxbU80bDN1djlpWU5HWHczdW9OdG96TnVJMjR5RGoxM1BJWUZDaUc0?oc=5"
     },
     {
-      "id": "19b28c389b1d8960",
+      "id": "b0eb128bc26fd3be",
       "theme": "AMD",
       "tagCls": "b-purple",
-      "title": "“Demand Is Higher Than Supply”: AMD Just Dropped 24% in a Month. Is It Time to Sell, or Load Up? - TIKR.com",
-      "excerpt": "Key TakeawaysAMD stock is down 24% in the month through Nov. 27 as an AI chip selloff hit Nvidia, Intel and Dell even harder, weeks after AMD’s record third quarter.",
-      "source": "TIKR.com",
-      "pubDate": "Sat, 28 Nov 2026 19:18:45 GMT",
-      "pubTs": 1795893525,
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdWtKczVOVHM4VUVXcTYwX0N6VktjdFBTZ1ljdXlKVVgtR3AwTEJDUXJVMnBrNkxxTm9HZzgtVTVEOVJlWENTM1ZUUm1QcXhweHREUkJoZi1VWHBoQUdqNGxNcnJRenhlVTUzYlBsUkZJdDY3MWQydUNTZklHSlFFcGJoWjZ6aE9FTFltWXluSFFla0NpUTE2aldRTzBEbGkySWtUYURmUGlSR0VUNzBlc21QbnROVWp0eGc?oc=5"
-    },
-    {
-      "id": "4f659097f779a48e",
-      "theme": "IPO & IA Mondiale",
-      "tagCls": "b-purple",
-      "title": "Bourse : qui a acheté Anthropic le jour de son introduction, et qui a tenu ? - Les Echos",
-      "excerpt": "Convaincus, pragmatiques ou opportunistes : qui sont les particuliers qui ont acheté Anthropic le jour de son introduction, et ont-ils tenu leur position ? Des données exclusives de…",
-      "source": "Les Echos",
-      "pubDate": "Sat, 28 Nov 2026 07:15:11 GMT",
-      "pubTs": 1795850111,
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQM3BrZkNObjg5TVVoT1ZlYVRwcXdjOWx3X1JwQThLVThvazhIM0hJSlBHS2dWc2VGa1RpakpiMk1Dc1R1THhIQWF4MDN1Sy1nZFNEaDY4dkhDODF4a01mWHlKRlNhNWxTX3VWd3NLdjEyaW15TjhsQktXelQ4SlB6WDk3azNaeFIwMjJTeXVFcVAzdGxvVGwxYkw1M0pkdlZqX2FNUlZoWXpiQ2xvVURkNGVSa3U1R2RsR25pbW54OVktUQ?oc=5"
-    },
-    {
-      "id": "1dad80215b8db908",
-      "theme": "Microsoft",
-      "tagCls": "b-blue",
-      "title": "Votre code PIN Windows 11 à quatre chiffres ne suffit plus, Microsoft le reconnaît lui-même - PhonAndroid",
-      "excerpt": "Microsoft revoit sa recommandation sur la longueur du code PIN de Windows après la découverte de failles dans plusieurs puces de PC.",
-      "source": "PhonAndroid",
-      "pubDate": "Fri, 27 Nov 2026 15:10:00 GMT",
-      "pubTs": 1795792200,
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdi1neVQ3Yy1IYkJCUF94NXFSRHVSYmJXczlNSUJuSjZOcW45bFZBRUQteDhfbXlqUlFpYWNmajYxSkRHSzRQTnpOc2Rld2VMbVowQmlFRkpsTUwyU0hMcXhNcTR2REtDeE5vZjRLUWN4VlRBZDVNZUpfaXBReVpWLVJtMS1xcE1wOU56NjZEX0tLVUQ2ZkNXY095bVctQXBTc3FCYWlvUmFLdjlRb1hFd3VXdG9rdzNLTGxFX3ExNmw?oc=5"
-    },
-    {
-      "id": "ffbcececf7bc3144",
-      "theme": "NVIDIA",
-      "tagCls": "b-purple",
-      "title": "Nvidia illustre les chiffres de ses pertes - Investing.com France",
+      "title": "Failles AMD Ryzen et Winbond : BitLocker craqué en 20 jours - pro-gamer.fr",
       "excerpt": "",
-      "source": "Investing.com France",
-      "pubDate": "Fri, 27 Nov 2026 04:14:00 GMT",
-      "pubTs": 1795752840,
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQlhBQ2FKU1NfVVBfQnJ2Qkl5OGZyVnBOa1BSUGVVSDFyM2VIaTc1OWVERmdYRi1adk9TdUUyTE1hMWhYQ2MzVHkxb1czYUtiVXo4ZlRDQVE1blEwWWpjdVczckJtWjhSUEx0RWRMNFZOWkZIMzBVUS15dVZTdVFwV05xMFdaX3YtVUFvX3pkNA?oc=5"
+      "source": "pro-gamer.fr",
+      "pubDate": "Fri, 27 Nov 2026 13:01:15 GMT",
+      "pubTs": 1795784475,
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNck9GU3p1Q1U5dHl1cmx3X082SkdHTGhrS19DMmZDZnZzbUo0OUFJT0dSS2pGdldmOFg1R1BWckZQNG05OS0xdzU1bXZHZEIxSnlnWUFYVENoRVVRSjAyLWVYUmE3VmtreGdvUzFCaTY1MXVuSk0xWVBlTzNWQnJ6Q01UYUQyanprWTIwS2J6VTlzUQ?oc=5"
     }
   ],
   "notifiedIds": [
-    "7609d6bc89e5e3ef",
-    "8d06962c54c2de88",
-    "21a26bab54cba752",
-    "32ec9b56d1d40bf4",
     "a8d68eda36bc248d",
     "992006a4a4d6a763",
     "b9a720be83f7de6c",
@@ -322,6 +318,10 @@
     "0e5cd76b5f36dd06",
     "e8c09f7d7adb0830",
     "dfb1d67a73d497c1",
-    "d130f071f52ff94b"
+    "d130f071f52ff94b",
+    "a1343f54427d860d",
+    "6f8eaaae66bd7cab",
+    "10feb77091e9aa44",
+    "3f5e982353f650c9"
   ]
 }
