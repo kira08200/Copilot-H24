@@ -627,6 +627,8 @@
   }
   .asset-av.has-logo .av-mono { visibility: hidden; }
   .asset-av .av-dot { z-index: 2; }
+  .asset-av.av-failed { display: none; }
+  .asset-av:not(.av-failed) + .line-left .inline-dot { display: none; }
   .av-dot {
     position: absolute;
     right: -2px;
@@ -1803,10 +1805,10 @@
 
   function assetAvatarHtml(p, dotCls, isLarge) {
     var logoId = (p && typeof p.logoid === "string" && /^[a-z0-9\-]+$/i.test(p.logoid)) ? p.logoid : "";
-    var cls = "asset-av" + (isLarge ? " lg" : "") + " p-" + escHtml((p && p.pocket) || "growth") + (logoId ? " has-logo" : "");
+    if (!logoId) return "";
+    var cls = "asset-av has-logo" + (isLarge ? " lg" : "") + " p-" + escHtml((p && p.pocket) || "growth");
     return "<div class='" + cls + "'>" +
-      "<span class='av-mono'>" + escHtml(getAssetMonogram(p)) + "</span>" +
-      (logoId ? ("<img class='av-logo' alt='' loading='lazy' decoding='async' src='https://s3-symbol-logo.tradingview.com/" + logoId + ".svg' onerror=\"this.parentNode.classList.remove('has-logo');this.remove();\">") : "") +
+      "<img class='av-logo' alt='' loading='lazy' decoding='async' src='https://s3-symbol-logo.tradingview.com/" + logoId + ".svg' onerror=\"this.parentNode.classList.add('av-failed');\">" +
       "<span class='av-dot " + (dotCls || "d-blue") + "'></span>" +
     "</div>";
   }
@@ -2931,6 +2933,7 @@
         assetAvatarHtml(lp, st.dot, false) +
         "<div class='line-left'>" +
           "<div class='line-name-row'>" +
+            "<span class='status-dot inline-dot " + st.dot + "' title='" + escHtml(st.label) + "'></span>" +
             "<span class='line-name'>" + escHtml(lp.name) + "</span>" +
             "<span class='acc-pill'>" + escHtml(lp.account) + "</span>" +
           "</div>" +
@@ -2977,11 +2980,18 @@
 
     var avEl = document.getElementById("detailAvatar");
     if (avEl) {
-      var avTmp = document.createElement("div");
-      avTmp.innerHTML = assetAvatarHtml(p, st.dot, true);
-      var avNew = avTmp.firstChild;
-      avEl.className = avNew.className;
-      avEl.innerHTML = avNew.innerHTML;
+      var avHtml = assetAvatarHtml(p, st.dot, true);
+      if (avHtml) {
+        var avTmp = document.createElement("div");
+        avTmp.innerHTML = avHtml;
+        var avNew = avTmp.firstChild;
+        avEl.className = avNew.className;
+        avEl.innerHTML = avNew.innerHTML;
+        avEl.style.display = "";
+      } else {
+        avEl.innerHTML = "";
+        avEl.style.display = "none";
+      }
     }
     document.getElementById("detailTitle").textContent = p.name;
     document.getElementById("detailSub").textContent = p.account + " • " + p.tv + " • " + qtyDisp + " parts";
