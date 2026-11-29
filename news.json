@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T21:25:38Z",
+  "updatedAt": "2026-11-29T02:24:13Z",
   "upcomingEarnings": [
     {
       "id": "earn_NYSE:BLK_20270121",
@@ -95,15 +95,26 @@
   "majorMoves": [],
   "items": [
     {
-      "id": "2df6d680700e1169",
+      "id": "78b3f0b733491399",
+      "theme": "Apple",
+      "tagCls": "b-blue",
+      "title": "OpenAI accuse Apple de chercher à saboter ses efforts dans le matériel dédié à l’IA et à lui voler ses secrets - Notebookcheck.fr",
+      "excerpt": "OpenAI a riposté en déposant des demandes reconventionnelles dans lesquelles elle accuse Apple, le fabricant de l’iPhone, de faire pression sur les fournisseurs pour qu’ils se…",
+      "source": "Notebookcheck.fr",
+      "pubDate": "Sun, 29 Nov 2026 01:36:12 GMT",
+      "pubTs": 1795916172,
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOYy1nLWQxTkp5aG5SQkZieFVsMktuejhfZEFGLWNmdlRXM1Y2QllYNXZLY0xQdVlZYlBVZjF3M1NtSXMxUWRZeXJ4OUdkeENlOC1qTDZ0aHpSRmNkMnlhbHFYSmxiczdvSU5XTXdOU2FtUEV2MWdBc082ZVFBemhIYmRLWFFORk0ySzdLNE1IazdUc1JtV096WDdvbWVyY0RvMFpKYVpUeDZxWi14VEw4T2V4dFQ4cGx3N1RYdzFwcG1QLVNxbU80bDN1djlpWU5HWHczdW9OdG96TnVJMjR5RGoxM1BJWUZDaUc0?oc=5"
+    },
+    {
+      "id": "0e5cd76b5f36dd06",
       "theme": "NVIDIA",
-      "tagCls": "b-purple",
-      "title": "Technologie grand public (23-27 nov.) : Palantir remporte un contrat de défense polonais, Nvidia fait face à des restrictions en Chine et plus encore - Benzinga France",
-      "excerpt": "22/10 Stagwell et Palantir Technologies renforcent leur partenariat stratégique dans le marketing fondé sur l’intelligence artificielle MT 22/10 Palantir Technologies Inc.…",
-      "source": "Benzinga France",
-      "pubDate": "Sat, 28 Nov 2026 20:04:54 GMT",
-      "pubTs": 1795896294,
-      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPREczblZDS2RhVzdITU5jaVlqUmdhOVAxSnp1M0VhOTZJUWpuWk5CODNiLTcyRU1nem5PWkNRbkZlTEVBMUVQUjNzWXh1T3dvaEh0Y1Y4clVqUHJ4ZE5pVmo5NGVRM1RHSFVxS2RDLXE2MDAweDhndXpWUTBzWnA3MGszTFJiN2JObnNpYWpRTlVCR2NuVUtwU0YyNUZfV2R5c0xDR05POEt5cmhpVlhneklKYmZZbnZBQUNhVGtvZE5iTS1CcHQ5QndEb3JkLUVzNU9Lc3BnODRRbldjdU1YUWJsd01BTG1iRFlXalhrU3lUR0diV25VMzVXOHVNMXdLMHd6LUMzVmhXZEo3?oc=5"
+      "tagCls": "b-amber",
+      "title": "Aschenbrenner prédit le recul de Nvidia et mise sur Anthropic - Brief IA",
+      "excerpt": "",
+      "source": "Brief IA",
+      "pubDate": "Sat, 28 Nov 2026 22:05:00 GMT",
+      "pubTs": 1795903500,
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOank5eXRqRDVRM3FMNGMxbGhFWEpqLXhvYUlZdUhTNHUwaTZlMEVvU2FvYlFTeXpKaC1Ta2xSV3M2bGxDMUdXRm5QcWNHMFQ5NHFpcVhjejQ3aTBnWi1KOTJCYWQ4Q18xaUFKQ0NtcVktdUNRa0tIYnNsbkJLWm5OaldBQWtHYzVfbnhvb1RXcDBpSHlTX1NF?oc=5"
     },
     {
       "id": "19b28c389b1d8960",
@@ -139,43 +150,29 @@
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOLVFtVlR2ZFVuYmx0cnNPTlJTNVJnNlJpZXFPTnRIelNzbEhXbHVzRGRrMWFWUkotQV8zTF9LZWpRaFdXc0d6akJpTS16SklzSjdpaWpySDNmV3hxYXdzb0VQcUpHNkZPQUJaQ0U1NWZyT2lUUXJJQkpYbWJQZVR6NXBDYTM?oc=5"
     },
     {
-      "id": "4f659097f779a48e",
+      "id": "e8c09f7d7adb0830",
       "theme": "IPO & IA Mondiale",
       "tagCls": "b-purple",
-      "title": "Bourse : qui a acheté Anthropic le jour de son introduction, et qui a tenu ? - Les Echos",
-      "excerpt": "Convaincus, pragmatiques ou opportunistes : qui sont les particuliers qui ont acheté Anthropic le jour de son introduction, et ont-ils tenu leur position ? Des données exclusives de…",
-      "source": "Les Echos",
-      "pubDate": "Sat, 28 Nov 2026 07:15:11 GMT",
-      "pubTs": 1795850111,
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQM3BrZkNObjg5TVVoT1ZlYVRwcXdjOWx3X1JwQThLVThvazhIM0hJSlBHS2dWc2VGa1RpakpiMk1Dc1R1THhIQWF4MDN1Sy1nZFNEaDY4dkhDODF4a01mWHlKRlNhNWxTX3VWd3NLdjEyaW15TjhsQktXelQ4SlB6WDk3azNaeFIwMjJTeXVFcVAzdGxvVGwxYkw1M0pkdlZqX2FNUlZoWXpiQ2xvVURkNGVSa3U1R2RsR25pbW54OVktUQ?oc=5"
+      "title": "Le milliardaire Elon Musk offre deux actions SpaceX à chaque enfant américain - Radio France",
+      "excerpt": "Elon Musk promet deux actions SpaceX à chaque enfant américain, un don estimé à 18 milliards de dollars via les comptes d’investissement Trump.",
+      "source": "Radio France",
+      "pubDate": "Fri, 27 Nov 2026 13:01:00 GMT",
+      "pubTs": 1795784460,
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNeWFLMGVlMmU0N0NtRDY4M3B2M2g3SHNCa01EQ0xLUmJzazVsaGVERzdReHdZRXVoSHdid0plUVV1d1kzU3k0Vmw2d1F4VFEzNkZyN1pqTnItdmZLMGtKMnNEckRCNnpNVzhUM1VwTmRtMzhJdzNVOHNjLXBCQmM0eTh6WjNLellueFZNTUtKclU0elg4cS12cUNmYjkzdGZ2SzJyTHVxV2IwYlFfWjFJZklvQXFYUExTNjBiTlZCRU5IczJFLUZOMVJCTlFhRzJ0Uk1qS0YxYUc3ZkZIWWtuWGpVU0R2aFRRRi1XQg?oc=5"
     },
     {
-      "id": "3473217590ab37ce",
-      "theme": "Amazon",
-      "tagCls": "b-blue",
-      "title": "Dalle Mini LED 65 pouces, processeur IA 4K et Motion Xcelerator : le téléviseur Samsung Neo QLED QN70H (2026) chute à 649 € chez Amazon ! - Futura, le média qui explore le monde",
-      "excerpt": "Transformer son salon en salle de cinéma avec un téléviseur grand format de dernière génération sans dépasser les 650 € devient enfin possible en ce Black Friday chez Amazon !",
-      "source": "Futura, le média qui explore le monde",
-      "pubDate": "Sat, 28 Nov 2026 06:00:00 GMT",
-      "pubTs": 1795845600,
-      "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPeF9EaGdQR1htSEdRNE9YOEttejV6Q3gzLXFvVkl6dlZmZEdfUDlCa2F5TUN3TWJjdDNKS1NlR0x4ZnVQR3NQOGFCWF9GS0FLenQxcC16ai1BRUdtYmJLV2NCZEo5RGN5QmNzQ08wcjNqemNjTmpvOERfb1BYNllSa3MwX01PWWlvaklMWms3VlBBbVBSQnUxc3NMNTFIS0gwcGlRaDNBOVBjdkhkSFV1TTBIWkVMSWtMelhhRVFyVjVtaXN1Qkd6VDJveUFhdWlEWlNsczFMaThiNmNJUHU5ZDBhRU5tcXpOQ1UtV2gwWnJqNnJWSGpuUHhYQ3pWQ0JsTjR0MVhTSDhvSk1vZnJQeXhqQWxSUVYzS1E?oc=5"
-    },
-    {
-      "id": "7ed7ec3bfef721d3",
-      "theme": "Apple",
-      "tagCls": "b-blue",
-      "title": "Apple et OpenAI s’accusent mutuellement de vol de secrets - Le Devoir",
-      "excerpt": "Le créateur de ChatGPT accuse son rival de lui avoir dérobé des secrets industriels et d'avoir fait pression sur des fournisseurs communs. Apple avait de son côté porté plainte en…",
-      "source": "Le Devoir",
-      "pubDate": "Sat, 28 Nov 2026 00:30:57 GMT",
-      "pubTs": 1795825857,
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUTNFSTRwNWVRN2xPNzF0ZmRBV3pDRUl5Wmp6QWRsc2Q4RDY3TXBWS3pKTmY1ZjBZZzhfY0RubWxXUG5razZlWVJHWHlvLWNoU1NOdTNEZXVkRUI1T0pjai1IZm41V29BdloxcHRoWlN2LXQ4UU1YYzdkZEk1djcweE4yY0hjM2J1YUZrdkNWcGVhWktw?oc=5"
+      "id": "18119041f60365d2",
+      "theme": "Macro & Wall Street",
+      "tagCls": "b-amber",
+      "title": "Inflation, emploi, pêche, tourisme : les chiffres du troisième trimestre 2026 - Outre-mer La 1ère",
+      "excerpt": "Inflation, emploi, pêche, tourisme : le bilan du troisième trimestre 2026 à Saint-Pierre-et-Miquelon est clair. Les prix ont augmenté moins vite qu’au printemps, mais restent 3,6 %…",
+      "source": "Outre-mer La 1ère",
+      "pubDate": "Thu, 26 Nov 2026 17:00:01 GMT",
+      "pubTs": 1795712401,
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdmZoY3lSQW9yS3Iwc29xRTljTUZsc1diSm4tOWxDdTRVcEtJWlp2NGYwLTJnTmZSXzRnZVUwenp6TkVDcS1VQVppNWVZa0hJWUxHUi10OW9CbEk5ZW05S3Q5MGtQVEYzOFRrdDlFUlhfVmtHWlNfZzlRNDR3N1RxblV5a0hqWi1DM0hoX0RLalhvblkzM3RuOGpZU2VMT2xPU0JrYUp4b0hja2pFclhvbFJkWktqR3Y0bVo0b3lLWjQtaFExVVdQbUZvVHhIeHc?oc=5"
     }
   ],
   "notifiedIds": [
-    "cf9d3097ef4db12e",
-    "afca977531d8843a",
-    "9fee1d0bf7ce3d63",
     "7147e78edbf1de10",
     "35ab1cec65f79445",
     "7609d6bc89e5e3ef",
@@ -322,6 +319,9 @@
     "19b28c389b1d8960",
     "d218d22d4c14eb76",
     "ebf0a42d846a4a0a",
-    "3473217590ab37ce"
+    "3473217590ab37ce",
+    "78b3f0b733491399",
+    "0e5cd76b5f36dd06",
+    "e8c09f7d7adb0830"
   ]
 }
