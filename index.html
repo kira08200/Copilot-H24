@@ -615,6 +615,18 @@
   .asset-av.p-def { background: var(--green-bg); color: var(--green); }
   .asset-av.p-growth { background: var(--blue-bg); color: var(--blue-soft); }
   .asset-av.p-spec { background: var(--amber-bg); color: var(--amber); }
+  .asset-av .av-logo {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border-radius: inherit;
+    object-fit: cover;
+    background: #fff;
+    box-shadow: inset 0 0 0 1px var(--border);
+  }
+  .asset-av.has-logo .av-mono { visibility: hidden; }
+  .asset-av .av-dot { z-index: 2; }
   .av-dot {
     position: absolute;
     right: -2px;
@@ -1651,7 +1663,7 @@
     <div class="card">
       <div class="card-head">
         <div class="card-title t-blue"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg><span>Sauvegarde &amp; Import</span></div>
-        <span class="badge b-blue">v3.1</span>
+        <span class="badge b-blue">v3.2</span>
       </div>
       <div class="btn-row">
         <button type="button" class="btn primary" id="btnExport"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>Sauvegarder</button>
@@ -1787,6 +1799,16 @@
 
   function haptic(ms) {
     try { if (navigator.vibrate) navigator.vibrate(ms || 7); } catch (e) {}
+  }
+
+  function assetAvatarHtml(p, dotCls, isLarge) {
+    var logoId = (p && typeof p.logoid === "string" && /^[a-z0-9\-]+$/i.test(p.logoid)) ? p.logoid : "";
+    var cls = "asset-av" + (isLarge ? " lg" : "") + " p-" + escHtml((p && p.pocket) || "growth") + (logoId ? " has-logo" : "");
+    return "<div class='" + cls + "'>" +
+      "<span class='av-mono'>" + escHtml(getAssetMonogram(p)) + "</span>" +
+      (logoId ? ("<img class='av-logo' alt='' loading='lazy' decoding='async' src='https://s3-symbol-logo.tradingview.com/" + logoId + ".svg' onerror=\"this.parentNode.classList.remove('has-logo');this.remove();\">") : "") +
+      "<span class='av-dot " + (dotCls || "d-blue") + "'></span>" +
+    "</div>";
   }
 
   function getAssetMonogram(p) {
@@ -2906,10 +2928,7 @@
         targetPills += "<span class='target-pill" + (hitS ? " hit-sell" : "") + "'>Vente ≥ " + fmtEur(lp.alertSell) + (hitS ? " ✓" : "") + "</span>";
       }
       pHtml += "<div class='line-row" + (lm.isSold ? " sold-line" : "") + "' data-lid='" + escHtml(lp.id) + "'>" +
-        "<div class='asset-av p-" + escHtml(lp.pocket || "growth") + "' title='" + escHtml(st.label) + "'>" +
-          escHtml(getAssetMonogram(lp)) +
-          "<span class='av-dot " + st.dot + "'></span>" +
-        "</div>" +
+        assetAvatarHtml(lp, st.dot, false) +
         "<div class='line-left'>" +
           "<div class='line-name-row'>" +
             "<span class='line-name'>" + escHtml(lp.name) + "</span>" +
@@ -2958,8 +2977,11 @@
 
     var avEl = document.getElementById("detailAvatar");
     if (avEl) {
-      avEl.className = "asset-av lg p-" + (p.pocket || "growth");
-      avEl.innerHTML = escHtml(getAssetMonogram(p)) + "<span class='av-dot " + st.dot + "'></span>";
+      var avTmp = document.createElement("div");
+      avTmp.innerHTML = assetAvatarHtml(p, st.dot, true);
+      var avNew = avTmp.firstChild;
+      avEl.className = avNew.className;
+      avEl.innerHTML = avNew.innerHTML;
     }
     document.getElementById("detailTitle").textContent = p.name;
     document.getElementById("detailSub").textContent = p.account + " • " + p.tv + " • " + qtyDisp + " parts";
@@ -4537,7 +4559,7 @@
       cache: "no-store",
       body: JSON.stringify({
         symbols: { tickers: tickers, query: { types: [] } },
-        columns: ["name", "close", "change", "currency", "premarket_close", "premarket_change", "postmarket_close", "postmarket_change", "RSI", "Perf.1M", "dividends_yield_current", "Perf.W", "Perf.3M", "Perf.6M", "Perf.Y", "earnings_release_next_date", "price_earnings_ttm", "net_margin_ttm", "debt_to_equity", "SMA200", "beta_1_year", "Recommend.All"]
+        columns: ["name", "close", "change", "currency", "premarket_close", "premarket_change", "postmarket_close", "postmarket_change", "RSI", "Perf.1M", "dividends_yield_current", "Perf.W", "Perf.3M", "Perf.6M", "Perf.Y", "earnings_release_next_date", "price_earnings_ttm", "net_margin_ttm", "debt_to_equity", "SMA200", "beta_1_year", "Recommend.All", "logoid"]
       })
     })
       .then(function(r) { return r.json(); })
@@ -4585,6 +4607,8 @@
             p.distSma200 = (sma1 && refC1 > 0) ? (((refC1 - sma1) / sma1) * 100) : null;
             p.beta = (d && typeof d[20] === "number" && d[20] > 0) ? d[20] : null;
             p.recAll = (d && typeof d[21] === "number") ? d[21] : null;
+            if (d && typeof d[22] === "string" && d[22]) p.logoid = d[22];
+            else if (typeof dLsx[22] === "string" && dLsx[22]) p.logoid = dLsx[22];
             p.isLive = true;
             continue;
           }
@@ -4639,6 +4663,7 @@
           p.distSma200 = (typeof d[19] === "number" && d[19] > 0 && chosenPx > 0) ? (((chosenPx - d[19]) / d[19]) * 100) : null;
           p.beta = (typeof d[20] === "number" && d[20] > 0) ? d[20] : null;
           p.recAll = typeof d[21] === "number" ? d[21] : null;
+          if (typeof d[22] === "string" && d[22]) p.logoid = d[22];
           p.isLive = true;
         }
 
