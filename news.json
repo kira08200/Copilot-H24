@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T18:53:28Z",
+  "updatedAt": "2026-11-30T00:56:19Z",
   "upcomingEarnings": [
     {
       "id": "earn_NYSE:BLK_20270121",
@@ -95,6 +95,17 @@
   "majorMoves": [],
   "items": [
     {
+      "id": "f12a7ecf1497a2be",
+      "theme": "Apple",
+      "tagCls": "b-blue",
+      "title": "OpenAI répond à la plainte déposée par Apple en juillet - Brief IA",
+      "excerpt": "OpenAI accuse Apple d'avoir volé des secrets commerciaux par l'intermédiaire d'un ancien employé, quelques mois après une plainte similaire d'Apple contre le fournisseur de ChatGPT.…",
+      "source": "Brief IA",
+      "pubDate": "Sun, 29 Nov 2026 20:06:57 GMT",
+      "pubTs": 1795982817,
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcmNDWHFXaHpjck1HZ1JiYmt3WmdNSURwbnFWdGZpZkZpTThPZllYNUhSMmJpZXFRczlmaERITWl2OVNITmttb2I1V2xnUWtDaVlDZXFvUU1rN013Q2x1LVVqU0diOFNac3ZfSlBIa1pSalA4aEI5T0EzdFNKZ3Fva282TFFHS3ZHMnJBX3p5Zw?oc=5"
+    },
+    {
       "id": "a1343f54427d860d",
       "theme": "Microsoft, Alphabet (A)",
       "tagCls": "b-blue",
@@ -104,17 +115,6 @@
       "pubDate": "Sun, 29 Nov 2026 17:00:00 GMT",
       "pubTs": 1795971600,
       "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPOUZFRzNub1Raa2lQZk0xYW5SNTVKMjJYTzR4UUJuLU1KN2EyOVByTm5vMklpSVlwaUxabDFwbFJldWpTUDFJUFdvRUhMNVktSU5KUlNkV1BydTd0WndjZWJZR2VsZC1ON3B0ZFNOcW5ZVFlyTHRFSkhrWjJwMnVZOW5IVW40MVBPbjhmMmFhRE5lek4wd2V5cFAzZzNoUGdKOG1ZaUpWcmJPV2VaQkFSYTR3dU5sZm5SYjREZm5WZUtvdExIUnBjdkJSUGYyMWtCa3gwOXFmTXFtYUxpWjZYMUU4SU8tNUtuSVN0dzFjVEcyeHl3RUlEQ0pB?oc=5"
-    },
-    {
-      "id": "6f8eaaae66bd7cab",
-      "theme": "IPO & IA Mondiale",
-      "tagCls": "b-purple",
-      "title": "Investir dans Rippling | Comment acheter des actions avant l’introduction en bourse - Securities.io",
-      "excerpt": "",
-      "source": "Securities.io",
-      "pubDate": "Sun, 29 Nov 2026 13:00:00 GMT",
-      "pubTs": 1795957200,
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQ0tjeDZFVU5pYlF5aWNBc1lDWWMxSnJNTG5sRVVBOWRta3gzUmgtT25sVW1mcFd2OTNNcXpMeDNHZGxDQWVEWVB4WDV4bHRjQkR0SEg2V00zVm15RThpNGtMVV90Z2gwWGk2RUdkeUFiYWZwTjhTdWVIY0hEdEpuQ0J0TQ?oc=5"
     },
     {
       "id": "10feb77091e9aa44",
@@ -132,7 +132,7 @@
       "theme": "Macro & Wall Street",
       "tagCls": "b-amber",
       "title": "Hausse des taux de la Fed à 95 % : Cours Bitcoin menacé d'un krach en décembre ? - CryptoTicker.io",
-      "excerpt": "Les marchés estiment à 95 % la probabilité d'une hausse des taux de la Fed le 9 décembre. Ce qu'elle implique pour le cours du Bitcoin et les niveaux clés.",
+      "excerpt": "",
       "source": "CryptoTicker.io",
       "pubDate": "Sun, 29 Nov 2026 10:53:06 GMT",
       "pubTs": 1795949586,
@@ -150,15 +150,15 @@
       "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPeUhlNDRnMC14QjlLOWt4U25OS1doQ3VzSTFiRlR2bzIxSkNHY2c2aENldFVSZWd3NHpHZFQ2UEtpU2M2T1Fqbl85UlZyekpZZUJHWUpUTy1pcl94MDZNYWhzY19jcnNtSks1TVJmRlBpMkFHbEpPOElyVHJodmhnVEkyTGZIQVFHazBiTHdaUE9OWmNQTFZ2TVg5U0hUbnp5NVY0RHFVdDhVT25nQVNSUUZ6M2E2dFFIbUlTMWNhS0xMczR3LWw5ZGRwUmZ2SjU3NFFoRE9tQW9OaC02NzFrSWZoTERaXzhQUDFZTHBxNEhydzBpVVpxMm5yOXhPMmU1WU10QnJsM1l6Zw?oc=5"
     },
     {
-      "id": "78b3f0b733491399",
-      "theme": "Apple",
-      "tagCls": "b-blue",
-      "title": "OpenAI accuse Apple de chercher à saboter ses efforts dans le matériel dédié à l’IA et à lui voler ses secrets - Notebookcheck.fr",
-      "excerpt": "OpenAI a riposté en déposant des demandes reconventionnelles dans lesquelles elle accuse Apple, le fabricant de l’iPhone, de faire pression sur les fournisseurs pour qu’ils se…",
-      "source": "Notebookcheck.fr",
-      "pubDate": "Sat, 28 Nov 2026 23:41:00 GMT",
-      "pubTs": 1795909260,
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOYy1nLWQxTkp5aG5SQkZieFVsMktuejhfZEFGLWNmdlRXM1Y2QllYNXZLY0xQdVlZYlBVZjF3M1NtSXMxUWRZeXJ4OUdkeENlOC1qTDZ0aHpSRmNkMnlhbHFYSmxiczdvSU5XTXdOU2FtUEV2MWdBc082ZVFBemhIYmRLWFFORk0ySzdLNE1IazdUc1JtV096WDdvbWVyY0RvMFpKYVpUeDZxWi14VEw4T2V4dFQ4cGx3N1RYdzFwcG1QLVNxbU80bDN1djlpWU5HWHczdW9OdG96TnVJMjR5RGoxM1BJWUZDaUc0?oc=5"
+      "id": "4f659097f779a48e",
+      "theme": "IPO & IA Mondiale",
+      "tagCls": "b-purple",
+      "title": "Bourse : qui a acheté Anthropic le jour de son introduction, et qui a tenu ? - Les Echos",
+      "excerpt": "Convaincus, pragmatiques ou opportunistes : qui sont les particuliers qui ont acheté Anthropic le jour de son introduction, et ont-ils tenu leur position ? Des données exclusives de…",
+      "source": "Les Echos",
+      "pubDate": "Sat, 28 Nov 2026 07:15:11 GMT",
+      "pubTs": 1795850111,
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQM3BrZkNObjg5TVVoT1ZlYVRwcXdjOWx3X1JwQThLVThvazhIM0hJSlBHS2dWc2VGa1RpakpiMk1Dc1R1THhIQWF4MDN1Sy1nZFNEaDY4dkhDODF4a01mWHlKRlNhNWxTX3VWd3NLdjEyaW15TjhsQktXelQ4SlB6WDk3azNaeFIwMjJTeXVFcVAzdGxvVGwxYkw1M0pkdlZqX2FNUlZoWXpiQ2xvVURkNGVSa3U1R2RsR25pbW54OVktUQ?oc=5"
     },
     {
       "id": "b0eb128bc26fd3be",
@@ -173,7 +173,6 @@
     }
   ],
   "notifiedIds": [
-    "a8d68eda36bc248d",
     "992006a4a4d6a763",
     "b9a720be83f7de6c",
     "fc41d1f1fb3f2262",
@@ -322,6 +321,7 @@
     "a1343f54427d860d",
     "6f8eaaae66bd7cab",
     "10feb77091e9aa44",
-    "3f5e982353f650c9"
+    "3f5e982353f650c9",
+    "f12a7ecf1497a2be"
   ]
 }
