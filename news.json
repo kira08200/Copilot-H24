@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T09:22:46Z",
+  "updatedAt": "2026-11-30T22:44:26Z",
   "upcomingEarnings": [
     {
       "id": "earn_NYSE:BLK_20270121",
@@ -8,7 +8,7 @@
       "weight": "3,9 %",
       "timestamp": 1800532800,
       "dateStr": "21/01/2027",
-      "daysLeft": 52
+      "daysLeft": 51
     },
     {
       "id": "earn_NASDAQ:MSFT_20270126",
@@ -17,7 +17,7 @@
       "weight": "2,7 %",
       "timestamp": 1800964800,
       "dateStr": "26/01/2027",
-      "daysLeft": 57
+      "daysLeft": 56
     },
     {
       "id": "earn_NASDAQ:AMD_20270202",
@@ -26,7 +26,7 @@
       "weight": "18,4 %",
       "timestamp": 1801569600,
       "dateStr": "02/02/2027",
-      "daysLeft": 64
+      "daysLeft": 63
     },
     {
       "id": "earn_NASDAQ:GOOGL_20270202",
@@ -35,7 +35,7 @@
       "weight": "0,1 %",
       "timestamp": 1801569600,
       "dateStr": "02/02/2027",
-      "daysLeft": 64
+      "daysLeft": 63
     },
     {
       "id": "earn_NASDAQ:QCOM_20270203",
@@ -44,7 +44,7 @@
       "weight": "0,3 %",
       "timestamp": 1801656000,
       "dateStr": "03/02/2027",
-      "daysLeft": 65
+      "daysLeft": 64
     },
     {
       "id": "earn_NASDAQ:AAPL_20270204",
@@ -53,7 +53,7 @@
       "weight": "0,4 %",
       "timestamp": 1801742400,
       "dateStr": "04/02/2027",
-      "daysLeft": 66
+      "daysLeft": 65
     },
     {
       "id": "earn_NASDAQ:AMZN_20270204",
@@ -62,7 +62,7 @@
       "weight": "0,3 %",
       "timestamp": 1801742400,
       "dateStr": "04/02/2027",
-      "daysLeft": 66
+      "daysLeft": 65
     },
     {
       "id": "earn_NASDAQ:MSTR_20270210",
@@ -71,7 +71,7 @@
       "weight": "2,0 %",
       "timestamp": 1802260800,
       "dateStr": "10/02/2027",
-      "daysLeft": 72
+      "daysLeft": 71
     },
     {
       "id": "earn_XETR:ENR_20270211",
@@ -80,7 +80,7 @@
       "weight": "4,8 %",
       "timestamp": 1802347200,
       "dateStr": "11/02/2027",
-      "daysLeft": 73
+      "daysLeft": 72
     },
     {
       "id": "earn_NYSE:KO_20270216",
@@ -89,7 +89,7 @@
       "weight": "0,1 %",
       "timestamp": 1802779200,
       "dateStr": "16/02/2027",
-      "daysLeft": 78
+      "daysLeft": 77
     }
   ],
   "majorMoves": [
@@ -102,96 +102,98 @@
       "price": 1.205,
       "currency": "AUD",
       "kind": "jump"
+    },
+    {
+      "id": "move_jump_NASDAQ:GOOGL_20261130",
+      "tv": "NASDAQ:GOOGL",
+      "name": "Alphabet (A)",
+      "weight": "0,1 %",
+      "changePct": 7.35,
+      "price": 295.16,
+      "currency": "USD",
+      "kind": "jump"
     }
   ],
   "items": [
     {
-      "id": "6f72113f4aeac898",
+      "id": "86904f16ba33fd2c",
+      "theme": "IPO & IA Mondiale",
+      "tagCls": "b-purple",
+      "title": "Que se passerait-il si Tesla et SpaceX fusionnaient ? - Morningstar",
+      "excerpt": "Nous estimons que cette fusion présente un intérêt commercial certain, mais qu’elle ne va pas sans difficultés, notamment les inquiétudes des actionnaires de Tesla concernant la…",
+      "source": "Morningstar",
+      "pubDate": "Mon, 30 Nov 2026 21:12:19 GMT",
+      "pubTs": 1796073139,
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMzUwelBmVUJESUxkM1IyX0JkMEpUNmhZaTJLTUNPdHBaeG1hb2NyRU5GYnlDQWFyTXVDUGRnS0gxNVJjQUZ4b0lsanF5OC1Fa1JUQ2QyZjdMU1piS1JnTlIyRnBLWE12Q0lZQmpvZDY2cmExTUloelVBZm5GRDd0cV9VenhaZE9LNlJ2UlZmSm9nS0U?oc=5"
+    },
+    {
+      "id": "7126f910e4a09048",
+      "theme": "Alphabet (A)",
+      "tagCls": "b-amber",
+      "title": "Wall Street termine en hausse, portée par le rebond d’Alphabet et des autres valeurs de l’intelligence artificielle - Zonebourse Suisse",
+      "excerpt": "",
+      "source": "Zonebourse Suisse",
+      "pubDate": "Mon, 30 Nov 2026 21:02:47 GMT",
+      "pubTs": 1796072567,
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxONHpqb3lueHR6UWFQTWI1NlRNaUlzSTdYQkNvb1FjMG03V3Y4ZnR2ZjhFVE9KV0xwVF9PU3dNYjdjeEtYZWR5YnFVeG9WcHZ2UnRGd0p3S3k5b2FpMG12bDBlRGdWSjNRbTNIamNORGk1NllvYkNTeF9hUjQxRVc5TTE3NmtScnRiTHlfQzd6Q1ZYVkRHNHJYX3F1Tmh6S0VfOUpPYWo5NUllRDQ3aFBNUEtOZUhfRUlFaFBrQXJjNEhDenpvNDJWZmhIYTBUbEwzaTRQY1Q2MHV3VkN1aHRpRWg3SEZtU2k1Zll5ZHBn?oc=5"
+    },
+    {
+      "id": "04d9e0533542011c",
       "theme": "Apple",
       "tagCls": "b-blue",
-      "title": "OpenAI accuse Apple de freiner ses projets de terminaux IA - Le Monde Informatique",
-      "excerpt": "OpenAI accuse Apple de vol de secrets industriels et de pressions sur des fournisseurs. Le créateur de ChatGPT a déposé vendredi une contre-plainte en Californie, après avoir été…",
-      "source": "Le Monde Informatique",
-      "pubDate": "Mon, 30 Nov 2026 08:15:00 GMT",
-      "pubTs": 1796026500,
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaVdCRl9sSUd1VFlUWWxpMmNDeHI1Q0JjUXdTcUlvZWhNbEZSLXNCdUxNRkh6cjBHdnlxZzk5Q2Z1SW9mNTdCcElwS0l6ZVpmZF9mNEdPT0psVWRHaE9ITkh1TWVJRmgwaWk2MmptaC1QMkZkSjdBel80d3dJRkVvSFZ6VDdDTFNaRzh0ZTdsckZndmZEb3JfLXJWUDB4Z2VIVUdHQTZpdw?oc=5"
+      "title": "Le Tech Flash : OpenAI accuse Apple de freiner ses projets IA, par Julien Thibaud - 30/11 - Orange Actualités",
+      "excerpt": "Ce lundi 30 novembre, dans Le Tech Flash, Julien Thibaud s'est penché sur OpenAI qui accuse Apple de freiner ses projets IA, les puces Blackwell de Nvidia retrouvées en Chine…",
+      "source": "Orange Actualités",
+      "pubDate": "Mon, 30 Nov 2026 20:56:59 GMT",
+      "pubTs": 1796072219,
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPcGRMNDFSZnFaV3RPYWo0bURzcnlHblpOaFBfcWdsbWJBUzJ3RzNpci00SVgzd1JseXBsOHEwLXE5LXJhSlh5SGRtanBiSXdiN0dScUl3NUlXM0RPenVYaXBWWFI1RExyd1NyMTJ6b3NVSVlod24zZHlicXY4NVhXUlZqOGk1N1c4TjQ0RFlXakFSUFdoWUtwRmRvZS1VdTUwZURMOGppa0ZXaHdwYVppTkhPbGttTmxXTkcxQXNJbkxJZVU0b19YN3BpcjQ2M0xVWlBUczVBYnRVbGc?oc=5"
     },
     {
-      "id": "773ba0a53286eec2",
+      "id": "73ebdde345674a0a",
       "theme": "IPO & IA Mondiale",
       "tagCls": "b-purple",
-      "title": "BGFI Holding : la sursouscription de l’IPO rebat les cartes du capital - africabusinessplus.com",
-      "excerpt": "La cotation permet à la BVMAC de disposer d'une action d'ancrage plus importante et à BGFI Holding de bénéficier d'une plus grande visibilité auprès des investisseurs régionaux.…",
-      "source": "africabusinessplus.com",
-      "pubDate": "Mon, 30 Nov 2026 07:15:00 GMT",
-      "pubTs": 1796022900,
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVDRvYWRRbXhrUW0yTjR0bDFuLTFFdUxNNDhEMFFQMnFmM0Q1Qk1URkFNZk1rNFZ3NTZNV0lVbktKTDRBZjNzLTliOUV4WWVpd0pIMm5zd2FsZGZRbmxXbWJXbktNSFFxLUZyd0l2ZjlSZ0puVXRJOTI2T3ZTS0ZGOGxUUlYyTUYySVJjZFlTaTgwSmtTeWpmX21GNC1EcTEwUjNmNm9HOVI4bWJPdTl5QS15bw?oc=5"
+      "title": "Anthropic a ralenti le rythme de développement de ses nouveaux modèles d’IA, selon son patron - Le Devoir",
+      "excerpt": "Alors que beaucoup craignent un développement sans limite des modèles d'intelligence artificielle, Anthropic a volontairement décidé de ralentir son rythme.…",
+      "source": "Le Devoir",
+      "pubDate": "Mon, 30 Nov 2026 19:57:00 GMT",
+      "pubTs": 1796068620,
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQM09PeTBkdFpCQWxDWUk1dWp2SnJybkNJcmpuSWtQRjVHbVpQYTlSTzkwZ196MUdDS0Z5Uk1YbWNQMTQxOVVYeE5EVVZveG1PWFM5VEdzd0NCWnFJVjdaa1hsSDFRSm9pbTBTeFpIa3RfRkhTYmgwaG9EVFAxc3JEV3paLVFwSzFoblJJelowbGRWeWRKRDBxSlI0Z3ZtVWtGY3ByMncxZFYwNVNVOVJCUDhuRDkyalBGR01mZw?oc=5"
     },
     {
-      "id": "bb88ddd64f3d5772",
-      "theme": "NVIDIA, Amazon",
-      "tagCls": "b-blue",
-      "title": "Amazon pousse ses puces IA, et la rente de Nvidia commence à trembler - Servicesmobiles.fr",
-      "excerpt": "Le vrai duel ne se joue plus seulement sur la puissance brute. Amazon avance ses puces IA avec un angle simple, le coût, et l’Europe regarde ça de très près.",
-      "source": "Servicesmobiles.fr",
-      "pubDate": "Mon, 30 Nov 2026 07:00:50 GMT",
-      "pubTs": 1796022050,
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNEF6Z1BFZjJwRF9SWFlPUUc3c3RvQlY1SDJiQXdNTF80QkJZZFJwbjU4UGNIZHhpU3llWlBBNmdrbDhCQlFqdUdvTlRsNmw4YjJ4bWNhc1k5bzlSQ2lVTEw5VmE0WmNoeURaX0dSemtuNEFQYWN3ZTYtS1lySmdwcHJmT053VE0ta1hSR2NDY25keTFGa3pOMmU3RXdDNVRLSnlLNThROXJrUQ?oc=5"
-    },
-    {
-      "id": "6cfdc563ff4cb328",
-      "theme": "IPO & IA Mondiale",
-      "tagCls": "b-purple",
-      "title": "Anthropic, l’action la plus achetée chez Nordnet en novembre - Zonebourse Suisse",
-      "excerpt": "Les épargnants du courtier en ligne Nordnet ont surtout acheté net l’entreprise d’intelligence artificielle Anthropic en novembre, après son introduction en Bourse sur le Nasdaq.…",
-      "source": "Zonebourse Suisse",
-      "pubDate": "Mon, 30 Nov 2026 06:00:41 GMT",
-      "pubTs": 1796018441,
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeGhobFc3UzJ1R0hVc0k1RzNrdmk1VWRZN0Fld2t6SnpuTXlLQnc2cXdmZ1ZpcG1lVGJFNzM2Y2pDeFBOTnBDc29XS1R1NWZZUVJkRGhmOHhpMmNyc2RmYnpZNmFWZGl1NmtYcEE2MDE2ZmRFUWVuTzZJd3hlVEo2VW5lZnZBZzdnN3FuOC1RQlYzV3RfMzJvbEtJTklkQ2U3M3h2bGVWRW5DSDlOTVZMeVZtN3J2R2V1Ymw4WA?oc=5"
-    },
-    {
-      "id": "522bf5a1910cfa0f",
-      "theme": "IPO & IA Mondiale",
-      "tagCls": "b-purple",
-      "title": "Microchip prévoit l’introduction en Bourse de PMC Solutions tout en conservant au moins 80% du capital - Securities.io",
-      "excerpt": "Investing.com - Microchip Technology Inc (NASDAQ:MCHP) a annoncé dimanche qu’elle prévoit de scinder son activité de centres de données en une société cotée en bourse distincte…",
-      "source": "Securities.io",
-      "pubDate": "Mon, 30 Nov 2026 03:24:26 GMT",
-      "pubTs": 1796009066,
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeTczNkliVk12NGRvWl85LXloTVpidHlUQWp1OWYxYjlIQUJXZHZMcktGQzF3WTBDcjY3bHE4dkw5bWlidS1hMmppaWlSa01kek5jbnU2WnlhU3pHV3NrTGFSNTk0NWRmRFU5YVBfZ01nNHpodEh6Y1ZHNi1UTHNvM19Bbk9KZjZiM2FhY2ZXeFFpLTJiZ2pLdWwxdw?oc=5"
-    },
-    {
-      "id": "a1343f54427d860d",
-      "theme": "Microsoft, Alphabet (A)",
-      "tagCls": "b-blue",
-      "title": "Agents IA en entreprise : face à Microsoft et Google, le pari humain de l’éditeur français Ofelia (ex-Bonitasoft) - Challenges",
-      "excerpt": "PODCAST – Christophe Bouron, le CEO d’Ofelia, défend un modèle à rebours du tout automatique : encadrer les agents IA, hybrider processus et humains, et rassurer des entreprises…",
-      "source": "Challenges",
-      "pubDate": "Sun, 29 Nov 2026 17:00:00 GMT",
-      "pubTs": 1795971600,
-      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPOUZFRzNub1Raa2lQZk0xYW5SNTVKMjJYTzR4UUJuLU1KN2EyOVByTm5vMklpSVlwaUxabDFwbFJldWpTUDFJUFdvRUhMNVktSU5KUlNkV1BydTd0WndjZWJZR2VsZC1ON3B0ZFNOcW5ZVFlyTHRFSkhrWjJwMnVZOW5IVW40MVBPbjhmMmFhRE5lek4wd2V5cFAzZzNoUGdKOG1ZaUpWcmJPV2VaQkFSYTR3dU5sZm5SYjREZm5WZUtvdExIUnBjdkJSUGYyMWtCa3gwOXFmTXFtYUxpWjZYMUU4SU8tNUtuSVN0dzFjVEcyeHl3RUlEQ0pB?oc=5"
-    },
-    {
-      "id": "3f5e982353f650c9",
+      "id": "a5df19b7ff3473c4",
       "theme": "Macro & Wall Street",
       "tagCls": "b-amber",
-      "title": "Hausse des taux de la Fed à 95 % : Cours Bitcoin menacé d'un krach en décembre ? - CryptoTicker.io",
-      "excerpt": "Les marchés estiment à 95 % la probabilité d'une hausse des taux de la Fed le 9 décembre. Ce qu'elle implique pour le cours du Bitcoin et les niveaux clés.",
-      "source": "CryptoTicker.io",
-      "pubDate": "Sun, 29 Nov 2026 10:53:06 GMT",
-      "pubTs": 1795949586,
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1sb0x2T2xpN2h0TFlnNjZuRk91US1GSVNkME1sNHRrM3BNQXJVZmgtVTEtRC0yWDQyZkFISThMWFlMS1hNY0FidmNwaFFjckpVUEhpRFJ0amdJMGlsdXFBU0JKVzMtbnJEXzJtZnFpakR4U0Iz?oc=5"
+      "title": "Le Club : Wall Street cotera 23 heures sur 24 dès le 6 décembre - 30/01 - BFM",
+      "excerpt": "Ce lundi 30 novembre, Xavier Patrolin, président d’Albatros Capital, et Amélie Derambure, gérante de portefeuille diversifié chez Amundi, étaient les invités de l'émission BFM…",
+      "source": "BFM",
+      "pubDate": "Mon, 30 Nov 2026 16:44:32 GMT",
+      "pubTs": 1796057072,
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPdzI4ZXRuMnJza2Vaa0NXVnZGTmtFNGhrZlRoV3Foc0pCbkdSanF4c2xIbnNNVjJlQXJ4NngwUS1xN2EwUjZKbXpKQldmMVk1S1ZtSEVETkNnMmJNMzJ2aEppNnUxWlZ4MmtQSHh5R0dMUmFEYUNLbGxDZGozdlhyeXBKYmRRTmVLNXhIbmdqTkFMa1JmSVdERk5xc3hOU01JbnY0RkR5UWpmcmF3eEpTS1RFTnlySk5tSk1CdzNJSUw5SnVocGJIQkk4YUhCQkdNcjVXOG0xcEpJb0x2TUlWT3R1TWFqMkN6?oc=5"
+    },
+    {
+      "id": "05e8f364248d9eb9",
+      "theme": "AMD",
+      "tagCls": "b-purple",
+      "title": "Pourquoi les actions AMD et Intel grimpent de près de 3% en préouverture - TradingView",
+      "excerpt": "",
+      "source": "TradingView",
+      "pubDate": "Mon, 30 Nov 2026 11:45:37 GMT",
+      "pubTs": 1796039137,
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA1UGsxYm84ZXd0akd0R21jdnZCRFk0dXY5MXdMOHJWWDlFTEVHVGVKOVZQS3ZQRm82eVFGNm96aVRTay1MQzhsai1hN19LeTFsajdoWlFIb01EX3ktMzctbHFaLTVVQQ?oc=5"
+    },
+    {
+      "id": "5efd362ad67815b6",
+      "theme": "NVIDIA",
+      "tagCls": "b-purple",
+      "title": "Bitcoin face à une semaine à haut risque : audition de Jensen Huang (Nvidia) et chiffres de l'emploi US - Cryptoast",
+      "excerpt": "Cette semaine, Bitcoin (BTC) et le marché des cryptomonnaies vont être soumis à au moins deux sources de forte pression. En effet, deux rendez-vous majeurs pourraient chambouler les…",
+      "source": "Cryptoast",
+      "pubDate": "Mon, 30 Nov 2026 11:23:58 GMT",
+      "pubTs": 1796037838,
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT1ZGeVI1QjZMWHQ4WUo5dkZzbFhVaEQ2bVYyZmFjRVZnUW1BT1dKbFllLVdpUlNoMGI4YUp2N0tiNjEzYlJacC14TkVNYjRqc3RGcEt0RWktdnlFN294S0NuVkY0X0daS0NzYmNMQVE5bFgxcmlDd054WWxLZ1AzRFQyUVN0cVdwU3hSdTFKRFF6N3FldUI1aXlOMGM?oc=5"
     }
   ],
   "notifiedIds": [
-    "86e05cee903e1b40",
-    "1be6d0427e645001",
-    "f5dcd6a930260d0e",
-    "314c26fe3667a6ee",
-    "7d38f8e79401f6b5",
-    "885f3195058b5457",
-    "move_drop_NASDAQ:AMD_20261124",
-    "move_drop_NASDAQ:NVDA_20261124",
     "7455375e84887c4a",
     "079abd111048b2e6",
     "move_drop_NASDAQ:MSTR_20261124",
@@ -333,6 +335,14 @@
     "773ba0a53286eec2",
     "bb88ddd64f3d5772",
     "6cfdc563ff4cb328",
-    "522bf5a1910cfa0f"
+    "522bf5a1910cfa0f",
+    "move_jump_NASDAQ:GOOGL_20261130",
+    "86904f16ba33fd2c",
+    "7126f910e4a09048",
+    "04d9e0533542011c",
+    "73ebdde345674a0a",
+    "a5df19b7ff3473c4",
+    "05e8f364248d9eb9",
+    "5efd362ad67815b6"
   ]
 }
