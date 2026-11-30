@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T00:56:19Z",
+  "updatedAt": "2026-11-30T09:22:46Z",
   "upcomingEarnings": [
     {
       "id": "earn_NYSE:BLK_20270121",
@@ -92,18 +92,73 @@
       "daysLeft": 78
     }
   ],
-  "majorMoves": [],
+  "majorMoves": [
+    {
+      "id": "move_jump_ASX:DRO_20261130",
+      "tv": "ASX:DRO",
+      "name": "DroneShield",
+      "weight": "0,8 %",
+      "changePct": 7.59,
+      "price": 1.205,
+      "currency": "AUD",
+      "kind": "jump"
+    }
+  ],
   "items": [
     {
-      "id": "f12a7ecf1497a2be",
+      "id": "6f72113f4aeac898",
       "theme": "Apple",
       "tagCls": "b-blue",
-      "title": "OpenAI répond à la plainte déposée par Apple en juillet - Brief IA",
-      "excerpt": "OpenAI accuse Apple d'avoir volé des secrets commerciaux par l'intermédiaire d'un ancien employé, quelques mois après une plainte similaire d'Apple contre le fournisseur de ChatGPT.…",
-      "source": "Brief IA",
-      "pubDate": "Sun, 29 Nov 2026 20:06:57 GMT",
-      "pubTs": 1795982817,
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcmNDWHFXaHpjck1HZ1JiYmt3WmdNSURwbnFWdGZpZkZpTThPZllYNUhSMmJpZXFRczlmaERITWl2OVNITmttb2I1V2xnUWtDaVlDZXFvUU1rN013Q2x1LVVqU0diOFNac3ZfSlBIa1pSalA4aEI5T0EzdFNKZ3Fva282TFFHS3ZHMnJBX3p5Zw?oc=5"
+      "title": "OpenAI accuse Apple de freiner ses projets de terminaux IA - Le Monde Informatique",
+      "excerpt": "OpenAI accuse Apple de vol de secrets industriels et de pressions sur des fournisseurs. Le créateur de ChatGPT a déposé vendredi une contre-plainte en Californie, après avoir été…",
+      "source": "Le Monde Informatique",
+      "pubDate": "Mon, 30 Nov 2026 08:15:00 GMT",
+      "pubTs": 1796026500,
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaVdCRl9sSUd1VFlUWWxpMmNDeHI1Q0JjUXdTcUlvZWhNbEZSLXNCdUxNRkh6cjBHdnlxZzk5Q2Z1SW9mNTdCcElwS0l6ZVpmZF9mNEdPT0psVWRHaE9ITkh1TWVJRmgwaWk2MmptaC1QMkZkSjdBel80d3dJRkVvSFZ6VDdDTFNaRzh0ZTdsckZndmZEb3JfLXJWUDB4Z2VIVUdHQTZpdw?oc=5"
+    },
+    {
+      "id": "773ba0a53286eec2",
+      "theme": "IPO & IA Mondiale",
+      "tagCls": "b-purple",
+      "title": "BGFI Holding : la sursouscription de l’IPO rebat les cartes du capital - africabusinessplus.com",
+      "excerpt": "La cotation permet à la BVMAC de disposer d'une action d'ancrage plus importante et à BGFI Holding de bénéficier d'une plus grande visibilité auprès des investisseurs régionaux.…",
+      "source": "africabusinessplus.com",
+      "pubDate": "Mon, 30 Nov 2026 07:15:00 GMT",
+      "pubTs": 1796022900,
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVDRvYWRRbXhrUW0yTjR0bDFuLTFFdUxNNDhEMFFQMnFmM0Q1Qk1URkFNZk1rNFZ3NTZNV0lVbktKTDRBZjNzLTliOUV4WWVpd0pIMm5zd2FsZGZRbmxXbWJXbktNSFFxLUZyd0l2ZjlSZ0puVXRJOTI2T3ZTS0ZGOGxUUlYyTUYySVJjZFlTaTgwSmtTeWpmX21GNC1EcTEwUjNmNm9HOVI4bWJPdTl5QS15bw?oc=5"
+    },
+    {
+      "id": "bb88ddd64f3d5772",
+      "theme": "NVIDIA, Amazon",
+      "tagCls": "b-blue",
+      "title": "Amazon pousse ses puces IA, et la rente de Nvidia commence à trembler - Servicesmobiles.fr",
+      "excerpt": "Le vrai duel ne se joue plus seulement sur la puissance brute. Amazon avance ses puces IA avec un angle simple, le coût, et l’Europe regarde ça de très près.",
+      "source": "Servicesmobiles.fr",
+      "pubDate": "Mon, 30 Nov 2026 07:00:50 GMT",
+      "pubTs": 1796022050,
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNEF6Z1BFZjJwRF9SWFlPUUc3c3RvQlY1SDJiQXdNTF80QkJZZFJwbjU4UGNIZHhpU3llWlBBNmdrbDhCQlFqdUdvTlRsNmw4YjJ4bWNhc1k5bzlSQ2lVTEw5VmE0WmNoeURaX0dSemtuNEFQYWN3ZTYtS1lySmdwcHJmT053VE0ta1hSR2NDY25keTFGa3pOMmU3RXdDNVRLSnlLNThROXJrUQ?oc=5"
+    },
+    {
+      "id": "6cfdc563ff4cb328",
+      "theme": "IPO & IA Mondiale",
+      "tagCls": "b-purple",
+      "title": "Anthropic, l’action la plus achetée chez Nordnet en novembre - Zonebourse Suisse",
+      "excerpt": "Les épargnants du courtier en ligne Nordnet ont surtout acheté net l’entreprise d’intelligence artificielle Anthropic en novembre, après son introduction en Bourse sur le Nasdaq.…",
+      "source": "Zonebourse Suisse",
+      "pubDate": "Mon, 30 Nov 2026 06:00:41 GMT",
+      "pubTs": 1796018441,
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeGhobFc3UzJ1R0hVc0k1RzNrdmk1VWRZN0Fld2t6SnpuTXlLQnc2cXdmZ1ZpcG1lVGJFNzM2Y2pDeFBOTnBDc29XS1R1NWZZUVJkRGhmOHhpMmNyc2RmYnpZNmFWZGl1NmtYcEE2MDE2ZmRFUWVuTzZJd3hlVEo2VW5lZnZBZzdnN3FuOC1RQlYzV3RfMzJvbEtJTklkQ2U3M3h2bGVWRW5DSDlOTVZMeVZtN3J2R2V1Ymw4WA?oc=5"
+    },
+    {
+      "id": "522bf5a1910cfa0f",
+      "theme": "IPO & IA Mondiale",
+      "tagCls": "b-purple",
+      "title": "Microchip prévoit l’introduction en Bourse de PMC Solutions tout en conservant au moins 80% du capital - Securities.io",
+      "excerpt": "Investing.com - Microchip Technology Inc (NASDAQ:MCHP) a annoncé dimanche qu’elle prévoit de scinder son activité de centres de données en une société cotée en bourse distincte…",
+      "source": "Securities.io",
+      "pubDate": "Mon, 30 Nov 2026 03:24:26 GMT",
+      "pubTs": 1796009066,
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeTczNkliVk12NGRvWl85LXloTVpidHlUQWp1OWYxYjlIQUJXZHZMcktGQzF3WTBDcjY3bHE4dkw5bWlidS1hMmppaWlSa01kek5jbnU2WnlhU3pHV3NrTGFSNTk0NWRmRFU5YVBfZ01nNHpodEh6Y1ZHNi1UTHNvM19Bbk9KZjZiM2FhY2ZXeFFpLTJiZ2pLdWwxdw?oc=5"
     },
     {
       "id": "a1343f54427d860d",
@@ -117,68 +172,18 @@
       "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPOUZFRzNub1Raa2lQZk0xYW5SNTVKMjJYTzR4UUJuLU1KN2EyOVByTm5vMklpSVlwaUxabDFwbFJldWpTUDFJUFdvRUhMNVktSU5KUlNkV1BydTd0WndjZWJZR2VsZC1ON3B0ZFNOcW5ZVFlyTHRFSkhrWjJwMnVZOW5IVW40MVBPbjhmMmFhRE5lek4wd2V5cFAzZzNoUGdKOG1ZaUpWcmJPV2VaQkFSYTR3dU5sZm5SYjREZm5WZUtvdExIUnBjdkJSUGYyMWtCa3gwOXFmTXFtYUxpWjZYMUU4SU8tNUtuSVN0dzFjVEcyeHl3RUlEQ0pB?oc=5"
     },
     {
-      "id": "10feb77091e9aa44",
-      "theme": "Xiaomi",
-      "tagCls": "b-green",
-      "title": "Numéro 1 des ventes en novembre, cette tablette Xiaomi voit son prix chuter sous les 150 € - Le Figaro",
-      "excerpt": "Quand on voit les tablettes tactiles hors de prix des plus grosses marques, on peut facilement se dire que cela est hors de notre portée, surtout pour un cadeau. Vous pouvez…",
-      "source": "Le Figaro",
-      "pubDate": "Sun, 29 Nov 2026 11:13:00 GMT",
-      "pubTs": 1795950780,
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNWU9NN0JfVy1XTFp2TC1rY0tYMDdWbHItc2dtbWhRSXJUVm52Y1N3S0pjNU95LUNxWE1fb0hjcUlIMGJzWXR1TEZrRllEM0lQQU5OMFctRDhBU3RxeGpBWTdzTFNUUXYwOElrakpJWmE0aGY5RF9SV1pIM0VxTmg2QzlWbEppQ0lNWG8wSmFPUHc2SWxsdmNGNmlsa1FxT3IzdW5yLWFESURoWE52VjZUZ1VMY01hN3dWS2EtMDU0RjZfekFhdlp3MzdjY0U4WWc2a2t5WG5jMVQ?oc=5"
-    },
-    {
       "id": "3f5e982353f650c9",
       "theme": "Macro & Wall Street",
       "tagCls": "b-amber",
       "title": "Hausse des taux de la Fed à 95 % : Cours Bitcoin menacé d'un krach en décembre ? - CryptoTicker.io",
-      "excerpt": "",
+      "excerpt": "Les marchés estiment à 95 % la probabilité d'une hausse des taux de la Fed le 9 décembre. Ce qu'elle implique pour le cours du Bitcoin et les niveaux clés.",
       "source": "CryptoTicker.io",
       "pubDate": "Sun, 29 Nov 2026 10:53:06 GMT",
       "pubTs": 1795949586,
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1sb0x2T2xpN2h0TFlnNjZuRk91US1GSVNkME1sNHRrM3BNQXJVZmgtVTEtRC0yWDQyZkFISThMWFlMS1hNY0FidmNwaFFjckpVUEhpRFJ0amdJMGlsdXFBU0JKVzMtbnJEXzJtZnFpakR4U0Iz?oc=5"
-    },
-    {
-      "id": "dfb1d67a73d497c1",
-      "theme": "IPO & IA Mondiale",
-      "tagCls": "b-purple",
-      "title": "« Nous avions déconseillé cette opération SpaceX » : comment investir en Bourse sans payer le prix fort face au risque de bulle IA - Challenges",
-      "excerpt": "",
-      "source": "Challenges",
-      "pubDate": "Sun, 29 Nov 2026 08:00:00 GMT",
-      "pubTs": 1795939200,
-      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPeUhlNDRnMC14QjlLOWt4U25OS1doQ3VzSTFiRlR2bzIxSkNHY2c2aENldFVSZWd3NHpHZFQ2UEtpU2M2T1Fqbl85UlZyekpZZUJHWUpUTy1pcl94MDZNYWhzY19jcnNtSks1TVJmRlBpMkFHbEpPOElyVHJodmhnVEkyTGZIQVFHazBiTHdaUE9OWmNQTFZ2TVg5U0hUbnp5NVY0RHFVdDhVT25nQVNSUUZ6M2E2dFFIbUlTMWNhS0xMczR3LWw5ZGRwUmZ2SjU3NFFoRE9tQW9OaC02NzFrSWZoTERaXzhQUDFZTHBxNEhydzBpVVpxMm5yOXhPMmU1WU10QnJsM1l6Zw?oc=5"
-    },
-    {
-      "id": "4f659097f779a48e",
-      "theme": "IPO & IA Mondiale",
-      "tagCls": "b-purple",
-      "title": "Bourse : qui a acheté Anthropic le jour de son introduction, et qui a tenu ? - Les Echos",
-      "excerpt": "Convaincus, pragmatiques ou opportunistes : qui sont les particuliers qui ont acheté Anthropic le jour de son introduction, et ont-ils tenu leur position ? Des données exclusives de…",
-      "source": "Les Echos",
-      "pubDate": "Sat, 28 Nov 2026 07:15:11 GMT",
-      "pubTs": 1795850111,
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQM3BrZkNObjg5TVVoT1ZlYVRwcXdjOWx3X1JwQThLVThvazhIM0hJSlBHS2dWc2VGa1RpakpiMk1Dc1R1THhIQWF4MDN1Sy1nZFNEaDY4dkhDODF4a01mWHlKRlNhNWxTX3VWd3NLdjEyaW15TjhsQktXelQ4SlB6WDk3azNaeFIwMjJTeXVFcVAzdGxvVGwxYkw1M0pkdlZqX2FNUlZoWXpiQ2xvVURkNGVSa3U1R2RsR25pbW54OVktUQ?oc=5"
-    },
-    {
-      "id": "b0eb128bc26fd3be",
-      "theme": "AMD",
-      "tagCls": "b-purple",
-      "title": "Failles AMD Ryzen et Winbond : BitLocker craqué en 20 jours - pro-gamer.fr",
-      "excerpt": "",
-      "source": "pro-gamer.fr",
-      "pubDate": "Fri, 27 Nov 2026 13:01:15 GMT",
-      "pubTs": 1795784475,
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNck9GU3p1Q1U5dHl1cmx3X082SkdHTGhrS19DMmZDZnZzbUo0OUFJT0dSS2pGdldmOFg1R1BWckZQNG05OS0xdzU1bXZHZEIxSnlnWUFYVENoRVVRSjAyLWVYUmE3VmtreGdvUzFCaTY1MXVuSk0xWVBlTzNWQnJ6Q01UYUQyanprWTIwS2J6VTlzUQ?oc=5"
     }
   ],
   "notifiedIds": [
-    "992006a4a4d6a763",
-    "b9a720be83f7de6c",
-    "fc41d1f1fb3f2262",
-    "5bf3fd173184c964",
-    "54532972aa15050d",
-    "a49172b76aecd4ec",
     "86e05cee903e1b40",
     "1be6d0427e645001",
     "f5dcd6a930260d0e",
@@ -322,6 +327,12 @@
     "6f8eaaae66bd7cab",
     "10feb77091e9aa44",
     "3f5e982353f650c9",
-    "f12a7ecf1497a2be"
+    "f12a7ecf1497a2be",
+    "move_jump_ASX:DRO_20261130",
+    "6f72113f4aeac898",
+    "773ba0a53286eec2",
+    "bb88ddd64f3d5772",
+    "6cfdc563ff4cb328",
+    "522bf5a1910cfa0f"
   ]
 }
