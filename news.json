@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T22:44:26Z",
+  "updatedAt": "2026-12-01T11:14:09Z",
   "upcomingEarnings": [
     {
       "id": "earn_NYSE:BLK_20270121",
@@ -94,17 +94,7 @@
   ],
   "majorMoves": [
     {
-      "id": "move_jump_ASX:DRO_20261130",
-      "tv": "ASX:DRO",
-      "name": "DroneShield",
-      "weight": "0,8 %",
-      "changePct": 7.59,
-      "price": 1.205,
-      "currency": "AUD",
-      "kind": "jump"
-    },
-    {
-      "id": "move_jump_NASDAQ:GOOGL_20261130",
+      "id": "move_jump_NASDAQ:GOOGL_20261201",
       "tv": "NASDAQ:GOOGL",
       "name": "Alphabet (A)",
       "weight": "0,1 %",
@@ -116,77 +106,77 @@
   ],
   "items": [
     {
-      "id": "86904f16ba33fd2c",
+      "id": "d5f2945d9527c59b",
       "theme": "IPO & IA Mondiale",
       "tagCls": "b-purple",
-      "title": "Que se passerait-il si Tesla et SpaceX fusionnaient ? - Morningstar",
-      "excerpt": "Nous estimons que cette fusion présente un intérêt commercial certain, mais qu’elle ne va pas sans difficultés, notamment les inquiétudes des actionnaires de Tesla concernant la…",
-      "source": "Morningstar",
-      "pubDate": "Mon, 30 Nov 2026 21:12:19 GMT",
-      "pubTs": 1796073139,
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMzUwelBmVUJESUxkM1IyX0JkMEpUNmhZaTJLTUNPdHBaeG1hb2NyRU5GYnlDQWFyTXVDUGRnS0gxNVJjQUZ4b0lsanF5OC1Fa1JUQ2QyZjdMU1piS1JnTlIyRnBLWE12Q0lZQmpvZDY2cmExTUloelVBZm5GRDd0cV9VenhaZE9LNlJ2UlZmSm9nS0U?oc=5"
+      "title": "Fusion Tesla-SpaceX : un géant à près de 4 000 milliards de dollars, Kimbal Musk pousse pour l’accord - SpaceX France",
+      "excerpt": "",
+      "source": "SpaceX France",
+      "pubDate": "Tue, 01 Dec 2026 11:05:37 GMT",
+      "pubTs": 1796123137,
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNU21xQTRkSjBPUVFZaW1OT1dYdHVXc08yM19DbEJOZ3RRX1Ezd2pUdW1YMVM4SFJrMnVTeGdtaUJkcGVtaGlHMVdFa0l0UEJyZTJLWVYtT21UbmhRbmJlTmJWTUdFUHBJVjU4THVEV3hFQ1ZlQzNvOXF4c2VoTkVyeDhB?oc=5"
     },
     {
-      "id": "7126f910e4a09048",
+      "id": "00e64e647a29dba2",
+      "theme": "IPO & IA Mondiale",
+      "tagCls": "b-purple",
+      "title": "Anthropic en Bourse : +15,86 % et entrée dans les indices MSCI - https://www.leconseilpatrimoine.fr/",
+      "excerpt": "",
+      "source": "https://www.leconseilpatrimoine.fr/",
+      "pubDate": "Tue, 01 Dec 2026 10:31:20 GMT",
+      "pubTs": 1796121080,
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWTlXaE44UmF3ajFXTGhBaWdIaXJkNm5CbW1FSWxCUHZWdGVZclpWN0FwanlreWRoM3Z2UUF3ZlFHdHRsNjQtRE9uZ1Zfd2Z0SVB1U01IalhnQnB1aldwdlFvYWlBS1ZFVXNEM3Z6R0Y1OUhsckQ0U0oxVmFOdUtOcWV0dmNIYk82SVJYenFmZF9mUGc4ZHIyS0llSFZTLW9HWVBGN2FrUVk?oc=5"
+    },
+    {
+      "id": "32f220181f9b1202",
+      "theme": "Macro & Wall Street",
+      "tagCls": "b-amber",
+      "title": "L'Europe progresse en attendant de nouveaux chiffres d'inflation - ABC Bourse",
+      "excerpt": "PARIS --Les Bourses européennes progressent mardi matin, alors que les investisseurs analysent des données d'activité sur le Vieux Continent, tout en se préparant à la parution de…",
+      "source": "ABC Bourse",
+      "pubDate": "Tue, 01 Dec 2026 09:47:39 GMT",
+      "pubTs": 1796118459,
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUzNtcDRYZHIzdGZKVVpVUnd3blF2WEFCOHM3VVZCcWF4RGRuOHk4MG1xU2xrN2RRZGd2aDZ4R19oYjRaUVllZFVuTnh4Z1hrWUh5amRXWUNzMkY4MmF0YjAwaUo1MmlGbTlGZnVaTVNsYXlMMkJCLWhGQmtkWUktUkxIcEhtRktGcG1EZ2tkOV9KMkVIUHMwaHdmdEEwT1NUaDdwRW0wWmE?oc=5"
+    },
+    {
+      "id": "f67963f0ba89066d",
       "theme": "Alphabet (A)",
       "tagCls": "b-amber",
-      "title": "Wall Street termine en hausse, portée par le rebond d’Alphabet et des autres valeurs de l’intelligence artificielle - Zonebourse Suisse",
-      "excerpt": "",
-      "source": "Zonebourse Suisse",
-      "pubDate": "Mon, 30 Nov 2026 21:02:47 GMT",
-      "pubTs": 1796072567,
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxONHpqb3lueHR6UWFQTWI1NlRNaUlzSTdYQkNvb1FjMG03V3Y4ZnR2ZjhFVE9KV0xwVF9PU3dNYjdjeEtYZWR5YnFVeG9WcHZ2UnRGd0p3S3k5b2FpMG12bDBlRGdWSjNRbTNIamNORGk1NllvYkNTeF9hUjQxRVc5TTE3NmtScnRiTHlfQzd6Q1ZYVkRHNHJYX3F1Tmh6S0VfOUpPYWo5NUllRDQ3aFBNUEtOZUhfRUlFaFBrQXJjNEhDenpvNDJWZmhIYTBUbEwzaTRQY1Q2MHV3VkN1aHRpRWg3SEZtU2k1Zll5ZHBn?oc=5"
+      "title": "Clôture Wall Street : le Nasdaq gagne 1,45%, Alphabet et les semi-conducteurs en forte hausse - Le Revenu",
+      "excerpt": "Les indices américains prolongent leur rebond, avec un Nasdaq en hausse de 1,45 %. Alphabet, Broadcom, CoreWeave et les valeurs des semi-conducteurs profitent du regain d'intérêt…",
+      "source": "Le Revenu",
+      "pubDate": "Tue, 01 Dec 2026 09:35:00 GMT",
+      "pubTs": 1796117700,
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSzJSN1JHUnhEX1VxcjJMMWdqVXFoUVdlUFFWN3J5cU5UVFpvQXgxbHRrcHlnU3JhQkY4ZjRsQWxSSVBxWlJBSEJVU19oRnJvS0lCUEdhOEtlX3BPYkt3OHZZQU14SGwwZmZSMkk3NkktNXk5dl9PWEdORHZFdlN3Z2d0UnNZNGplbnZjdjNnZzlNQnRaY1BpOGo1V043NXJ2N21rMDlzX2FkTG9UNENOQQ?oc=5"
+    },
+    {
+      "id": "9ee67eb4037aaafd",
+      "theme": "Macro & Wall Street",
+      "tagCls": "b-amber",
+      "title": "L'inflation en zone euro attendue à 3,8% en novembre avant la décision de la BCE - L'Echo",
+      "excerpt": "L'inflation dans la zone euro a ralenti plus fortement que prévu en novembre, grâce à un répit relatif sur les prix de l'énergie, selon une première estimation publiée mardi par…",
+      "source": "L'Echo",
+      "pubDate": "Tue, 01 Dec 2026 04:06:55 GMT",
+      "pubTs": 1796098015,
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdzhxdF9qNUMxTXZfa2FuaHNjYl83SDBvakc3TXZ2Y2VUS3R3TFNNcFRpZTNxNS00RU9OQ1R1REVqck1td1JISDFSTXYwbm5tVHJYNFNzTkpDdklocnJ0RmZWWElONFM3R1JLNXIxNTNONlVkbjZ2aHJsdXF2akxwdFpXNEVKNWpFeUdMVWdrUlRaVVRQUHJyanZnamJDOVVIbFZNVHVzN3NsN3JJcVR0eWZEOXkzXzZUZlZHMG1RTFN3Yk9JYTFYZ2J3VFA3al9lbHVqZHlB?oc=5"
     },
     {
       "id": "04d9e0533542011c",
       "theme": "Apple",
       "tagCls": "b-blue",
-      "title": "Le Tech Flash : OpenAI accuse Apple de freiner ses projets IA, par Julien Thibaud - 30/11 - Orange Actualités",
-      "excerpt": "Ce lundi 30 novembre, dans Le Tech Flash, Julien Thibaud s'est penché sur OpenAI qui accuse Apple de freiner ses projets IA, les puces Blackwell de Nvidia retrouvées en Chine…",
-      "source": "Orange Actualités",
-      "pubDate": "Mon, 30 Nov 2026 20:56:59 GMT",
-      "pubTs": 1796072219,
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPcGRMNDFSZnFaV3RPYWo0bURzcnlHblpOaFBfcWdsbWJBUzJ3RzNpci00SVgzd1JseXBsOHEwLXE5LXJhSlh5SGRtanBiSXdiN0dScUl3NUlXM0RPenVYaXBWWFI1RExyd1NyMTJ6b3NVSVlod24zZHlicXY4NVhXUlZqOGk1N1c4TjQ0RFlXakFSUFdoWUtwRmRvZS1VdTUwZURMOGppa0ZXaHdwYVppTkhPbGttTmxXTkcxQXNJbkxJZVU0b19YN3BpcjQ2M0xVWlBUczVBYnRVbGc?oc=5"
-    },
-    {
-      "id": "73ebdde345674a0a",
-      "theme": "IPO & IA Mondiale",
-      "tagCls": "b-purple",
-      "title": "Anthropic a ralenti le rythme de développement de ses nouveaux modèles d’IA, selon son patron - Le Devoir",
-      "excerpt": "Alors que beaucoup craignent un développement sans limite des modèles d'intelligence artificielle, Anthropic a volontairement décidé de ralentir son rythme.…",
-      "source": "Le Devoir",
-      "pubDate": "Mon, 30 Nov 2026 19:57:00 GMT",
-      "pubTs": 1796068620,
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQM09PeTBkdFpCQWxDWUk1dWp2SnJybkNJcmpuSWtQRjVHbVpQYTlSTzkwZ196MUdDS0Z5Uk1YbWNQMTQxOVVYeE5EVVZveG1PWFM5VEdzd0NCWnFJVjdaa1hsSDFRSm9pbTBTeFpIa3RfRkhTYmgwaG9EVFAxc3JEV3paLVFwSzFoblJJelowbGRWeWRKRDBxSlI0Z3ZtVWtGY3ByMncxZFYwNVNVOVJCUDhuRDkyalBGR01mZw?oc=5"
-    },
-    {
-      "id": "a5df19b7ff3473c4",
-      "theme": "Macro & Wall Street",
-      "tagCls": "b-amber",
-      "title": "Le Club : Wall Street cotera 23 heures sur 24 dès le 6 décembre - 30/01 - BFM",
-      "excerpt": "Ce lundi 30 novembre, Xavier Patrolin, président d’Albatros Capital, et Amélie Derambure, gérante de portefeuille diversifié chez Amundi, étaient les invités de l'émission BFM…",
-      "source": "BFM",
-      "pubDate": "Mon, 30 Nov 2026 16:44:32 GMT",
-      "pubTs": 1796057072,
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPdzI4ZXRuMnJza2Vaa0NXVnZGTmtFNGhrZlRoV3Foc0pCbkdSanF4c2xIbnNNVjJlQXJ4NngwUS1xN2EwUjZKbXpKQldmMVk1S1ZtSEVETkNnMmJNMzJ2aEppNnUxWlZ4MmtQSHh5R0dMUmFEYUNLbGxDZGozdlhyeXBKYmRRTmVLNXhIbmdqTkFMa1JmSVdERk5xc3hOU01JbnY0RkR5UWpmcmF3eEpTS1RFTnlySk5tSk1CdzNJSUw5SnVocGJIQkk4YUhCQkdNcjVXOG0xcEpJb0x2TUlWT3R1TWFqMkN6?oc=5"
-    },
-    {
-      "id": "05e8f364248d9eb9",
-      "theme": "AMD",
-      "tagCls": "b-purple",
-      "title": "Pourquoi les actions AMD et Intel grimpent de près de 3% en préouverture - TradingView",
+      "title": "Le Tech Flash : OpenAI accuse Apple de freiner ses projets IA, par Julien Thibaud - 30/11 - BFM",
       "excerpt": "",
-      "source": "TradingView",
-      "pubDate": "Mon, 30 Nov 2026 11:45:37 GMT",
-      "pubTs": 1796039137,
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA1UGsxYm84ZXd0akd0R21jdnZCRFk0dXY5MXdMOHJWWDlFTEVHVGVKOVZQS3ZQRm82eVFGNm96aVRTay1MQzhsai1hN19LeTFsajdoWlFIb01EX3ktMzctbHFaLTVVQQ?oc=5"
+      "source": "BFM",
+      "pubDate": "Mon, 30 Nov 2026 20:56:24 GMT",
+      "pubTs": 1796072184,
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQdDItUE5JbWVvWlRQMEEzNjQ3WXQ5T3lNQ3JDTjB1ZXF3S0VkeEd1Uk50SFNtVmx2ZXJvRE0xeWMwY3NLQjRibi10bFlNcjMtdkJqdm5XT3owNnVfc0VZWlJGaWJwdzgxazU1NkJFdmNoWUZVcGxQMi1Wb194Z3hGaEV2V0p2TzA2bHM4a1hETG0tNlJlR1FDY0NMakR5c1lRTVlXUzMtVmtvSUNNQ25Sd2ZxQ1NsWmVoRWhlMGJkbk41QW5DOEtyV19tZE5TMTl2N2t6ZTZGc1poeVVlU3J2Y0ZGcVV6NkN3QWw2TFJwTmwxQkhVUndzOFl3R0U4YnFORkE?oc=5"
     },
     {
       "id": "5efd362ad67815b6",
       "theme": "NVIDIA",
       "tagCls": "b-purple",
       "title": "Bitcoin face à une semaine à haut risque : audition de Jensen Huang (Nvidia) et chiffres de l'emploi US - Cryptoast",
-      "excerpt": "Cette semaine, Bitcoin (BTC) et le marché des cryptomonnaies vont être soumis à au moins deux sources de forte pression. En effet, deux rendez-vous majeurs pourraient chambouler les…",
+      "excerpt": "",
       "source": "Cryptoast",
       "pubDate": "Mon, 30 Nov 2026 11:23:58 GMT",
       "pubTs": 1796037838,
@@ -194,12 +184,6 @@
     }
   ],
   "notifiedIds": [
-    "7455375e84887c4a",
-    "079abd111048b2e6",
-    "move_drop_NASDAQ:MSTR_20261124",
-    "move_drop_XETR:ENR_20261124",
-    "2175ce71d11e81c0",
-    "5f98037b4d62526d",
     "9ef42602bb57d7d2",
     "880211cf3ac3c617",
     "863578b463b9b92f",
@@ -343,6 +327,12 @@
     "73ebdde345674a0a",
     "a5df19b7ff3473c4",
     "05e8f364248d9eb9",
-    "5efd362ad67815b6"
+    "5efd362ad67815b6",
+    "move_jump_NASDAQ:GOOGL_20261201",
+    "d5f2945d9527c59b",
+    "00e64e647a29dba2",
+    "32f220181f9b1202",
+    "f67963f0ba89066d",
+    "9ee67eb4037aaafd"
   ]
 }
