@@ -1922,8 +1922,12 @@
       <div class="card">
         <div class="card-head">
           <div class="card-title t-blue"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg><span>Équilibre vs Profil</span></div>
-          <span class="badge b-blue" id="healthScoreBadge">--/100</span>
+          <div style="display:inline-flex;align-items:center;gap:6px;flex-shrink:0;">
+            <span class="badge b-blue" id="healthScoreBadge" style="cursor:pointer;" title="Voir l'explication">--/100</span>
+            <button type="button" id="btnHealthInfo" class="beta-btn" aria-label="Explication score Santé">?</button>
+          </div>
         </div>
+        <div id="healthInfoBox" class="beta-tip" style="display:none;margin-top:0;margin-bottom:10px;"></div>
         <div class="sub" id="climateLine" style="margin-bottom:10px;display:none;"></div>
         <div class="bal-hero">
           <div class="donut-wrap" id="balanceDonut"></div>
@@ -3594,6 +3598,16 @@
     var hBadge = document.getElementById("healthScoreBadge");
     hBadge.textContent = "Santé : " + healthScore + "/100";
     hBadge.className = "badge " + (healthScore >= 75 ? "b-green" : (healthScore >= 55 ? "b-amber" : "b-red"));
+    var hInfoBox = document.getElementById("healthInfoBox");
+    if (hInfoBox) {
+      var hHtml =
+        "<strong>Score Santé (" + healthScore + "/100)</strong> : mesure si votre portefeuille correspond bien à votre profil <strong>" + escHtml(prof.name) + "</strong>.<br>" +
+        "Il dépend de l'écart entre vos barres actuelles et vos cibles" +
+        (sells.length > 0 ? (" ainsi que de vos <strong>" + sells.length + " alerte" + (sells.length > 1 ? "s" : "") + " d'allègement</strong>.") : ".") + "<br>" +
+        "<span style='color:var(--green);font-weight:700;'>75+</span> bien équilibré &nbsp;•&nbsp; <span style='color:var(--amber);font-weight:700;'>55–74</span> à ajuster &nbsp;•&nbsp; <span style='color:var(--red);font-weight:700;'>&lt; 55</span> renforcez les poches en retard.";
+      setHtmlIfChanged(hInfoBox, hHtml);
+      hInfoBox.style.display = state.healthInfoOpen ? "block" : "none";
+    }
     var donutEl = document.getElementById("balanceDonut");
     if (donutEl) {
       setHtmlIfChanged(donutEl,
@@ -5742,6 +5756,12 @@
       state.betaInfoOpen = !state.betaInfoOpen;
       var tip = document.getElementById("betaInfoBox");
       if (tip) tip.style.display = state.betaInfoOpen ? "block" : "none";
+      return;
+    }
+    if (e.target.closest("#btnHealthInfo") || e.target.closest("#healthScoreBadge")) {
+      state.healthInfoOpen = !state.healthInfoOpen;
+      var hTip = document.getElementById("healthInfoBox");
+      if (hTip) hTip.style.display = state.healthInfoOpen ? "block" : "none";
       return;
     }
     if (e.target.closest("#btnClimateInfo")) {
