@@ -301,6 +301,13 @@
     margin-bottom: 10px;
     line-height: 1.45;
   }
+  .card-hint {
+    font-size: 0.72rem;
+    color: var(--muted);
+    opacity: 0.88;
+    margin: -4px 0 10px;
+    line-height: 1.38;
+  }
   .badge {
     display: inline-flex;
     align-items: center;
@@ -1955,6 +1962,7 @@
           <button type="button" class="preset-chip" data-amt="1000">1 000 €</button>
         </div>
         <div class="btn-row" id="buyAccRow"></div>
+        <div class="card-hint" id="buyHintLine" style="margin-top:0;display:none;"></div>
         <div id="buySignalsBox"></div>
       </div>
 
@@ -1964,6 +1972,7 @@
           <div class="card-title t-red"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><polyline points="22 17 13.5 8.5 8.5 13.5 2 7"/><polyline points="16 17 22 17 22 11"/></svg><span>Quoi alléger ou vendre ?</span></div>
           <span class="badge b-amber" id="sellCountBadge">Analyse</span>
         </div>
+        <div class="card-hint" id="sellHintLine" style="display:none;"></div>
         <div id="sellSignalsBox"></div>
       </div>
 
@@ -1992,6 +2001,7 @@
         <div class="card-title t-green"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg><span>Évolution &amp; Dividendes</span></div>
         <span class="badge b-green" id="chartDeltaBadge">Suivi actif</span>
       </div>
+      <div class="card-hint">Courbe de votre capital dans le temps et dividendes annuels estimés.</div>
       <div class="chart-ranges" id="chartRangeRow">
         <button type="button" class="range-chip" data-range="7">7j</button>
         <button type="button" class="range-chip active" data-range="30">1M</button>
@@ -2010,6 +2020,7 @@
         <button type="button" class="btn compact primary" id="btnAddTop"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Ajouter</button>
       </div>
       <div class="btn-row" id="portFilterRow"></div>
+      <div class="card-hint" style="margin-top:-2px;">Touchez une valeur pour voir son analyse détaillée et ses alertes.</div>
       <div id="portfolioList"></div>
     </div>
   </div>
@@ -2049,6 +2060,7 @@
         <div class="card-title t-blue"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg><span>Prochains Résultats</span></div>
         <span class="badge b-purple" id="earningsBadge">Calendrier</span>
       </div>
+      <div class="card-hint">Prochaines publications de bénéfices de vos entreprises.</div>
       <div id="earningsBox"></div>
     </div>
   </div>
@@ -3491,9 +3503,16 @@
     }
 
     var buyBox = document.getElementById("buySignalsBox");
+    var buyHint = document.getElementById("buyHintLine");
     if (buys.length === 0) {
+      if (buyHint) buyHint.style.display = "none";
       setHtmlIfChanged(buyBox, "<div class='sig-item'><div class='sig-why'>Aucune ligne éligible sur ce compte. Ajoutez un ETF ou une action adaptée à votre profil <strong>" + prof.name + "</strong>.</div></div>");
     } else {
+      if (buyHint) {
+        var bTxt = "Voici " + buys.length + " " + (buys.length > 1 ? "exemples" : "exemple") + " pour répartir vos " + fmtRoundEur(state.investAmt) + " selon votre profil " + prof.name + " :";
+        if (buyHint.textContent !== bTxt) buyHint.textContent = bTxt;
+        buyHint.style.display = "block";
+      }
       var bHtml = "";
       for (var bi = 0; bi < buys.length; bi++) {
         var item = buys[bi];
@@ -3522,11 +3541,18 @@
     // Sell card
     var sellBadge = document.getElementById("sellCountBadge");
     var sellBox = document.getElementById("sellSignalsBox");
+    var sellHint = document.getElementById("sellHintLine");
     if (sells.length === 0) {
+      if (sellHint) sellHint.style.display = "none";
       sellBadge.textContent = "RAS";
       sellBadge.className = "badge b-green";
       setHtmlIfChanged(sellBox, "<div class='sig-item buy'><div class='sig-title' style='color:var(--green);display:flex;align-items:center;gap:6px;margin-bottom:3px;'>" + svgIcon("check", "ico-sm") + "<span>Rien à vendre pour le moment</span></div><div class='sig-why'>Aucune ligne ne dépasse les limites de votre profil <strong>" + prof.name + "</strong>.</div></div>");
     } else {
+      if (sellHint) {
+        var sTxt = "Lignes en surpoids ou en forte hausse à rééquilibrer :";
+        if (sellHint.textContent !== sTxt) sellHint.textContent = sTxt;
+        sellHint.style.display = "block";
+      }
       sellBadge.textContent = sells.length + " alerte" + (sells.length > 1 ? "s" : "");
       sellBadge.className = "badge b-red";
       var sHtml = "";
