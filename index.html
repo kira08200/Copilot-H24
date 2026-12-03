@@ -476,6 +476,35 @@
     color: var(--muted);
     font-weight: 500;
   }
+  .disc-item {
+    background: var(--card-alt);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 13px 14px;
+    margin-bottom: 9px;
+  }
+  .disc-item:last-child { margin-bottom: 0; }
+  .disc-head {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 0;
+  }
+  .disc-title-wrap {
+    min-width: 0;
+    flex: 1;
+  }
+  .disc-sub {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 2px;
+    flex-wrap: wrap;
+  }
+  .disc-px-col {
+    text-align: right;
+    flex-shrink: 0;
+  }
 
   /* Pocket bars & accounts split */
   .stacked-bar {
@@ -1552,6 +1581,22 @@
         </div>
         <div id="sellSignalsBox"></div>
       </div>
+
+      <!-- CARTE 4 : QUOI D'AUTRE ACHETER (HORS PORTEFEUILLE) -->
+      <div class="card" id="discoverCard">
+        <div class="card-head">
+          <div class="card-title t-blue"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/><path d="M11 8v6M8 11h6"/></svg><span>Quoi d'autre acheter ?</span></div>
+          <span class="badge b-blue" id="discoverBadge">Hors portefeuille</span>
+        </div>
+        <div class="sub">Idées de qualité absentes de votre portefeuille, adaptées à votre profil et à vos poches :</div>
+        <div class="btn-row" id="discoverFilterRow">
+          <button type="button" class="btn compact active" data-dcat="auto">Pour moi</button>
+          <button type="button" class="btn compact" data-dcat="pea">PEA</button>
+          <button type="button" class="btn compact" data-dcat="etf">ETF</button>
+          <button type="button" class="btn compact" data-dcat="stock">Actions</button>
+        </div>
+        <div id="discoverList"></div>
+      </div>
     </div>
   </div>
 
@@ -1665,7 +1710,7 @@
     <div class="card">
       <div class="card-head">
         <div class="card-title t-blue"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg><span>Sauvegarde &amp; Import</span></div>
-        <span class="badge b-blue">v3.2</span>
+        <span class="badge b-blue">v3.3</span>
       </div>
       <div class="btn-row">
         <button type="button" class="btn primary" id="btnExport"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>Sauvegarder</button>
@@ -1803,13 +1848,13 @@
     try { if (navigator.vibrate) navigator.vibrate(ms || 7); } catch (e) {}
   }
 
-  function assetAvatarHtml(p, dotCls, isLarge) {
+  function assetAvatarHtml(p, dotCls, isLarge, hideDot) {
     var logoId = (p && typeof p.logoid === "string" && /^[a-z0-9\-]+$/i.test(p.logoid)) ? p.logoid : "";
     if (!logoId) return "";
     var cls = "asset-av has-logo" + (isLarge ? " lg" : "") + " p-" + escHtml((p && p.pocket) || "growth");
     return "<div class='" + cls + "'>" +
       "<img class='av-logo' alt='' loading='lazy' decoding='async' src='https://s3-symbol-logo.tradingview.com/" + logoId + ".svg' onerror=\"this.parentNode.classList.add('av-failed');\">" +
-      "<span class='av-dot " + (dotCls || "d-blue") + "'></span>" +
+      (hideDot ? "" : ("<span class='av-dot " + (dotCls || "d-blue") + "'></span>")) +
     "</div>";
   }
 
@@ -1943,6 +1988,37 @@
     { tv: "HKEX:1810", name: "Xiaomi", ticker: "1810", isin: "KYG9830T1067", ccy: "HKD", pocket: "growth", pea: false }
   ];
 
+  // Univers de qualité hors portefeuille pour la carte "Quoi d'autre acheter ?"
+  var DISCOVER_CATALOG = [
+    { tv: "EURONEXT:WPEA", name: "iShares MSCI World PEA (WPEA)", ticker: "WPEA", isin: "IE0002XZSHO1", ccy: "EUR", pocket: "etf", pea: true, tag: "ETF Monde PEA (~7 €)", indexGroup: "msci_world" },
+    { tv: "EURONEXT:CW8", name: "Amundi MSCI World (CW8)", ticker: "CW8", isin: "LU1681043599", ccy: "EUR", pocket: "etf", pea: true, tag: "ETF Monde PEA historique", indexGroup: "msci_world" },
+    { tv: "EURONEXT:ESE", name: "BNP Paribas Easy S&P 500 PEA", ticker: "ESE", isin: "FR0011550185", ccy: "EUR", pocket: "etf", pea: true, tag: "S&P 500 éligible PEA", isUs: true, indexGroup: "sp500" },
+    { tv: "XETR:VWCE", name: "Vanguard FTSE All-World (VWCE)", ticker: "VWCE", isin: "IE00BK5BQT80", ccy: "EUR", pocket: "etf", pea: false, tag: "Monde + Pays Émergents", isUs: true, indexGroup: "all_world" },
+    { tv: "EURONEXT:CEU", name: "Amundi MSCI Europe (PEA)", ticker: "CEU", isin: "LU1681042609", ccy: "EUR", pocket: "etf", pea: true, tag: "Actions Europe diversifiées", indexGroup: "europe" },
+    { tv: "EURONEXT:MC", name: "LVMH", ticker: "MC", isin: "FR0000121014", ccy: "EUR", pocket: "def", pea: true, tag: "Leader mondial du luxe" },
+    { tv: "EURONEXT:SU", name: "Schneider Electric", ticker: "SU", isin: "FR0000121972", ccy: "EUR", pocket: "def", pea: true, tag: "Électrification & Data Centers" },
+    { tv: "EURONEXT:ASML", name: "ASML Holding", ticker: "ASML", isin: "NL0010273215", ccy: "EUR", pocket: "growth", pea: true, tag: "Monopole lithographie semi-cond." },
+    { tv: "EURONEXT:TTE", name: "TotalEnergies", ticker: "TTE", isin: "FR0000120271", ccy: "EUR", pocket: "def", pea: true, tag: "Rendement & cash-flow solide" },
+    { tv: "EURONEXT:SAN", name: "Sanofi", ticker: "SAN", isin: "FR0000120578", ccy: "EUR", pocket: "def", pea: true, tag: "Santé & dividende défensif" },
+    { tv: "EURONEXT:OR", name: "L'Oréal", ticker: "OR", isin: "FR0000120321", ccy: "EUR", pocket: "def", pea: true, tag: "Qualité beauté mondiale" },
+    { tv: "EURONEXT:RMS", name: "Hermès International", ticker: "RMS", isin: "FR0000052292", ccy: "EUR", pocket: "def", pea: true, tag: "Marge record ultra-luxe" },
+    { tv: "EURONEXT:SAF", name: "Safran", ticker: "SAF", isin: "FR0000073272", ccy: "EUR", pocket: "growth", pea: true, tag: "Aéronautique & défense Europe" },
+    { tv: "EURONEXT:AIR", name: "Airbus", ticker: "AIR", isin: "NL0000235190", ccy: "EUR", pocket: "growth", pea: true, tag: "Leader mondial aviation" },
+    { tv: "EURONEXT:BNP", name: "BNP Paribas", ticker: "BNP", isin: "FR0000131104", ccy: "EUR", pocket: "def", pea: true, tag: "Banque & gros dividende PEA" },
+    { tv: "XETR:SAP", name: "SAP SE", ticker: "SAP", isin: "DE0007164600", ccy: "EUR", pocket: "growth", pea: true, tag: "Logiciels Cloud Europe" },
+    { tv: "SIX:NESN", name: "Nestlé", ticker: "NESN", isin: "CH0038863350", ccy: "CHF", pocket: "def", pea: false, tag: "Consommation défensive Suisse" },
+    { tv: "LSE:AZN", name: "AstraZeneca", ticker: "AZN", isin: "GB0009895292", ccy: "GBX", pocket: "def", pea: false, tag: "Pharma & oncologie" },
+    { tv: "NASDAQ:MSFT", name: "Microsoft", ticker: "MSFT", isin: "US5949181045", ccy: "USD", pocket: "growth", pea: false, tag: "Cloud Azure & IA entreprise", isUs: true },
+    { tv: "NASDAQ:NVDA", name: "NVIDIA", ticker: "NVDA", isin: "US67066G1040", ccy: "USD", pocket: "growth", pea: false, tag: "Puces & infrastructure IA", isUs: true },
+    { tv: "NASDAQ:AVGO", name: "Broadcom", ticker: "AVGO", isin: "US11135F1012", ccy: "USD", pocket: "growth", pea: false, tag: "Réseau IA & semi-conducteurs", isUs: true },
+    { tv: "NASDAQ:META", name: "Meta Platforms", ticker: "META", isin: "US30303M1027", ccy: "USD", pocket: "growth", pea: false, tag: "Pub digitale & IA open-source", isUs: true },
+    { tv: "NYSE:BRK.B", name: "Berkshire Hathaway", ticker: "BRK.B", isin: "US0846707026", ccy: "USD", pocket: "def", pea: false, tag: "Holding Warren Buffett diversifiée", isUs: true },
+    { tv: "NYSE:V", name: "Visa", ticker: "V", isin: "US92826C8394", ccy: "USD", pocket: "def", pea: false, tag: "Paiements mondiaux, forte marge", isUs: true },
+    { tv: "NYSE:JPM", name: "JPMorgan Chase", ticker: "JPM", isin: "US46625H1005", ccy: "USD", pocket: "def", pea: false, tag: "1ère banque mondiale", isUs: true },
+    { tv: "NYSE:TSM", name: "TSMC", ticker: "TSM", isin: "US8740391003", ccy: "USD", pocket: "growth", pea: false, tag: "Fondeur mondial des puces IA", isUs: false },
+    { tv: "NYSE:LLY", name: "Eli Lilly", ticker: "LLY", isin: "US5324571083", ccy: "USD", pocket: "growth", pea: false, tag: "Pharma croissance & métabolique", isUs: true }
+  ];
+
   function mapOldPoleToPocket(pole) {
     if (pole === "etf") return "etf";
     if (pole === "pilier" || pole === "def") return "def";
@@ -1957,6 +2033,9 @@
     buyAcc: "all",
     portAcc: "all",
     portSort: "val",
+    discoverCat: "auto",
+    discoverLimit: 4,
+    discoverMap: {},
     chartRange: "30",
     history: [],
     goal: 60000,
@@ -2605,6 +2684,214 @@
     return unique.filter(function(x) { return x.buyAmt > 0; });
   }
 
+  // Moteur "Quoi d'autre acheter ?" — idées hors portefeuille adaptées au profil & aux poches manquantes
+  function computeDiscoverIdeas(tot) {
+    var prof = PROFILES[state.profile] || PROFILES.equilibre;
+    var totalVal = tot.totalVal > 0 ? tot.totalVal : 1;
+    var cat = state.discoverCat || "auto";
+
+    var heldTv = {};
+    var peaCount = 0, peaEtfCount = 0;
+    for (var i = 0; i < state.positions.length; i++) {
+      var hp = state.positions[i];
+      if (!isPositionActive(hp)) continue;
+      heldTv[hp.tv] = true;
+      if (hp.account === "PEA") {
+        peaCount++;
+        if (hp.pocket === "etf") peaEtfCount++;
+      }
+    }
+
+    var results = [];
+    for (var j = 0; j < DISCOVER_CATALOG.length; j++) {
+      var item = DISCOVER_CATALOG[j];
+      if (heldTv[item.tv]) continue;
+      if (cat === "pea" && !item.pea) continue;
+      if (cat === "etf" && item.pocket !== "etf") continue;
+      if (cat === "stock" && item.pocket === "etf") continue;
+
+      var q = (state.discoverMap && state.discoverMap[item.tv]) || null;
+      var evalObj = Object.assign({}, item, q || {});
+      var qual = evaluateQuality(evalObj, state.profile);
+      if (qual.blocked) continue;
+
+      var curShare = (tot.pockets[item.pocket] || 0) / totalVal;
+      var pocketGap = (prof.targets[item.pocket] || 0) - curShare;
+      var peaNeedBonus = (item.pea && peaEtfCount === 0 && item.pocket === "etf") ? 2.4 : (item.pea && peaCount <= 1 ? 1.1 : 0);
+      var geoBonus = (tot.usExposurePct >= 45 && !item.isUs) ? 1.3 : 0;
+      var divBonus = (state.profile === "dividendes" && q && typeof q.divYield === "number" && q.divYield >= 2) ? Math.min(2.0, q.divYield * 0.5) : 0;
+      var rsiBonus = (q && typeof q.rsi === "number") ? Math.max(-0.4, Math.min(1.3, (54 - q.rsi) / 18)) : 0;
+      // Léger malus si déjà exposé à un ETF similaire (ex. S&P 500 sur TR)
+      var dupIndexPenalty = (item.indexGroup === "sp500" && heldTv["XETR:AUM5"] && cat !== "pea") ? -2.2 : 0;
+
+      var score = (pocketGap * 12) + peaNeedBonus + geoBonus + divBonus + rsiBonus + qual.bonus + dupIndexPenalty;
+      if (item.pocket === "spec" && state.profile !== "dynamique") score -= 2.5;
+
+      var whyParts = [];
+      if (pocketGap > 0.04) whyParts.push("Renforce votre poche en retard (" + Math.round(curShare * 100) + " % vs " + Math.round((prof.targets[item.pocket] || 0) * 100) + " %)");
+      if (item.pea && peaEtfCount === 0 && item.pocket === "etf") whyParts.push("Zéro ETF actuellement dans votre PEA");
+      else if (item.pea) whyParts.push("Éligible PEA (fiscalité allégée)");
+      if (geoBonus > 0 && item.pocket !== "etf") whyParts.push("Diversifie hors US");
+      if (qual.tag) whyParts.push(qual.tag);
+      if (q && typeof q.rsi === "number" && q.rsi <= 44) whyParts.push("Repli technique (RSI " + Math.round(q.rsi) + ")");
+      if (q && typeof q.divYield === "number" && q.divYield >= 2.5) whyParts.push("Div. ~" + q.divYield.toFixed(1).replace(".", ",") + " %");
+      if (whyParts.length === 0) whyParts.push(item.tag || "Leader de qualité hors portefeuille");
+
+      results.push({
+        item: item,
+        q: q,
+        score: score,
+        why: whyParts.slice(0, 3).join(" • "),
+        qual: qual
+      });
+    }
+
+    results.sort(function(a, b) { return b.score - a.score; });
+
+    // En mode "Pour moi", limiter à max 2 idées par poche et 1 par famille d'indice pour garder un mix varié
+    if (cat === "auto") {
+      var varied = [];
+      var pocketCounts = {};
+      var idxCounts = {};
+      for (var k = 0; k < results.length; k++) {
+        var r = results[k];
+        var pk = r.item.pocket || "growth";
+        var ig = r.item.indexGroup || "";
+        if ((pocketCounts[pk] || 0) >= 2) continue;
+        if (ig && (idxCounts[ig] || 0) >= 1) continue;
+        pocketCounts[pk] = (pocketCounts[pk] || 0) + 1;
+        if (ig) idxCounts[ig] = (idxCounts[ig] || 0) + 1;
+        varied.push(r);
+      }
+      return varied;
+    }
+    return results;
+  }
+
+  function renderDiscoverIdeas(tot) {
+    var box = document.getElementById("discoverList");
+    var badge = document.getElementById("discoverBadge");
+    if (!box) return;
+    var cat = state.discoverCat || "auto";
+    var fBtns = document.querySelectorAll("#discoverFilterRow .btn[data-dcat]");
+    for (var fi = 0; fi < fBtns.length; fi++) {
+      fBtns[fi].classList.toggle("active", fBtns[fi].getAttribute("data-dcat") === cat);
+    }
+
+    var ideas = computeDiscoverIdeas(tot || computeTotals());
+    var lim = state.discoverLimit || 4;
+    var shown = ideas.slice(0, lim);
+    if (badge) badge.textContent = ideas.length + " idée" + (ideas.length > 1 ? "s" : "");
+
+    if (shown.length === 0) {
+      box.innerHTML = "<div class='sig-item'><div class='sig-why'>Vous détenez déjà toutes les valeurs de cette sélection.</div></div>" +
+        "<div style='margin-top:9px;'><button type='button' class='btn blue-outline' id='btnDiscoverSearch' style='width:100%;'>" + svgIcon("search", "ico-sm") + "<span>Rechercher une autre action ou ETF</span></button></div>";
+      return;
+    }
+
+    var pocketNames = { etf: "ETF", def: "Défensif", growth: "Croissance", spec: "Spéculatif" };
+    var html = "";
+    for (var i = 0; i < shown.length; i++) {
+      var r = shown[i];
+      var it = r.item;
+      var q = r.q;
+      var avObj = { tv: it.tv, name: it.name, pocket: it.pocket, logoid: q ? q.logoid : "" };
+      var avHtml = assetAvatarHtml(avObj, "d-blue", false, true);
+      var pxStr = (q && q.pxEur > 0) ? fmtEur(q.pxEur) : (it.ccy || "EUR");
+      var dayHtml = (q && typeof q.dayPct === "number")
+        ? ("<div class='num " + (q.dayPct >= 0 ? "pos-txt" : "neg-txt") + "' style='font-size:0.71rem;'>" + fmtSignedPct(q.dayPct, 1) + "</div>")
+        : "";
+      var chips = [];
+      if (q && typeof q.pe === "number" && q.pe > 0) chips.push("PER " + Math.round(q.pe) + "×");
+      if (q && typeof q.netMargin === "number") chips.push("Marge " + q.netMargin.toFixed(0) + " %");
+      if (q && typeof q.divYield === "number" && q.divYield > 0.4) chips.push("Div. " + q.divYield.toFixed(1).replace(".", ",") + " %");
+      else if (q && typeof q.rsi === "number") chips.push("RSI " + Math.round(q.rsi));
+
+      html += "<div class='disc-item'>" +
+        "<div class='disc-head'>" +
+          avHtml +
+          "<div class='disc-title-wrap'>" +
+            "<div class='sig-title' style='white-space:nowrap;overflow:hidden;text-overflow:ellipsis;'>" + escHtml(it.name) + "</div>" +
+            "<div class='disc-sub'>" +
+              "<span class='badge " + (it.pea ? "b-purple" : "b-blue") + "' style='font-size:0.64rem;padding:2px 7px;'>" + (it.pea ? "Éligible PEA" : "TR / CTO") + "</span>" +
+              "<span style='font-size:0.7rem;color:var(--muted);'>" + (pocketNames[it.pocket] || it.pocket) + " • " + escHtml(it.tag || "") + "</span>" +
+            "</div>" +
+          "</div>" +
+          "<div class='disc-px-col'>" +
+            "<div class='line-val num'>" + escHtml(pxStr) + "</div>" +
+            dayHtml +
+          "</div>" +
+        "</div>" +
+        "<div class='sig-why' style='margin-top:7px;'>" + escHtml(r.why) + "</div>" +
+        (chips.length ? ("<div class='metric-chips' style='margin-top:6px;'>" + chips.slice(0, 3).map(function(c) { return "<span class='metric-chip num'>" + escHtml(c) + "</span>"; }).join("") + "</div>") : "") +
+        "<div class='sig-foot'>" +
+          "<span class='sig-meta'>" + escHtml(it.tv) + "</span>" +
+          "<button type='button' class='btn compact blue-outline btn-discover-add' data-dtv='" + escHtml(it.tv) + "'>+ Ajouter</button>" +
+        "</div>" +
+      "</div>";
+    }
+
+    var footerBtns = "";
+    if (ideas.length > lim) {
+      footerBtns += "<button type='button' class='btn' id='btnDiscoverMore'>Voir plus d'idées (" + Math.min(ideas.length - lim, 4) + ")</button>";
+    }
+    footerBtns += "<button type='button' class='btn blue-outline' id='btnDiscoverSearch'>" + svgIcon("search", "ico-sm") + "<span>Autre valeur</span></button>";
+    box.innerHTML = html + "<div class='btn-row' style='margin-top:10px;margin-bottom:0;'>" + footerBtns + "</div>";
+  }
+
+  function syncDiscoverQuotes() {
+    var now = Date.now();
+    if (state._discoverSyncing) return;
+    if (state._lastDiscoverSync && (now - state._lastDiscoverSync) < 90000) return;
+    state._discoverSyncing = true;
+    var tickers = DISCOVER_CATALOG.map(function(x) { return x.tv; });
+    fetch("https://scanner.tradingview.com/global/scan", {
+      method: "POST",
+      headers: { "Content-Type": "text/plain;charset=UTF-8" },
+      cache: "no-store",
+      body: JSON.stringify({
+        symbols: { tickers: tickers, query: { types: [] } },
+        columns: ["name", "close", "change", "currency", "RSI", "Perf.1M", "dividends_yield_current", "price_earnings_ttm", "net_margin_ttm", "debt_to_equity", "SMA200", "beta_1_year", "Recommend.All", "logoid"]
+      })
+    })
+      .then(function(r) { return r.json(); })
+      .then(function(json) {
+        var rows = (json && Array.isArray(json.data)) ? json.data : [];
+        var map = state.discoverMap || {};
+        for (var i = 0; i < rows.length; i++) {
+          var row = rows[i];
+          if (!row || !row.s || !Array.isArray(row.d)) continue;
+          var d = row.d;
+          var closePx = typeof d[1] === "number" && d[1] > 0 ? d[1] : null;
+          var ccy = d[3] || "EUR";
+          var pxEur = closePx ? toEur(closePx, ccy) : 0;
+          var sma = (typeof d[10] === "number" && d[10] > 0 && closePx > 0) ? (((closePx - d[10]) / d[10]) * 100) : null;
+          map[row.s] = {
+            pxEur: pxEur,
+            dayPct: typeof d[2] === "number" ? d[2] : null,
+            ccy: ccy,
+            rsi: typeof d[4] === "number" ? d[4] : null,
+            perf1M: typeof d[5] === "number" ? d[5] : null,
+            divYield: typeof d[6] === "number" ? d[6] : 0,
+            pe: typeof d[7] === "number" ? d[7] : null,
+            netMargin: typeof d[8] === "number" ? d[8] : null,
+            debtEq: typeof d[9] === "number" ? d[9] : null,
+            distSma200: sma,
+            beta: (typeof d[11] === "number" && d[11] > 0) ? d[11] : null,
+            recAll: typeof d[12] === "number" ? d[12] : null,
+            logoid: typeof d[13] === "string" ? d[13] : ""
+          };
+        }
+        state.discoverMap = map;
+        state._lastDiscoverSync = Date.now();
+        state._discoverSyncing = false;
+        renderDiscoverIdeas(computeTotals());
+      })
+      .catch(function() {
+        state._discoverSyncing = false;
+      });
+  }
+
   function getLineStatusBadge(p, sellMap, buyMap) {
     if (!isPositionActive(p)) return { cls: "b-amber", dot: "d-amber", label: "Soldé (0)", desc: "Position clôturée à 0 part." };
     if (sellMap[p.id]) return { cls: "b-red", dot: "d-red", label: "Alléger", desc: sellMap[p.id].reasonText };
@@ -2950,6 +3237,7 @@
       ? ("<div class='port-list'>" + pHtml + "</div>")
       : "<div class='sig-item'><div class='sig-why'>Aucune valeur sur ce filtre. Appuyez sur <strong>Ajouter</strong> pour rechercher une action ou un ETF.</div></div>";
 
+    renderDiscoverIdeas(tot);
     renderWealthAndDividends(tot);
     renderPriceAlerts();
     renderDynamicEarnings(tot);
@@ -3727,6 +4015,12 @@
     document.getElementById("addQtyInput").focus();
   }
 
+  function openAddModalWithAsset(asset) {
+    state.pendingAddAsset = asset;
+    document.getElementById("searchAssetInput").value = "";
+    document.getElementById("addModal").classList.add("open");
+    selectSearchAsset(asset);
+  }
   function openAddModal() {
     state.pendingAddAsset = null;
     document.getElementById("searchAssetInput").value = "";
@@ -3836,7 +4130,8 @@
       pocket: document.getElementById("addPocketSel").value || "growth",
       ccy: a.ccy || "EUR", qty: qty, cost: cost,
       refPx: a.pxEur > 0 ? a.pxEur : (qty > 0 ? cost / qty : 100),
-      livePxEur: a.pxEur > 0 ? a.pxEur : null
+      livePxEur: a.pxEur > 0 ? a.pxEur : null,
+      logoid: a.logoid || ""
     };
     state.positions.push(newPos);
     saveState();
@@ -4691,6 +4986,7 @@
         checkPriceAlerts();
         saveState();
         renderAll(true);
+        syncDiscoverQuotes();
         if (state.lastNewsData) renderNews(state.lastNewsData);
       })
       .catch(function() {
@@ -4762,6 +5058,37 @@
     if (amtChip) { state.investAmt = Number(amtChip.getAttribute("data-amt")) || 300; saveState(); renderAll(false); return; }
     var bAcc = e.target.closest("#buyAccRow .btn[data-bacc]");
     if (bAcc) { state.buyAcc = bAcc.getAttribute("data-bacc"); saveState(); renderAll(false); return; }
+    var dCat = e.target.closest("#discoverFilterRow .btn[data-dcat]");
+    if (dCat) {
+      haptic(5);
+      state.discoverCat = dCat.getAttribute("data-dcat") || "auto";
+      state.discoverLimit = 4;
+      renderDiscoverIdeas(computeTotals());
+      return;
+    }
+    if (e.target.closest("#btnDiscoverMore")) {
+      state.discoverLimit = (state.discoverLimit || 4) + 4;
+      renderDiscoverIdeas(computeTotals());
+      return;
+    }
+    if (e.target.closest("#btnDiscoverSearch")) { openAddModal(); return; }
+    var dAdd = e.target.closest(".btn-discover-add[data-dtv]");
+    if (dAdd) {
+      var dtv = dAdd.getAttribute("data-dtv");
+      var found = null;
+      for (var di = 0; di < DISCOVER_CATALOG.length; di++) {
+        if (DISCOVER_CATALOG[di].tv === dtv) { found = DISCOVER_CATALOG[di]; break; }
+      }
+      if (found) {
+        var dq = (state.discoverMap && state.discoverMap[dtv]) || {};
+        openAddModalWithAsset({
+          tv: found.tv, ticker: found.ticker, name: found.name, isin: found.isin,
+          ccy: dq.ccy || found.ccy, pxEur: dq.pxEur || 0, pocket: found.pocket,
+          pea: !!found.pea, logoid: dq.logoid || ""
+        });
+      }
+      return;
+    }
     var pAcc = e.target.closest("#portFilterRow .btn[data-pacc]");
     if (pAcc) { state.portAcc = pAcc.getAttribute("data-pacc"); renderAll(false); return; }
     if (e.target.closest("#btnSortPort")) {
