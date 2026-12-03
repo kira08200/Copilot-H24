@@ -366,6 +366,72 @@
     font-size: 0.74rem;
     border-radius: 10px;
   }
+  .line-tags-row {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 4px;
+    margin-top: 4px;
+  }
+  .line-st-pill {
+    font-size: 0.64rem;
+    font-weight: 700;
+    padding: 2px 7px;
+    border-radius: 99px;
+    line-height: 1.3;
+  }
+  .stat-block {
+    margin-top: 10px;
+    padding-top: 9px;
+    border-top: 1px solid var(--divider);
+  }
+  .stat-block-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 7px;
+    font-size: 0.72rem;
+    font-weight: 700;
+    color: var(--muted);
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .stat-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px;
+  }
+  .stat-cell {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 7px 9px;
+  }
+  .stat-lbl {
+    font-size: 0.66rem;
+    color: var(--muted);
+    font-weight: 600;
+  }
+  .stat-val-row {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 4px;
+    margin-top: 2px;
+  }
+  .stat-val {
+    font-size: 0.8rem;
+    font-weight: 800;
+    color: var(--text);
+  }
+  .stat-tag {
+    font-size: 0.65rem;
+    font-weight: 700;
+    color: var(--muted);
+  }
+  .stat-tag.t-ok { color: var(--green); }
+  .stat-tag.t-warn { color: var(--amber); }
+  .stat-tag.t-bad { color: var(--red); }
 
   /* Budget & account control */
   .budget-box {
@@ -3100,8 +3166,8 @@
     if (q.blocked) return { cls: "b-amber", dot: "d-amber", label: "Bloqué achat", desc: q.warn };
     if (buyMap[p.id]) return { cls: "b-green", dot: "d-green", label: "À renforcer", desc: buyMap[p.id].why };
     if (p.pocket === "spec") return { cls: "b-amber", dot: "d-amber", label: "Surveiller", desc: "Position volatile — surveillez le plafond de votre profil." };
-    if (q.warn) return { cls: "b-blue", dot: "d-blue", label: "Conserver", desc: q.warn };
-    return { cls: "b-blue", dot: "d-blue", label: "Conserver", desc: "Ligne bien proportionnée par rapport à votre profil actuel." };
+    if (q.warn) return { cls: "b-blue", dot: "d-blue", label: "À conserver", desc: q.warn };
+    return { cls: "b-blue", dot: "d-blue", label: "À conserver", desc: "Ligne bien proportionnée par rapport à votre profil actuel." };
   }
 
   function renderProfileCards() {
@@ -3426,7 +3492,7 @@
             "<span class='acc-pill'>" + escHtml(lp.account) + "</span>" +
           "</div>" +
           "<div class='line-sub-txt num'>" + qtyStr + " parts • " + fmtEur(lm.px) + dayPart + "</div>" +
-          (targetPills ? ("<div>" + targetPills + "</div>") : "") +
+          "<div class='line-tags-row'><span class='badge line-st-pill " + st.cls + "'>" + escHtml(st.label) + "</span>" + targetPills + "</div>" +
         "</div>" +
         "<div class='line-right'>" +
           "<div class='line-val'>" + fmtEur(lm.val) + "</div>" +
@@ -3446,6 +3512,31 @@
     if (state.detailId && document.getElementById("detailModal").classList.contains("open")) {
       populateDetailModal(state.detailId);
     }
+  }
+
+  function buildPlainAnalysis(p, st) {
+    var bits = [];
+    if (typeof p.distSma200 === "number") {
+      if (p.distSma200 >= 5) bits.push("La tendance sur 1 an est clairement haussière (+" + Math.round(p.distSma200) + " % au-dessus de sa moyenne)");
+      else if (p.distSma200 >= -5) bits.push("Le cours évolue calmement autour de sa tendance annuelle");
+      else bits.push("Le titre est en repli sous sa tendance annuelle (" + Math.round(p.distSma200) + " %)");
+    }
+    if (p.pocket === "etf") {
+      bits.push("c'est un fonds diversifié adapté pour bâtir un socle solide");
+    } else if (typeof p.netMargin === "number") {
+      if (p.netMargin >= 15) bits.push("l'entreprise est très rentable (marge " + p.netMargin.toFixed(0) + " %)");
+      else if (p.netMargin >= 5) bits.push("l'entreprise est bénéficiaire (marge " + p.netMargin.toFixed(0) + " %)");
+      else if (p.netMargin < 0) bits.push("l'entreprise est actuellement déficitaire — prudence");
+    }
+    if (typeof p.rsi === "number") {
+      if (p.rsi >= 70) bits.push("le prix a vite monté ces derniers jours : inutile de se précipiter");
+      else if (p.rsi <= 42) bits.push("le cours est plutôt calme à court terme (zone d'entrée intéressante)");
+    }
+    var summary = bits.length > 0 ? (bits[0] + (bits.length > 1 ? (", " + bits.slice(1).join(" ; ")) : "") + ".") : "";
+    if (st && st.desc && st.label !== "À conserver") {
+      return st.desc + (summary ? (" " + summary) : "");
+    }
+    return summary || (st ? st.desc : "");
   }
 
   function populateDetailModal(posId) {
@@ -3507,19 +3598,35 @@
       "<div class='detail-kpi'><div class='detail-kpi-lbl'>Prix d'achat (PRU)</div><div class='detail-kpi-val'>" + (pruVal > 0 ? fmtEur(pruVal) : "--") + " <span style='font-size:0.72rem;color:var(--muted);font-weight:500;'>(" + fmtRoundEur(m.cost) + ")</span></div></div>" +
       "<div class='detail-kpi'><div class='detail-kpi-lbl'>Poids • Poche</div><div class='detail-kpi-val'>" + wPct + " % <span style='font-size:0.72rem;color:var(--muted);font-weight:500;'>" + (pocketNames[p.pocket] || p.pocket) + "</span></div></div>";
 
-    var chips = [];
+    var stats = [];
+    if (typeof p.distSma200 === "number") {
+      var trTag = p.distSma200 >= 3 ? "Haussière" : (p.distSma200 <= -5 ? "Baissière" : "Stable");
+      var trCls = p.distSma200 >= 3 ? "t-ok" : (p.distSma200 <= -10 ? "t-bad" : "t-warn");
+      stats.push({ lbl: "Tendance 1 an", val: fmtSignedPct(p.distSma200, 0), tag: trTag, cls: trCls });
+    }
     if (typeof p.rsi === "number") {
-      var rsiWord = p.rsi <= 42 ? " · Attractif" : (p.rsi >= 70 ? " · Surchauffe" : " · Neutre");
-      chips.push("RSI " + Math.round(p.rsi) + rsiWord);
+      var rsiTag = p.rsi <= 42 ? "Attractif" : (p.rsi >= 70 ? "Surchauffe" : "Normal");
+      var rsiCls = p.rsi <= 42 ? "t-ok" : (p.rsi >= 70 ? "t-warn" : "");
+      stats.push({ lbl: "Température (RSI)", val: String(Math.round(p.rsi)), tag: rsiTag, cls: rsiCls });
     }
     if (typeof p.pe === "number" && p.pe > 0) {
-      var peWord = p.pe <= 25 ? " · Raisonnable" : (p.pe > 45 ? " · Cher" : "");
-      chips.push("PER " + Math.round(p.pe) + "×" + peWord);
+      var peTag = p.pe <= 25 ? "Raisonnable" : (p.pe > 45 ? "Cher" : "Modéré");
+      var peCls = p.pe <= 25 ? "t-ok" : (p.pe > 45 ? "t-warn" : "");
+      stats.push({ lbl: "Prix / Bénéfices (PER)", val: Math.round(p.pe) + "×", tag: peTag, cls: peCls });
     }
-    if (typeof p.netMargin === "number") chips.push("Marge nette " + p.netMargin.toFixed(1).replace(".", ",") + " %");
-    if (typeof p.distSma200 === "number") chips.push("Tendance 200j " + fmtSignedPct(p.distSma200, 0));
-    if (typeof p.divYield === "number" && p.divYield > 0) chips.push("Dividende " + p.divYield.toFixed(2).replace(".", ",") + " %");
-    if (typeof p.beta === "number" && p.beta > 0) chips.push("Secousses " + p.beta.toFixed(2).replace(".", ",") + "×");
+    if (typeof p.netMargin === "number") {
+      var mgTag = p.netMargin >= 12 ? "Solide" : (p.netMargin >= 0 ? "Positive" : "Déficit");
+      var mgCls = p.netMargin >= 12 ? "t-ok" : (p.netMargin < 0 ? "t-bad" : "");
+      stats.push({ lbl: "Marge nette", val: p.netMargin.toFixed(1).replace(".", ",") + " %", tag: mgTag, cls: mgCls });
+    }
+    if (typeof p.divYield === "number" && p.divYield > 0) {
+      stats.push({ lbl: "Dividende / an", val: p.divYield.toFixed(2).replace(".", ",") + " %", tag: "Revenu", cls: "t-ok" });
+    }
+    if (typeof p.beta === "number" && p.beta > 0) {
+      var bTag = p.beta < 0.85 ? "Calme" : (p.beta <= 1.2 ? "Marché" : "Nerveux");
+      var bCls = p.beta < 0.85 ? "t-ok" : (p.beta > 1.35 ? "t-warn" : "");
+      stats.push({ lbl: "Secousses (Bêta)", val: p.beta.toFixed(2).replace(".", ",") + "×", tag: bTag, cls: bCls });
+    }
 
     var alertsHtml = "";
     if (typeof p.alertBuy === "number" && p.alertBuy > 0) {
@@ -3531,14 +3638,22 @@
       alertsHtml += "<span class='target-pill" + (hitS ? " hit-sell" : "") + "'>Vente ≥ " + fmtEur(p.alertSell) + (hitS ? " ✓" : "") + "</span>";
     }
 
+    var statsBlockHtml = stats.length
+      ? ("<div class='stat-block'>" +
+          "<div class='stat-block-head'><span>Indicateurs clés</span><button type='button' class='mini-q' data-tip='detailHelpTip' aria-label='Comprendre ces indicateurs' title='Comprendre ces indicateurs'>?</button></div>" +
+          "<div class='stat-grid'>" +
+            stats.map(function(s) {
+              return "<div class='stat-cell'><div class='stat-lbl'>" + escHtml(s.lbl) + "</div><div class='stat-val-row'><span class='stat-val num'>" + escHtml(s.val) + "</span><span class='stat-tag " + s.cls + "'>" + escHtml(s.tag) + "</span></div></div>";
+            }).join("") +
+          "</div>" +
+          "<div id='detailHelpTip' class='mini-tip" + (state.openDetailHelp ? " open" : "") + "'><strong>Tendance 1 an</strong> : au-dessus de 0 % = tendance haussière • <strong>RSI</strong> : &lt;42 calme/attractif, &gt;70 surchauffe • <strong>PER</strong> : prix payé par € de bénéfice • <strong>Secousses</strong> : 1× = comme le marché.</div>" +
+        "</div>")
+      : "";
+
     document.getElementById("detailNote").innerHTML =
-      "<div style='display:flex;justify-content:space-between;align-items:center;gap:6px;margin-bottom:3px;'>" +
-        "<span style='font-weight:700;color:var(--text);'>Analyse Copilote</span>" +
-        (chips.length ? "<button type='button' class='mini-q' data-tip='detailHelpTip' aria-label='Comprendre ces indicateurs' title='Comprendre ces indicateurs'>?</button>" : "") +
-      "</div>" +
-      "<div>" + escHtml(st.desc) + "</div>" +
-      (chips.length ? ("<div class='metric-chips'>" + chips.map(function(c) { return "<span class='metric-chip num'>" + escHtml(c) + "</span>"; }).join("") + "</div>") : "") +
-      "<div id='detailHelpTip' class='mini-tip" + (state.openDetailHelp ? " open" : "") + "'><strong>RSI</strong> : &lt;42 zone d'entrée, &gt;70 surchauffe • <strong>PER</strong> : prix payé par € de bénéfice • <strong>Tendance 200j</strong> : au-dessus de 0 % = tendance haussière • <strong>Secousses</strong> : 1× = comme le marché.</div>" +
+      "<div style='font-weight:700;color:var(--text);margin-bottom:4px;'>Analyse Copilote</div>" +
+      "<div style='line-height:1.5;'>" + escHtml(buildPlainAnalysis(p, st)) + "</div>" +
+      statsBlockHtml +
       (alertsHtml ? ("<div style='margin-top:8px;'>" + alertsHtml + "</div>") : "");
     return true;
   }
