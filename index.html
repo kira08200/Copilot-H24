@@ -3600,11 +3600,24 @@
 
     var climEl = document.getElementById("climateLine");
     if (state.msciBench && typeof state.msciBench.chg === "number" && tot.hasDay) {
-      var mTxt = "vs MSCI World : " + fmtSignedPct(tot.dayPct - state.msciBench.chg, 1) + " (jour)";
+      var dDay = tot.dayPct - state.msciBench.chg;
+      var cDay = dDay >= 0 ? "var(--green)" : "var(--red)";
+      var mHtml = "Vs Bourse mondiale : <strong style='color:" + cDay + ";'>" + escHtml(fmtSignedPct(dDay, 1)) + "</strong> (jour)";
       if (typeof state.msciBench.perf1M === "number" && tot.portM1 !== null) {
-        mTxt += " • " + fmtSignedPct(tot.portM1 - state.msciBench.perf1M, 1) + " (30 j)";
+        var d30 = tot.portM1 - state.msciBench.perf1M;
+        var c30 = d30 >= 0 ? "var(--green)" : "var(--red)";
+        mHtml += " • <strong style='color:" + c30 + ";'>" + escHtml(fmtSignedPct(d30, 1)) + "</strong> (30 j)";
       }
-      climEl.innerHTML = "<span style='display:inline-flex;align-items:center;gap:5px;'>" + svgIcon("globe", "ico-sm") + "<span>" + escHtml(mTxt) + "</span></span>";
+      var openClim = !!state.climateInfoOpen;
+      climEl.innerHTML =
+        "<div style='display:flex;align-items:center;justify-content:space-between;gap:6px;'>" +
+          "<span style='display:inline-flex;align-items:center;gap:5px;flex-wrap:wrap;'>" + svgIcon("globe", "ico-sm") + "<span>" + mHtml + "</span></span>" +
+          "<button type='button' id='btnClimateInfo' class='beta-btn' aria-label='Explication Bourse mondiale'>?</button>" +
+        "</div>" +
+        "<div id='climateInfoBox' class='beta-tip' style='display:" + (openClim ? "block" : "none") + ";margin-top:6px;'>" +
+          "<strong>Écart avec la Bourse mondiale (MSCI World)</strong> : compare ton portefeuille à la moyenne des ~1 500 plus grandes entreprises mondiales.<br>" +
+          "<span style='color:var(--green);font-weight:700;'>Positif (+)</span> = tu fais mieux que le marché mondial &nbsp;•&nbsp; <span style='color:var(--red);font-weight:700;'>Négatif (−)</span> = tu es en retard." +
+        "</div>";
       climEl.style.display = "block";
     } else {
       climEl.style.display = "none";
@@ -5684,6 +5697,12 @@
       state.betaInfoOpen = !state.betaInfoOpen;
       var tip = document.getElementById("betaInfoBox");
       if (tip) tip.style.display = state.betaInfoOpen ? "block" : "none";
+      return;
+    }
+    if (e.target.closest("#btnClimateInfo")) {
+      state.climateInfoOpen = !state.climateInfoOpen;
+      var cTip = document.getElementById("climateInfoBox");
+      if (cTip) cTip.style.display = state.climateInfoOpen ? "block" : "none";
       return;
     }
     var dTipBtn = e.target.closest("[data-dtip-target]");
