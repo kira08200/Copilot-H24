@@ -572,48 +572,184 @@
     flex-shrink: 0;
   }
 
-  /* Pocket bars & accounts split */
-  .stacked-bar {
+  /* Pocket bars & accounts split — graphical v3.6 */
+  .bal-hero {
     display: flex;
-    height: 8px;
-    border-radius: 99px;
-    overflow: hidden;
-    background: var(--track);
-    gap: 2px;
-    margin-bottom: 13px;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 12px;
   }
-  .pocket-row {
+  .donut-wrap {
+    position: relative;
+    width: 106px;
+    height: 106px;
+    flex-shrink: 0;
+  }
+  .donut-wrap svg {
+    width: 100%;
+    height: 100%;
+    display: block;
+    transform: rotate(-90deg);
+  }
+  .donut-center {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    pointer-events: none;
+  }
+  .donut-score {
+    font-size: 1.38rem;
+    font-weight: 800;
+    letter-spacing: -0.04em;
+    line-height: 1;
+  }
+  .donut-sub {
+    font-size: 0.63rem;
+    font-weight: 700;
+    color: var(--muted);
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-top: 2px;
+  }
+  .bal-pockets {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .pk-item { min-width: 0; }
+  .pk-top {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 8px;
-    padding: 8px 0;
-    border-bottom: 1px solid var(--divider);
-    font-size: 0.81rem;
+    gap: 6px;
+    font-size: 0.74rem;
+    margin-bottom: 4px;
   }
-  .pocket-row:last-child { border-bottom: none; }
-  .pocket-left {
+  .pk-lbl {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-weight: 600;
+    color: var(--text);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    min-width: 0;
+  }
+  .pk-nums {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 4px;
+    flex-shrink: 0;
+    font-weight: 700;
+    color: var(--text);
+  }
+  .pk-track {
+    position: relative;
+    height: 6px;
+    border-radius: 99px;
+    background: var(--track);
+    overflow: visible;
+  }
+  .pk-fill {
+    height: 100%;
+    border-radius: 99px;
+    transition: width 0.35s ease;
+  }
+  .pk-target-mark {
+    position: absolute;
+    top: -2px;
+    bottom: -2px;
+    width: 2px;
+    border-radius: 2px;
+    background: var(--text);
+    opacity: 0.65;
+    transform: translateX(-50%);
+  }
+  .gauge-track {
+    position: relative;
+    height: 7px;
+    border-radius: 99px;
+    background: linear-gradient(90deg, #10b981 0%, #3b82f6 42%, #f59e0b 74%, #f43f5e 100%);
+    margin: 7px 0 4px;
+  }
+  .gauge-thumb {
+    position: absolute;
+    top: 50%;
+    width: 13px;
+    height: 13px;
+    border-radius: 50%;
+    background: #fff;
+    border: 2.5px solid var(--bg);
+    box-shadow: 0 1px 6px rgba(0, 0, 0, 0.45);
+    transform: translate(-50%, -50%);
+  }
+  .gauge-labels {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.63rem;
+    color: var(--muted);
+    font-weight: 600;
+    margin-bottom: 8px;
+  }
+  .us-bar-track {
+    height: 5px;
+    border-radius: 99px;
+    background: var(--track);
+    overflow: hidden;
+    margin-top: 5px;
+  }
+  .us-bar-fill {
+    height: 100%;
+    border-radius: 99px;
+    background: linear-gradient(90deg, var(--blue), #60a5fa);
+  }
+  .us-bar-fill.warn { background: linear-gradient(90deg, var(--amber), #fbbf24); }
+  .env-bar {
+    height: 4px;
+    border-radius: 99px;
+    background: var(--track);
+    overflow: hidden;
+    margin-top: 7px;
+  }
+  .env-bar-fill {
+    height: 100%;
+    border-radius: 99px;
+    background: linear-gradient(90deg, var(--blue), var(--green));
+  }
+  .sig-head-row {
     display: flex;
     align-items: center;
-    gap: 8px;
-    min-width: 0;
-    font-weight: 500;
+    gap: 10px;
+    margin-bottom: 6px;
   }
+  .alloc-track {
+    height: 5px;
+    border-radius: 99px;
+    background: var(--track);
+    overflow: hidden;
+    margin: 6px 0 7px;
+  }
+  .alloc-fill {
+    height: 100%;
+    border-radius: 99px;
+    background: linear-gradient(90deg, #10b981, #34d399);
+  }
+  .sig-item.sell { border-left: 3px solid var(--red); }
+  .sig-item.warn { border-left: 3px solid var(--amber); }
   .pocket-dot {
     width: 8px;
     height: 8px;
     border-radius: 50%;
     flex-shrink: 0;
   }
-  .pocket-right {
-    display: flex;
-    align-items: center;
-    gap: 6px;
-    flex-shrink: 0;
-    font-weight: 700;
-  }
   .target-tag {
-    font-size: 0.71rem;
+    font-size: 0.67rem;
     color: var(--muted);
     font-weight: 500;
   }
@@ -1750,8 +1886,10 @@
           <span class="badge b-blue" id="healthScoreBadge">--/100</span>
         </div>
         <div class="sub" id="climateLine" style="margin-bottom:10px;display:none;"></div>
-        <div class="stacked-bar" id="stackedBar"></div>
-        <div id="pocketsList"></div>
+        <div class="bal-hero">
+          <div class="donut-wrap" id="balanceDonut"></div>
+          <div class="bal-pockets" id="pocketsList"></div>
+        </div>
         <div id="riskMetaLine" class="risk-strip"></div>
         <div class="env-grid" id="accountSplitGrid"></div>
       </div>
@@ -1914,7 +2052,7 @@
     <div class="card">
       <div class="card-head">
         <div class="card-title t-blue"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg><span>Sauvegarde &amp; Import</span></div>
-        <span class="badge b-blue">v3.4</span>
+        <span class="badge b-blue">v3.6</span>
       </div>
       <div class="btn-row">
         <button type="button" class="btn primary" id="btnExport"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>Sauvegarder</button>
@@ -3306,14 +3444,21 @@
       var bHtml = "";
       for (var bi = 0; bi < buys.length; bi++) {
         var item = buys[bi];
+        var bAv = assetAvatarHtml(item.pos, "d-green", false, true);
         bHtml += "<div class='sig-item buy'>" +
-          "<div class='sig-top'>" +
-            "<div class='sig-title'>" + escHtml(item.pos.name) + "</div>" +
-            "<span class='badge b-green'>" + fmtRoundEur(item.buyAmt) + " (" + item.pctShare + " %)</span>" +
+          "<div class='sig-head-row'>" +
+            bAv +
+            "<div style='min-width:0;flex:1;'>" +
+              "<div class='sig-top' style='margin-bottom:0;'>" +
+                "<div class='sig-title' style='white-space:nowrap;overflow:hidden;text-overflow:ellipsis;'>" + escHtml(item.pos.name) + "</div>" +
+                "<span class='badge b-green num'>" + fmtRoundEur(item.buyAmt) + " · " + item.pctShare + " %</span>" +
+              "</div>" +
+              "<div class='alloc-track'><div class='alloc-fill' style='width:" + Math.max(6, Math.min(100, item.pctShare)) + "%;'></div></div>" +
+            "</div>" +
           "</div>" +
           "<div class='sig-why'>" + escHtml(item.why) + "</div>" +
           "<div class='sig-foot'>" +
-            "<span class='sig-meta'>" + escHtml(item.pos.account) + " • Cours : " + fmtEur(item.metrics.px) + "</span>" +
+            "<span class='sig-meta num'>" + escHtml(item.pos.account) + " • Cours : " + fmtEur(item.metrics.px) + "</span>" +
             "<button type='button' class='btn compact green-outline btn-quick-buy' data-id='" + escHtml(item.pos.id) + "' data-amt='" + item.buyAmt + "'>✓ J'ai acheté</button>" +
           "</div>" +
         "</div>";
@@ -3335,15 +3480,22 @@
       for (var si = 0; si < sells.length; si++) {
         var sl = sells[si];
         var amtLabel = sl.trimEur >= 20 ? ("Alléger ~" + fmtRoundEur(sl.trimEur)) : "À vérifier";
+        var sAv = assetAvatarHtml(sl.pos, sl.severity === "sell" ? "d-red" : "d-amber", false, true);
         sHtml += "<div class='sig-item " + sl.severity + "'>" +
-          "<div class='sig-top'>" +
-            "<div class='sig-title'>" + escHtml(sl.pos.name) + "</div>" +
-            "<span class='badge " + (sl.severity === "sell" ? "b-red" : "b-amber") + "'>" + amtLabel + "</span>" +
+          "<div class='sig-head-row'>" +
+            sAv +
+            "<div style='min-width:0;flex:1;'>" +
+              "<div class='sig-top' style='margin-bottom:2px;'>" +
+                "<div class='sig-title' style='white-space:nowrap;overflow:hidden;text-overflow:ellipsis;'>" + escHtml(sl.pos.name) + "</div>" +
+                "<span class='badge " + (sl.severity === "sell" ? "b-red" : "b-amber") + " num'>" + amtLabel + "</span>" +
+              "</div>" +
+              "<div class='sig-meta num'>" + escHtml(sl.pos.account) + " • " + fmtEur(sl.metrics.val) + " (" + fmtSignedPct(sl.metrics.pct, 1) + ")</div>" +
+            "</div>" +
           "</div>" +
           "<div class='sig-why'>" + escHtml(sl.reasonText) + "</div>" +
           (sl.taxNote ? ("<div class='sig-tax'>" + svgIcon("landmark", "ico-sm") + "<span>" + escHtml(sl.taxNote) + "</span></div>") : "") +
           "<div class='sig-foot'>" +
-            "<span class='sig-meta'>" + escHtml(sl.pos.account) + " • Valeur : " + fmtEur(sl.metrics.val) + " (" + fmtSignedPct(sl.metrics.pct, 1) + ")</span>" +
+            "<span class='sig-meta'>Poids actuel : " + ((sl.metrics.val / Math.max(1, tot.totalVal)) * 100).toFixed(1).replace(".", ",") + " %</span>" +
             "<button type='button' class='btn compact red-outline btn-quick-sell' data-id='" + escHtml(sl.pos.id) + "' data-amt='" + sl.trimEur + "'>✓ J'ai allégé</button>" +
           "</div>" +
         "</div>";
@@ -3351,31 +3503,63 @@
       sellBox.innerHTML = sHtml;
     }
 
-    // Health, Pockets & MSCI World comparison
+    // Health, Graphical Donut, Target Bars & MSCI World comparison
     var totalVal = tot.totalVal > 0 ? tot.totalVal : 1;
     var imbalance = 0;
-    var barHtml = "";
     var pListHtml = "";
+    var shortPocketNames = { etf: "ETF / Monde", def: "Défensif", growth: "Croissance", spec: "Spéculatif" };
+    var donutR = 40;
+    var donutCirc = 2 * Math.PI * donutR;
+    var donutOffset = 0;
+    var donutSegs = "";
+
     for (var pi = 0; pi < POCKET_META.length; pi++) {
       var pm = POCKET_META[pi];
       var pVal = tot.pockets[pm.key] || 0;
       var pShare = pVal / totalVal;
       var tShare = prof.targets[pm.key] || 0;
       imbalance += Math.abs(pShare - tShare);
-      barHtml += "<div style='width:" + (pShare * 100).toFixed(2) + "%;background:" + pm.color + ";'></div>";
-      pListHtml += "<div class='pocket-row'>" +
-        "<div class='pocket-left'><span class='pocket-dot' style='background:" + pm.color + ";'></span><span>" + pm.label + "</span></div>" +
-        "<div class='pocket-right'><span>" + (pShare * 100).toFixed(1).replace(".", ",") + " %</span><span class='target-tag'>(cible " + Math.round(tShare * 100) + " %)</span></div>" +
+
+      var segLen = Math.max(0, pShare * donutCirc);
+      if (segLen > 0.6) {
+        var gap = Math.min(2.5, segLen * 0.2);
+        donutSegs += "<circle cx='53' cy='53' r='" + donutR + "' fill='none' stroke='" + pm.color + "' stroke-width='11' stroke-linecap='butt' stroke-dasharray='" + (segLen - gap).toFixed(2) + " " + donutCirc.toFixed(2) + "' stroke-dashoffset='-" + donutOffset.toFixed(2) + "'/>";
+      }
+      donutOffset += segLen;
+
+      var pctNum = Math.min(100, Math.max(0, pShare * 100));
+      var tgtMark = Math.min(98, Math.max(2, tShare * 100));
+      pListHtml += "<div class='pk-item'>" +
+        "<div class='pk-top'>" +
+          "<span class='pk-lbl'><span class='pocket-dot' style='background:" + pm.color + ";'></span><span>" + (shortPocketNames[pm.key] || pm.label) + "</span></span>" +
+          "<span class='pk-nums num'><span>" + pctNum.toFixed(1).replace(".", ",") + " %</span><span class='target-tag'>/ " + Math.round(tShare * 100) + " %</span></span>" +
+        "</div>" +
+        "<div class='pk-track'>" +
+          "<div class='pk-fill' style='width:" + pctNum.toFixed(1) + "%;background:" + pm.color + ";'></div>" +
+          "<div class='pk-target-mark' style='left:" + tgtMark.toFixed(1) + "%;' title='Cible " + Math.round(tShare * 100) + " %'></div>" +
+        "</div>" +
       "</div>";
     }
     var healthScore = Math.round(Math.max(20, Math.min(99, 100 - (imbalance * 58) - (sells.length * 5))));
+    var hCol = healthScore >= 75 ? "var(--green)" : (healthScore >= 55 ? "var(--amber)" : "var(--red)");
     var hBadge = document.getElementById("healthScoreBadge");
     hBadge.textContent = "Santé : " + healthScore + "/100";
     hBadge.className = "badge " + (healthScore >= 75 ? "b-green" : (healthScore >= 55 ? "b-amber" : "b-red"));
-    document.getElementById("stackedBar").innerHTML = barHtml;
+    var donutEl = document.getElementById("balanceDonut");
+    if (donutEl) {
+      donutEl.innerHTML =
+        "<svg viewBox='0 0 106 106' aria-hidden='true'>" +
+          "<circle cx='53' cy='53' r='" + donutR + "' fill='none' stroke='var(--track)' stroke-width='11'/>" +
+          donutSegs +
+        "</svg>" +
+        "<div class='donut-center'>" +
+          "<div class='donut-score num' style='color:" + hCol + ";'>" + healthScore + "</div>" +
+          "<div class='donut-sub'>Santé</div>" +
+        "</div>";
+    }
     document.getElementById("pocketsList").innerHTML = pListHtml;
 
-    // Garde-fou Risque réel : Volatilité (Bêta) + infobulle pédagogique & Exposition US/USD
+    // Garde-fou Risque réel : Jauge visuelle Bêta + infobulle & Jauge Expo US/USD
     var riskEl = document.getElementById("riskMetaLine");
     if (riskEl) {
       if (tot.activeCnt > 0 && tot.totalVal > 0) {
@@ -3385,6 +3569,7 @@
         var bLevel = bVal < 0.85 ? "Calme" : (bVal <= 1.15 ? "Équilibrée" : (bVal <= 1.45 ? "Dynamique" : "Élevée"));
         var highBeta = (state.profile === "prudent" && bVal > 1.10) || (state.profile === "equilibre" && bVal > 1.35);
         var bCol = highBeta ? "var(--amber)" : (bVal <= 1.15 ? "var(--green)" : "var(--text)");
+        var betaPos = Math.max(4, Math.min(96, ((bVal - 0.3) / 1.7) * 100));
         var usPct = Math.round(tot.usExposurePct || 0);
         var usCol = usPct >= 70 ? "var(--amber)" : "var(--text)";
         var openTip = !!state.betaInfoOpen;
@@ -3393,6 +3578,8 @@
             "<span style='display:inline-flex;align-items:center;gap:6px;'>" + svgIcon("activity", "ico-sm") + "<span>Sensibilité marché : <strong style='color:" + bCol + ";'>" + bLevel + " (" + bStr + "×)</strong></span></span>" +
             "<button type='button' id='btnBetaInfo' class='beta-btn' aria-label='Explication'>?</button>" +
           "</div>" +
+          "<div class='gauge-track'><div class='gauge-thumb' style='left:" + betaPos.toFixed(1) + "%;'></div></div>" +
+          "<div class='gauge-labels'><span>Calme</span><span>Marché 1×</span><span>Dynamique</span><span>Élevée</span></div>" +
           "<div id='betaInfoBox' class='beta-tip' style='display:" + (openTip ? "block" : "none") + ";'>" +
             "<strong>C'est quoi (" + bStr + "×) ?</strong> C'est le « niveau de secousse » (Bêta) par rapport à la bourse globale (1,00×) :<br>" +
             "• <strong>&lt; 1×</strong> : plus calme que le marché (défensif)<br>" +
@@ -3400,8 +3587,11 @@
             "• <strong>&gt; 1×</strong> : amplifie les hausses comme les baisses<br>" +
             "Avec <strong>" + bStr + "×</strong>, si la bourse varie de <strong>±10 %</strong>, votre portefeuille varie d'environ <strong>±" + move10 + " %</strong>." +
           "</div>" +
-          "<div style='margin-top:5px;display:flex;align-items:center;gap:6px;'>" + svgIcon("globe", "ico-sm") + "<span>Expo US/USD : <strong style='color:" + usCol + ";'>~" + usPct + " %</strong>" +
-          (usPct >= 70 ? " <span style='color:var(--amber);'>(concentration dollar élevée)</span>" : "") + "</span></div>";
+          "<div style='display:flex;align-items:center;justify-content:space-between;gap:6px;margin-top:2px;'>" +
+            "<span style='display:inline-flex;align-items:center;gap:6px;'>" + svgIcon("globe", "ico-sm") + "<span>Exposition US / Dollar</span></span>" +
+            "<strong class='num' style='color:" + usCol + ";'>~" + usPct + " %" + (usPct >= 70 ? " (élevée)" : "") + "</strong>" +
+          "</div>" +
+          "<div class='us-bar-track'><div class='us-bar-fill" + (usPct >= 70 ? " warn" : "") + "' style='width:" + Math.min(100, Math.max(2, usPct)) + "%;'></div></div>";
         riskEl.style.display = "block";
       } else {
         riskEl.style.display = "none";
@@ -3420,18 +3610,20 @@
       climEl.style.display = "none";
     }
 
-    // Account split cards
+    // Account split cards with visual proportion bars
     var accLabels = { PEA: "PEA", TR: "Trade Republic", CTO: "CTO", AV: "Assurance-Vie" };
     var accHtml = "";
     ["PEA", "TR", "CTO", "AV"].forEach(function(ak) {
       var a = tot.accs[ak];
       if (!a || a.cnt === 0) return;
       var ag = a.val - a.cost;
-      var sh = ((a.val / totalVal) * 100).toFixed(1).replace(".", ",");
+      var shNum = (a.val / totalVal) * 100;
+      var sh = shNum.toFixed(1).replace(".", ",");
       accHtml += "<div class='env-box'>" +
         "<div class='env-lbl'>" + accLabels[ak] + " (" + a.cnt + " ligne" + (a.cnt > 1 ? "s" : "") + ")</div>" +
         "<div class='env-num'>" + fmtEur(a.val) + "</div>" +
         "<div class='env-sub' style='color:" + (ag >= 0 ? "var(--green)" : "var(--red)") + ";'>" + (ag >= 0 ? "+" : "") + fmtEur(ag) + " (" + sh + " %)</div>" +
+        "<div class='env-bar'><div class='env-bar-fill' style='width:" + Math.max(4, Math.min(100, shNum)).toFixed(1) + "%;'></div></div>" +
       "</div>";
     });
     document.getElementById("accountSplitGrid").innerHTML = accHtml;
