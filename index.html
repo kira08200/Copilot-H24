@@ -3588,10 +3588,15 @@
             "Avec <strong>" + bStr + "×</strong>, si la bourse varie de <strong>±10 %</strong>, votre portefeuille varie d'environ <strong>±" + move10 + " %</strong>." +
           "</div>" +
           "<div style='display:flex;align-items:center;justify-content:space-between;gap:6px;margin-top:2px;'>" +
-            "<span style='display:inline-flex;align-items:center;gap:6px;'>" + svgIcon("globe", "ico-sm") + "<span>Exposition US / Dollar</span></span>" +
-            "<strong class='num' style='color:" + usCol + ";'>~" + usPct + " %" + (usPct >= 70 ? " (élevée)" : "") + "</strong>" +
+            "<span style='display:inline-flex;align-items:center;gap:6px;'>" + svgIcon("globe", "ico-sm") + "<span>Part USA &amp; Dollar : <strong class='num' style='color:" + usCol + ";'>~" + usPct + " %" + (usPct >= 70 ? " (élevée)" : "") + "</strong></span></span>" +
+            "<button type='button' id='btnUsInfo' class='beta-btn' aria-label='Explication Part USA et Dollar'>?</button>" +
           "</div>" +
-          "<div class='us-bar-track'><div class='us-bar-fill" + (usPct >= 70 ? " warn" : "") + "' style='width:" + Math.min(100, Math.max(2, usPct)) + "%;'></div></div>";
+          "<div class='us-bar-track'><div class='us-bar-fill" + (usPct >= 70 ? " warn" : "") + "' style='width:" + Math.min(100, Math.max(2, usPct)) + "%;'></div></div>" +
+          "<div id='usInfoBox' class='beta-tip' style='display:" + (state.usInfoOpen ? "block" : "none") + ";'>" +
+            "<strong>Part de votre portefeuille liée aux États-Unis et au Dollar ($)</strong> (100 % des actions US / S&amp;P 500 + ~70 % du MSCI World).<br>" +
+            "Avec <strong>~" + usPct + " %</strong>, même si vous achetez en euros, une baisse du dollar ou de la Bourse US impacte cette part de votre épargne." +
+            (usPct >= 70 ? "<br><span style='color:var(--amber);font-weight:700;'>Au-dessus de 70 %</span> : concentration forte sur un seul pays/devise." : "") +
+          "</div>";
         riskEl.style.display = "block";
       } else {
         riskEl.style.display = "none";
@@ -5703,6 +5708,12 @@
       state.climateInfoOpen = !state.climateInfoOpen;
       var cTip = document.getElementById("climateInfoBox");
       if (cTip) cTip.style.display = state.climateInfoOpen ? "block" : "none";
+      return;
+    }
+    if (e.target.closest("#btnUsInfo")) {
+      state.usInfoOpen = !state.usInfoOpen;
+      var uTip = document.getElementById("usInfoBox");
+      if (uTip) uTip.style.display = state.usInfoOpen ? "block" : "none";
       return;
     }
     var dTipBtn = e.target.closest("[data-dtip-target]");
