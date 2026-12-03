@@ -786,6 +786,19 @@
     padding: 3px 8px;
     border-radius: 8px;
   }
+  .chip-btn {
+    cursor: pointer;
+    font-family: inherit;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    transition: border-color 0.14s, color 0.14s, background 0.14s;
+  }
+  .chip-btn:hover, .chip-btn.active {
+    border-color: var(--blue);
+    background: var(--blue-bg);
+    color: var(--blue-soft);
+  }
 
   /* Alerts & News */
   .mkt-inline {
@@ -2943,10 +2956,50 @@
         ? ("<div class='num " + (q.dayPct >= 0 ? "pos-txt" : "neg-txt") + "' style='font-size:0.71rem;'>" + fmtSignedPct(q.dayPct, 1) + "</div>")
         : "";
       var chips = [];
-      if (q && typeof q.pe === "number" && q.pe > 0) chips.push("PER " + Math.round(q.pe) + "×");
-      if (q && typeof q.netMargin === "number") chips.push("Marge " + q.netMargin.toFixed(0) + " %");
-      if (q && typeof q.divYield === "number" && q.divYield > 0.4) chips.push("Div. " + q.divYield.toFixed(1).replace(".", ",") + " %");
-      else if (q && typeof q.rsi === "number") chips.push("RSI " + Math.round(q.rsi));
+      if (q && typeof q.pe === "number" && q.pe > 0) {
+        var peR = Math.round(q.pe);
+        chips.push({
+          k: "pe",
+          lbl: "PER " + peR + "×",
+          tip: "<strong>PER (" + peR + "×)</strong> : c'est le prix payé par rapport aux bénéfices de l'entreprise. En dessous de ~25× c'est raisonnable ; au-dessus de ~45× le marché paie cher une forte croissance."
+        });
+      }
+      if (q && typeof q.netMargin === "number") {
+        var mgR = q.netMargin.toFixed(0);
+        chips.push({
+          k: "mg",
+          lbl: "Marge " + mgR + " %",
+          tip: "<strong>Marge nette (" + mgR + " %)</strong> : sur 100 € de ventes, l'entreprise garde " + mgR + " € de bénéfice net. Plus c'est élevé (&gt; 10 %), plus elle est rentable et solide."
+        });
+      }
+      if (q && typeof q.divYield === "number" && q.divYield > 0.4) {
+        var dvR = q.divYield.toFixed(1).replace(".", ",");
+        var dvEur = Math.round(q.divYield * 10);
+        chips.push({
+          k: "div",
+          lbl: "Div. " + dvR + " %",
+          tip: "<strong>Dividende (~" + dvR + " % / an)</strong> : l'argent versé chaque année aux actionnaires. Pour 1 000 € placés, cela représente environ " + dvEur + " €/an."
+        });
+      } else if (q && typeof q.rsi === "number") {
+        var rsR = Math.round(q.rsi);
+        chips.push({
+          k: "rsi",
+          lbl: "RSI " + rsR,
+          tip: "<strong>RSI (" + rsR + ")</strong> : la « température » du cours sur 14 jours. En dessous de 40 = plutôt en solde ; entre 40 et 70 = normal ; au-dessus de 70 = surchauffe."
+        });
+      }
+
+      var chipsHtml = "";
+      if (chips.length) {
+        var tipId = "discTip_" + i;
+        var allSummary = chips.map(function(c) { return c.tip; }).join("<br>");
+        chipsHtml = "<div class='metric-chips' style='margin-top:6px;align-items:center;'>" +
+          chips.slice(0, 3).map(function(c) {
+            return "<button type='button' class='metric-chip chip-btn num' data-dtip-target='" + tipId + "' data-dtip-key='" + c.k + "' data-dtip-html='" + escHtml(c.tip) + "'>" + escHtml(c.lbl) + "</button>";
+          }).join("") +
+          "<button type='button' class='mini-q' data-dtip-target='" + tipId + "' data-dtip-key='all' data-dtip-html='" + escHtml(allSummary) + "' aria-label='Expliquer ces chiffres' title='Expliquer ces chiffres'>?</button>" +
+        "</div><div id='" + tipId + "' class='mini-tip'></div>";
+      }
 
       html += "<div class='disc-item'>" +
         "<div class='disc-head'>" +
@@ -2964,7 +3017,7 @@
           "</div>" +
         "</div>" +
         "<div class='sig-why' style='margin-top:7px;'>" + escHtml(r.why) + "</div>" +
-        (chips.length ? ("<div class='metric-chips' style='margin-top:6px;'>" + chips.slice(0, 3).map(function(c) { return "<span class='metric-chip num'>" + escHtml(c) + "</span>"; }).join("") + "</div>") : "") +
+        chipsHtml +
         "<div class='sig-foot'>" +
           "<span class='sig-meta'>" + escHtml(it.tv) + "</span>" +
           "<button type='button' class='btn compact blue-outline btn-discover-add' data-dtv='" + escHtml(it.tv) + "'>+ Ajouter</button>" +
@@ -5317,6 +5370,31 @@
       state.betaInfoOpen = !state.betaInfoOpen;
       var tip = document.getElementById("betaInfoBox");
       if (tip) tip.style.display = state.betaInfoOpen ? "block" : "none";
+      return;
+    }
+    var dTipBtn = e.target.closest("[data-dtip-target]");
+    if (dTipBtn) {
+      var tId = dTipBtn.getAttribute("data-dtip-target");
+      var tKey = dTipBtn.getAttribute("data-dtip-key");
+      var tHtml = dTipBtn.getAttribute("data-dtip-html") || "";
+      var tBox = document.getElementById(tId);
+      if (tBox) {
+        var same = tBox.classList.contains("open") && tBox.getAttribute("data-active-key") === tKey;
+        var parentRow = dTipBtn.parentNode;
+        if (parentRow) {
+          var sibs = parentRow.querySelectorAll(".chip-btn");
+          for (var si2 = 0; si2 < sibs.length; si2++) sibs[si2].classList.remove("active");
+        }
+        if (same) {
+          tBox.classList.remove("open");
+          tBox.removeAttribute("data-active-key");
+        } else {
+          tBox.innerHTML = tHtml;
+          tBox.setAttribute("data-active-key", tKey);
+          tBox.classList.add("open");
+          if (dTipBtn.classList.contains("chip-btn")) dTipBtn.classList.add("active");
+        }
+      }
       return;
     }
     var miniQ = e.target.closest(".mini-q[data-tip]");
