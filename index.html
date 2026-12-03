@@ -285,6 +285,24 @@
     gap: 8px;
     margin-bottom: 12px;
   }
+  .card-head.collapsible {
+    cursor: pointer;
+    user-select: none;
+    margin-bottom: 0;
+  }
+  .card-head.collapsible.is-open {
+    margin-bottom: 12px;
+  }
+  .card-chev {
+    width: 15px;
+    height: 15px;
+    color: var(--muted);
+    transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1);
+    flex-shrink: 0;
+  }
+  .card-head.collapsible.is-open .card-chev {
+    transform: rotate(180deg);
+  }
   .card-title {
     display: inline-flex;
     align-items: center;
@@ -1983,28 +2001,38 @@
 
       <!-- CARTE 3 : QUOI VENDRE / ALLEGER -->
       <div class="card">
-        <div class="card-head">
+        <div class="card-head collapsible" id="sellCardHead" data-toggle-card="sell">
           <div class="card-title t-red"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><polyline points="22 17 13.5 8.5 8.5 13.5 2 7"/><polyline points="16 17 22 17 22 11"/></svg><span>Quoi alléger ou vendre ?</span></div>
-          <span class="badge b-amber" id="sellCountBadge">Analyse</span>
+          <div style="display:inline-flex;align-items:center;gap:6px;flex-shrink:0;">
+            <span class="badge b-amber" id="sellCountBadge">Analyse</span>
+            <svg class="ico card-chev" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </div>
         </div>
-        <div class="card-hint" id="sellHintLine" style="display:none;"></div>
-        <div id="sellSignalsBox"></div>
+        <div id="sellCardBody" style="display:none;">
+          <div class="card-hint" id="sellHintLine" style="display:none;"></div>
+          <div id="sellSignalsBox"></div>
+        </div>
       </div>
 
       <!-- CARTE 4 : QUOI D'AUTRE ACHETER (HORS PORTEFEUILLE) -->
       <div class="card" id="discoverCard">
-        <div class="card-head">
+        <div class="card-head collapsible" id="discoverCardHead" data-toggle-card="discover">
           <div class="card-title t-blue"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/><path d="M11 8v6M8 11h6"/></svg><span>Quoi d'autre acheter ?</span></div>
-          <span class="badge b-blue" id="discoverBadge">Hors portefeuille</span>
+          <div style="display:inline-flex;align-items:center;gap:6px;flex-shrink:0;">
+            <span class="badge b-blue" id="discoverBadge">Hors portefeuille</span>
+            <svg class="ico card-chev" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </div>
         </div>
-        <div class="sub">Idées de qualité absentes de votre portefeuille, adaptées à votre profil et à vos poches :</div>
-        <div class="btn-row" id="discoverFilterRow">
-          <button type="button" class="btn compact active" data-dcat="auto">Pour moi</button>
-          <button type="button" class="btn compact" data-dcat="pea">PEA</button>
-          <button type="button" class="btn compact" data-dcat="etf">ETF</button>
-          <button type="button" class="btn compact" data-dcat="stock">Actions</button>
+        <div id="discoverCardBody" style="display:none;">
+          <div class="sub">Idées de qualité absentes de votre portefeuille, adaptées à votre profil et à vos poches :</div>
+          <div class="btn-row" id="discoverFilterRow">
+            <button type="button" class="btn compact active" data-dcat="auto">Pour moi</button>
+            <button type="button" class="btn compact" data-dcat="pea">PEA</button>
+            <button type="button" class="btn compact" data-dcat="etf">ETF</button>
+            <button type="button" class="btn compact" data-dcat="stock">Actions</button>
+          </div>
+          <div id="discoverList"></div>
         </div>
-        <div id="discoverList"></div>
       </div>
     </div>
   </div>
@@ -3595,6 +3623,20 @@
         "</div>";
       }
       setHtmlIfChanged(sellBox, sHtml);
+    }
+    var sellOpen = (typeof state.sellCardOpen === "boolean") ? state.sellCardOpen : (sells.length > 0);
+    var sellHead = document.getElementById("sellCardHead");
+    var sellBody = document.getElementById("sellCardBody");
+    if (sellHead && sellBody) {
+      sellHead.classList.toggle("is-open", sellOpen);
+      sellBody.style.display = sellOpen ? "block" : "none";
+    }
+    var discOpen = !!state.discoverCardOpen;
+    var discHead = document.getElementById("discoverCardHead");
+    var discBody = document.getElementById("discoverCardBody");
+    if (discHead && discBody) {
+      discHead.classList.toggle("is-open", discOpen);
+      discBody.style.display = discOpen ? "block" : "none";
     }
 
     // Health, Graphical Donut, Target Bars & MSCI World comparison
@@ -5797,6 +5839,24 @@
       state.betaInfoOpen = !state.betaInfoOpen;
       var tip = document.getElementById("betaInfoBox");
       if (tip) tip.style.display = state.betaInfoOpen ? "block" : "none";
+      return;
+    }
+    var toggleCard = e.target.closest("[data-toggle-card]");
+    if (toggleCard) {
+      var cKey = toggleCard.getAttribute("data-toggle-card");
+      if (cKey === "sell") {
+        var curS = toggleCard.classList.contains("is-open");
+        state.sellCardOpen = !curS;
+        toggleCard.classList.toggle("is-open", state.sellCardOpen);
+        var sb = document.getElementById("sellCardBody");
+        if (sb) sb.style.display = state.sellCardOpen ? "block" : "none";
+      } else if (cKey === "discover") {
+        state.discoverCardOpen = !state.discoverCardOpen;
+        toggleCard.classList.toggle("is-open", state.discoverCardOpen);
+        var db = document.getElementById("discoverCardBody");
+        if (db) db.style.display = state.discoverCardOpen ? "block" : "none";
+        if (state.discoverCardOpen) syncDiscoverQuotes();
+      }
       return;
     }
     if (e.target.closest("#btnHealthInfo") || e.target.closest("#healthScoreBadge")) {
