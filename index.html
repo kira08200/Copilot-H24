@@ -83,6 +83,9 @@
     padding: 0;
     -webkit-tap-highlight-color: transparent;
   }
+  html, body {
+    overflow-anchor: none;
+  }
   body {
     font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Inter", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
     background: var(--bg);
@@ -3241,7 +3244,7 @@
       footerBtns += "<button type='button' class='btn' id='btnDiscoverMore'>Voir plus d'idées (" + Math.min(ideas.length - lim, 4) + ")</button>";
     }
     footerBtns += "<button type='button' class='btn blue-outline' id='btnDiscoverSearch'>" + svgIcon("search", "ico-sm") + "<span>Autre valeur</span></button>";
-    box.innerHTML = html + "<div class='btn-row' style='margin-top:10px;margin-bottom:0;'>" + footerBtns + "</div>";
+    setHtmlIfChanged(box, html + "<div class='btn-row' style='margin-top:10px;margin-bottom:0;'>" + footerBtns + "</div>");
   }
 
   function syncDiscoverQuotes() {
@@ -3319,17 +3322,17 @@
         "<div class='prof-desc'>" + pr.shortDesc + "</div>" +
       "</button>";
     }
-    document.getElementById("profileGrid").innerHTML = html;
-    document.getElementById("heroProfileGrid").innerHTML = html;
+    setHtmlIfChanged(document.getElementById("profileGrid"), html);
+    setHtmlIfChanged(document.getElementById("heroProfileGrid"), html);
 
     var cur = PROFILES[state.profile] || PROFILES.equilibre;
-    document.getElementById("headerProfileBtn").innerHTML = svgIcon(cur.iconKey, "ico-sm") + "<span>" + cur.name + "</span>";
+    setHtmlIfChanged(document.getElementById("headerProfileBtn"), svgIcon(cur.iconKey, "ico-sm") + "<span>" + cur.name + "</span>");
     document.getElementById("profActiveBadge").textContent = cur.name;
-    document.getElementById("profileRulesBox").innerHTML =
+    setHtmlIfChanged(document.getElementById("profileRulesBox"),
       "<strong>Règles actives (" + cur.name + ") :</strong><br>" +
       "• Cibles : <strong>" + Math.round(cur.targets.etf * 100) + " % ETF</strong> • <strong>" + Math.round(cur.targets.def * 100) + " % Défensif</strong> • <strong>" + Math.round(cur.targets.growth * 100) + " % Croissance</strong> • <strong>" + Math.round(cur.targets.spec * 100) + " % Spéculatif</strong><br>" +
       "• Alerte surpoids si une action dépasse <strong>" + Math.round(cur.maxSingleWeight * 100) + " %</strong> du portefeuille<br>" +
-      "• Alerte prise de profit partielle dès <strong>+" + cur.takeProfitPct + " %</strong> de gain en surchauffe";
+      "• Alerte prise de profit partielle dès <strong>+" + cur.takeProfitPct + " %</strong> de gain en surchauffe");
   }
 
   function renderProjections(tot) {
@@ -3366,7 +3369,17 @@
       "<div class='proj-box'><div class='proj-lbl'>Dividendes / an</div><div class='proj-val'>" + divTxt + "</div><div class='proj-hint'>" + divY + "</div></div>";
   }
 
+  function setHtmlIfChanged(el, html) {
+    if (!el) return false;
+    var next = String(html == null ? "" : html);
+    if (el._v6LastHtml === next) return false;
+    el._v6LastHtml = next;
+    el.innerHTML = next;
+    return true;
+  }
+
   function renderAll(flashTotal) {
+    var savedScrollY = window.scrollY || window.pageYOffset || 0;
     var tot = computeTotals();
     var prof = PROFILES[state.profile] || PROFILES.equilibre;
     renderProfileCards();
@@ -3425,7 +3438,7 @@
     if (buyAccRow) {
       if (activeAccs.length <= 1) {
         buyAccRow.style.display = "none";
-        buyAccRow.innerHTML = "";
+        setHtmlIfChanged(buyAccRow, "");
       } else {
         buyAccRow.style.display = "flex";
         var baHtml = "<button type='button' class='btn compact" + (state.buyAcc === "all" ? " active" : "") + "' data-bacc='all' style='flex:1;'>Tous</button>";
@@ -3433,13 +3446,13 @@
           var ak = activeAccs[ai];
           baHtml += "<button type='button' class='btn compact" + (state.buyAcc === ak ? " active" : "") + "' data-bacc='" + ak + "' style='flex:1;'>" + accShortLabels[ak] + "</button>";
         }
-        buyAccRow.innerHTML = baHtml;
+        setHtmlIfChanged(buyAccRow, baHtml);
       }
     }
 
     var buyBox = document.getElementById("buySignalsBox");
     if (buys.length === 0) {
-      buyBox.innerHTML = "<div class='sig-item'><div class='sig-why'>Aucune ligne éligible sur ce compte. Ajoutez un ETF ou une action adaptée à votre profil <strong>" + prof.name + "</strong>.</div></div>";
+      setHtmlIfChanged(buyBox, "<div class='sig-item'><div class='sig-why'>Aucune ligne éligible sur ce compte. Ajoutez un ETF ou une action adaptée à votre profil <strong>" + prof.name + "</strong>.</div></div>");
     } else {
       var bHtml = "";
       for (var bi = 0; bi < buys.length; bi++) {
@@ -3463,7 +3476,7 @@
           "</div>" +
         "</div>";
       }
-      buyBox.innerHTML = bHtml;
+      setHtmlIfChanged(buyBox, bHtml);
     }
 
     // Sell card
@@ -3472,7 +3485,7 @@
     if (sells.length === 0) {
       sellBadge.textContent = "RAS";
       sellBadge.className = "badge b-green";
-      sellBox.innerHTML = "<div class='sig-item buy'><div class='sig-title' style='color:var(--green);display:flex;align-items:center;gap:6px;margin-bottom:3px;'>" + svgIcon("check", "ico-sm") + "<span>Rien à vendre pour le moment</span></div><div class='sig-why'>Aucune ligne ne dépasse les limites de votre profil <strong>" + prof.name + "</strong>.</div></div>";
+      setHtmlIfChanged(sellBox, "<div class='sig-item buy'><div class='sig-title' style='color:var(--green);display:flex;align-items:center;gap:6px;margin-bottom:3px;'>" + svgIcon("check", "ico-sm") + "<span>Rien à vendre pour le moment</span></div><div class='sig-why'>Aucune ligne ne dépasse les limites de votre profil <strong>" + prof.name + "</strong>.</div></div>");
     } else {
       sellBadge.textContent = sells.length + " alerte" + (sells.length > 1 ? "s" : "");
       sellBadge.className = "badge b-red";
@@ -3500,7 +3513,7 @@
           "</div>" +
         "</div>";
       }
-      sellBox.innerHTML = sHtml;
+      setHtmlIfChanged(sellBox, sHtml);
     }
 
     // Health, Graphical Donut, Target Bars & MSCI World comparison
@@ -3547,7 +3560,7 @@
     hBadge.className = "badge " + (healthScore >= 75 ? "b-green" : (healthScore >= 55 ? "b-amber" : "b-red"));
     var donutEl = document.getElementById("balanceDonut");
     if (donutEl) {
-      donutEl.innerHTML =
+      setHtmlIfChanged(donutEl,
         "<svg viewBox='0 0 106 106' aria-hidden='true'>" +
           "<circle cx='53' cy='53' r='" + donutR + "' fill='none' stroke='var(--track)' stroke-width='11'/>" +
           donutSegs +
@@ -3555,9 +3568,9 @@
         "<div class='donut-center'>" +
           "<div class='donut-score num' style='color:" + hCol + ";'>" + healthScore + "</div>" +
           "<div class='donut-sub'>Santé</div>" +
-        "</div>";
+        "</div>");
     }
-    document.getElementById("pocketsList").innerHTML = pListHtml;
+    setHtmlIfChanged(document.getElementById("pocketsList"), pListHtml);
 
     // Garde-fou Risque réel : Jauge visuelle Bêta + infobulle & Jauge Expo US/USD
     var riskEl = document.getElementById("riskMetaLine");
@@ -3573,7 +3586,7 @@
         var usPct = Math.round(tot.usExposurePct || 0);
         var usCol = usPct >= 70 ? "var(--amber)" : "var(--text)";
         var openTip = !!state.betaInfoOpen;
-        riskEl.innerHTML =
+        setHtmlIfChanged(riskEl,
           "<div style='display:flex;align-items:center;justify-content:space-between;gap:6px;'>" +
             "<span style='display:inline-flex;align-items:center;gap:6px;'>" + svgIcon("activity", "ico-sm") + "<span>Sensibilité marché : <strong style='color:" + bCol + ";'>" + bLevel + " (" + bStr + "×)</strong></span></span>" +
             "<button type='button' id='btnBetaInfo' class='beta-btn' aria-label='Explication'>?</button>" +
@@ -3596,7 +3609,7 @@
             "<strong>Part de votre portefeuille liée aux États-Unis et au Dollar ($)</strong> (100 % des actions US / S&amp;P 500 + ~70 % du MSCI World).<br>" +
             "Avec <strong>~" + usPct + " %</strong>, même si vous achetez en euros, une baisse du dollar ou de la Bourse US impacte cette part de votre épargne." +
             (usPct >= 70 ? "<br><span style='color:var(--amber);font-weight:700;'>Au-dessus de 70 %</span> : concentration forte sur un seul pays/devise." : "") +
-          "</div>";
+          "</div>");
         riskEl.style.display = "block";
       } else {
         riskEl.style.display = "none";
@@ -3614,7 +3627,7 @@
         mHtml += " • <strong style='color:" + c30 + ";'>" + escHtml(fmtSignedPct(d30, 1)) + "</strong> (30 j)";
       }
       var openClim = !!state.climateInfoOpen;
-      climEl.innerHTML =
+      setHtmlIfChanged(climEl,
         "<div style='display:flex;align-items:center;justify-content:space-between;gap:6px;'>" +
           "<span style='display:inline-flex;align-items:center;gap:5px;flex-wrap:wrap;'>" + svgIcon("globe", "ico-sm") + "<span>" + mHtml + "</span></span>" +
           "<button type='button' id='btnClimateInfo' class='beta-btn' aria-label='Explication Bourse mondiale'>?</button>" +
@@ -3622,7 +3635,7 @@
         "<div id='climateInfoBox' class='beta-tip' style='display:" + (openClim ? "block" : "none") + ";margin-top:6px;'>" +
           "<strong>Écart avec la Bourse mondiale (MSCI World)</strong> : compare ton portefeuille à la moyenne des ~1 500 plus grandes entreprises mondiales.<br>" +
           "<span style='color:var(--green);font-weight:700;'>Positif (+)</span> = tu fais mieux que le marché mondial &nbsp;•&nbsp; <span style='color:var(--red);font-weight:700;'>Négatif (−)</span> = tu es en retard." +
-        "</div>";
+        "</div>");
       climEl.style.display = "block";
     } else {
       climEl.style.display = "none";
@@ -3644,10 +3657,10 @@
         "<div class='env-bar'><div class='env-bar-fill' style='width:" + Math.max(4, Math.min(100, shNum)).toFixed(1) + "%;'></div></div>" +
       "</div>";
     });
-    document.getElementById("accountSplitGrid").innerHTML = accHtml;
+    setHtmlIfChanged(document.getElementById("accountSplitGrid"), accHtml);
 
     // Portfolio Tab
-    document.getElementById("portTitle").innerHTML = svgIcon("pie") + "<span>Portefeuille (" + tot.activeCnt + " actifs)</span>";
+    setHtmlIfChanged(document.getElementById("portTitle"), svgIcon("pie") + "<span>Portefeuille (" + tot.activeCnt + " actifs)</span>");
     var sortLbls = { val: "Valeur", day: "Jour %", gain: "Gain %" };
     var pRowEl = document.getElementById("portFilterRow");
     if (pRowEl) {
@@ -3660,7 +3673,7 @@
         }
       }
       pfHtml += "<button type='button' class='btn compact' id='btnSortPort'>" + svgIcon("sort", "ico-sm") + "<span>" + (sortLbls[state.portSort] || "Valeur") + "</span></button>";
-      pRowEl.innerHTML = pfHtml;
+      setHtmlIfChanged(pRowEl, pfHtml);
     }
 
     var list = state.positions.filter(function(p) {
@@ -3710,9 +3723,9 @@
         "</div>" +
       "</div>";
     }
-    document.getElementById("portfolioList").innerHTML = pHtml
+    setHtmlIfChanged(document.getElementById("portfolioList"), pHtml
       ? ("<div class='port-list'>" + pHtml + "</div>")
-      : "<div class='sig-item'><div class='sig-why'>Aucune valeur sur ce filtre. Appuyez sur <strong>Ajouter</strong> pour rechercher une action ou un ETF.</div></div>";
+      : "<div class='sig-item'><div class='sig-why'>Aucune valeur sur ce filtre. Appuyez sur <strong>Ajouter</strong> pour rechercher une action ou un ETF.</div></div>");
 
     renderDiscoverIdeas(tot);
     renderWealthAndDividends(tot);
@@ -3721,6 +3734,9 @@
     renderProjections(tot);
     if (state.detailId && document.getElementById("detailModal").classList.contains("open")) {
       populateDetailModal(state.detailId);
+    }
+    if (savedScrollY > 0 && Math.abs((window.scrollY || window.pageYOffset || 0) - savedScrollY) > 2) {
+      window.scrollTo(0, savedScrollY);
     }
   }
 
@@ -5586,7 +5602,7 @@
         saveState();
         renderAll(true);
         syncDiscoverQuotes();
-        if (state.lastNewsData) renderNews(state.lastNewsData);
+        if (state.lastNewsData && state.activeTab === "alerts") renderNews(state.lastNewsData);
       })
       .catch(function() {
         state.isSyncing = false;
@@ -6208,8 +6224,12 @@
   renderAll(false);
   syncLiveQuotes();
   fetchDeepNews(false);
+  window._v6LastScrollTs = 0;
+  window.addEventListener("scroll", function() { window._v6LastScrollTs = Date.now(); }, { passive: true });
   setInterval(function() {
     if (document.hidden) return;
+    if ((Date.now() - (window._v6LastScrollTs || 0)) < 1800) return;
+    if (document.querySelector(".modal-backdrop.open")) return;
     updateMarketSessions();
     if (state.positions.length > 0) syncLiveQuotes();
   }, 15000);
