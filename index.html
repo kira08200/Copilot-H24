@@ -973,6 +973,83 @@
     margin-bottom: 14px;
     box-shadow: var(--shadow-card);
   }
+  .quiz-box {
+    text-align: left;
+    background: var(--card-alt);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 12px 13px;
+    margin-bottom: 12px;
+  }
+  .quiz-q {
+    font-size: 0.76rem;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 6px;
+  }
+  .quiz-opts {
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+    margin-bottom: 10px;
+  }
+  .quiz-opts:last-child { margin-bottom: 0; }
+  .quiz-opt {
+    flex: 1 1 auto;
+    background: var(--card);
+    border: 1px solid var(--border);
+    color: var(--text-2);
+    border-radius: 10px;
+    padding: 7px 9px;
+    font-size: 0.73rem;
+    font-weight: 600;
+    cursor: pointer;
+    text-align: center;
+  }
+  .quiz-opt.active {
+    background: var(--blue-bg);
+    border-color: var(--blue);
+    color: var(--blue-soft);
+  }
+  .mini-q {
+    width: 17px;
+    height: 17px;
+    border-radius: 50%;
+    border: 1px solid var(--border-strong);
+    background: var(--blue-bg);
+    color: var(--blue-soft);
+    font-size: 0.65rem;
+    font-weight: 800;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    vertical-align: middle;
+    margin-left: 4px;
+    padding: 0;
+  }
+  .mini-tip {
+    display: none;
+    margin-top: 6px;
+    padding: 8px 10px;
+    border-radius: 10px;
+    background: var(--card);
+    border: 1px solid var(--border-strong);
+    color: var(--text-2);
+    font-size: 0.72rem;
+    line-height: 1.46;
+    text-align: left;
+  }
+  .mini-tip.open { display: block; }
+  .glossary-item {
+    padding: 8px 0;
+    border-bottom: 1px solid var(--divider);
+    font-size: 0.76rem;
+    color: var(--text-2);
+    line-height: 1.45;
+  }
+  .glossary-item:last-child { border-bottom: none; padding-bottom: 0; }
+  .glossary-item strong { color: var(--text); }
 
   /* Native Mobile Bottom Sheets */
   .modal-backdrop {
@@ -1357,19 +1434,39 @@
           </select>
         </div>
       </div>
-      <div class="grid-2">
-        <div>
-          <label class="field-lbl" for="addQtyInput">Nombre de parts</label>
-          <input type="text" inputmode="decimal" autocomplete="off" class="field-input" id="addQtyInput" placeholder="Ex : 10">
+      <div class="btn-row" id="addModeRow" style="margin-top:10px;margin-bottom:4px;">
+        <button type="button" class="btn compact active" data-amode="parts" style="flex:1;">Parts &amp; PRU</button>
+        <button type="button" class="btn compact" data-amode="eur" style="flex:1;">En euros (simple)</button>
+      </div>
+      <div id="addModePartsWrap">
+        <div class="grid-2">
+          <div>
+            <label class="field-lbl" for="addQtyInput">Nombre de parts</label>
+            <input type="text" inputmode="decimal" autocomplete="off" class="field-input" id="addQtyInput" placeholder="Ex : 10">
+          </div>
+          <div>
+            <label class="field-lbl" for="addPruInput">Prix d'achat (PRU)<button type="button" class="mini-q" data-tip="addPruTip" aria-label="C'est quoi le PRU ?">?</button></label>
+            <input type="text" inputmode="decimal" autocomplete="off" class="field-input" id="addPruInput" placeholder="Ex : 120,00">
+          </div>
         </div>
+        <div id="addPruTip" class="mini-tip"><strong>PRU (Prix de Revient Unitaire)</strong> : le prix moyen auquel vous avez acheté vos parts (affiché sur Trade Republic ou votre PEA). Si vous achetez aujourd'hui, laissez le cours actuel.</div>
         <div>
-          <label class="field-lbl" for="addPruInput">PRU (€ / part)</label>
-          <input type="text" inputmode="decimal" autocomplete="off" class="field-input" id="addPruInput" placeholder="Ex : 120,00">
+          <label class="field-lbl" for="addCostInput">Montant total investi (€) <span style="font-weight:500;">— auto (parts × PRU) ou libre</span></label>
+          <input type="text" inputmode="decimal" autocomplete="off" class="field-input" id="addCostInput" placeholder="Ex : 1200">
         </div>
       </div>
-      <div>
-        <label class="field-lbl" for="addCostInput">Montant total investi (€) <span style="font-weight:500;">— auto (parts × PRU) ou libre</span></label>
-        <input type="text" inputmode="decimal" autocomplete="off" class="field-input" id="addCostInput" placeholder="Ex : 1200">
+      <div id="addModeEurWrap" style="display:none;">
+        <div class="grid-2">
+          <div>
+            <label class="field-lbl" for="addSimpleCostInput">Montant investi (€)</label>
+            <input type="text" inputmode="decimal" autocomplete="off" class="field-input" id="addSimpleCostInput" placeholder="Ex : 500">
+          </div>
+          <div>
+            <label class="field-lbl" for="addSimpleValInput">Valeur actuelle (€)</label>
+            <input type="text" inputmode="decimal" autocomplete="off" class="field-input" id="addSimpleValInput" placeholder="Optionnel (= investi)">
+          </div>
+        </div>
+        <div style="font-size:0.71rem;color:var(--muted);margin-top:5px;">Idéal si vous débutez : Copilote calcule automatiquement votre nombre de parts exact.</div>
       </div>
       <div id="addPruHint" style="font-size:0.74rem;color:var(--muted);margin-top:6px;line-height:1.4;"></div>
     </div>
@@ -1413,10 +1510,11 @@
         <input type="text" inputmode="decimal" autocomplete="off" class="field-input" id="editQtyInput">
       </div>
       <div>
-        <label class="field-lbl" for="editPruInput">PRU (€ / part)</label>
+        <label class="field-lbl" for="editPruInput">Prix d'achat (PRU)<button type="button" class="mini-q" data-tip="editPruTip" aria-label="C'est quoi le PRU ?">?</button></label>
         <input type="text" inputmode="decimal" autocomplete="off" class="field-input" id="editPruInput">
       </div>
     </div>
+    <div id="editPruTip" class="mini-tip"><strong>PRU (Prix de Revient Unitaire)</strong> : prix moyen payé par part. Modifier le PRU recalcule automatiquement le montant total investi.</div>
     <div>
       <label class="field-lbl" for="editCostInput">Montant total investi (€) <span style="font-weight:500;">— auto (parts × PRU) ou libre</span></label>
       <input type="text" inputmode="decimal" autocomplete="off" class="field-input" id="editCostInput">
@@ -1529,9 +1627,36 @@
   <!-- ONGLET 1 : ACTIONS (ACHETER / VENDRE / SANTE) -->
   <div id="tab-actions" class="section active">
     <div id="onboardingHero" class="hero-box" style="display:none;">
-      <div style="font-size:1.06rem;font-weight:800;letter-spacing:-0.02em;margin-bottom:6px;">Bienvenue sur Copilote</div>
-      <div class="sub">Choisissez votre profil investisseur puis ajoutez vos actions ou ETF en 1 clic : l'application vous indique clairement <strong>où investir</strong> et <strong>quoi alléger</strong> en direct.</div>
+      <div style="font-size:1.08rem;font-weight:800;letter-spacing:-0.02em;margin-bottom:5px;">Bienvenue sur Copilote</div>
+      <div class="sub">Répondez à 2 questions simples pour trouver votre profil, puis ajoutez votre première valeur (même en euros simples) :</div>
+      <div class="quiz-box" id="onbQuiz">
+        <div class="quiz-q">1. Sur combien de temps investissez-vous ?</div>
+        <div class="quiz-opts">
+          <button type="button" class="quiz-opt" data-q="horizon" data-v="short">&lt; 3 ans</button>
+          <button type="button" class="quiz-opt active" data-q="horizon" data-v="mid">5 à 8 ans</button>
+          <button type="button" class="quiz-opt" data-q="horizon" data-v="long">10 ans et +</button>
+        </div>
+        <div class="quiz-q">2. Si la bourse baisse de -20 % demain ?</div>
+        <div class="quiz-opts">
+          <button type="button" class="quiz-opt" data-q="risk" data-v="low">Je préfère éviter</button>
+          <button type="button" class="quiz-opt active" data-q="risk" data-v="mid">J'attends calmement</button>
+          <button type="button" class="quiz-opt" data-q="risk" data-v="high">J'en profite pour acheter</button>
+        </div>
+        <div id="onbQuizResult" style="font-size:0.74rem;color:var(--green);font-weight:700;margin-top:8px;">Profil conseillé : Équilibré (cœur ETF Monde + leaders solides)</div>
+      </div>
       <div class="profile-grid" id="heroProfileGrid"></div>
+      <div class="quiz-box" style="margin-bottom:12px;">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;">
+          <span style="font-size:0.78rem;font-weight:700;color:var(--text);">Vous partez de 0 € ?</span>
+          <button type="button" class="btn compact" id="btnOnbPeaInfo" style="min-height:26px;padding:2px 8px;font-size:0.69rem;">PEA ou Trade Rep. ?</button>
+        </div>
+        <div id="onbPeaBox" class="mini-tip" style="margin-bottom:6px;">
+          <strong>PEA</strong> : impôt réduit (17,2 % après 5 ans, 0 € tant que l'argent reste dedans) — idéal pour commencer avec un ETF Monde.<br>
+          <strong>Trade Republic / CTO</strong> : accès aux actions US (Apple, NVIDIA…) et achats fractionnés, impôt de 30 % sur les gains retirés.
+        </div>
+        <div style="font-size:0.74rem;color:var(--muted);margin:5px 0 8px;line-height:1.42;">Pour débuter simplement sans risque de concentrer sur une seule entreprise : un <strong>ETF Monde</strong> répartit automatiquement votre mise sur ~1 400 leaders mondiaux (ex. <strong>WPEA</strong> dès ~7 € sur PEA).</div>
+        <button type="button" class="btn green-outline" id="btnOnbStartWpea" style="width:100%;min-height:36px;font-size:0.78rem;">Démarrer avec WPEA (ETF Monde PEA)</button>
+      </div>
       <div class="btn-row" style="margin-bottom:0;">
         <button type="button" class="btn primary" id="btnHeroAdd"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Ajouter une valeur</button>
         <button type="button" class="btn green-outline" id="btnHeroImport"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>Importer PDF / CSV</button>
@@ -1710,7 +1835,7 @@
     <div class="card">
       <div class="card-head">
         <div class="card-title t-blue"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg><span>Sauvegarde &amp; Import</span></div>
-        <span class="badge b-blue">v3.3</span>
+        <span class="badge b-blue">v3.4</span>
       </div>
       <div class="btn-row">
         <button type="button" class="btn primary" id="btnExport"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>Sauvegarder</button>
@@ -1718,6 +1843,22 @@
       </div>
       <div class="btn-row" style="margin-bottom:0;">
         <button type="button" class="btn red-outline" id="btnResetEmpty"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><polyline points="3 6 5 6 21 6"/><path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"/></svg>Portefeuille vierge</button>
+      </div>
+    </div>
+
+    <div class="card" style="padding:14px 16px;">
+      <div class="card-head" style="margin-bottom:0;cursor:pointer;" id="btnGlossaryToggle">
+        <div class="card-title t-blue"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg><span>Glossaire débutant</span></div>
+        <span class="badge b-blue" id="glossaryChevron">Afficher</span>
+      </div>
+      <div id="glossaryBody" style="display:none;margin-top:10px;border-top:1px solid var(--divider);padding-top:6px;">
+        <div class="glossary-item"><strong>ETF (Tracker)</strong> : un panier tout-en-un qui achète des centaines d'entreprises d'un coup (ex. MSCI World ou S&amp;P 500) pour limiter le risque.</div>
+        <div class="glossary-item"><strong>PEA vs CTO / Trade Republic</strong> : le PEA offre une fiscalité allégée (17,2 % après 5 ans, 0 € d'impôt lors des arbitrages internes). Le CTO donne accès aux actions américaines et fractionnées, mais les gains vendus sont taxés à 30 % (Flat Tax).</div>
+        <div class="glossary-item"><strong>PRU (Prix d'achat moyen)</strong> : ce que vous a coûté 1 part en moyenne. Si le cours actuel est au-dessus du PRU, vous êtes en plus-value.</div>
+        <div class="glossary-item"><strong>PER (Valorisation)</strong> : combien d'années de bénéfices on paie pour l'action. Sous ~25× c'est généralement raisonnable ; au-dessus de ~45× le marché attend une très forte croissance.</div>
+        <div class="glossary-item"><strong>RSI (Température)</strong> : mesure si un titre a beaucoup baissé récemment (&lt; 40 : zone attractive) ou monté trop vite (&gt; 70 : surchauffe).</div>
+        <div class="glossary-item"><strong>Tendance 200 j (SMA200)</strong> : la moyenne des prix sur ~1 an. Au-dessus = tendance haussière ; très en dessous = prudence.</div>
+        <div class="glossary-item"><strong>Bêta (Sensibilité)</strong> : le « niveau de secousse » comparé à la bourse globale (1,0×). Plus c'est élevé, plus votre portefeuille amplifie les hausses et les baisses.</div>
       </div>
     </div>
 
@@ -3289,8 +3430,10 @@
 
     document.getElementById("detailPx").textContent = fmtEur(m.px);
     var dayEl = document.getElementById("detailDay");
+    var lsxSymDet = p.account === "TR" ? (p.liveTv || TR_LSX_MAP[p.id]) : null;
+    var feedTag = lsxSymDet ? (lsxSymDet.indexOf("LSX:") === 0 ? " • LS Exchange (TR)" : " • Temps réel") : "";
     if (typeof p.dayPct === "number") {
-      var sess = (p.sessionLabel && p.sessionLabel !== "Live") ? (" • " + p.sessionLabel) : "";
+      var sess = (p.sessionLabel && p.sessionLabel !== "Live") ? (" • " + p.sessionLabel) : feedTag;
       dayEl.innerHTML = "<span class='" + (p.dayPct >= 0 ? "pos-txt" : "neg-txt") + "'>" + fmtSignedPct(p.dayPct, 2) + "</span> <span style='color:var(--muted);font-weight:500;'>jour" + escHtml(sess) + "</span>";
     } else {
       dayEl.textContent = "Cours de référence";
@@ -3301,16 +3444,22 @@
     document.getElementById("detailGrid").innerHTML =
       "<div class='detail-kpi'><div class='detail-kpi-lbl'>Valeur actuelle</div><div class='detail-kpi-val'>" + fmtEur(m.val) + "</div></div>" +
       "<div class='detail-kpi'><div class='detail-kpi-lbl'>Plus-value</div><div class='detail-kpi-val " + gainCls + "'>" + (m.gain >= 0 ? "+" : "") + fmtEur(m.gain) + " (" + fmtSignedPct(m.pct, 1) + ")</div></div>" +
-      "<div class='detail-kpi'><div class='detail-kpi-lbl'>PRU • Investi</div><div class='detail-kpi-val'>" + (pruVal > 0 ? fmtEur(pruVal) : "--") + " <span style='font-size:0.72rem;color:var(--muted);font-weight:500;'>(" + fmtRoundEur(m.cost) + ")</span></div></div>" +
+      "<div class='detail-kpi'><div class='detail-kpi-lbl'>Prix d'achat (PRU)</div><div class='detail-kpi-val'>" + (pruVal > 0 ? fmtEur(pruVal) : "--") + " <span style='font-size:0.72rem;color:var(--muted);font-weight:500;'>(" + fmtRoundEur(m.cost) + ")</span></div></div>" +
       "<div class='detail-kpi'><div class='detail-kpi-lbl'>Poids • Poche</div><div class='detail-kpi-val'>" + wPct + " % <span style='font-size:0.72rem;color:var(--muted);font-weight:500;'>" + (pocketNames[p.pocket] || p.pocket) + "</span></div></div>";
 
     var chips = [];
-    if (typeof p.rsi === "number") chips.push("RSI " + Math.round(p.rsi));
-    if (typeof p.pe === "number" && p.pe > 0) chips.push("PER " + Math.round(p.pe) + "×");
-    if (typeof p.netMargin === "number") chips.push("Marge " + p.netMargin.toFixed(1).replace(".", ",") + " %");
-    if (typeof p.distSma200 === "number") chips.push("SMA200 " + fmtSignedPct(p.distSma200, 0));
-    if (typeof p.divYield === "number" && p.divYield > 0) chips.push("Div. " + p.divYield.toFixed(2).replace(".", ",") + " %");
-    if (typeof p.beta === "number" && p.beta > 0) chips.push("Bêta " + p.beta.toFixed(2).replace(".", ",") + "×");
+    if (typeof p.rsi === "number") {
+      var rsiWord = p.rsi <= 42 ? " · Attractif" : (p.rsi >= 70 ? " · Surchauffe" : " · Neutre");
+      chips.push("RSI " + Math.round(p.rsi) + rsiWord);
+    }
+    if (typeof p.pe === "number" && p.pe > 0) {
+      var peWord = p.pe <= 25 ? " · Raisonnable" : (p.pe > 45 ? " · Cher" : "");
+      chips.push("PER " + Math.round(p.pe) + "×" + peWord);
+    }
+    if (typeof p.netMargin === "number") chips.push("Marge nette " + p.netMargin.toFixed(1).replace(".", ",") + " %");
+    if (typeof p.distSma200 === "number") chips.push("Tendance 200j " + fmtSignedPct(p.distSma200, 0));
+    if (typeof p.divYield === "number" && p.divYield > 0) chips.push("Dividende " + p.divYield.toFixed(2).replace(".", ",") + " %");
+    if (typeof p.beta === "number" && p.beta > 0) chips.push("Secousses " + p.beta.toFixed(2).replace(".", ",") + "×");
 
     var alertsHtml = "";
     if (typeof p.alertBuy === "number" && p.alertBuy > 0) {
@@ -3323,9 +3472,13 @@
     }
 
     document.getElementById("detailNote").innerHTML =
-      "<div style='font-weight:700;color:var(--text);margin-bottom:3px;'>Analyse Copilote</div>" +
+      "<div style='display:flex;justify-content:space-between;align-items:center;gap:6px;margin-bottom:3px;'>" +
+        "<span style='font-weight:700;color:var(--text);'>Analyse Copilote</span>" +
+        (chips.length ? "<button type='button' class='mini-q' data-tip='detailHelpTip' aria-label='Comprendre ces indicateurs' title='Comprendre ces indicateurs'>?</button>" : "") +
+      "</div>" +
       "<div>" + escHtml(st.desc) + "</div>" +
       (chips.length ? ("<div class='metric-chips'>" + chips.map(function(c) { return "<span class='metric-chip num'>" + escHtml(c) + "</span>"; }).join("") + "</div>") : "") +
+      "<div id='detailHelpTip' class='mini-tip'><strong>RSI</strong> : &lt;42 zone d'entrée, &gt;70 surchauffe • <strong>PER</strong> : prix payé par € de bénéfice • <strong>Tendance 200j</strong> : au-dessus de 0 % = tendance haussière • <strong>Secousses</strong> : 1× = comme le marché.</div>" +
       (alertsHtml ? ("<div style='margin-top:8px;'>" + alertsHtml + "</div>") : "");
     return true;
   }
@@ -3996,6 +4149,45 @@
       });
   }
 
+  function setAddEntryMode(mode) {
+    state.addEntryMode = mode === "eur" ? "eur" : "parts";
+    var isEur = state.addEntryMode === "eur";
+    var pWrap = document.getElementById("addModePartsWrap");
+    var eWrap = document.getElementById("addModeEurWrap");
+    if (pWrap) pWrap.style.display = isEur ? "none" : "block";
+    if (eWrap) eWrap.style.display = isEur ? "block" : "none";
+    var btns = document.querySelectorAll("#addModeRow .btn[data-amode]");
+    for (var i = 0; i < btns.length; i++) {
+      btns[i].classList.toggle("active", btns[i].getAttribute("data-amode") === state.addEntryMode);
+    }
+    if (isEur) syncSimpleAddFields();
+    else syncModalFields("add", null);
+  }
+
+  function syncSimpleAddFields() {
+    var hintEl = document.getElementById("addPruHint");
+    var inv = parseFlexNum(document.getElementById("addSimpleCostInput").value);
+    var cur = parseFlexNum(document.getElementById("addSimpleValInput").value);
+    var livePx = getModalUnitPrice("add");
+    if (!isFinite(cur) || cur <= 0) cur = inv;
+    if (!hintEl) return;
+    if (!isFinite(inv) || inv <= 0) {
+      hintEl.innerHTML = livePx > 0 ? ("Cours live : <strong>" + fmtEur(livePx) + "</strong>") : "";
+      return;
+    }
+    var parts = [];
+    if (livePx > 0) {
+      var qEst = cur / livePx;
+      parts.push("≈ <strong>" + qEst.toFixed(3).replace(".", ",") + " parts</strong> au cours live (" + fmtEur(livePx) + ")");
+    }
+    var g = cur - inv;
+    if (Math.abs(g) >= 0.01) {
+      var gPct = (g / inv) * 100;
+      parts.push("PV : <span class='" + (g >= 0 ? "pos-txt" : "neg-txt") + "'>" + (g >= 0 ? "+" : "") + fmtEur(g) + " (" + fmtSignedPct(gPct, 1) + ")</span>");
+    }
+    hintEl.innerHTML = parts.join(" • ");
+  }
+
   function selectSearchAsset(asset) {
     state.pendingAddAsset = asset;
     state.addCostMode = "pru";
@@ -4011,8 +4203,12 @@
     document.getElementById("addPruInput").value = asset.pxEur > 0 ? Number(asset.pxEur.toFixed(2)) : "";
     document.getElementById("addPruInput").placeholder = asset.pxEur > 0 ? ("Ex : " + asset.pxEur.toFixed(2).replace(".", ",")) : "Ex : 120,00";
     document.getElementById("addCostInput").value = "";
+    document.getElementById("addSimpleCostInput").value = "";
+    document.getElementById("addSimpleValInput").value = "";
     document.getElementById("addPruHint").textContent = "";
-    document.getElementById("addQtyInput").focus();
+    setAddEntryMode(state.addEntryMode || "parts");
+    var focusEl = state.addEntryMode === "eur" ? document.getElementById("addSimpleCostInput") : document.getElementById("addQtyInput");
+    if (focusEl) focusEl.focus();
   }
 
   function openAddModalWithAsset(asset) {
@@ -4113,14 +4309,29 @@
     var a = state.pendingAddAsset;
     if (!a) return;
     if (document.activeElement && document.activeElement.blur) { try { document.activeElement.blur(); } catch (e) {} }
-    var qty = parseFlexNum(document.getElementById("addQtyInput").value);
-    var pru = parseFlexNum(document.getElementById("addPruInput").value);
-    var cost = parseFlexNum(document.getElementById("addCostInput").value);
-    if (!isFinite(qty) || qty <= 0) { showToast("Indiquez un nombre de parts > 0"); return; }
-    if (state.addCostMode === "pru" && isFinite(pru) && pru >= 0) {
-      cost = Math.round(qty * pru * 100) / 100;
-    } else if (!isFinite(cost) || cost < 0) {
-      cost = (isFinite(pru) && pru >= 0) ? (Math.round(qty * pru * 100) / 100) : (a.pxEur > 0 ? Math.round(qty * a.pxEur * 100) / 100 : 0);
+    var qty, cost, baseVal = null;
+    if (state.addEntryMode === "eur") {
+      var inv = parseFlexNum(document.getElementById("addSimpleCostInput").value);
+      var cur = parseFlexNum(document.getElementById("addSimpleValInput").value);
+      if (!isFinite(inv) || inv <= 0) { showToast("Indiquez le montant investi (> 0 €)"); return; }
+      if (!isFinite(cur) || cur <= 0) cur = inv;
+      cost = Math.round(inv * 100) / 100;
+      if (a.pxEur > 0) {
+        qty = Number((cur / a.pxEur).toFixed(6));
+      } else {
+        qty = null;
+        baseVal = Math.round(cur * 100) / 100;
+      }
+    } else {
+      qty = parseFlexNum(document.getElementById("addQtyInput").value);
+      var pru = parseFlexNum(document.getElementById("addPruInput").value);
+      cost = parseFlexNum(document.getElementById("addCostInput").value);
+      if (!isFinite(qty) || qty <= 0) { showToast("Indiquez un nombre de parts > 0"); return; }
+      if (state.addCostMode === "pru" && isFinite(pru) && pru >= 0) {
+        cost = Math.round(qty * pru * 100) / 100;
+      } else if (!isFinite(cost) || cost < 0) {
+        cost = (isFinite(pru) && pru >= 0) ? (Math.round(qty * pru * 100) / 100) : (a.pxEur > 0 ? Math.round(qty * a.pxEur * 100) / 100 : 0);
+      }
     }
 
     var newPos = {
@@ -4129,6 +4340,7 @@
       account: document.getElementById("addAccountSel").value || "TR",
       pocket: document.getElementById("addPocketSel").value || "growth",
       ccy: a.ccy || "EUR", qty: qty, cost: cost,
+      baseVal: baseVal,
       refPx: a.pxEur > 0 ? a.pxEur : (qty > 0 ? cost / qty : 100),
       livePxEur: a.pxEur > 0 ? a.pxEur : null,
       logoid: a.logoid || ""
@@ -4755,16 +4967,18 @@
     }
   }
 
-  // Flux temps réel LS Exchange (bourse officielle Trade Republic en EUR, 07h30-23h00)
+  // Flux temps réel LS Exchange / streaming EUR (Trade Republic 07h30-23h00 + ETF temps réel)
   var TR_LSX_MAP = {
     amd: "LSX:863186",
     nvda: "LSX:918422",
+    sp500: "LSIN:0A0P",
     enr: "LSX:ENER6Y",
     blk: "LSX:A40PW4",
     xiaomi: "LSX:A2JNY1",
     msft: "LSX:870747",
     mstr: "LSX:722713",
     dro: "LSX:A2DMAA",
+    gold: "LSE:EGLN",
     aapl: "LSX:865985",
     byd: "LSX:A0M4W9",
     amzn: "LSX:906866",
@@ -5105,6 +5319,63 @@
       if (tip) tip.style.display = state.betaInfoOpen ? "block" : "none";
       return;
     }
+    var miniQ = e.target.closest(".mini-q[data-tip]");
+    if (miniQ) {
+      e.preventDefault();
+      var tipEl = document.getElementById(miniQ.getAttribute("data-tip"));
+      if (tipEl) tipEl.classList.toggle("open");
+      return;
+    }
+    if (e.target.closest("#btnGlossaryToggle")) {
+      var gb = document.getElementById("glossaryBody");
+      var gc = document.getElementById("glossaryChevron");
+      if (gb) {
+        var open = gb.style.display !== "block";
+        gb.style.display = open ? "block" : "none";
+        if (gc) gc.textContent = open ? "Masquer" : "Afficher";
+      }
+      return;
+    }
+    if (e.target.closest("#btnOnbPeaInfo")) {
+      var pb = document.getElementById("onbPeaBox");
+      if (pb) pb.classList.toggle("open");
+      return;
+    }
+    var qOpt = e.target.closest("#onbQuiz .quiz-opt[data-q]");
+    if (qOpt) {
+      var qKey = qOpt.getAttribute("data-q");
+      var qVal = qOpt.getAttribute("data-v");
+      var siblings = document.querySelectorAll("#onbQuiz .quiz-opt[data-q='" + qKey + "']");
+      for (var si = 0; si < siblings.length; si++) siblings[si].classList.toggle("active", siblings[si] === qOpt);
+      state._quiz = state._quiz || { horizon: "mid", risk: "mid" };
+      state._quiz[qKey] = qVal;
+      var recProf = "equilibre";
+      if (state._quiz.horizon === "short" || state._quiz.risk === "low") recProf = "prudent";
+      else if (state._quiz.horizon === "long" && state._quiz.risk === "high") recProf = "dynamique";
+      state.profile = recProf;
+      saveState();
+      renderAll(false);
+      var resEl = document.getElementById("onbQuizResult");
+      if (resEl && PROFILES[recProf]) {
+        resEl.textContent = "Profil conseillé : " + PROFILES[recProf].name + " (" + PROFILES[recProf].shortDesc + ")";
+      }
+      return;
+    }
+    if (e.target.closest("#btnOnbStartWpea")) {
+      state.addEntryMode = "eur";
+      var wpea = DISCOVER_CATALOG[0];
+      var wq = (state.discoverMap && state.discoverMap[wpea.tv]) || {};
+      openAddModalWithAsset({
+        tv: wpea.tv, ticker: wpea.ticker, name: wpea.name, isin: wpea.isin,
+        ccy: "EUR", pxEur: wq.pxEur || 7.15, pocket: "etf", pea: true, logoid: wq.logoid || "ishares"
+      });
+      return;
+    }
+    var aModeBtn = e.target.closest("#addModeRow .btn[data-amode]");
+    if (aModeBtn) {
+      setAddEntryMode(aModeBtn.getAttribute("data-amode"));
+      return;
+    }
     if (e.target.closest("#btnHeroAdd") || e.target.closest("#btnAddTop")) { openAddModal(); return; }
     if (e.target.closest("#btnHeroImport")) { openIoModal("import"); return; }
     if (e.target.closest("#btnResetEmpty")) {
@@ -5237,6 +5508,8 @@
   document.getElementById("addQtyInput").addEventListener("input", function() { syncModalFields("add", "qty"); });
   document.getElementById("addPruInput").addEventListener("input", function() { syncModalFields("add", "pru"); });
   document.getElementById("addCostInput").addEventListener("input", function() { syncModalFields("add", "cost"); });
+  document.getElementById("addSimpleCostInput").addEventListener("input", syncSimpleAddFields);
+  document.getElementById("addSimpleValInput").addEventListener("input", syncSimpleAddFields);
   document.getElementById("editQtyInput").addEventListener("input", function() { syncModalFields("edit", "qty"); });
   document.getElementById("editPruInput").addEventListener("input", function() { syncModalFields("edit", "pru"); });
   document.getElementById("editCostInput").addEventListener("input", function() { syncModalFields("edit", "cost"); });
