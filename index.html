@@ -2996,13 +2996,16 @@
         var shownChips = chips.slice(0, 3);
         var allSummary = shownChips.map(function(c) { return c.tip; }).join("<br>");
         window._v6DiscTips[tipId + "_all"] = allSummary;
+        var openKey = (state.openDiscTips && state.openDiscTips[it.tv]) || "";
+        var openHtml = "";
         chipsHtml = "<div class='metric-chips' style='margin-top:6px;align-items:center;'>" +
           shownChips.map(function(c) {
             window._v6DiscTips[tipId + "_" + c.k] = c.tip;
-            return "<button type='button' class='metric-chip chip-btn num' data-dtip-target='" + tipId + "' data-dtip-key='" + c.k + "'>" + escHtml(c.lbl) + "</button>";
+            if (openKey === c.k) openHtml = c.tip;
+            return "<button type='button' class='metric-chip chip-btn num" + (openKey === c.k ? " active" : "") + "' data-dtip-target='" + tipId + "' data-dtip-tv='" + escHtml(it.tv) + "' data-dtip-key='" + c.k + "'>" + escHtml(c.lbl) + "</button>";
           }).join("") +
-          "<button type='button' class='mini-q' data-dtip-target='" + tipId + "' data-dtip-key='all' aria-label='Expliquer ces chiffres' title='Expliquer ces chiffres'>?</button>" +
-        "</div><div id='" + tipId + "' class='mini-tip'></div>";
+          "<button type='button' class='mini-q' data-dtip-target='" + tipId + "' data-dtip-tv='" + escHtml(it.tv) + "' data-dtip-key='all' aria-label='Expliquer ces chiffres' title='Expliquer ces chiffres'>?</button>" +
+        "</div><div id='" + tipId + "' class='mini-tip" + (openKey ? " open" : "") + "'" + (openKey ? (" data-active-key='" + escHtml(openKey) + "'") : "") + ">" + (openKey === "all" ? allSummary : openHtml) + "</div>";
       }
 
       html += "<div class='disc-item'>" +
@@ -3535,7 +3538,7 @@
       "</div>" +
       "<div>" + escHtml(st.desc) + "</div>" +
       (chips.length ? ("<div class='metric-chips'>" + chips.map(function(c) { return "<span class='metric-chip num'>" + escHtml(c) + "</span>"; }).join("") + "</div>") : "") +
-      "<div id='detailHelpTip' class='mini-tip'><strong>RSI</strong> : &lt;42 zone d'entrée, &gt;70 surchauffe • <strong>PER</strong> : prix payé par € de bénéfice • <strong>Tendance 200j</strong> : au-dessus de 0 % = tendance haussière • <strong>Secousses</strong> : 1× = comme le marché.</div>" +
+      "<div id='detailHelpTip' class='mini-tip" + (state.openDetailHelp ? " open" : "") + "'><strong>RSI</strong> : &lt;42 zone d'entrée, &gt;70 surchauffe • <strong>PER</strong> : prix payé par € de bénéfice • <strong>Tendance 200j</strong> : au-dessus de 0 % = tendance haussière • <strong>Secousses</strong> : 1× = comme le marché.</div>" +
       (alertsHtml ? ("<div style='margin-top:8px;'>" + alertsHtml + "</div>") : "");
     return true;
   }
@@ -5380,8 +5383,10 @@
     if (dTipBtn) {
       var tId = dTipBtn.getAttribute("data-dtip-target");
       var tKey = dTipBtn.getAttribute("data-dtip-key");
+      var tTv = dTipBtn.getAttribute("data-dtip-tv") || "";
       var tHtml = (window._v6DiscTips && window._v6DiscTips[tId + "_" + tKey]) || "";
       var tBox = document.getElementById(tId);
+      if (!state.openDiscTips) state.openDiscTips = {};
       if (tBox) {
         var same = tBox.classList.contains("open") && tBox.getAttribute("data-active-key") === tKey;
         var parentRow = dTipBtn.parentNode;
@@ -5392,11 +5397,13 @@
         if (same) {
           tBox.classList.remove("open");
           tBox.removeAttribute("data-active-key");
+          if (tTv) delete state.openDiscTips[tTv];
         } else {
           tBox.innerHTML = tHtml;
           tBox.setAttribute("data-active-key", tKey);
           tBox.classList.add("open");
           if (dTipBtn.classList.contains("chip-btn")) dTipBtn.classList.add("active");
+          if (tTv) state.openDiscTips[tTv] = tKey;
         }
       }
       return;
@@ -5404,8 +5411,12 @@
     var miniQ = e.target.closest(".mini-q[data-tip]");
     if (miniQ) {
       e.preventDefault();
-      var tipEl = document.getElementById(miniQ.getAttribute("data-tip"));
-      if (tipEl) tipEl.classList.toggle("open");
+      var tipId2 = miniQ.getAttribute("data-tip");
+      var tipEl = document.getElementById(tipId2);
+      if (tipEl) {
+        var isNowOpen = tipEl.classList.toggle("open");
+        if (tipId2 === "detailHelpTip") state.openDetailHelp = isNowOpen;
+      }
       return;
     }
     if (e.target.closest("#btnGlossaryToggle")) {
