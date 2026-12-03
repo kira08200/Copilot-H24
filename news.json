@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T09:02:25Z",
+  "updatedAt": "2026-12-03T11:18:41Z",
   "upcomingEarnings": [
     {
       "id": "earn_NYSE:BLK_20270121",
@@ -8,7 +8,7 @@
       "weight": "3,9 %",
       "timestamp": 1800532800,
       "dateStr": "21/01/2027",
-      "daysLeft": 50
+      "daysLeft": 49
     },
     {
       "id": "earn_NASDAQ:MSFT_20270126",
@@ -17,7 +17,7 @@
       "weight": "2,7 %",
       "timestamp": 1800964800,
       "dateStr": "26/01/2027",
-      "daysLeft": 55
+      "daysLeft": 54
     },
     {
       "id": "earn_NASDAQ:AMD_20270202",
@@ -26,7 +26,7 @@
       "weight": "18,4 %",
       "timestamp": 1801569600,
       "dateStr": "02/02/2027",
-      "daysLeft": 62
+      "daysLeft": 61
     },
     {
       "id": "earn_NASDAQ:GOOGL_20270202",
@@ -35,7 +35,7 @@
       "weight": "0,1 %",
       "timestamp": 1801569600,
       "dateStr": "02/02/2027",
-      "daysLeft": 62
+      "daysLeft": 61
     },
     {
       "id": "earn_NASDAQ:QCOM_20270203",
@@ -44,7 +44,7 @@
       "weight": "0,3 %",
       "timestamp": 1801656000,
       "dateStr": "03/02/2027",
-      "daysLeft": 63
+      "daysLeft": 62
     },
     {
       "id": "earn_NASDAQ:AAPL_20270204",
@@ -53,7 +53,7 @@
       "weight": "0,4 %",
       "timestamp": 1801742400,
       "dateStr": "04/02/2027",
-      "daysLeft": 64
+      "daysLeft": 63
     },
     {
       "id": "earn_NASDAQ:AMZN_20270204",
@@ -62,7 +62,7 @@
       "weight": "0,3 %",
       "timestamp": 1801742400,
       "dateStr": "04/02/2027",
-      "daysLeft": 64
+      "daysLeft": 63
     },
     {
       "id": "earn_NASDAQ:MSTR_20270210",
@@ -71,7 +71,7 @@
       "weight": "2,0 %",
       "timestamp": 1802260800,
       "dateStr": "10/02/2027",
-      "daysLeft": 70
+      "daysLeft": 69
     },
     {
       "id": "earn_XETR:ENR_20270211",
@@ -80,7 +80,7 @@
       "weight": "4,8 %",
       "timestamp": 1802347200,
       "dateStr": "11/02/2027",
-      "daysLeft": 71
+      "daysLeft": 70
     },
     {
       "id": "earn_NYSE:KO_20270216",
@@ -89,129 +89,101 @@
       "weight": "0,1 %",
       "timestamp": 1802779200,
       "dateStr": "16/02/2027",
-      "daysLeft": 76
+      "daysLeft": 75
     }
   ],
   "majorMoves": [
     {
-      "id": "move_jump_NASDAQ:AMD_20261202",
-      "tv": "NASDAQ:AMD",
-      "name": "AMD",
-      "weight": "18,4 %",
-      "changePct": 8.4,
-      "price": 463.7,
-      "currency": "USD",
+      "id": "move_jump_ASX:DRO_20261203",
+      "tv": "ASX:DRO",
+      "name": "DroneShield",
+      "weight": "0,8 %",
+      "changePct": 9.85,
+      "price": 1.45,
+      "currency": "AUD",
       "kind": "jump"
-    },
-    {
-      "id": "move_jump_NASDAQ:MSTR_20261202",
-      "tv": "NASDAQ:MSTR",
-      "name": "Strategy A",
-      "weight": "2,0 %",
-      "changePct": 7.34,
-      "price": 85.39,
-      "currency": "USD",
-      "kind": "jump"
-    },
-    {
-      "id": "move_drop_HKEX:1211_20261202",
-      "tv": "HKEX:1211",
-      "name": "BYD",
-      "weight": "0,4 %",
-      "changePct": -6.93,
-      "price": 55.75,
-      "currency": "HKD",
-      "kind": "drop"
     }
   ],
   "items": [
     {
-      "id": "aade4a549f69eb10",
-      "theme": "Microsoft, Amazon",
+      "id": "b9f7a1f1d4b832aa",
+      "theme": "Macro & Wall Street",
+      "tagCls": "b-amber",
+      "title": "En portefeuille : Bourse, l'Europe tente de rattraper son retard face à Wall Street - 03/12 - BFM",
+      "excerpt": "Ce jeudi 3 décembre, les tendances du CAC 40 ainsi que les perspectives des marchés européens, qui cherchent à rattraper leur retard sur Wall Street, ont été décryptées par…",
+      "source": "BFM",
+      "pubDate": "Thu, 03 Dec 2026 08:55:53 GMT",
+      "pubTs": 1796288153,
+      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNNE9JdjFqNmlKQjdxTExxZlNyaE84UUVhQUMzMENBYTEtb0VRNG5aR0dHRWlSbHlubE9tVDNtZjZUdmlPM1NJcm50b2pVcXhUSWd3QlV5eHYzSTIxbjVsQ0Rld0FDcDhPQk5lcndVWWN2Z29nSVZCakNjaGI5TDltNXFKT0xIcVZTczQ1NWxjMGdFazE5ZW15ZnBPVlNCV3dmRnJGRU44WW5KY0JYZm1jTHdMNERuLUlIaDhEREg5cnU0RkpSQmlvZUlhUUtUSzJQR1k4RVFhMkxNa2ZWZFQwaF9DWUxxazJmTmthc245UHZySm53MHU2T2NZbllweFVVTldINkFGQUpfRHpQdHc?oc=5"
+    },
+    {
+      "id": "aba177ac29d3d4c0",
+      "theme": "IPO & IA Mondiale",
+      "tagCls": "b-purple",
+      "title": "InCred Holdings, soutenu par KKR, lancera son introduction en Bourse (IPO) en Inde le 9 décembre - Zonebourse",
+      "excerpt": "InCred Holdings, soutenu par KKR, lancera son introduction en Bourse le 9 décembre, avec notamment une émission d’actions nouvelles d’une valeur de 7,5 milliards de roupies , selon…",
+      "source": "Zonebourse",
+      "pubDate": "Thu, 03 Dec 2026 06:18:32 GMT",
+      "pubTs": 1796278712,
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPTzNSWFRLazdmc2t2aGNuTEl4MmRnOEZLdGVkWXRlTHFIQ0U1ZTc5YWFDR1hJdXhpSzJROXJ2LW44QkthNUs5XzJDOHhLMTNDNDYzTWZKbFNHYWY3QjdlRXB1X0tUeVJkRlNTdjZyWmVkeGVmMEpBTTF0d0hPandfM3g2enptUjlPZGtod1JMYWxVUWE5WjdhcTB6U3JaUU5SQkdDWlhvT29YbV9yQXBQMUl2dVNrdEZTUVdvSWM0Nkh0QWpDcGFFV1FUY2NoeGM3OFRZWDNidUVSNXdTNXhac2U3VlpscmJB?oc=5"
+    },
+    {
+      "id": "bee073a9ab9bae9f",
+      "theme": "Microsoft",
       "tagCls": "b-blue",
-      "title": "Amazon vient sur le terrain de Microsoft et de Google avec des outils bureautiques alimentés par l'IA - BFM",
-      "excerpt": "Avec Quick Docs, Quick Sheets et Quick Slides, Amazon veut proposer des alternatives aux outils de deux de ses concurrents avec des traitements de texte, tableurs et créateurs de…",
-      "source": "BFM",
-      "pubDate": "Wed, 02 Dec 2026 06:58:00 GMT",
-      "pubTs": 1796194680,
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQdXAxbEotR2kzMGVsTXU1NjZ3M0ZialhZZHZ2MHo0MElROUVCMGpQczFQcDQzZkJ4V0JSaDVSVWlOS3FGR211a3U0dHdENVBfak9yS2Z0Q0tXb1J1bGZjX2RLQmJvcWYxNHBvUktOV0tZdTN2a1dQbzBXTnVGbnE3Zy1pSFdzWjJjcVRNMVRsVkhndW11ZEhPeXBtSXhUQ1k2Skc0anl4ZDRldlNNTUduTnJEUXdBQWhvS0xYS3FKejZxV1JyUXY5bzh6bjFsckdNbURZc2t2eW9GZm5FUVAwNTl5dHJKX1phOEJWbA?oc=5"
-    },
-    {
-      "id": "fa71339932c4a412",
-      "theme": "IPO & IA Mondiale",
-      "tagCls": "b-purple",
-      "title": "D'où vient le prix des jetons pré-IPO ? Avant l'introduction en bourse d'OpenAI et Anthropic, qui fixe les prix ? - 深潮TechFlow",
-      "excerpt": "Le 18 novembre 2026, Anthropic doit annoncer le prix définitif de son introduction en Bourse, avant ses premiers échanges prévus jeudi au Nasdaq. La demande des investisseurs serait…",
-      "source": "深潮TechFlow",
-      "pubDate": "Wed, 02 Dec 2026 03:01:20 GMT",
-      "pubTs": 1796180480,
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNElUbV9RaUY1dFZReEJqYnNrM0tHUUJjc1NHc2tYdHBmT3l2Z1hDTFVYcFdGWGw2a29kR0I5UjZ0RHZSZ0hua1pvSnEtYUp1eGZCMF9rbzNPZ2Z1NDNEWHBQTEpYTkxwdWJMN0J0UVdQYVd3bWxDRFlXMDBfWDVFR19vckVQMjM4WFF1SjZlYmxHb1N3VDFxdmxZNEQ4THc?oc=5"
-    },
-    {
-      "id": "e1e151dd32a3a90b",
-      "theme": "Macro & Wall Street",
-      "tagCls": "b-amber",
-      "title": "La Fed est confrontée à un dilemme difficile, et le marché retient son souffle dans l'attente de sa décision concernant les taux d'intérêt. - Vietnam.vn",
-      "excerpt": "",
-      "source": "Vietnam.vn",
-      "pubDate": "Wed, 02 Dec 2026 02:46:13 GMT",
-      "pubTs": 1796179573,
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQU3hxTk9hOTV2N0JvQ3dQc21DTnplbmdyVnh6X0JscXFielBvejB1X1Q5WHJsMkEzY1BQa0dKTkxIRWdnYV9MRkhuTVpLYlRjRXlqZ3laN1RQLXNaelRNUG5IMWR4UXB3R3o0NFYtSDY3dGhTRDRfVWJYNDRDVFdaVEZBT1FhaXE2TUZWaEpZUll6SjZtSEg1RDRkRHQ?oc=5"
-    },
-    {
-      "id": "85ae2a6a163cf7f6",
-      "theme": "Macro & Wall Street",
-      "tagCls": "b-amber",
-      "title": "ROI-L'inflation américaine pourrait redescendre à 2 %, mais attention à ce que vous souhaitez : McGeever - Boursorama",
-      "excerpt": "par Jamie McGeever Si le boom de l’IA perd effectivement de son élan, l’inflation américaine pourrait revenir à l’objectif de 2 % fixé par la Réserve fédérale plus rapidement que ce…",
-      "source": "Boursorama",
-      "pubDate": "Tue, 01 Dec 2026 23:30:40 GMT",
-      "pubTs": 1796167840,
-      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNUnhsNzZiQUJSTm96OG1QLUZuelBRa2kzX3QyQS10TG1DU2RGeUs4bTRQb0pVN2dFNEVsZVhCZXJkUlI2eGFKOW9ZRVJmek1HVDN1SlctbncwTVJ4aUVucjExTWpyaUJ5UWxLSjdCN1NSUXJYX1RsVHhZWE5qWXJwWXA4cVdaTzJNVkxjTnczS1dNLUZsNVlZUkxxcTBnU1JwdDhDMmxmVkFUc1pvMkZOVFZkMXhaWDNjRDBPa2w2WlQ0eHBnV3c2bDFaSDFILUdzV1daTVlTVEV0ejdpXzhDZkNST2ZIbVB2Tk1GYWZfRDM1LVljYVZJTlBOaUR5Nm5rSVZvbkE4YUJ1TVEwNWfSAY4CQVVfeXFMTVJ4bDc2YkFCUk5vejhtUC1GbnpQUWtpM190MkEtdExtQ1NkRnlLOG00UG9KVTdnRTRFbGVYQmVyZFJSNnhhSjlvWUVSZnpNR1QzdUpXLW53ME1SeGlFbnIxMU1qcmlCeVFsS0o3QjdTUlFyWF9UbFR4WVhOallycFlwOHFXWk8yTVZMY053M0tXTS1GbDVZWVJMcXEwZ1NScHQ4QzJsZlZBVHNabzJGTlRWZDF4WlgzY0QwT2tsNlpUNHhwZ1d3NmwxWkgxSC1Hc1dXWk1ZU1RFdHo3aV84Q2ZDUk9mSG1Qdk5NRmFmX0QzNS1ZY2FWSU5QTmlEeTZua0lWb25BOGFCdU1RMDVn?oc=5"
-    },
-    {
-      "id": "d7cd08d562d4045d",
-      "theme": "IPO & IA Mondiale",
-      "tagCls": "b-purple",
-      "title": "La raffinerie du Nigérian Aliko Dangote s'offre une introduction en Bourse historique: la fortune de l'homme le plus riche d'Afrique flambe de près de 30 milliards de dollars en quelques heures - BFM",
-      "excerpt": "Une immense raffinerie de pétrole appartenant à l'homme le plus riche d'Afrique a fait son entrée le 1er décembre 2026 à la Bourse nigériane après avoir levé plus de 2 milliards de…",
-      "source": "BFM",
-      "pubDate": "Tue, 01 Dec 2026 17:52:17 GMT",
-      "pubTs": 1796147537,
-      "link": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxNeFlOLXVYMXpZZDRkT0h6SWNCOVZzLUcwNmtOSUpEY0k2S1BUU25za0wxenVFNVpfMU1aREFGWnp5UGNqU1M4b0Q1ZEVqZ1pJZXdMWGpTRzh0VEpjM1BhU0pBbTFzT0RkQVdqS1M3emxjSDRULWZIWkFaOGxrMDQySTdFLVZvdzdneXVrODJON1ZqeHJJUmpOeU9xSTRTeWo5cUJEWTAtVlc5TWk3RVNSa2ZyZmtackJmWE11cHBNc0JnMlZ6LVFLZHFoVllnNmlkNWdBU1oycWhMUlQyd1FEcXI1TEpyUldwdlpya25RaW1Wa3M2YTY1TTBXNjBkXzNPSlZURjYxN0RnUVdZSG1DbEhfMTVjWDNfVGlacDQ3NVBsVVRRcFFudUhCeHFUWHpVdl9WWUw2S2V2ODR1cGxpWjdhRjJ5THVTMTNrajFZTHQ4VUNvN0FRcU9VWUJrdzc2QjdpaXN1YXpSZ0ZBVjluU093?oc=5"
-    },
-    {
-      "id": "1fc0530d7b36cba4",
-      "theme": "IPO & IA Mondiale",
-      "tagCls": "b-purple",
-      "title": "La crypto, l’antichambre des IPO de l’IA - L'Agefi",
-      "excerpt": "La blockchain permet aux investisseurs de parier sur le cours d'une entreprise avant que celle-ci ne soit cotée. Anastasia Melachrinos, head of growth chez Kaiko, explique les…",
-      "source": "L'Agefi",
-      "pubDate": "Tue, 01 Dec 2026 16:00:14 GMT",
-      "pubTs": 1796140814,
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOOWl0QnN5UXRQdF9OT3FWOGZ0RnFZaUY5STR4Z2dOYVRBcUVETlRucnVPcWdDODNkWEdlRmZyRUloX0E2bFRodVROTUtUdXVHVTFMaGFkZW1TcXZUWlg3VzJBUDFZYk1iUGFXeWtLVXBZcjI2cEVrenZudDZrZlp2TmFn?oc=5"
-    },
-    {
-      "id": "74f70c3fbc3caa98",
-      "theme": "NVIDIA",
-      "tagCls": "b-purple",
-      "title": "Wall Street ouvre en hausse, Nvidia devant la Chambre - Les Echos",
+      "title": "« Il faut partir du caillou qu'on a dans la chaussure » : pour cet expert de Microsoft, les entreprises françaises prennent le problème de l'IA à l'envers - Les Echos",
       "excerpt": "",
       "source": "Les Echos",
-      "pubDate": "Tue, 01 Dec 2026 14:45:17 GMT",
-      "pubTs": 1796136317,
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaXJUbkpsRWRfeWZFTV9MaDB2LWVCTjF6ZHJCbEFrQjRLSm1YNEZZVmxINk1laklyZ1p4TEpDVVA3LXBsUW5Xc0tRX1pJWmkyM2Y5VWFwNFJZSmJ1cmsxWGJrQVpmS3RETjZiNGMta3cwa1BoVDdpd19pSjdEV1ZaeEJxbkNibXpsRy1WS0pxVUViTGRrRTBvbVg2N2N0MnByNzB3UlplcEZQNE5XSFUyVkw0TmhWejNkX3JMT0Z1RHM?oc=5"
+      "pubDate": "Thu, 03 Dec 2026 05:45:08 GMT",
+      "pubTs": 1796276708,
+      "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNZnpHS2JPNDdMSUtrWGNaWmhKZUVJbjVBQUJZdmswV2RReGFiRjVxTkZBNHNkYVhSOTUyZDhSdlZXNHNYWHYwRDJLeTRKeVUwV1ZMXzFRWmF5SGRxbGhGOVBXR0k5RW9PR0trZ1NpUE93SnlnQUJwUGVvQUhqbXQ1M0wyeVViekM5UTlpTzVWOVhGWktxUVBueWo3LU9ObUtCRUhtdTFPSVVxU3lfZ1hmSERLd2NONnJfQ3NmYklOYmw5em9tV3VKQ2NjdXcxUjFJcHFpTUh3MnNWTlMxX3BsYWczZmQ5N3FHZlFtMllEUEEtTXhQYWtaY2RrSVc3ajZiQUZBYTQxeUg5bDNZM3Ita1RJVTRuQUFkS0lQaVJEdDR3cm56QzJYd0ttYjNob1ZQX1BsN281elk?oc=5"
+    },
+    {
+      "id": "8904c51ab0ef5df8",
+      "theme": "IPO & IA Mondiale",
+      "tagCls": "b-purple",
+      "title": "EXCLUSIF : les IPO d’Anthropic et de SpaceX coïncident avec des sorties record des ETF Bitcoin — un analyste explique pourquoi - Yahoo Finance France",
+      "excerpt": "Photo : ShutterstockLes ETF Bitcoin au comptant américains ont enregistré leurs deux plus importants flux sortants mensuels en juin et en novembre, et les deux épisodes ont coïncidé…",
+      "source": "Yahoo Finance France",
+      "pubDate": "Wed, 02 Dec 2026 20:35:10 GMT",
+      "pubTs": 1796243710,
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSDdHcjVjNDlfWTB1SlpVUUZFenJiUUtYVF9xbGU5LUhpZHY4Y3BvdmlzRHdONEtNM280bEpYcnV4N3QwQkRjV2s1dm9KTnl2Vmh0MkpVeU9rVFVhbllFSFEweTNyYWZiM0hScVY4MWtoakc3ZnNaQ0h2SmZKYjF4SFdlUVBieVVQZlkyUmgzcw?oc=5"
+    },
+    {
+      "id": "939ba58f7df1d6bf",
+      "theme": "NVIDIA",
+      "tagCls": "b-purple",
+      "title": "Résultats mitigés à Wall Street ; Nvidia pèse sur le Nasdaq - TradingView",
+      "excerpt": "Wall Street a affiché un bilan mitigé mercredi, alors que Nvidia et d'autres valeurs liées à l'IA reculaient, tandis qu'Amgen alimentait la hausse du secteur de la santé. Le S&P 500…",
+      "source": "TradingView",
+      "pubDate": "Wed, 02 Dec 2026 19:48:15 GMT",
+      "pubTs": 1796240895,
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE54NWFCSWZmNmo4MWVoLU5BdnZ1VzNqUy0zaVJ1R0pUQmFSeDYwcXE5RW9PWDUteDZlTm9CV1RCZUVxRnNtVndLblJWYVFQWklkcFBFcUhCTlhhb3hFWjBXZ25nY3VKbkVvaFFSb25venM4VjhUNDBV?oc=5"
+    },
+    {
+      "id": "66347d0f16f623d3",
+      "theme": "Semi-conducteurs (TSMC / ASML)",
+      "tagCls": "b-blue",
+      "title": "Objectif 150 milliards d'euros de PIB par an : ASML, Mistral, Airbus, BMW et Siemens donnent un coup d'accélérateur à l'IA européenne - Les Echos",
+      "excerpt": "Le groupe d'industriels européens a dévoilé mercredi des projets d'infrastructures et de recherche pour développer l'IA européenne, dans un contexte de concurrence très forte à…",
+      "source": "Les Echos",
+      "pubDate": "Wed, 02 Dec 2026 18:55:12 GMT",
+      "pubTs": 1796237712,
+      "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNMFgwQkpMUS0zaTh2UjJobHl3OXVyU2tOUHFBN3k4OGpYLXVGOTFfRFBwRnkzb1MtejVnbUN6VDFjOUF3Y3RGdThmdlJZVVRPNGVSZGR0Q25OX3JjUmFsRUp1WkZ3UFhIVkpPRGtNN2Q1eDQ1Qzg4ZGZOWmFtd1NvY29YQVNzNF9zM1BoWjYyTmMwdWI4aGlVZjc5SWFwb0ExVUxSakRJejAxeDN3VkYwWExSOFRlWWxZenM5QVVmbUlETTBvZHByMFl1aUZkc3l5QmYzUk0wOF9KVWUxQVItZ1RhQk9MdWpQeG9HTUQtSHVMZkFQWnZBV3ZKdE1VQ202Q2xSd19EeU5peTc5bTMwNUZWcmhyaU1sdExVM1lxZ1o?oc=5"
+    },
+    {
+      "id": "c56af82fd1be7c18",
+      "theme": "Amazon",
+      "tagCls": "b-blue",
+      "title": "Amazon lâche Ergo, son IA de 1 100 milliards de paramètres, en téléchargement gratuit - Korben",
+      "excerpt": "Amazon dévoile Ergo, son premier grand modèle d’IA à poids ouverts, avec 1 100 milliards de paramètres et une ambition clairement tournée…",
+      "source": "Korben",
+      "pubDate": "Wed, 02 Dec 2026 14:29:36 GMT",
+      "pubTs": 1796221776,
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNM0RuTmYzZWFsSFhrRHh6bUtfaXhNQ2VaSG9xWXBxNkxoUDNTcVlMTEM2bmtqZFAyNkFIY3pDNzZtMFJ3TmxqNlZfODBPTjFUZTRvMnI1RmMySGp6bDl6cUxjc20xX3dvc2ZWaUdPUnl1RlRMeFhfWHlyN1lZT0F0MEx4c0JEdWNod3dJMDMyLU1rc2JGNlduSnNkZzhhXzAwSnZGMWZuMUFUQnZE?oc=5"
     }
   ],
   "notifiedIds": [
-    "53fe4a55a366a368",
-    "393ac12a62086dbf",
-    "move_drop_NASDAQ:AMD_20261125",
-    "move_drop_NASDAQ:MSTR_20261125",
-    "move_drop_XETR:ENR_20261125",
-    "move_drop_NASDAQ:NVDA_20261125",
-    "0c81a6913027dc06",
-    "move_jump_HKEX:1810_20261125",
     "88427b0a0f939d63",
     "5469dc872833b753",
     "969f6fddbcf8d697",
@@ -353,6 +325,14 @@
     "85ae2a6a163cf7f6",
     "d7cd08d562d4045d",
     "1fc0530d7b36cba4",
-    "74f70c3fbc3caa98"
+    "74f70c3fbc3caa98",
+    "move_jump_ASX:DRO_20261203",
+    "b9f7a1f1d4b832aa",
+    "aba177ac29d3d4c0",
+    "bee073a9ab9bae9f",
+    "8904c51ab0ef5df8",
+    "939ba58f7df1d6bf",
+    "66347d0f16f623d3",
+    "c56af82fd1be7c18"
   ]
 }
