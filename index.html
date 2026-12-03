@@ -366,144 +366,6 @@
     font-size: 0.74rem;
     border-radius: 10px;
   }
-  .seg-bar {
-    display: flex;
-    gap: 4px;
-    background: var(--card);
-    border: 1px solid var(--border);
-    border-radius: 14px;
-    padding: 4px;
-    margin-bottom: 12px;
-    box-shadow: var(--shadow-card);
-  }
-  .seg-btn {
-    flex: 1;
-    background: none;
-    border: none;
-    color: var(--muted);
-    font-size: 0.77rem;
-    font-weight: 700;
-    padding: 8px 6px;
-    border-radius: 10px;
-    cursor: pointer;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 5px;
-    transition: background 0.15s, color 0.15s;
-    white-space: nowrap;
-  }
-  .seg-btn.active {
-    background: var(--blue);
-    color: #fff;
-  }
-  .seg-cnt {
-    font-size: 0.65rem;
-    font-weight: 800;
-    padding: 1px 6px;
-    border-radius: 99px;
-    background: var(--red-bg);
-    color: var(--red);
-  }
-  .seg-btn.active .seg-cnt {
-    background: rgba(255, 255, 255, 0.22);
-    color: #fff;
-  }
-  .mini-health {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 8px;
-    background: var(--card);
-    border: 1px solid var(--border);
-    border-radius: 14px;
-    padding: 10px 13px;
-    margin-bottom: 12px;
-    cursor: pointer;
-    box-shadow: var(--shadow-card);
-  }
-  .mini-health-left {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    min-width: 0;
-    font-size: 0.77rem;
-    font-weight: 600;
-    color: var(--text-2);
-  }
-  .mini-health-cta {
-    font-size: 0.73rem;
-    font-weight: 700;
-    color: var(--blue-soft);
-    white-space: nowrap;
-    flex-shrink: 0;
-  }
-  .line-tags-row {
-    display: flex;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 4px;
-    margin-top: 4px;
-  }
-  .line-st-pill {
-    font-size: 0.64rem;
-    font-weight: 700;
-    padding: 2px 7px;
-    border-radius: 99px;
-    line-height: 1.3;
-  }
-  .stat-block {
-    margin-top: 10px;
-    padding-top: 9px;
-    border-top: 1px solid var(--divider);
-  }
-  .stat-block-head {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    margin-bottom: 7px;
-    font-size: 0.72rem;
-    font-weight: 700;
-    color: var(--muted);
-    text-transform: uppercase;
-    letter-spacing: 0.03em;
-  }
-  .stat-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 6px;
-  }
-  .stat-cell {
-    background: var(--card);
-    border: 1px solid var(--border);
-    border-radius: 10px;
-    padding: 7px 9px;
-  }
-  .stat-lbl {
-    font-size: 0.66rem;
-    color: var(--muted);
-    font-weight: 600;
-  }
-  .stat-val-row {
-    display: flex;
-    align-items: baseline;
-    justify-content: space-between;
-    gap: 4px;
-    margin-top: 2px;
-  }
-  .stat-val {
-    font-size: 0.8rem;
-    font-weight: 800;
-    color: var(--text);
-  }
-  .stat-tag {
-    font-size: 0.65rem;
-    font-weight: 700;
-    color: var(--muted);
-  }
-  .stat-tag.t-ok { color: var(--green); }
-  .stat-tag.t-warn { color: var(--amber); }
-  .stat-tag.t-bad { color: var(--red); }
 
   /* Budget & account control */
   .budget-box {
@@ -1815,22 +1677,8 @@
     </div>
 
     <div id="actionsMain">
-      <div class="seg-bar" id="actionsSegBar">
-        <button type="button" class="seg-btn active" data-aview="todo"><span>À faire</span><span class="seg-cnt" id="segAlertCnt" style="display:none;">0</span></button>
-        <button type="button" class="seg-btn" data-aview="balance"><span>Équilibre</span></button>
-        <button type="button" class="seg-btn" data-aview="discover"><span>Découvrir</span></button>
-      </div>
-
-      <div class="mini-health" id="miniHealthBar">
-        <div class="mini-health-left">
-          <span class="badge b-blue" id="miniHealthBadge">--/100</span>
-          <span id="miniHealthText" style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">Équilibre du portefeuille</span>
-        </div>
-        <span class="mini-health-cta">Détails ›</span>
-      </div>
-
       <!-- CARTE 1 : SANTE & EQUILIBRE VS PROFIL -->
-      <div class="card" id="cardBalance">
+      <div class="card">
         <div class="card-head">
           <div class="card-title t-blue"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg><span>Équilibre vs Profil</span></div>
           <span class="badge b-blue" id="healthScoreBadge">--/100</span>
@@ -1843,7 +1691,7 @@
       </div>
 
       <!-- CARTE 2 : QUOI ACHETER -->
-      <div class="card" id="cardBuy">
+      <div class="card">
         <div class="card-head">
           <div class="card-title t-green"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg><span>Où investir maintenant ?</span></div>
           <span class="badge b-green" id="buyScoreBadge">Selon profil</span>
@@ -1864,7 +1712,7 @@
       </div>
 
       <!-- CARTE 3 : QUOI VENDRE / ALLEGER -->
-      <div class="card" id="cardSell">
+      <div class="card">
         <div class="card-head">
           <div class="card-title t-red"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><polyline points="22 17 13.5 8.5 8.5 13.5 2 7"/><polyline points="16 17 22 17 22 11"/></svg><span>Quoi alléger ou vendre ?</span></div>
           <span class="badge b-amber" id="sellCountBadge">Analyse</span>
@@ -2000,7 +1848,7 @@
     <div class="card">
       <div class="card-head">
         <div class="card-title t-blue"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg><span>Sauvegarde &amp; Import</span></div>
-        <span class="badge b-blue">v3.5</span>
+        <span class="badge b-blue">v3.4</span>
       </div>
       <div class="btn-row">
         <button type="button" class="btn primary" id="btnExport"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>Sauvegarder</button>
@@ -3252,8 +3100,8 @@
     if (q.blocked) return { cls: "b-amber", dot: "d-amber", label: "Bloqué achat", desc: q.warn };
     if (buyMap[p.id]) return { cls: "b-green", dot: "d-green", label: "À renforcer", desc: buyMap[p.id].why };
     if (p.pocket === "spec") return { cls: "b-amber", dot: "d-amber", label: "Surveiller", desc: "Position volatile — surveillez le plafond de votre profil." };
-    if (q.warn) return { cls: "b-blue", dot: "d-blue", label: "À conserver", desc: q.warn };
-    return { cls: "b-blue", dot: "d-blue", label: "À conserver", desc: "Ligne bien proportionnée par rapport à votre profil actuel." };
+    if (q.warn) return { cls: "b-blue", dot: "d-blue", label: "Conserver", desc: q.warn };
+    return { cls: "b-blue", dot: "d-blue", label: "Conserver", desc: "Ligne bien proportionnée par rapport à votre profil actuel." };
   }
 
   function renderProfileCards() {
@@ -3455,23 +3303,9 @@
       "</div>";
     }
     var healthScore = Math.round(Math.max(20, Math.min(99, 100 - (imbalance * 58) - (sells.length * 5))));
-    var hCls = healthScore >= 75 ? "b-green" : (healthScore >= 55 ? "b-amber" : "b-red");
     var hBadge = document.getElementById("healthScoreBadge");
     hBadge.textContent = "Santé : " + healthScore + "/100";
-    hBadge.className = "badge " + hCls;
-    var mhBadge = document.getElementById("miniHealthBadge");
-    if (mhBadge) { mhBadge.textContent = "Santé " + healthScore + "/100"; mhBadge.className = "badge " + hCls; }
-    var mhTxt = document.getElementById("miniHealthText");
-    if (mhTxt) {
-      var bSummary = sells.length > 0 ? (sells.length + " ligne" + (sells.length > 1 ? "s" : "") + " à alléger") : "Équilibre sain";
-      mhTxt.textContent = "Profil " + prof.name + " • " + bSummary;
-    }
-    var segCnt = document.getElementById("segAlertCnt");
-    if (segCnt) {
-      segCnt.textContent = String(sells.length);
-      segCnt.style.display = sells.length > 0 ? "inline-block" : "none";
-    }
-    applyActionsSubView(state.actionsView || "todo");
+    hBadge.className = "badge " + (healthScore >= 75 ? "b-green" : (healthScore >= 55 ? "b-amber" : "b-red"));
     document.getElementById("stackedBar").innerHTML = barHtml;
     document.getElementById("pocketsList").innerHTML = pListHtml;
 
@@ -3592,7 +3426,7 @@
             "<span class='acc-pill'>" + escHtml(lp.account) + "</span>" +
           "</div>" +
           "<div class='line-sub-txt num'>" + qtyStr + " parts • " + fmtEur(lm.px) + dayPart + "</div>" +
-          "<div class='line-tags-row'><span class='badge line-st-pill " + st.cls + "'>" + escHtml(st.label) + "</span>" + targetPills + "</div>" +
+          (targetPills ? ("<div>" + targetPills + "</div>") : "") +
         "</div>" +
         "<div class='line-right'>" +
           "<div class='line-val'>" + fmtEur(lm.val) + "</div>" +
@@ -3612,50 +3446,6 @@
     if (state.detailId && document.getElementById("detailModal").classList.contains("open")) {
       populateDetailModal(state.detailId);
     }
-  }
-
-  function applyActionsSubView(view) {
-    var v = (view === "balance" || view === "discover") ? view : "todo";
-    state.actionsView = v;
-    var btns = document.querySelectorAll("#actionsSegBar .seg-btn[data-aview]");
-    for (var i = 0; i < btns.length; i++) {
-      btns[i].classList.toggle("active", btns[i].getAttribute("data-aview") === v);
-    }
-    var mh = document.getElementById("miniHealthBar");
-    var cBal = document.getElementById("cardBalance");
-    var cBuy = document.getElementById("cardBuy");
-    var cSell = document.getElementById("cardSell");
-    var cDisc = document.getElementById("discoverCard");
-    if (mh) mh.style.display = v === "todo" ? "flex" : "none";
-    if (cBal) cBal.style.display = v === "balance" ? "block" : "none";
-    if (cBuy) cBuy.style.display = v === "todo" ? "block" : "none";
-    if (cSell) cSell.style.display = v === "todo" ? "block" : "none";
-    if (cDisc) cDisc.style.display = v === "discover" ? "block" : "none";
-  }
-
-  function buildPlainAnalysis(p, st) {
-    var bits = [];
-    if (typeof p.distSma200 === "number") {
-      if (p.distSma200 >= 5) bits.push("La tendance sur 1 an est clairement haussière (+" + Math.round(p.distSma200) + " % au-dessus de sa moyenne)");
-      else if (p.distSma200 >= -5) bits.push("Le cours évolue calmement autour de sa tendance annuelle");
-      else bits.push("Le titre est en repli sous sa tendance annuelle (" + Math.round(p.distSma200) + " %)");
-    }
-    if (p.pocket === "etf") {
-      bits.push("c'est un fonds diversifié adapté pour bâtir un socle solide");
-    } else if (typeof p.netMargin === "number") {
-      if (p.netMargin >= 15) bits.push("l'entreprise est très rentable (marge " + p.netMargin.toFixed(0) + " %)");
-      else if (p.netMargin >= 5) bits.push("l'entreprise est bénéficiaire (marge " + p.netMargin.toFixed(0) + " %)");
-      else if (p.netMargin < 0) bits.push("l'entreprise est actuellement déficitaire — prudence");
-    }
-    if (typeof p.rsi === "number") {
-      if (p.rsi >= 70) bits.push("le prix a vite monté ces derniers jours : inutile de se précipiter");
-      else if (p.rsi <= 42) bits.push("le cours est plutôt calme à court terme (zone d'entrée intéressante)");
-    }
-    var summary = bits.length > 0 ? (bits[0] + (bits.length > 1 ? (", " + bits.slice(1).join(" ; ")) : "") + ".") : "";
-    if (st && st.desc && st.label !== "À conserver") {
-      return st.desc + (summary ? (" " + summary) : "");
-    }
-    return summary || (st ? st.desc : "");
   }
 
   function populateDetailModal(posId) {
@@ -3717,35 +3507,19 @@
       "<div class='detail-kpi'><div class='detail-kpi-lbl'>Prix d'achat (PRU)</div><div class='detail-kpi-val'>" + (pruVal > 0 ? fmtEur(pruVal) : "--") + " <span style='font-size:0.72rem;color:var(--muted);font-weight:500;'>(" + fmtRoundEur(m.cost) + ")</span></div></div>" +
       "<div class='detail-kpi'><div class='detail-kpi-lbl'>Poids • Poche</div><div class='detail-kpi-val'>" + wPct + " % <span style='font-size:0.72rem;color:var(--muted);font-weight:500;'>" + (pocketNames[p.pocket] || p.pocket) + "</span></div></div>";
 
-    var stats = [];
-    if (typeof p.distSma200 === "number") {
-      var trTag = p.distSma200 >= 3 ? "Haussière" : (p.distSma200 <= -5 ? "Baissière" : "Stable");
-      var trCls = p.distSma200 >= 3 ? "t-ok" : (p.distSma200 <= -10 ? "t-bad" : "t-warn");
-      stats.push({ lbl: "Tendance 1 an", val: fmtSignedPct(p.distSma200, 0), tag: trTag, cls: trCls });
-    }
+    var chips = [];
     if (typeof p.rsi === "number") {
-      var rsiTag = p.rsi <= 42 ? "Attractif" : (p.rsi >= 70 ? "Surchauffe" : "Normal");
-      var rsiCls = p.rsi <= 42 ? "t-ok" : (p.rsi >= 70 ? "t-warn" : "");
-      stats.push({ lbl: "Température (RSI)", val: String(Math.round(p.rsi)), tag: rsiTag, cls: rsiCls });
+      var rsiWord = p.rsi <= 42 ? " · Attractif" : (p.rsi >= 70 ? " · Surchauffe" : " · Neutre");
+      chips.push("RSI " + Math.round(p.rsi) + rsiWord);
     }
     if (typeof p.pe === "number" && p.pe > 0) {
-      var peTag = p.pe <= 25 ? "Raisonnable" : (p.pe > 45 ? "Cher" : "Modéré");
-      var peCls = p.pe <= 25 ? "t-ok" : (p.pe > 45 ? "t-warn" : "");
-      stats.push({ lbl: "Prix / Bénéfices (PER)", val: Math.round(p.pe) + "×", tag: peTag, cls: peCls });
+      var peWord = p.pe <= 25 ? " · Raisonnable" : (p.pe > 45 ? " · Cher" : "");
+      chips.push("PER " + Math.round(p.pe) + "×" + peWord);
     }
-    if (typeof p.netMargin === "number") {
-      var mgTag = p.netMargin >= 12 ? "Solide" : (p.netMargin >= 0 ? "Positive" : "Déficit");
-      var mgCls = p.netMargin >= 12 ? "t-ok" : (p.netMargin < 0 ? "t-bad" : "");
-      stats.push({ lbl: "Marge nette", val: p.netMargin.toFixed(1).replace(".", ",") + " %", tag: mgTag, cls: mgCls });
-    }
-    if (typeof p.divYield === "number" && p.divYield > 0) {
-      stats.push({ lbl: "Dividende / an", val: p.divYield.toFixed(2).replace(".", ",") + " %", tag: "Revenu", cls: "t-ok" });
-    }
-    if (typeof p.beta === "number" && p.beta > 0) {
-      var bTag = p.beta < 0.85 ? "Calme" : (p.beta <= 1.2 ? "Marché" : "Nerveux");
-      var bCls = p.beta < 0.85 ? "t-ok" : (p.beta > 1.35 ? "t-warn" : "");
-      stats.push({ lbl: "Secousses (Bêta)", val: p.beta.toFixed(2).replace(".", ",") + "×", tag: bTag, cls: bCls });
-    }
+    if (typeof p.netMargin === "number") chips.push("Marge nette " + p.netMargin.toFixed(1).replace(".", ",") + " %");
+    if (typeof p.distSma200 === "number") chips.push("Tendance 200j " + fmtSignedPct(p.distSma200, 0));
+    if (typeof p.divYield === "number" && p.divYield > 0) chips.push("Dividende " + p.divYield.toFixed(2).replace(".", ",") + " %");
+    if (typeof p.beta === "number" && p.beta > 0) chips.push("Secousses " + p.beta.toFixed(2).replace(".", ",") + "×");
 
     var alertsHtml = "";
     if (typeof p.alertBuy === "number" && p.alertBuy > 0) {
@@ -3757,22 +3531,14 @@
       alertsHtml += "<span class='target-pill" + (hitS ? " hit-sell" : "") + "'>Vente ≥ " + fmtEur(p.alertSell) + (hitS ? " ✓" : "") + "</span>";
     }
 
-    var statsBlockHtml = stats.length
-      ? ("<div class='stat-block'>" +
-          "<div class='stat-block-head'><span>Indicateurs clés</span><button type='button' class='mini-q' data-tip='detailHelpTip' aria-label='Comprendre ces indicateurs' title='Comprendre ces indicateurs'>?</button></div>" +
-          "<div class='stat-grid'>" +
-            stats.map(function(s) {
-              return "<div class='stat-cell'><div class='stat-lbl'>" + escHtml(s.lbl) + "</div><div class='stat-val-row'><span class='stat-val num'>" + escHtml(s.val) + "</span><span class='stat-tag " + s.cls + "'>" + escHtml(s.tag) + "</span></div></div>";
-            }).join("") +
-          "</div>" +
-          "<div id='detailHelpTip' class='mini-tip" + (state.openDetailHelp ? " open" : "") + "'><strong>Tendance 1 an</strong> : au-dessus de 0 % = tendance haussière • <strong>RSI</strong> : &lt;42 calme/attractif, &gt;70 surchauffe • <strong>PER</strong> : prix payé par € de bénéfice • <strong>Secousses</strong> : 1× = comme le marché.</div>" +
-        "</div>")
-      : "";
-
     document.getElementById("detailNote").innerHTML =
-      "<div style='font-weight:700;color:var(--text);margin-bottom:4px;'>Analyse Copilote</div>" +
-      "<div style='line-height:1.5;'>" + escHtml(buildPlainAnalysis(p, st)) + "</div>" +
-      statsBlockHtml +
+      "<div style='display:flex;justify-content:space-between;align-items:center;gap:6px;margin-bottom:3px;'>" +
+        "<span style='font-weight:700;color:var(--text);'>Analyse Copilote</span>" +
+        (chips.length ? "<button type='button' class='mini-q' data-tip='detailHelpTip' aria-label='Comprendre ces indicateurs' title='Comprendre ces indicateurs'>?</button>" : "") +
+      "</div>" +
+      "<div>" + escHtml(st.desc) + "</div>" +
+      (chips.length ? ("<div class='metric-chips'>" + chips.map(function(c) { return "<span class='metric-chip num'>" + escHtml(c) + "</span>"; }).join("") + "</div>") : "") +
+      "<div id='detailHelpTip' class='mini-tip" + (state.openDetailHelp ? " open" : "") + "'><strong>RSI</strong> : &lt;42 zone d'entrée, &gt;70 surchauffe • <strong>PER</strong> : prix payé par € de bénéfice • <strong>Tendance 200j</strong> : au-dessus de 0 % = tendance haussière • <strong>Secousses</strong> : 1× = comme le marché.</div>" +
       (alertsHtml ? ("<div style='margin-top:8px;'>" + alertsHtml + "</div>") : "");
     return true;
   }
@@ -5560,17 +5326,6 @@
       saveState();
       renderAll(false);
       showToast("Profil activé : " + PROFILES[state.profile].name);
-      return;
-    }
-    var aViewBtn = e.target.closest("#actionsSegBar .seg-btn[data-aview]");
-    if (aViewBtn) {
-      haptic(5);
-      applyActionsSubView(aViewBtn.getAttribute("data-aview"));
-      return;
-    }
-    if (e.target.closest("#miniHealthBar")) {
-      haptic(5);
-      applyActionsSubView("balance");
       return;
     }
     var amtChip = e.target.closest("#amtChips .preset-chip");
