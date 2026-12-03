@@ -3633,7 +3633,7 @@
       setHtmlIfChanged(sellBox, sHtml);
     }
     var cardStates = [
-      ["balanceCardHead", "balanceCardBody", !!state.balanceCardOpen],
+      ["balanceCardHead", "balanceCardBody", state.balanceCardOpen !== false],
       ["buyCardHead", "buyCardBody", !!state.buyCardOpen],
       ["sellCardHead", "sellCardBody", !!state.sellCardOpen],
       ["discoverCardHead", "discoverCardBody", !!state.discoverCardOpen]
@@ -5867,7 +5867,8 @@
       };
       var cfg = mapC[cKey];
       if (cfg) {
-        state[cfg[0]] = !state[cfg[0]];
+        var curOpen = toggleCard.classList.contains("is-open");
+        state[cfg[0]] = !curOpen;
         toggleCard.classList.toggle("is-open", state[cfg[0]]);
         var bodyEl = document.getElementById(cfg[1]);
         if (bodyEl) bodyEl.style.display = state[cfg[0]] ? "block" : "none";
