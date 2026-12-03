@@ -2944,6 +2944,7 @@
     }
 
     var pocketNames = { etf: "ETF", def: "Défensif", growth: "Croissance", spec: "Spéculatif" };
+    window._v6DiscTips = {};
     var html = "";
     for (var i = 0; i < shown.length; i++) {
       var r = shown[i];
@@ -2992,12 +2993,15 @@
       var chipsHtml = "";
       if (chips.length) {
         var tipId = "discTip_" + i;
-        var allSummary = chips.map(function(c) { return c.tip; }).join("<br>");
+        var shownChips = chips.slice(0, 3);
+        var allSummary = shownChips.map(function(c) { return c.tip; }).join("<br>");
+        window._v6DiscTips[tipId + "_all"] = allSummary;
         chipsHtml = "<div class='metric-chips' style='margin-top:6px;align-items:center;'>" +
-          chips.slice(0, 3).map(function(c) {
-            return "<button type='button' class='metric-chip chip-btn num' data-dtip-target='" + tipId + "' data-dtip-key='" + c.k + "' data-dtip-html='" + escHtml(c.tip) + "'>" + escHtml(c.lbl) + "</button>";
+          shownChips.map(function(c) {
+            window._v6DiscTips[tipId + "_" + c.k] = c.tip;
+            return "<button type='button' class='metric-chip chip-btn num' data-dtip-target='" + tipId + "' data-dtip-key='" + c.k + "'>" + escHtml(c.lbl) + "</button>";
           }).join("") +
-          "<button type='button' class='mini-q' data-dtip-target='" + tipId + "' data-dtip-key='all' data-dtip-html='" + escHtml(allSummary) + "' aria-label='Expliquer ces chiffres' title='Expliquer ces chiffres'>?</button>" +
+          "<button type='button' class='mini-q' data-dtip-target='" + tipId + "' data-dtip-key='all' aria-label='Expliquer ces chiffres' title='Expliquer ces chiffres'>?</button>" +
         "</div><div id='" + tipId + "' class='mini-tip'></div>";
       }
 
@@ -5376,7 +5380,7 @@
     if (dTipBtn) {
       var tId = dTipBtn.getAttribute("data-dtip-target");
       var tKey = dTipBtn.getAttribute("data-dtip-key");
-      var tHtml = dTipBtn.getAttribute("data-dtip-html") || "";
+      var tHtml = (window._v6DiscTips && window._v6DiscTips[tId + "_" + tKey]) || "";
       var tBox = document.getElementById(tId);
       if (tBox) {
         var same = tBox.classList.contains("open") && tBox.getAttribute("data-active-key") === tKey;
