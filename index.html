@@ -3583,8 +3583,6 @@
         var highBeta = (state.profile === "prudent" && bVal > 1.10) || (state.profile === "equilibre" && bVal > 1.35);
         var bCol = highBeta ? "var(--amber)" : (bVal <= 1.15 ? "var(--green)" : "var(--text)");
         var betaPos = Math.max(4, Math.min(96, ((bVal - 0.3) / 1.7) * 100));
-        var usPct = Math.round(tot.usExposurePct || 0);
-        var usCol = usPct >= 70 ? "var(--amber)" : "var(--text)";
         var openTip = !!state.betaInfoOpen;
         setHtmlIfChanged(riskEl,
           "<div style='display:flex;align-items:center;justify-content:space-between;gap:6px;'>" +
@@ -3599,16 +3597,6 @@
             "• <strong>= 1×</strong> : bouge comme le marché<br>" +
             "• <strong>&gt; 1×</strong> : amplifie les hausses comme les baisses<br>" +
             "Avec <strong>" + bStr + "×</strong>, si la bourse varie de <strong>±10 %</strong>, votre portefeuille varie d'environ <strong>±" + move10 + " %</strong>." +
-          "</div>" +
-          "<div style='display:flex;align-items:center;justify-content:space-between;gap:6px;margin-top:2px;'>" +
-            "<span style='display:inline-flex;align-items:center;gap:6px;'>" + svgIcon("globe", "ico-sm") + "<span>Part USA &amp; Dollar : <strong class='num' style='color:" + usCol + ";'>~" + usPct + " %" + (usPct >= 70 ? " (élevée)" : "") + "</strong></span></span>" +
-            "<button type='button' id='btnUsInfo' class='beta-btn' aria-label='Explication Part USA et Dollar'>?</button>" +
-          "</div>" +
-          "<div class='us-bar-track'><div class='us-bar-fill" + (usPct >= 70 ? " warn" : "") + "' style='width:" + Math.min(100, Math.max(2, usPct)) + "%;'></div></div>" +
-          "<div id='usInfoBox' class='beta-tip' style='display:" + (state.usInfoOpen ? "block" : "none") + ";'>" +
-            "<strong>Part de votre portefeuille liée aux États-Unis et au Dollar ($)</strong> (100 % des actions US / S&amp;P 500 + ~70 % du MSCI World).<br>" +
-            "Avec <strong>~" + usPct + " %</strong>, même si vous achetez en euros, une baisse du dollar ou de la Bourse US impacte cette part de votre épargne." +
-            (usPct >= 70 ? "<br><span style='color:var(--amber);font-weight:700;'>Au-dessus de 70 %</span> : concentration forte sur un seul pays/devise." : "") +
           "</div>");
         riskEl.style.display = "block";
       } else {
@@ -5724,12 +5712,6 @@
       state.climateInfoOpen = !state.climateInfoOpen;
       var cTip = document.getElementById("climateInfoBox");
       if (cTip) cTip.style.display = state.climateInfoOpen ? "block" : "none";
-      return;
-    }
-    if (e.target.closest("#btnUsInfo")) {
-      state.usInfoOpen = !state.usInfoOpen;
-      var uTip = document.getElementById("usInfoBox");
-      if (uTip) uTip.style.display = state.usInfoOpen ? "block" : "none";
       return;
     }
     var dTipBtn = e.target.closest("[data-dtip-target]");
