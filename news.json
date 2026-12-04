@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T16:06:24Z",
+  "updatedAt": "2026-12-04T23:10:21Z",
   "upcomingEarnings": [
     {
       "id": "earn_NYSE:BLK_20270121",
@@ -94,12 +94,22 @@
   ],
   "majorMoves": [
     {
+      "id": "move_drop_NASDAQ:MSTR_20261204",
+      "tv": "NASDAQ:MSTR",
+      "name": "Strategy A",
+      "weight": "2,0 %",
+      "changePct": -9.24,
+      "price": 64.4,
+      "currency": "USD",
+      "kind": "drop"
+    },
+    {
       "id": "move_drop_NASDAQ:AMD_20261204",
       "tv": "NASDAQ:AMD",
       "name": "AMD",
       "weight": "18,4 %",
-      "changePct": -9.46,
-      "price": 444.04,
+      "changePct": -8.01,
+      "price": 451.14,
       "currency": "USD",
       "kind": "drop"
     },
@@ -108,107 +118,92 @@
       "tv": "NASDAQ:NVDA",
       "name": "NVIDIA",
       "weight": "13,0 %",
-      "changePct": -8.91,
-      "price": 137.15,
-      "currency": "USD",
-      "kind": "drop"
-    },
-    {
-      "id": "move_drop_NASDAQ:MSTR_20261204",
-      "tv": "NASDAQ:MSTR",
-      "name": "Strategy A",
-      "weight": "2,0 %",
-      "changePct": -6.91,
-      "price": 66.06,
+      "changePct": -7.81,
+      "price": 138.81,
       "currency": "USD",
       "kind": "drop"
     }
   ],
   "items": [
     {
-      "id": "092a426bd38056be",
+      "id": "1ab79d0dc67e670f",
+      "theme": "IPO & IA Mondiale",
+      "tagCls": "b-purple",
+      "title": "Le créateur de ChatGPT tente d'accélérer les rentrées d'argent avant l'IPO - Zonebourse",
+      "excerpt": "San Francisco - OpenAI, le créateur de ChatGPT, a demandé à ses salariés de privilégier le chiffre d'affaires à court terme plutôt que le nombre d'utilisateurs, face à des ventes…",
+      "source": "Zonebourse",
+      "pubDate": "Fri, 04 Dec 2026 22:24:17 GMT",
+      "pubTs": 1796423057,
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdzNpQzI5WXB6Wl8yYURmWDYyYzNaaXdpdk5PRldTX1VBT3Z4dEZWejZuNm42ZmgyWGI1Yno1b1FUbXY5WGhqVkVNcmVtWmlZRWZBSTFhVTlVdVY1NndLQmhlS2xDRGRWLWZmVU1Mb01TMi10SDUwTnYyNjRmcTVZdTl2N2lXaHd3Z2x2UjVuRVFiRkF2MGVCR29CaFBndEpnTjhrUzd4ZUNNUjlVdi1vcFNJbUxvRzZwd00zWG9GUThBeXhNSlk4UnNmWjZkZlg5?oc=5"
+    },
+    {
+      "id": "2152e3903ec2a149",
+      "theme": "Semi-conducteurs (TSMC / ASML)",
+      "tagCls": "b-blue",
+      "title": "Puces électroniques : TSMC annonce 100 milliards de dollars d'investissements supplémentaires aux États-Unis - Le Figaro",
+      "excerpt": "Le patron du géant des semi-conducteurs a annoncé vendredi que l’entreprise taïwanaise allait investir 100 milliards de dollars supplémentaires dans la construction de sites de…",
+      "source": "Le Figaro",
+      "pubDate": "Fri, 04 Dec 2026 22:05:15 GMT",
+      "pubTs": 1796421915,
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNZ205SmpmTTd3T1IwYlp0ckNHVHpoUERfRkYwemVqZHhwS1NRZ2dpVk1yUWRPZlVtQm90U0RQZXcxMUJWUVNOcFY0T0RiS21SeGZGWlVIVXlMMjV2N2RhanNLYUFmVjdKXzJPNDRrRnV1RjFtLTZrU0o2YzBCbThHbGdVSnF3OFBWNkRXYnBnMmlWay03dUIzQlhmVlNmSFlsd0hXdFFRdXFFdUcxVGI3NVdiaXdSQ3lnZkxMS21PZTVNWXBTMWhnQldkUVJrWExzVXlvR2RicFN5QnZ1Q1BTSmV6N1NXQTNFY0ZQX29B?oc=5"
+    },
+    {
+      "id": "e23317cbefcc8138",
       "theme": "Macro & Wall Street",
       "tagCls": "b-amber",
-      "title": "États-Unis : l’emploi cale en novembre à quelques jours de la décision de la Fed - Libnanews",
-      "excerpt": "L’économie américaine a perdu 6 000 emplois en novembre 2026 selon le BLS, contre 90 000 créations attendues. Le chômage s'établit à 4,0 %.",
-      "source": "Libnanews",
-      "pubDate": "Fri, 04 Dec 2026 15:30:05 GMT",
-      "pubTs": 1796398205,
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQY1lDcmVDbVN5bzVkZ3NKZFRkdTJlbTRDUzVzaTJzWDV5clhqUjl3WDQxN1RDU0FXc0tEX096bHpOaUNBOTNhaHNwYURwMWhnOUNFR2RXczhFNzdQVEV2WXVvN0VmRnJQdTAydnpuNWlLMlprOWdWNHFULWd6SC1vRE5nMTNoOFJ3OGxGNjFaeG9NSkFNZTRHZVJvNlRrcC1YaEE?oc=5"
+      "title": "Bourse: Wall Street finit dans le rouge - Les Affaires",
+      "excerpt": "La Bourse de New York a clôturé en net recul vendredi, tirée vers le bas par le secteur technologique, dont les difficultés s'accumulent, entre scandale Nvidia et inquiétudes…",
+      "source": "Les Affaires",
+      "pubDate": "Fri, 04 Dec 2026 21:53:00 GMT",
+      "pubTs": 1796421180,
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdWFxeUprb2xPbUlZR1VHcUJkd0RrLWh0QTJGVmxESnZuTHo5OE5GNmV0UGJKVHFDaG82YnRTUmlqLXN0blcweEN1WmhjZnNxRlpJOWZuLThuajBSR0NCNGJzcVJhcUlidnl5aFdaLWFERXFMRVgtd3J1TUhvWDlYV1Z6RUdYandJbjFzdnJzTkhUaUVDUzhObDVwVnJNdw?oc=5"
+    },
+    {
+      "id": "9fee1d0bf7ce3d63",
+      "theme": "NVIDIA • IPO & IA",
+      "tagCls": "b-purple",
+      "title": "NVIDIA Cours Action NVDA, Cotation Bourse NASDAQ - Boursorama",
+      "excerpt": "par Noel Randewich et Avinash P Wall Street a terminé la séance de mercredi sur une note mitigée, alors que Nvidia et d'autres valeurs liées à l'IA reculaient, tandis qu'Amgen…",
+      "source": "Boursorama",
+      "pubDate": "Fri, 04 Dec 2026 20:44:48 GMT",
+      "pubTs": 1796417088,
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1FY3p6cDdaTUwxUFkxZjNJcjdVd1YtTnJocUg0eEJhYjBhTUNsemQtbWVaMFh3TVVKRFBuQ203c2ZyNzdDMVpoOXU2YXpTNjg?oc=5"
+    },
+    {
+      "id": "377c816c67baa80d",
+      "theme": "Macro & Wall Street",
+      "tagCls": "b-amber",
+      "title": "Marchés à surveiller : Nasdaq 100, EUR/USD et bitcoin avant la Fed - XTB.com",
+      "excerpt": "",
+      "source": "XTB.com",
+      "pubDate": "Fri, 04 Dec 2026 17:45:00 GMT",
+      "pubTs": 1796406300,
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYW5pNWxuMzVxTk1NaEx0bVJIWEo2N0Y1QlhZMk00V1RSeHlXTm1ReDVzU3Fsa3hUSlUzdXNoZFVCa3NXclVmeVJPWlhkNHp5dTFuenNWY09hajlVcEdYSkNfRGUxa3pjSlBjbzZNY3VNLW9CdVc2UDIxSzNiekhOTDJzejcwOFF5NjI5bnlRYlc?oc=5"
     },
     {
       "id": "50cbef3a69d7ab13",
       "theme": "IPO & IA Mondiale",
       "tagCls": "b-purple",
       "title": "L’IPO d’Anthropic rapporte 60 millions de dollars à la ville New York - Le Revenu",
-      "excerpt": "L'IPO d'Anthropic a rapporté plus de 60 millions de dollars d'impôts à New York en une journée, grâce aux actions attribuées aux salariés.",
+      "excerpt": "Les bénéfices de Wall Street, soutenus par les investissements dans les entreprises d'IA, ont atteint 45,9 milliards de dollars au cours des six premiers mois de l'année, en hausse…",
       "source": "Le Revenu",
       "pubDate": "Fri, 04 Dec 2026 15:29:00 GMT",
       "pubTs": 1796398140,
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdXF1UEV0M0hOb24yZXh3X1NsMWdtYk1iWnhRNEVLZTY5eTZkMUMwdHAyNVc0ZnhXOS1PQk1JUTVlMWhTa1JFTFBqODFVUXRWWkN0dzVjSUlPR1RyUTd5V2FnVHJBZG55dFZYcl9KTFg3blpDbkREZlhLQVhod3pYbk91R050ZlYyQWNuSXlLWXFpX0hEcWo4eUNXdWNrUEl4VzlEbk9fTk95LVpmaGh6RWI1TlY4d0VLZkRnZURtdw?oc=5"
     },
     {
-      "id": "8bbff54452556681",
-      "theme": "Macro & Wall Street",
-      "tagCls": "b-amber",
-      "title": "Bourse: Wall Street ouvre en ordre dispersé, jongle entre IA et emploi - Les Affaires",
-      "excerpt": "",
-      "source": "Les Affaires",
-      "pubDate": "Fri, 04 Dec 2026 15:04:09 GMT",
-      "pubTs": 1796396649,
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdWFxeUprb2xPbUlZR1VHcUJkd0RrLWh0QTJGVmxESnZuTHo5OE5GNmV0UGJKVHFDaG82YnRTUmlqLXN0blcweEN1WmhjZnNxRlpJOWZuLThuajBSR0NCNGJzcVJhcUlidnl5aFdaLWFERXFMRVgtd3J1TUhvWDlYV1Z6RUdYandJbjFzdnJzTkhUaUVDUzhObDVwVnJNdw?oc=5"
-    },
-    {
-      "id": "ebe1eaad22c0bdc2",
-      "theme": "NVIDIA",
-      "tagCls": "b-purple",
-      "title": "Wall Street ouvre dans le désordre, Nvidia pèse à nouveau sur le Nasdaq - Les Echos",
-      "excerpt": "4 décembre (Reuters) - La Bourse de New York a ouvert en ordre dispersé vendredi, le Nasdaq étant de nouveau plombé par les inquiétudes liées à l'IA, Nvidia perdant plus de 7% après…",
-      "source": "Les Echos",
-      "pubDate": "Fri, 04 Dec 2026 14:55:24 GMT",
-      "pubTs": 1796396124,
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPYlZBMHg1dWx2dDZkLXdRYVd0RnZsYk9OOUpGZ2JKb0VmUWg2TXNjVnR5TDg4WHRkLWFSMTBRakV4NGkxY2RnWk5zUHFyc2lTUkZlSkMzOEdydkV4eU5YV2FZSWNIbGE3bzJRWVVmOHpzTUl4Yi1tU29zV0JLcUQtYW92NW5TN0htcDhjN1dEZDMwQ0o3V01CTkhta2h2ZmN2MGc5MUh5Z3hhZzZtaVRIaUptalpXZk1xQVRrQXNGSkRVOEJpeko1dVZHdzl5Y3FXSFo3ZUc1LW0?oc=5"
-    },
-    {
-      "id": "20fd6eb6a3723938",
+      "id": "92c101c10c8fc681",
       "theme": "IPO & IA Mondiale",
       "tagCls": "b-purple",
-      "title": "L’introduction en bourse de Swara Baby Products, d’un montant de 86 millions de dollars, n’attire des offres que pour 66 % des actions le dernier jour - Zonebourse Suisse",
-      "excerpt": "",
-      "source": "Zonebourse Suisse",
-      "pubDate": "Fri, 04 Dec 2026 14:16:45 GMT",
-      "pubTs": 1796393805,
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNQUtzTTZWNEhjWkIwZUs1RnU4QUhXZ0hfNU93NXdRTmdVMzA5cXpZNHNqaTFfTllDSHJjT2NTbVlyWmxaRHlMa0ZJNjZlZUZwR19HbGFMVU9FMlpQcFB6RmlkUFRRSzJfVFRzMmhSUzVjNXk0cHRxcmhxUWpSbmNTR1ozOUl4NEJVRGJfenZJQ1BxSURmS3RMV0MyYzFHWVhXMlRmdlJzSkFJeDB5M3AwcmdxaE5wM0xLd2ZiNmtRSldtRjk1TXVaNm5LcXFWR2hyOXhjOS04allGZEFSN0NENVJ5S2lvbzZsNFBz?oc=5"
-    },
-    {
-      "id": "9d3e52f9ec12056d",
-      "theme": "IPO & IA Mondiale",
-      "tagCls": "b-purple",
-      "title": "OpenAI déçoit sur ses revenus, « la dernière chose dont les valeurs liées à l'IA avaient besoin », mais le Cac 40 résiste avant l'emploi américain - Les Echos",
-      "excerpt": "",
-      "source": "Les Echos",
-      "pubDate": "Fri, 04 Dec 2026 11:36:36 GMT",
-      "pubTs": 1796384196,
-      "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPZEFhb3Y4T1A0elBjR1c5eDNBMlNPVDdVeWZoRXAzaktOaFVPNEV1cloxbmlJd3pBQWloNmIxbk9qWk43X1pqZXg3MnhZWTNBbGZJcEZ0aHpuZmppRk9QUl8wbHpLdDJSUDJxRHQyUnkwdWdqd2d2aHpwZUp1UVZObWFobGRPd1hvczNxRG42MFF5eGlvN0ZuTU1qZE1mblNIaksybDk0R0xnQmQxVjN5M1p3MFFWUk92OHNiSlpCTVU3SGlDVlR0Qjc5ZHVjT2RmbGVERFhJcVJJamstWWJQdHk2Zk1Yb05pcVNiWHc0TTJzNGwyZVp5VXBDTVI5WmVpTEtHV0RrOFhlQWYySXFqN3A3MGhMeVZ4OWFVYkNBbUpWQ1lLM1ZVd0ZWckY5N3VNdmxV?oc=5"
-    },
-    {
-      "id": "d99895434ca38c60",
-      "theme": "Microsoft",
-      "tagCls": "b-blue",
-      "title": "« Américaine, chinoise ou française, une IA risque toujours d’être imprévisible » : les alertes de Microsoft sur la cybersécurité - La Tribune",
-      "excerpt": "Face à l'explosion mondiale des cyberattaque depuis des failles de cybersécurité, Microsoft propose désormais un nouvel outil IA, baptisée Perception pour la détection de…",
-      "source": "La Tribune",
-      "pubDate": "Thu, 03 Dec 2026 16:18:22 GMT",
-      "pubTs": 1796314702,
-      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPMzlxZk03MTRpMUx2eTFFcUtteFhOTlJyemtaNXBxbjBDZmF5T2xFdVB4Si1MTWJHVjk5MW5rVEhheWtOcUhTMEZzU1RoWUFma0R6ZkxDYllzYU1CWXQ3eVR4UHF2WHIxbWU5LW55bUl6Wms1d2ZLN0VMbG5MOTZybWdxX2laNkwyUENPSmZHcV9mTERnWGpSckpBeEpicEpRTVVLSVo0Yks5MGtzWHRqWENGNS1zcVA5QVlHZnYtTE50RVBVM1dRWXBrd3FzekNWSGNGNlZrcE1GUTdTVGNEUGJKMVk1RXJ3UmVkTVpfRFRPWEhIYVk2SUhiUVpUMUFuQ2JaWjZB?oc=5"
+      "title": "OpenAI marque le pas sur sa croissance, Jensen Huang est assailli au Congrès américain, les valeurs IA s'enrhument, Soitec et STMicroelectronics chutent en Bourse - BFM Bourse",
+      "excerpt": "(BFM Bourse) - La jeune start-up d'IA ne parvient pas à accélérer sa croissance selon les informations du Wall Street Journal, ce qui ravive…",
+      "source": "BFM Bourse",
+      "pubDate": "Fri, 04 Dec 2026 11:14:24 GMT",
+      "pubTs": 1796382864,
+      "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxQWG5vRm1vT2p6X3cwNEdYNXFJZXdKV1FhdERucGExYlp0dVk4ZVRJVzM2TWQ5TGVReFF6Mzl2MU9NRU9LeDlCU0ZneU41d0ljSFNLVkFFX284bGVHY2Y5aFVSV0wzMVA5RE0yekJCRUFnenRLTHFnOUN0TGRFdE1TckRpdzN5T3BueGtTdV8tbF83SHlDVkxSV01wU2pYQ3pwejhTSlJJVGxDYXRLWDlYS3dMNjlmNTRSLVYwNEFXczhnX21BZ3liYml2d0I2MmVFemw2ZWNrMGxUSnc3bDU5TE1scnc4U1I5dGxGdXNWQ0NYMkF3ZkRxXzlyLWJJOGg1cGNUMVl1Qy1tMWtobXdyblRYR0g5RjBTVW55Q1RIaGVNQ29lY0dkWEQ3ZHZ1QnU4b1hTc1dCcVdTUEVQTWVSelN2cElReThLd2lBUEhaNGIyZw?oc=5"
     }
   ],
   "notifiedIds": [
-    "e55b08b6a5696414",
-    "2c52f2d67f422ff7",
-    "66a9140b35f5425d",
-    "move_drop_NASDAQ:AMZN_20261125",
-    "a68eb6f347d5bcec",
     "111d090300bc5698",
     "move_drop_NASDAQ:GOOGL_20261125",
     "c320de58bef2dfe4",
@@ -353,6 +348,11 @@
     "8bbff54452556681",
     "ebe1eaad22c0bdc2",
     "20fd6eb6a3723938",
-    "9d3e52f9ec12056d"
+    "9d3e52f9ec12056d",
+    "1ab79d0dc67e670f",
+    "2152e3903ec2a149",
+    "e23317cbefcc8138",
+    "377c816c67baa80d",
+    "92c101c10c8fc681"
   ]
 }
