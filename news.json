@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T07:20:24Z",
+  "updatedAt": "2026-12-04T16:06:24Z",
   "upcomingEarnings": [
     {
       "id": "earn_NYSE:BLK_20270121",
@@ -8,7 +8,7 @@
       "weight": "3,9 %",
       "timestamp": 1800532800,
       "dateStr": "21/01/2027",
-      "daysLeft": 48
+      "daysLeft": 47
     },
     {
       "id": "earn_NASDAQ:MSFT_20270126",
@@ -17,7 +17,7 @@
       "weight": "2,7 %",
       "timestamp": 1800964800,
       "dateStr": "26/01/2027",
-      "daysLeft": 53
+      "daysLeft": 52
     },
     {
       "id": "earn_NASDAQ:AMD_20270202",
@@ -26,7 +26,7 @@
       "weight": "18,4 %",
       "timestamp": 1801569600,
       "dateStr": "02/02/2027",
-      "daysLeft": 60
+      "daysLeft": 59
     },
     {
       "id": "earn_NASDAQ:GOOGL_20270202",
@@ -35,7 +35,7 @@
       "weight": "0,1 %",
       "timestamp": 1801569600,
       "dateStr": "02/02/2027",
-      "daysLeft": 60
+      "daysLeft": 59
     },
     {
       "id": "earn_NASDAQ:QCOM_20270203",
@@ -44,7 +44,7 @@
       "weight": "0,3 %",
       "timestamp": 1801656000,
       "dateStr": "03/02/2027",
-      "daysLeft": 61
+      "daysLeft": 60
     },
     {
       "id": "earn_NASDAQ:AAPL_20270204",
@@ -53,7 +53,7 @@
       "weight": "0,4 %",
       "timestamp": 1801742400,
       "dateStr": "04/02/2027",
-      "daysLeft": 62
+      "daysLeft": 61
     },
     {
       "id": "earn_NASDAQ:AMZN_20270204",
@@ -62,7 +62,7 @@
       "weight": "0,3 %",
       "timestamp": 1801742400,
       "dateStr": "04/02/2027",
-      "daysLeft": 62
+      "daysLeft": 61
     },
     {
       "id": "earn_NASDAQ:MSTR_20270210",
@@ -71,7 +71,7 @@
       "weight": "2,0 %",
       "timestamp": 1802260800,
       "dateStr": "10/02/2027",
-      "daysLeft": 68
+      "daysLeft": 67
     },
     {
       "id": "earn_XETR:ENR_20270211",
@@ -80,7 +80,7 @@
       "weight": "4,8 %",
       "timestamp": 1802347200,
       "dateStr": "11/02/2027",
-      "daysLeft": 69
+      "daysLeft": 68
     },
     {
       "id": "earn_NYSE:KO_20270216",
@@ -89,75 +89,107 @@
       "weight": "0,1 %",
       "timestamp": 1802779200,
       "dateStr": "16/02/2027",
-      "daysLeft": 74
+      "daysLeft": 73
     }
   ],
   "majorMoves": [
+    {
+      "id": "move_drop_NASDAQ:AMD_20261204",
+      "tv": "NASDAQ:AMD",
+      "name": "AMD",
+      "weight": "18,4 %",
+      "changePct": -9.46,
+      "price": 444.04,
+      "currency": "USD",
+      "kind": "drop"
+    },
+    {
+      "id": "move_drop_NASDAQ:NVDA_20261204",
+      "tv": "NASDAQ:NVDA",
+      "name": "NVIDIA",
+      "weight": "13,0 %",
+      "changePct": -8.91,
+      "price": 137.15,
+      "currency": "USD",
+      "kind": "drop"
+    },
     {
       "id": "move_drop_NASDAQ:MSTR_20261204",
       "tv": "NASDAQ:MSTR",
       "name": "Strategy A",
       "weight": "2,0 %",
-      "changePct": -15.49,
-      "price": 70.96,
+      "changePct": -6.91,
+      "price": 66.06,
       "currency": "USD",
       "kind": "drop"
-    },
-    {
-      "id": "move_jump_NASDAQ:AMD_20261204",
-      "tv": "NASDAQ:AMD",
-      "name": "AMD",
-      "weight": "18,4 %",
-      "changePct": 7.14,
-      "price": 490.43,
-      "currency": "USD",
-      "kind": "jump"
     }
   ],
   "items": [
     {
-      "id": "9fee1d0bf7ce3d63",
-      "theme": "NVIDIA • IPO & IA",
-      "tagCls": "b-purple",
-      "title": "NVIDIA Cours Action NVDA, Cotation Bourse NASDAQ - Boursorama",
-      "excerpt": "(ABC Bourse) - Le retour de Jensen Huang à la tête de Nvidia provoque une envolée spectaculaire à Wall Street ce lundi 23 novembre 2026. Après plusieu - 23/11/2026…",
-      "source": "Boursorama",
-      "pubDate": "Fri, 04 Dec 2026 06:05:18 GMT",
-      "pubTs": 1796364318,
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1FY3p6cDdaTUwxUFkxZjNJcjdVd1YtTnJocUg0eEJhYjBhTUNsemQtbWVaMFh3TVVKRFBuQ203c2ZyNzdDMVpoOXU2YXpTNjg?oc=5"
-    },
-    {
-      "id": "86a1282aea7ef4ce",
-      "theme": "IPO & IA Mondiale",
-      "tagCls": "b-purple",
-      "title": "N4 Group : après une introduction en Bourse décevante, l’action a-t-elle un fort potentiel ? - Capital.fr",
-      "excerpt": "L’action N4 Group suit encore une tendance baissière, d’après l’analyse technique, mais elle est attractive par rapport aux concurrents cotés en Bourse, selon l’analyse financière…",
-      "source": "Capital.fr",
-      "pubDate": "Fri, 04 Dec 2026 06:00:00 GMT",
-      "pubTs": 1796364000,
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQeGNnOVpLMGI2ZzdDU1JHZGQ2QkQ5TDhubVFBQVhWTzBpVXQyM0hFUTM1VlBReGVKNUlEcFFxWlpEd2E5MUMwZ29oRWZYSWJPX3Vyd0tMRXZtdkFaVF85ZWVWNEdyNFNtd1ZnbGN0Z1dMd0thY0pPc0lMX0d2Wkstd3lqS3JHMHplaE1yUDVJZGJZVXN4MWRGUmZiZzBVVXlUdU1HcU9lcWhmdnZkMS1OR1lnMmQ1UzhVVzZuX1YtWERfcTFjcFdiVlU1eXlWWmZRbGtB?oc=5"
-    },
-    {
-      "id": "81aa9a7eea692e8a",
+      "id": "092a426bd38056be",
       "theme": "Macro & Wall Street",
       "tagCls": "b-amber",
-      "title": "Wall Street clôture en ordre dispersé avant l'emploi américain - Bourse Direct",
-      "excerpt": "La Bourse de New York a clôturé sans direction marquée jeudi, au terme d'une séance relativement calme et avant la publication des chiffres…",
-      "source": "Bourse Direct",
-      "pubDate": "Thu, 03 Dec 2026 21:07:00 GMT",
-      "pubTs": 1796332020,
-      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOZm5tUEFpLVh2eFkzWGJLLXl3Q1NPNGZzdWREMlNYR3RPZlFtWnVGYXdncE9nbXNYUk5ERVdIcVJyOHJQLUNobFlyaEloWVM4NFBVYWFsMlQtMDJfZU5qUWVzLVJRemdJQzQ3LVJ4UHVQVVpNeW5zWFI4Q3FZWFF5R3lfRlJlaG9lRU5CZGQwVG13UnktWGl3WFpyTzBxWWhHQTBKaTV5OGxwdWkzbjI4Q1J1RUhwWHpEb2tBUWd3V2kxSUtLZVpiek1YY05sWk1hd3Eyc1hwSThSaVhELTNua1psRWNnd0xrdWxJWTNEUmZzVXdaUVkzc0dIVXE?oc=5"
+      "title": "États-Unis : l’emploi cale en novembre à quelques jours de la décision de la Fed - Libnanews",
+      "excerpt": "L’économie américaine a perdu 6 000 emplois en novembre 2026 selon le BLS, contre 90 000 créations attendues. Le chômage s'établit à 4,0 %.",
+      "source": "Libnanews",
+      "pubDate": "Fri, 04 Dec 2026 15:30:05 GMT",
+      "pubTs": 1796398205,
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQY1lDcmVDbVN5bzVkZ3NKZFRkdTJlbTRDUzVzaTJzWDV5clhqUjl3WDQxN1RDU0FXc0tEX096bHpOaUNBOTNhaHNwYURwMWhnOUNFR2RXczhFNzdQVEV2WXVvN0VmRnJQdTAydnpuNWlLMlprOWdWNHFULWd6SC1vRE5nMTNoOFJ3OGxGNjFaeG9NSkFNZTRHZVJvNlRrcC1YaEE?oc=5"
     },
     {
-      "id": "65175752b5fa1e21",
+      "id": "50cbef3a69d7ab13",
       "theme": "IPO & IA Mondiale",
       "tagCls": "b-purple",
-      "title": "Marché boursier aujourd’hui : Anthropic atteint un niveau record tandis que les actions de cybersécurité s’envolent et que le Bitcoin recule - Yahoo Finance France",
-      "excerpt": "Photo : ShutterstockLes actions Anthropic PBC (NASDAQ:ANT) ont grimpé à un niveau record ce jeudi, suite à la poussée de Washington en faveur d’un système de cryptage invulnérable…",
-      "source": "Yahoo Finance France",
-      "pubDate": "Thu, 03 Dec 2026 19:05:55 GMT",
-      "pubTs": 1796324755,
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNGdHOHpOZkJ4aThVU21hYlRqeHI2VVJiSUN0eHk3Tk1rNWhBeEhfSFJNV0VEYzVWSHV5RWJieDB5Tlh6dFh6NGhVYVIyVkFDT2d2dU4tbHUtZFFabmZqekRaNHUtNTJmdWxsYkRzQlpQRUd6NE9FeDl2NmpXQmVuVlBEUlgxV1hDZXJIN3pEMHNOd21ITE5YTUREYlI1QQ?oc=5"
+      "title": "L’IPO d’Anthropic rapporte 60 millions de dollars à la ville New York - Le Revenu",
+      "excerpt": "L'IPO d'Anthropic a rapporté plus de 60 millions de dollars d'impôts à New York en une journée, grâce aux actions attribuées aux salariés.",
+      "source": "Le Revenu",
+      "pubDate": "Fri, 04 Dec 2026 15:29:00 GMT",
+      "pubTs": 1796398140,
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdXF1UEV0M0hOb24yZXh3X1NsMWdtYk1iWnhRNEVLZTY5eTZkMUMwdHAyNVc0ZnhXOS1PQk1JUTVlMWhTa1JFTFBqODFVUXRWWkN0dzVjSUlPR1RyUTd5V2FnVHJBZG55dFZYcl9KTFg3blpDbkREZlhLQVhod3pYbk91R050ZlYyQWNuSXlLWXFpX0hEcWo4eUNXdWNrUEl4VzlEbk9fTk95LVpmaGh6RWI1TlY4d0VLZkRnZURtdw?oc=5"
+    },
+    {
+      "id": "8bbff54452556681",
+      "theme": "Macro & Wall Street",
+      "tagCls": "b-amber",
+      "title": "Bourse: Wall Street ouvre en ordre dispersé, jongle entre IA et emploi - Les Affaires",
+      "excerpt": "",
+      "source": "Les Affaires",
+      "pubDate": "Fri, 04 Dec 2026 15:04:09 GMT",
+      "pubTs": 1796396649,
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdWFxeUprb2xPbUlZR1VHcUJkd0RrLWh0QTJGVmxESnZuTHo5OE5GNmV0UGJKVHFDaG82YnRTUmlqLXN0blcweEN1WmhjZnNxRlpJOWZuLThuajBSR0NCNGJzcVJhcUlidnl5aFdaLWFERXFMRVgtd3J1TUhvWDlYV1Z6RUdYandJbjFzdnJzTkhUaUVDUzhObDVwVnJNdw?oc=5"
+    },
+    {
+      "id": "ebe1eaad22c0bdc2",
+      "theme": "NVIDIA",
+      "tagCls": "b-purple",
+      "title": "Wall Street ouvre dans le désordre, Nvidia pèse à nouveau sur le Nasdaq - Les Echos",
+      "excerpt": "4 décembre (Reuters) - La Bourse de New York a ouvert en ordre dispersé vendredi, le Nasdaq étant de nouveau plombé par les inquiétudes liées à l'IA, Nvidia perdant plus de 7% après…",
+      "source": "Les Echos",
+      "pubDate": "Fri, 04 Dec 2026 14:55:24 GMT",
+      "pubTs": 1796396124,
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPYlZBMHg1dWx2dDZkLXdRYVd0RnZsYk9OOUpGZ2JKb0VmUWg2TXNjVnR5TDg4WHRkLWFSMTBRakV4NGkxY2RnWk5zUHFyc2lTUkZlSkMzOEdydkV4eU5YV2FZSWNIbGE3bzJRWVVmOHpzTUl4Yi1tU29zV0JLcUQtYW92NW5TN0htcDhjN1dEZDMwQ0o3V01CTkhta2h2ZmN2MGc5MUh5Z3hhZzZtaVRIaUptalpXZk1xQVRrQXNGSkRVOEJpeko1dVZHdzl5Y3FXSFo3ZUc1LW0?oc=5"
+    },
+    {
+      "id": "20fd6eb6a3723938",
+      "theme": "IPO & IA Mondiale",
+      "tagCls": "b-purple",
+      "title": "L’introduction en bourse de Swara Baby Products, d’un montant de 86 millions de dollars, n’attire des offres que pour 66 % des actions le dernier jour - Zonebourse Suisse",
+      "excerpt": "",
+      "source": "Zonebourse Suisse",
+      "pubDate": "Fri, 04 Dec 2026 14:16:45 GMT",
+      "pubTs": 1796393805,
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNQUtzTTZWNEhjWkIwZUs1RnU4QUhXZ0hfNU93NXdRTmdVMzA5cXpZNHNqaTFfTllDSHJjT2NTbVlyWmxaRHlMa0ZJNjZlZUZwR19HbGFMVU9FMlpQcFB6RmlkUFRRSzJfVFRzMmhSUzVjNXk0cHRxcmhxUWpSbmNTR1ozOUl4NEJVRGJfenZJQ1BxSURmS3RMV0MyYzFHWVhXMlRmdlJzSkFJeDB5M3AwcmdxaE5wM0xLd2ZiNmtRSldtRjk1TXVaNm5LcXFWR2hyOXhjOS04allGZEFSN0NENVJ5S2lvbzZsNFBz?oc=5"
+    },
+    {
+      "id": "9d3e52f9ec12056d",
+      "theme": "IPO & IA Mondiale",
+      "tagCls": "b-purple",
+      "title": "OpenAI déçoit sur ses revenus, « la dernière chose dont les valeurs liées à l'IA avaient besoin », mais le Cac 40 résiste avant l'emploi américain - Les Echos",
+      "excerpt": "",
+      "source": "Les Echos",
+      "pubDate": "Fri, 04 Dec 2026 11:36:36 GMT",
+      "pubTs": 1796384196,
+      "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPZEFhb3Y4T1A0elBjR1c5eDNBMlNPVDdVeWZoRXAzaktOaFVPNEV1cloxbmlJd3pBQWloNmIxbk9qWk43X1pqZXg3MnhZWTNBbGZJcEZ0aHpuZmppRk9QUl8wbHpLdDJSUDJxRHQyUnkwdWdqd2d2aHpwZUp1UVZObWFobGRPd1hvczNxRG42MFF5eGlvN0ZuTU1qZE1mblNIaksybDk0R0xnQmQxVjN5M1p3MFFWUk92OHNiSlpCTVU3SGlDVlR0Qjc5ZHVjT2RmbGVERFhJcVJJamstWWJQdHk2Zk1Yb05pcVNiWHc0TTJzNGwyZVp5VXBDTVI5WmVpTEtHV0RrOFhlQWYySXFqN3A3MGhMeVZ4OWFVYkNBbUpWQ1lLM1ZVd0ZWckY5N3VNdmxV?oc=5"
     },
     {
       "id": "d99895434ca38c60",
@@ -169,39 +201,9 @@
       "pubDate": "Thu, 03 Dec 2026 16:18:22 GMT",
       "pubTs": 1796314702,
       "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPMzlxZk03MTRpMUx2eTFFcUtteFhOTlJyemtaNXBxbjBDZmF5T2xFdVB4Si1MTWJHVjk5MW5rVEhheWtOcUhTMEZzU1RoWUFma0R6ZkxDYllzYU1CWXQ3eVR4UHF2WHIxbWU5LW55bUl6Wms1d2ZLN0VMbG5MOTZybWdxX2laNkwyUENPSmZHcV9mTERnWGpSckpBeEpicEpRTVVLSVo0Yks5MGtzWHRqWENGNS1zcVA5QVlHZnYtTE50RVBVM1dRWXBrd3FzekNWSGNGNlZrcE1GUTdTVGNEUGJKMVk1RXJ3UmVkTVpfRFRPWEhIYVk2SUhiUVpUMUFuQ2JaWjZB?oc=5"
-    },
-    {
-      "id": "89f848102a07127c",
-      "theme": "IPO & IA Mondiale",
-      "tagCls": "b-purple",
-      "title": "Forte de 167 milliards de dollars, la fondation OpenAI devient la plus riche des États-Unis - next.ink",
-      "excerpt": "En octobre, la fondation OpenAI annonçait vouloir créer un fonds philanthropique de 25 milliards de dollars. Sa déclaration fiscale révèle que…",
-      "source": "next.ink",
-      "pubDate": "Thu, 03 Dec 2026 13:39:00 GMT",
-      "pubTs": 1796305140,
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSm5OZnJZRFBXTkZxNWw2QmI4Q1BKSXZDeC1XejVxSEg2MnU3SWRPMHcyWnR6ZmVpeU0zVENnNk9rd1p4amtzMUp2OGd2OVFyMlR1N3RfT3JJVEJWMnVITWs1Z2F2X1ZmcGNEZUg5UVBLQVBVcUVMd0NERE9YRXdoVUJnbm5kcHdrZzBMeGFoSHZOT1Z6eVJVSWQxanAybzdvYXpBTlU4T0NiOUdacW52VEVhU2NaUQ?oc=5"
-    },
-    {
-      "id": "6a4114b3dcfd9d47",
-      "theme": "Siemens Energy",
-      "tagCls": "b-purple",
-      "title": "Metzler relève ses prévisions pour Siemens Energy, porté par une vision optimiste du marché des turbines ; objectif de cours abaissé - Zonebourse Suisse",
-      "excerpt": "Metzler Capital Markets a relevé ses prévisions pour Siemens Energy , anticipant une croissance structurelle du marché mondial des turbines à gaz au cours des deux prochaines…",
-      "source": "Zonebourse Suisse",
-      "pubDate": "Tue, 01 Dec 2026 12:38:23 GMT",
-      "pubTs": 1796128703,
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPdDZjcXF2S21lZHpMc3NNaHhSY0RsX3lvNUE4U2dXUEROREZCSmVGTEtJeUxXbUNGaVdpeTV0eFl5V3BhaDBybXliR2lybEhCb0o3Ul9XSFYwenNZQV9uWVNpd0R2VFBJbzM4Rk9WZDlERmJGMHdpT2hUMWxZSF84eGMzeGRNVGRPaExhUThRdzV2UnRwSlc3cW5jS051MVYwRXkwUUxMWjdKdjhSdGtwdVJNWEl2Q1VBNE1pU0U4YnRYS3NYTGhacFpzNGRReVZFWjZnelpQNUZIcGg1OThoSDRwMS12dkhTSlhmLWlWTlo?oc=5"
     }
   ],
   "notifiedIds": [
-    "dee9ffc62224aeca",
-    "cd481529b7b2e865",
-    "337c8122268f7923",
-    "602e918ec7d1630a",
-    "ddd6c57f1011ffff",
-    "86b3406762084dcb",
-    "084a213c83bd3aef",
-    "b36eb811e7c2a13c",
     "e55b08b6a5696414",
     "2c52f2d67f422ff7",
     "66a9140b35f5425d",
@@ -343,6 +345,14 @@
     "65175752b5fa1e21",
     "d99895434ca38c60",
     "89f848102a07127c",
-    "6a4114b3dcfd9d47"
+    "6a4114b3dcfd9d47",
+    "move_drop_NASDAQ:AMD_20261204",
+    "move_drop_NASDAQ:NVDA_20261204",
+    "092a426bd38056be",
+    "50cbef3a69d7ab13",
+    "8bbff54452556681",
+    "ebe1eaad22c0bdc2",
+    "20fd6eb6a3723938",
+    "9d3e52f9ec12056d"
   ]
 }
