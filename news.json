@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T11:18:41Z",
+  "updatedAt": "2026-12-04T07:20:24Z",
   "upcomingEarnings": [
     {
       "id": "earn_NYSE:BLK_20270121",
@@ -8,7 +8,7 @@
       "weight": "3,9 %",
       "timestamp": 1800532800,
       "dateStr": "21/01/2027",
-      "daysLeft": 49
+      "daysLeft": 48
     },
     {
       "id": "earn_NASDAQ:MSFT_20270126",
@@ -17,7 +17,7 @@
       "weight": "2,7 %",
       "timestamp": 1800964800,
       "dateStr": "26/01/2027",
-      "daysLeft": 54
+      "daysLeft": 53
     },
     {
       "id": "earn_NASDAQ:AMD_20270202",
@@ -26,7 +26,7 @@
       "weight": "18,4 %",
       "timestamp": 1801569600,
       "dateStr": "02/02/2027",
-      "daysLeft": 61
+      "daysLeft": 60
     },
     {
       "id": "earn_NASDAQ:GOOGL_20270202",
@@ -35,7 +35,7 @@
       "weight": "0,1 %",
       "timestamp": 1801569600,
       "dateStr": "02/02/2027",
-      "daysLeft": 61
+      "daysLeft": 60
     },
     {
       "id": "earn_NASDAQ:QCOM_20270203",
@@ -44,7 +44,7 @@
       "weight": "0,3 %",
       "timestamp": 1801656000,
       "dateStr": "03/02/2027",
-      "daysLeft": 62
+      "daysLeft": 61
     },
     {
       "id": "earn_NASDAQ:AAPL_20270204",
@@ -53,7 +53,7 @@
       "weight": "0,4 %",
       "timestamp": 1801742400,
       "dateStr": "04/02/2027",
-      "daysLeft": 63
+      "daysLeft": 62
     },
     {
       "id": "earn_NASDAQ:AMZN_20270204",
@@ -62,7 +62,7 @@
       "weight": "0,3 %",
       "timestamp": 1801742400,
       "dateStr": "04/02/2027",
-      "daysLeft": 63
+      "daysLeft": 62
     },
     {
       "id": "earn_NASDAQ:MSTR_20270210",
@@ -71,7 +71,7 @@
       "weight": "2,0 %",
       "timestamp": 1802260800,
       "dateStr": "10/02/2027",
-      "daysLeft": 69
+      "daysLeft": 68
     },
     {
       "id": "earn_XETR:ENR_20270211",
@@ -80,7 +80,7 @@
       "weight": "4,8 %",
       "timestamp": 1802347200,
       "dateStr": "11/02/2027",
-      "daysLeft": 70
+      "daysLeft": 69
     },
     {
       "id": "earn_NYSE:KO_20270216",
@@ -89,110 +89,111 @@
       "weight": "0,1 %",
       "timestamp": 1802779200,
       "dateStr": "16/02/2027",
-      "daysLeft": 75
+      "daysLeft": 74
     }
   ],
   "majorMoves": [
     {
-      "id": "move_jump_ASX:DRO_20261203",
-      "tv": "ASX:DRO",
-      "name": "DroneShield",
-      "weight": "0,8 %",
-      "changePct": 9.85,
-      "price": 1.45,
-      "currency": "AUD",
+      "id": "move_drop_NASDAQ:MSTR_20261204",
+      "tv": "NASDAQ:MSTR",
+      "name": "Strategy A",
+      "weight": "2,0 %",
+      "changePct": -15.49,
+      "price": 70.96,
+      "currency": "USD",
+      "kind": "drop"
+    },
+    {
+      "id": "move_jump_NASDAQ:AMD_20261204",
+      "tv": "NASDAQ:AMD",
+      "name": "AMD",
+      "weight": "18,4 %",
+      "changePct": 7.14,
+      "price": 490.43,
+      "currency": "USD",
       "kind": "jump"
     }
   ],
   "items": [
     {
-      "id": "b9f7a1f1d4b832aa",
+      "id": "9fee1d0bf7ce3d63",
+      "theme": "NVIDIA • IPO & IA",
+      "tagCls": "b-purple",
+      "title": "NVIDIA Cours Action NVDA, Cotation Bourse NASDAQ - Boursorama",
+      "excerpt": "(ABC Bourse) - Le retour de Jensen Huang à la tête de Nvidia provoque une envolée spectaculaire à Wall Street ce lundi 23 novembre 2026. Après plusieu - 23/11/2026…",
+      "source": "Boursorama",
+      "pubDate": "Fri, 04 Dec 2026 06:05:18 GMT",
+      "pubTs": 1796364318,
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1FY3p6cDdaTUwxUFkxZjNJcjdVd1YtTnJocUg0eEJhYjBhTUNsemQtbWVaMFh3TVVKRFBuQ203c2ZyNzdDMVpoOXU2YXpTNjg?oc=5"
+    },
+    {
+      "id": "86a1282aea7ef4ce",
+      "theme": "IPO & IA Mondiale",
+      "tagCls": "b-purple",
+      "title": "N4 Group : après une introduction en Bourse décevante, l’action a-t-elle un fort potentiel ? - Capital.fr",
+      "excerpt": "L’action N4 Group suit encore une tendance baissière, d’après l’analyse technique, mais elle est attractive par rapport aux concurrents cotés en Bourse, selon l’analyse financière…",
+      "source": "Capital.fr",
+      "pubDate": "Fri, 04 Dec 2026 06:00:00 GMT",
+      "pubTs": 1796364000,
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQeGNnOVpLMGI2ZzdDU1JHZGQ2QkQ5TDhubVFBQVhWTzBpVXQyM0hFUTM1VlBReGVKNUlEcFFxWlpEd2E5MUMwZ29oRWZYSWJPX3Vyd0tMRXZtdkFaVF85ZWVWNEdyNFNtd1ZnbGN0Z1dMd0thY0pPc0lMX0d2Wkstd3lqS3JHMHplaE1yUDVJZGJZVXN4MWRGUmZiZzBVVXlUdU1HcU9lcWhmdnZkMS1OR1lnMmQ1UzhVVzZuX1YtWERfcTFjcFdiVlU1eXlWWmZRbGtB?oc=5"
+    },
+    {
+      "id": "81aa9a7eea692e8a",
       "theme": "Macro & Wall Street",
       "tagCls": "b-amber",
-      "title": "En portefeuille : Bourse, l'Europe tente de rattraper son retard face à Wall Street - 03/12 - BFM",
-      "excerpt": "Ce jeudi 3 décembre, les tendances du CAC 40 ainsi que les perspectives des marchés européens, qui cherchent à rattraper leur retard sur Wall Street, ont été décryptées par…",
-      "source": "BFM",
-      "pubDate": "Thu, 03 Dec 2026 08:55:53 GMT",
-      "pubTs": 1796288153,
-      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNNE9JdjFqNmlKQjdxTExxZlNyaE84UUVhQUMzMENBYTEtb0VRNG5aR0dHRWlSbHlubE9tVDNtZjZUdmlPM1NJcm50b2pVcXhUSWd3QlV5eHYzSTIxbjVsQ0Rld0FDcDhPQk5lcndVWWN2Z29nSVZCakNjaGI5TDltNXFKT0xIcVZTczQ1NWxjMGdFazE5ZW15ZnBPVlNCV3dmRnJGRU44WW5KY0JYZm1jTHdMNERuLUlIaDhEREg5cnU0RkpSQmlvZUlhUUtUSzJQR1k4RVFhMkxNa2ZWZFQwaF9DWUxxazJmTmthc245UHZySm53MHU2T2NZbllweFVVTldINkFGQUpfRHpQdHc?oc=5"
+      "title": "Wall Street clôture en ordre dispersé avant l'emploi américain - Bourse Direct",
+      "excerpt": "La Bourse de New York a clôturé sans direction marquée jeudi, au terme d'une séance relativement calme et avant la publication des chiffres…",
+      "source": "Bourse Direct",
+      "pubDate": "Thu, 03 Dec 2026 21:07:00 GMT",
+      "pubTs": 1796332020,
+      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOZm5tUEFpLVh2eFkzWGJLLXl3Q1NPNGZzdWREMlNYR3RPZlFtWnVGYXdncE9nbXNYUk5ERVdIcVJyOHJQLUNobFlyaEloWVM4NFBVYWFsMlQtMDJfZU5qUWVzLVJRemdJQzQ3LVJ4UHVQVVpNeW5zWFI4Q3FZWFF5R3lfRlJlaG9lRU5CZGQwVG13UnktWGl3WFpyTzBxWWhHQTBKaTV5OGxwdWkzbjI4Q1J1RUhwWHpEb2tBUWd3V2kxSUtLZVpiek1YY05sWk1hd3Eyc1hwSThSaVhELTNua1psRWNnd0xrdWxJWTNEUmZzVXdaUVkzc0dIVXE?oc=5"
     },
     {
-      "id": "aba177ac29d3d4c0",
+      "id": "65175752b5fa1e21",
       "theme": "IPO & IA Mondiale",
       "tagCls": "b-purple",
-      "title": "InCred Holdings, soutenu par KKR, lancera son introduction en Bourse (IPO) en Inde le 9 décembre - Zonebourse",
-      "excerpt": "InCred Holdings, soutenu par KKR, lancera son introduction en Bourse le 9 décembre, avec notamment une émission d’actions nouvelles d’une valeur de 7,5 milliards de roupies , selon…",
-      "source": "Zonebourse",
-      "pubDate": "Thu, 03 Dec 2026 06:18:32 GMT",
-      "pubTs": 1796278712,
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPTzNSWFRLazdmc2t2aGNuTEl4MmRnOEZLdGVkWXRlTHFIQ0U1ZTc5YWFDR1hJdXhpSzJROXJ2LW44QkthNUs5XzJDOHhLMTNDNDYzTWZKbFNHYWY3QjdlRXB1X0tUeVJkRlNTdjZyWmVkeGVmMEpBTTF0d0hPandfM3g2enptUjlPZGtod1JMYWxVUWE5WjdhcTB6U3JaUU5SQkdDWlhvT29YbV9yQXBQMUl2dVNrdEZTUVdvSWM0Nkh0QWpDcGFFV1FUY2NoeGM3OFRZWDNidUVSNXdTNXhac2U3VlpscmJB?oc=5"
+      "title": "Marché boursier aujourd’hui : Anthropic atteint un niveau record tandis que les actions de cybersécurité s’envolent et que le Bitcoin recule - Yahoo Finance France",
+      "excerpt": "Photo : ShutterstockLes actions Anthropic PBC (NASDAQ:ANT) ont grimpé à un niveau record ce jeudi, suite à la poussée de Washington en faveur d’un système de cryptage invulnérable…",
+      "source": "Yahoo Finance France",
+      "pubDate": "Thu, 03 Dec 2026 19:05:55 GMT",
+      "pubTs": 1796324755,
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNGdHOHpOZkJ4aThVU21hYlRqeHI2VVJiSUN0eHk3Tk1rNWhBeEhfSFJNV0VEYzVWSHV5RWJieDB5Tlh6dFh6NGhVYVIyVkFDT2d2dU4tbHUtZFFabmZqekRaNHUtNTJmdWxsYkRzQlpQRUd6NE9FeDl2NmpXQmVuVlBEUlgxV1hDZXJIN3pEMHNOd21ITE5YTUREYlI1QQ?oc=5"
     },
     {
-      "id": "bee073a9ab9bae9f",
+      "id": "d99895434ca38c60",
       "theme": "Microsoft",
       "tagCls": "b-blue",
-      "title": "« Il faut partir du caillou qu'on a dans la chaussure » : pour cet expert de Microsoft, les entreprises françaises prennent le problème de l'IA à l'envers - Les Echos",
-      "excerpt": "",
-      "source": "Les Echos",
-      "pubDate": "Thu, 03 Dec 2026 05:45:08 GMT",
-      "pubTs": 1796276708,
-      "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNZnpHS2JPNDdMSUtrWGNaWmhKZUVJbjVBQUJZdmswV2RReGFiRjVxTkZBNHNkYVhSOTUyZDhSdlZXNHNYWHYwRDJLeTRKeVUwV1ZMXzFRWmF5SGRxbGhGOVBXR0k5RW9PR0trZ1NpUE93SnlnQUJwUGVvQUhqbXQ1M0wyeVViekM5UTlpTzVWOVhGWktxUVBueWo3LU9ObUtCRUhtdTFPSVVxU3lfZ1hmSERLd2NONnJfQ3NmYklOYmw5em9tV3VKQ2NjdXcxUjFJcHFpTUh3MnNWTlMxX3BsYWczZmQ5N3FHZlFtMllEUEEtTXhQYWtaY2RrSVc3ajZiQUZBYTQxeUg5bDNZM3Ita1RJVTRuQUFkS0lQaVJEdDR3cm56QzJYd0ttYjNob1ZQX1BsN281elk?oc=5"
+      "title": "« Américaine, chinoise ou française, une IA risque toujours d’être imprévisible » : les alertes de Microsoft sur la cybersécurité - La Tribune",
+      "excerpt": "Face à l'explosion mondiale des cyberattaque depuis des failles de cybersécurité, Microsoft propose désormais un nouvel outil IA, baptisée Perception pour la détection de…",
+      "source": "La Tribune",
+      "pubDate": "Thu, 03 Dec 2026 16:18:22 GMT",
+      "pubTs": 1796314702,
+      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPMzlxZk03MTRpMUx2eTFFcUtteFhOTlJyemtaNXBxbjBDZmF5T2xFdVB4Si1MTWJHVjk5MW5rVEhheWtOcUhTMEZzU1RoWUFma0R6ZkxDYllzYU1CWXQ3eVR4UHF2WHIxbWU5LW55bUl6Wms1d2ZLN0VMbG5MOTZybWdxX2laNkwyUENPSmZHcV9mTERnWGpSckpBeEpicEpRTVVLSVo0Yks5MGtzWHRqWENGNS1zcVA5QVlHZnYtTE50RVBVM1dRWXBrd3FzekNWSGNGNlZrcE1GUTdTVGNEUGJKMVk1RXJ3UmVkTVpfRFRPWEhIYVk2SUhiUVpUMUFuQ2JaWjZB?oc=5"
     },
     {
-      "id": "8904c51ab0ef5df8",
+      "id": "89f848102a07127c",
       "theme": "IPO & IA Mondiale",
       "tagCls": "b-purple",
-      "title": "EXCLUSIF : les IPO d’Anthropic et de SpaceX coïncident avec des sorties record des ETF Bitcoin — un analyste explique pourquoi - Yahoo Finance France",
-      "excerpt": "Photo : ShutterstockLes ETF Bitcoin au comptant américains ont enregistré leurs deux plus importants flux sortants mensuels en juin et en novembre, et les deux épisodes ont coïncidé…",
-      "source": "Yahoo Finance France",
-      "pubDate": "Wed, 02 Dec 2026 20:35:10 GMT",
-      "pubTs": 1796243710,
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSDdHcjVjNDlfWTB1SlpVUUZFenJiUUtYVF9xbGU5LUhpZHY4Y3BvdmlzRHdONEtNM280bEpYcnV4N3QwQkRjV2s1dm9KTnl2Vmh0MkpVeU9rVFVhbllFSFEweTNyYWZiM0hScVY4MWtoakc3ZnNaQ0h2SmZKYjF4SFdlUVBieVVQZlkyUmgzcw?oc=5"
+      "title": "Forte de 167 milliards de dollars, la fondation OpenAI devient la plus riche des États-Unis - next.ink",
+      "excerpt": "En octobre, la fondation OpenAI annonçait vouloir créer un fonds philanthropique de 25 milliards de dollars. Sa déclaration fiscale révèle que…",
+      "source": "next.ink",
+      "pubDate": "Thu, 03 Dec 2026 13:39:00 GMT",
+      "pubTs": 1796305140,
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSm5OZnJZRFBXTkZxNWw2QmI4Q1BKSXZDeC1XejVxSEg2MnU3SWRPMHcyWnR6ZmVpeU0zVENnNk9rd1p4amtzMUp2OGd2OVFyMlR1N3RfT3JJVEJWMnVITWs1Z2F2X1ZmcGNEZUg5UVBLQVBVcUVMd0NERE9YRXdoVUJnbm5kcHdrZzBMeGFoSHZOT1Z6eVJVSWQxanAybzdvYXpBTlU4T0NiOUdacW52VEVhU2NaUQ?oc=5"
     },
     {
-      "id": "939ba58f7df1d6bf",
-      "theme": "NVIDIA",
+      "id": "6a4114b3dcfd9d47",
+      "theme": "Siemens Energy",
       "tagCls": "b-purple",
-      "title": "Résultats mitigés à Wall Street ; Nvidia pèse sur le Nasdaq - TradingView",
-      "excerpt": "Wall Street a affiché un bilan mitigé mercredi, alors que Nvidia et d'autres valeurs liées à l'IA reculaient, tandis qu'Amgen alimentait la hausse du secteur de la santé. Le S&P 500…",
-      "source": "TradingView",
-      "pubDate": "Wed, 02 Dec 2026 19:48:15 GMT",
-      "pubTs": 1796240895,
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE54NWFCSWZmNmo4MWVoLU5BdnZ1VzNqUy0zaVJ1R0pUQmFSeDYwcXE5RW9PWDUteDZlTm9CV1RCZUVxRnNtVndLblJWYVFQWklkcFBFcUhCTlhhb3hFWjBXZ25nY3VKbkVvaFFSb25venM4VjhUNDBV?oc=5"
-    },
-    {
-      "id": "66347d0f16f623d3",
-      "theme": "Semi-conducteurs (TSMC / ASML)",
-      "tagCls": "b-blue",
-      "title": "Objectif 150 milliards d'euros de PIB par an : ASML, Mistral, Airbus, BMW et Siemens donnent un coup d'accélérateur à l'IA européenne - Les Echos",
-      "excerpt": "Le groupe d'industriels européens a dévoilé mercredi des projets d'infrastructures et de recherche pour développer l'IA européenne, dans un contexte de concurrence très forte à…",
-      "source": "Les Echos",
-      "pubDate": "Wed, 02 Dec 2026 18:55:12 GMT",
-      "pubTs": 1796237712,
-      "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNMFgwQkpMUS0zaTh2UjJobHl3OXVyU2tOUHFBN3k4OGpYLXVGOTFfRFBwRnkzb1MtejVnbUN6VDFjOUF3Y3RGdThmdlJZVVRPNGVSZGR0Q25OX3JjUmFsRUp1WkZ3UFhIVkpPRGtNN2Q1eDQ1Qzg4ZGZOWmFtd1NvY29YQVNzNF9zM1BoWjYyTmMwdWI4aGlVZjc5SWFwb0ExVUxSakRJejAxeDN3VkYwWExSOFRlWWxZenM5QVVmbUlETTBvZHByMFl1aUZkc3l5QmYzUk0wOF9KVWUxQVItZ1RhQk9MdWpQeG9HTUQtSHVMZkFQWnZBV3ZKdE1VQ202Q2xSd19EeU5peTc5bTMwNUZWcmhyaU1sdExVM1lxZ1o?oc=5"
-    },
-    {
-      "id": "c56af82fd1be7c18",
-      "theme": "Amazon",
-      "tagCls": "b-blue",
-      "title": "Amazon lâche Ergo, son IA de 1 100 milliards de paramètres, en téléchargement gratuit - Korben",
-      "excerpt": "Amazon dévoile Ergo, son premier grand modèle d’IA à poids ouverts, avec 1 100 milliards de paramètres et une ambition clairement tournée…",
-      "source": "Korben",
-      "pubDate": "Wed, 02 Dec 2026 14:29:36 GMT",
-      "pubTs": 1796221776,
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNM0RuTmYzZWFsSFhrRHh6bUtfaXhNQ2VaSG9xWXBxNkxoUDNTcVlMTEM2bmtqZFAyNkFIY3pDNzZtMFJ3TmxqNlZfODBPTjFUZTRvMnI1RmMySGp6bDl6cUxjc20xX3dvc2ZWaUdPUnl1RlRMeFhfWHlyN1lZT0F0MEx4c0JEdWNod3dJMDMyLU1rc2JGNlduSnNkZzhhXzAwSnZGMWZuMUFUQnZE?oc=5"
+      "title": "Metzler relève ses prévisions pour Siemens Energy, porté par une vision optimiste du marché des turbines ; objectif de cours abaissé - Zonebourse Suisse",
+      "excerpt": "Metzler Capital Markets a relevé ses prévisions pour Siemens Energy , anticipant une croissance structurelle du marché mondial des turbines à gaz au cours des deux prochaines…",
+      "source": "Zonebourse Suisse",
+      "pubDate": "Tue, 01 Dec 2026 12:38:23 GMT",
+      "pubTs": 1796128703,
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPdDZjcXF2S21lZHpMc3NNaHhSY0RsX3lvNUE4U2dXUEROREZCSmVGTEtJeUxXbUNGaVdpeTV0eFl5V3BhaDBybXliR2lybEhCb0o3Ul9XSFYwenNZQV9uWVNpd0R2VFBJbzM4Rk9WZDlERmJGMHdpT2hUMWxZSF84eGMzeGRNVGRPaExhUThRdzV2UnRwSlc3cW5jS051MVYwRXkwUUxMWjdKdjhSdGtwdVJNWEl2Q1VBNE1pU0U4YnRYS3NYTGhacFpzNGRReVZFWjZnelpQNUZIcGg1OThoSDRwMS12dkhTSlhmLWlWTlo?oc=5"
     }
   ],
   "notifiedIds": [
-    "88427b0a0f939d63",
-    "5469dc872833b753",
-    "969f6fddbcf8d697",
-    "6016dbc6b13081e5",
-    "6ee5869cb58bc855",
-    "b07f8c8a207b8f07",
-    "c3f219b71985a4af",
-    "56645cb97792f629",
-    "9ea4dae519338065",
     "dee9ffc62224aeca",
     "cd481529b7b2e865",
     "337c8122268f7923",
@@ -333,6 +334,15 @@
     "8904c51ab0ef5df8",
     "939ba58f7df1d6bf",
     "66347d0f16f623d3",
-    "c56af82fd1be7c18"
+    "c56af82fd1be7c18",
+    "move_drop_NASDAQ:MSTR_20261204",
+    "move_jump_NASDAQ:AMD_20261204",
+    "9fee1d0bf7ce3d63",
+    "86a1282aea7ef4ce",
+    "81aa9a7eea692e8a",
+    "65175752b5fa1e21",
+    "d99895434ca38c60",
+    "89f848102a07127c",
+    "6a4114b3dcfd9d47"
   ]
 }
