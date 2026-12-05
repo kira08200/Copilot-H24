@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T04:17:37Z",
+  "updatedAt": "2026-12-05T13:28:01Z",
   "upcomingEarnings": [
     {
       "id": "earn_NYSE:BLK_20270121",
@@ -8,7 +8,7 @@
       "weight": "3,9 %",
       "timestamp": 1800532800,
       "dateStr": "21/01/2027",
-      "daysLeft": 47
+      "daysLeft": 46
     },
     {
       "id": "earn_NASDAQ:MSFT_20270126",
@@ -17,7 +17,7 @@
       "weight": "2,7 %",
       "timestamp": 1800964800,
       "dateStr": "26/01/2027",
-      "daysLeft": 52
+      "daysLeft": 51
     },
     {
       "id": "earn_NASDAQ:AMD_20270202",
@@ -26,7 +26,7 @@
       "weight": "18,4 %",
       "timestamp": 1801569600,
       "dateStr": "02/02/2027",
-      "daysLeft": 59
+      "daysLeft": 58
     },
     {
       "id": "earn_NASDAQ:GOOGL_20270202",
@@ -35,7 +35,7 @@
       "weight": "0,1 %",
       "timestamp": 1801569600,
       "dateStr": "02/02/2027",
-      "daysLeft": 59
+      "daysLeft": 58
     },
     {
       "id": "earn_NASDAQ:QCOM_20270203",
@@ -44,7 +44,7 @@
       "weight": "0,3 %",
       "timestamp": 1801656000,
       "dateStr": "03/02/2027",
-      "daysLeft": 60
+      "daysLeft": 59
     },
     {
       "id": "earn_NASDAQ:AAPL_20270204",
@@ -53,7 +53,7 @@
       "weight": "0,4 %",
       "timestamp": 1801742400,
       "dateStr": "04/02/2027",
-      "daysLeft": 61
+      "daysLeft": 60
     },
     {
       "id": "earn_NASDAQ:AMZN_20270204",
@@ -62,7 +62,7 @@
       "weight": "0,3 %",
       "timestamp": 1801742400,
       "dateStr": "04/02/2027",
-      "daysLeft": 61
+      "daysLeft": 60
     },
     {
       "id": "earn_NASDAQ:MSTR_20270210",
@@ -71,7 +71,7 @@
       "weight": "2,0 %",
       "timestamp": 1802260800,
       "dateStr": "10/02/2027",
-      "daysLeft": 67
+      "daysLeft": 66
     },
     {
       "id": "earn_XETR:ENR_20270211",
@@ -80,7 +80,7 @@
       "weight": "4,8 %",
       "timestamp": 1802347200,
       "dateStr": "11/02/2027",
-      "daysLeft": 68
+      "daysLeft": 67
     },
     {
       "id": "earn_NYSE:KO_20270216",
@@ -89,7 +89,7 @@
       "weight": "0,1 %",
       "timestamp": 1802779200,
       "dateStr": "16/02/2027",
-      "daysLeft": 73
+      "daysLeft": 72
     }
   ],
   "majorMoves": [
@@ -126,15 +126,48 @@
   ],
   "items": [
     {
-      "id": "c65a781f0b6ea495",
-      "theme": "Xiaomi",
-      "tagCls": "b-green",
-      "title": "Le Xiaomi 18, modèle phare de la marque, se dévoile dans des fuites de résultats de benchmarks, les premières images de prise en main et des portraits professionnels signés Leica - Notebookcheck.fr",
-      "excerpt": "Moins de 24 heures après l’annonce officielle du Xiaomi 18, de nouvelles photos prises avec le smartphone ont fait leur apparition en ligne. Cette fois, deux photographes…",
-      "source": "Notebookcheck.fr",
-      "pubDate": "Sat, 05 Dec 2026 03:47:01 GMT",
-      "pubTs": 1796442421,
-      "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNZ1FpcjhlWHppSmRILXExWjZELWE1OVVYN1ZmelVSQmZzY0lVa0tQR0J2cGd2WXI4Vm9EbEJJSzlHWUdCRjR1SHR1d1RpNmotSml3cFk4Z0Z4Z1ROS1hZUzRwa2wtUllqZDBhZGxvMU5hLW1SNlRHSFg1dWhBRHJqZzNGeXBkTk9HdW1YcFp4RTlyaDdRUUVQSUdNbk80SWVWMmdNUXN3RUJEaE5ROHRBN2RUWE1WNzRxSDVfMl9Ld19NeTkwUmxqbUdsLTZPbC0zRHhuYnMtYWhFSHAtVWZ1X3RlTkhSOWltR2JQalprdVMtWVJMMC0wMTl5TWNTYldyY05kNHJRal9UTU1fS3otY2tHNktIVWFvTmRpLXliOGFoOURXOUhhNmM4ZnhTTy0tR1Q5cVFHLVdxWVoyZm1manhB?oc=5"
+      "id": "801f713fe081381b",
+      "theme": "IPO & IA Mondiale",
+      "tagCls": "b-purple",
+      "title": "Marché : Seulement la moitié des titres restent au-dessus de leur première clôture après trois mois...L'ivresse des records de SpaceX et d'Anthropic masque la fragilité du marché des introductions en Bourse - BFM Bourse",
+      "excerpt": "(BFM Bourse) - Après plusieurs années de disette, le marché mondial des introductions en Bourse a renoué avec des montants records en 2026, porté par…",
+      "source": "BFM Bourse",
+      "pubDate": "Sat, 05 Dec 2026 11:00:00 GMT",
+      "pubTs": 1796468400,
+      "link": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxQLWJSbjVVc2dJa0VQa3BaM20tYlFPOXdxYjRRcFlLcllPc0VjV25zY19oelhvNTFieFBENzQ0Qm9iS2FYTXpWbTRDVEs2MUNEekl0bHVqYW9tSm1EVHpIYmp5bWFiQjNlNnJma2lpd2xRa1huZ0dvb2MtQ09mLThhYTZQSkNYcEVTQTl5ZFdGRlhXbk45NTdxaGZZcW82Tmt5REV1alBsUnc3aGJvV0Z0Q0JHR3RrLThfeHAtZTE2WktFdUhsSFgtWnpzek1tcnd2M3hSalZjRlVmaTY1b3RlcWxybTZzSlRveWdJT2hNNndFVm02TXR6RkJvWWxkZzhWQjJzYVV3VnNBRk11UmVpSUQwSDNoUFpndk83QWNVZEVCcVh2V3NVQlRrVjU0RGJOS1k1MXVaU3UxQ05PM2lmMHk3X3NsUGFQMFFQRi1XOE90VlExRWJrTVlZak5TN2VXbXhXcWpjLXBuQ1RaTm5iUzYzUzVWTzUwVVp5Zg?oc=5"
+    },
+    {
+      "id": "df4c439eb55b33a0",
+      "theme": "Microsoft",
+      "tagCls": "b-blue",
+      "title": "Microsoft publie son guide de l'IA pour les écoles - Brief IA",
+      "excerpt": "OpenAI et Anthropic ont indiqué qu'ils discutaient aussi d'accords de sécurité et de confidentialité avec le syndicat américain des enseignants. Mais Google, principal fournisseur…",
+      "source": "Brief IA",
+      "pubDate": "Sat, 05 Dec 2026 10:09:09 GMT",
+      "pubTs": 1796465349,
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOU3hpQk1iUTlHU09fYnF4U25NLS1nWG1lc2xIVGZ1VDZPNFZfYVl0dUk0ZWxaaXdVdWQ4d2FVSjJqR0ZSaS1KSk1zdGd4bjN1emh6TkRZZ3R6NDNTcTFFbkhvc3VrUDRDV0J6QWNkaXNZcU1QdEFwRG9IUmMtdEQ2MjhOcTRlWl9B?oc=5"
+    },
+    {
+      "id": "a90486987d5fdb74",
+      "theme": "Semi-conducteurs (TSMC / ASML)",
+      "tagCls": "b-blue",
+      "title": "TSMC annonce 100 milliards de dollars d'investissements supplémentaires aux USA - Zonebourse",
+      "excerpt": "Le patron du géant des semi-conducteurs TSMC, C.C. Wei, a annoncé vendredi que l'entreprise taïwanaise allait investir 100 milliards de dollars supplémentaires dans la construction…",
+      "source": "Zonebourse",
+      "pubDate": "Sat, 05 Dec 2026 10:04:25 GMT",
+      "pubTs": 1796465065,
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUkVTYUxYMGxxV3ZSY1JpZ2s4V01fMzllODVNUTBlQ2hvcktLQndfcU5PcnlDcDNxRnVaVXI5N0twMTRSYlE0MXp0WDdfZ213U1Y1b2lnQllxMDZ6Smx2Y1VFV055WDd1bDdWRFZqREVEQk83RDdCZHBSNlNZZFJFSWVFSGNGUEVKUnp0NkY4SkN5ZGo5LXFXZDUzSHBzUEcwelFpTFMzZE54QXAwbm1HNkx5clhrNElIUlZyWHZrZUkwZ0l4M0FJNm5QTVExSXZFdlZiOFpyZw?oc=5"
+    },
+    {
+      "id": "8ce87cd5d679c42e",
+      "theme": "Macro & Wall Street",
+      "tagCls": "b-amber",
+      "title": "Bourse : Wall Street décroche, le monde rebondit - Le Revenu",
+      "excerpt": "Les principaux indices de Wall Street ont rebondi lundi, le repli des prix du pétrole ayant apaisé les inquiétudes des investisseurs après les ventes massives de la semaine…",
+      "source": "Le Revenu",
+      "pubDate": "Sat, 05 Dec 2026 06:09:00 GMT",
+      "pubTs": 1796450940,
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNS2Zybnd2UGRKS1Zsak10bjU5WEoyTERnX2YyVi0ydVVlTUdvLWIwZEpTWGNNTEowU1Ayd2p4MENYeWNBN2JKQkRFYzhjcXRxVGNDVGY2MExqeklIX1R1emRoSDBnd0YtUFVoVnNFVTdsVHR6Nkt5aklRWVpYdU9hdWU4anVwNk90Wk5pU1h5MA?oc=5"
     },
     {
       "id": "fd6d184cc7525d62",
@@ -148,66 +181,29 @@
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTFZVTmlhX3hjaUVtbVl4SE5BdWNRN29nbl9zYmU2NW1VVGRmYTRtRUFVZHRVX2xYQnNHWG42SGw0bDNWc1phckNTS0xmWkxRZ0M0dEtTY2VqbG4wMHI5NVdCdGVsTGx4OWtieVFvakl1dGMzU0FvYkdvN3BGOFJOaXZXUnpFcmU3YktFNnhYeVJKUQ?oc=5"
     },
     {
-      "id": "9fee1d0bf7ce3d63",
-      "theme": "NVIDIA • IPO & IA",
+      "id": "c65a781f0b6ea495",
+      "theme": "Xiaomi",
+      "tagCls": "b-green",
+      "title": "Le Xiaomi 18, modèle phare de la marque, se dévoile dans des fuites de résultats de benchmarks, les premières images de prise en main et des portraits professionnels signés Leica - Notebookcheck.fr",
+      "excerpt": "Moins de 24 heures après l’annonce officielle du Xiaomi 18, de nouvelles photos prises avec le smartphone ont fait leur apparition en ligne. Cette fois, deux photographes…",
+      "source": "Notebookcheck.fr",
+      "pubDate": "Fri, 04 Dec 2026 23:20:00 GMT",
+      "pubTs": 1796426400,
+      "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNZ1FpcjhlWHppSmRILXExWjZELWE1OVVYN1ZmelVSQmZzY0lVa0tQR0J2cGd2WXI4Vm9EbEJJSzlHWUdCRjR1SHR1d1RpNmotSml3cFk4Z0Z4Z1ROS1hZUzRwa2wtUllqZDBhZGxvMU5hLW1SNlRHSFg1dWhBRHJqZzNGeXBkTk9HdW1YcFp4RTlyaDdRUUVQSUdNbk80SWVWMmdNUXN3RUJEaE5ROHRBN2RUWE1WNzRxSDVfMl9Ld19NeTkwUmxqbUdsLTZPbC0zRHhuYnMtYWhFSHAtVWZ1X3RlTkhSOWltR2JQalprdVMtWVJMMC0wMTl5TWNTYldyY05kNHJRal9UTU1fS3otY2tHNktIVWFvTmRpLXliOGFoOURXOUhhNmM4ZnhTTy0tR1Q5cVFHLVdxWVoyZm1manhB?oc=5"
+    },
+    {
+      "id": "ebe1eaad22c0bdc2",
+      "theme": "NVIDIA",
       "tagCls": "b-purple",
-      "title": "NVIDIA Cours Action NVDA, Cotation Bourse NASDAQ - Boursorama",
-      "excerpt": "(ABC Bourse) - Le retour de Jensen Huang à la tête de Nvidia provoque une envolée spectaculaire à Wall Street ce lundi 23 novembre 2026. Après plusieu - 23/11/2026…",
-      "source": "Boursorama",
-      "pubDate": "Sat, 05 Dec 2026 01:37:33 GMT",
-      "pubTs": 1796434653,
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1FY3p6cDdaTUwxUFkxZjNJcjdVd1YtTnJocUg0eEJhYjBhTUNsemQtbWVaMFh3TVVKRFBuQ203c2ZyNzdDMVpoOXU2YXpTNjg?oc=5"
-    },
-    {
-      "id": "d952d704e3f3af0f",
-      "theme": "Semi-conducteurs (TSMC / ASML)",
-      "tagCls": "b-blue",
-      "title": "TSMC affirme que son investissement officiel en Arizona reste de 265 milliards de dollars, après que Trump a évoqué un engagement de 365 milliards - Zonebourse Suisse",
-      "excerpt": "La société taïwanaise TSMC 2330.TW a déclaré n'avoir pas augmenté son investissement dans un site de production de puces en Arizona, précisant que le chiffre de 100 milliards de…",
-      "source": "Zonebourse Suisse",
-      "pubDate": "Sat, 05 Dec 2026 00:49:04 GMT",
-      "pubTs": 1796431744,
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOenVfS09xOGdwbjcwOEl0OWZIckZNTzFJMVZUQjNUMzBheFNhbVUtQ3FsZVBZNTZGRkV1N3NlbGhIYnNyTkhWdWNUNWhGSlBTd25wVWZhcUJET20zdFZsS2YwVmZmcHhaMnVkWWR1NUFESUd2VFV0ZW9lZk1yWE1Cd0dMVXgxN1h5QXNJekpUOEZPM1NaN21WQlFUV2RmanJ5YUZrNzA4UW95SUZuZk1FbkdOQmFZcTJpNGJkUlRiRXQ5RTNDZ2JYd0tIOUNUOE82RmFlN1hzSzcxUmpYMDFXR29mWTNNTV9yS091MXNNTW4?oc=5"
-    },
-    {
-      "id": "50cbef3a69d7ab13",
-      "theme": "IPO & IA Mondiale",
-      "tagCls": "b-purple",
-      "title": "L’IPO d’Anthropic rapporte 60 millions de dollars à la ville New York - Le Revenu",
-      "excerpt": "Les bénéfices de Wall Street, soutenus par les investissements dans les entreprises d'IA, ont atteint 45,9 milliards de dollars au cours des six premiers mois de l'année, en hausse…",
-      "source": "Le Revenu",
-      "pubDate": "Fri, 04 Dec 2026 15:29:00 GMT",
-      "pubTs": 1796398140,
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdXF1UEV0M0hOb24yZXh3X1NsMWdtYk1iWnhRNEVLZTY5eTZkMUMwdHAyNVc0ZnhXOS1PQk1JUTVlMWhTa1JFTFBqODFVUXRWWkN0dzVjSUlPR1RyUTd5V2FnVHJBZG55dFZYcl9KTFg3blpDbkREZlhLQVhod3pYbk91R050ZlYyQWNuSXlLWXFpX0hEcWo4eUNXdWNrUEl4VzlEbk9fTk95LVpmaGh6RWI1TlY4d0VLZkRnZURtdw?oc=5"
-    },
-    {
-      "id": "26f62b73bbd9d571",
-      "theme": "Macro & Wall Street",
-      "tagCls": "b-amber",
-      "title": "Wall Street aimante les épargnants européens, ruée record sur les ETF - L'Agefi",
-      "excerpt": "",
-      "source": "L'Agefi",
-      "pubDate": "Fri, 04 Dec 2026 13:27:01 GMT",
-      "pubTs": 1796390821,
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNU0xrQ1RMekR2cDZJWmpFVFN1allxMkV2Zk9OWWJCZDBTdG1Ial9rekhxSUpYeHBhc1duNWlGdnhTNkMtWXdnXzQ5cGplbzk2Q1A3VDE1TnV6YnhPZlllbXd3OVdCNDlfYkxJMFV1RGZGUkRWSW9zVWs0dTNXTnZlbHpGVDVaR29JN0tub21GVUJUd3hTMVB5ZA?oc=5"
-    },
-    {
-      "id": "92c101c10c8fc681",
-      "theme": "IPO & IA Mondiale",
-      "tagCls": "b-purple",
-      "title": "OpenAI marque le pas sur sa croissance, Jensen Huang est assailli au Congrès américain, les valeurs IA s'enrhument, Soitec et STMicroelectronics chutent en Bourse - BFM Bourse",
-      "excerpt": "(BFM Bourse) - La jeune start-up d'IA ne parvient pas à accélérer sa croissance selon les informations du Wall Street Journal, ce qui ravive…",
-      "source": "BFM Bourse",
-      "pubDate": "Fri, 04 Dec 2026 11:14:24 GMT",
-      "pubTs": 1796382864,
-      "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxQWG5vRm1vT2p6X3cwNEdYNXFJZXdKV1FhdERucGExYlp0dVk4ZVRJVzM2TWQ5TGVReFF6Mzl2MU9NRU9LeDlCU0ZneU41d0ljSFNLVkFFX284bGVHY2Y5aFVSV0wzMVA5RE0yekJCRUFnenRLTHFnOUN0TGRFdE1TckRpdzN5T3BueGtTdV8tbF83SHlDVkxSV01wU2pYQ3pwejhTSlJJVGxDYXRLWDlYS3dMNjlmNTRSLVYwNEFXczhnX21BZ3liYml2d0I2MmVFemw2ZWNrMGxUSnc3bDU5TE1scnc4U1I5dGxGdXNWQ0NYMkF3ZkRxXzlyLWJJOGg1cGNUMVl1Qy1tMWtobXdyblRYR0g5RjBTVW55Q1RIaGVNQ29lY0dkWEQ3ZHZ1QnU4b1hTc1dCcVdTUEVQTWVSelN2cElReThLd2lBUEhaNGIyZw?oc=5"
+      "title": "Wall Street ouvre dans le désordre, Nvidia pèse à nouveau sur le Nasdaq - Les Echos",
+      "excerpt": "4 décembre (Reuters) - La Bourse de New York a ouvert en ordre dispersé vendredi, le Nasdaq étant de nouveau plombé par les inquiétudes liées à l'IA, Nvidia perdant plus de 7% après…",
+      "source": "Les Echos",
+      "pubDate": "Fri, 04 Dec 2026 14:55:24 GMT",
+      "pubTs": 1796396124,
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPYlZBMHg1dWx2dDZkLXdRYVd0RnZsYk9OOUpGZ2JKb0VmUWg2TXNjVnR5TDg4WHRkLWFSMTBRakV4NGkxY2RnWk5zUHFyc2lTUkZlSkMzOEdydkV4eU5YV2FZSWNIbGE3bzJRWVVmOHpzTUl4Yi1tU29zV0JLcUQtYW92NW5TN0htcDhjN1dEZDMwQ0o3V01CTkhta2h2ZmN2MGc5MUh5Z3hhZzZtaVRIaUptalpXZk1xQVRrQXNGSkRVOEJpeko1dVZHdzl5Y3FXSFo3ZUc1LW0?oc=5"
     }
   ],
   "notifiedIds": [
-    "13c3e74c8d6be447",
-    "e58f5c3ba11ecbc4",
-    "7d9a7c44bbb25404",
-    "e074f21415e4cbe0",
     "3020c9547e4d9816",
     "75dddc61dcf54ed5",
     "7acea9574c120914",
@@ -353,6 +349,10 @@
     "c65a781f0b6ea495",
     "fd6d184cc7525d62",
     "d952d704e3f3af0f",
-    "26f62b73bbd9d571"
+    "26f62b73bbd9d571",
+    "801f713fe081381b",
+    "df4c439eb55b33a0",
+    "a90486987d5fdb74",
+    "8ce87cd5d679c42e"
   ]
 }
