@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T13:28:01Z",
+  "updatedAt": "2026-12-05T21:24:34Z",
   "upcomingEarnings": [
     {
       "id": "earn_NYSE:BLK_20270121",
@@ -126,6 +126,28 @@
   ],
   "items": [
     {
+      "id": "08eb453a121033fa",
+      "theme": "Macro & Wall Street",
+      "tagCls": "b-amber",
+      "title": "Fed du 9 décembre : le graphique à lire après la décision sur les taux américains - https://www.leconseilpatrimoine.fr/",
+      "excerpt": "Mercredi, la Réserve fédérale doit dévoiler ses projections trimestrielles. Une nouvelle médiane pour 2027 peut compter pour les marchés, même si le taux directeur reste inchangé.",
+      "source": "https://www.leconseilpatrimoine.fr/",
+      "pubDate": "Sat, 05 Dec 2026 20:02:27 GMT",
+      "pubTs": 1796500947,
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQ0lnY3c2X0YzQkNzVXZDbXkwSGpNWmFmeXBsUnM4TkZCc3RaVm9rNjJRLTctaHVGZlBYNndlYU52NkFzZjY4RlFocXFUM2tQV3JncGdlQnBXYU1wUU5iOUVBNUZ4Q0hXa2RGMzdfMkd4OTlRbURCQkQtTkt4S3Y2ZWdLZmtyRGVCYmFncm0xSExnd0RKWWFMenZ0WGJQRU1HbHpraUlGSGxVVmlyazBVRDgyNkQ?oc=5"
+    },
+    {
+      "id": "31259703cc24279a",
+      "theme": "NVIDIA",
+      "tagCls": "b-purple",
+      "title": "Nvidia retarde son rapport trimestriel : L’affaire Jensen Huang dépasse désormais le PDG - Kingofgeek",
+      "excerpt": "Nvidia retarde son rapport trimestriel le 4 décembre. Explications sur les contrôles financiers, les exportations de puces et les conséquences possibles.",
+      "source": "Kingofgeek",
+      "pubDate": "Sat, 05 Dec 2026 18:10:46 GMT",
+      "pubTs": 1796494246,
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQWQ5N09Wbm8tT0xoZjRxdXhmbTlld1EtVndhSU5kUmZyNkpfbFVwRGNuTjAyTjU4cVBoU2dnRHowVnpSb2V0cnpONjFhUmNOcE43bkN5b196dV9URWdLUkl1WUNMaHoyWmswTWpHcUZZWW52TkxKd3FXeW5Zck5fcFBKT1FxZnhKLWxpclRacWhYeU9udW9XTWd5QmE?oc=5"
+    },
+    {
       "id": "801f713fe081381b",
       "theme": "IPO & IA Mondiale",
       "tagCls": "b-purple",
@@ -137,48 +159,37 @@
       "link": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxQLWJSbjVVc2dJa0VQa3BaM20tYlFPOXdxYjRRcFlLcllPc0VjV25zY19oelhvNTFieFBENzQ0Qm9iS2FYTXpWbTRDVEs2MUNEekl0bHVqYW9tSm1EVHpIYmp5bWFiQjNlNnJma2lpd2xRa1huZ0dvb2MtQ09mLThhYTZQSkNYcEVTQTl5ZFdGRlhXbk45NTdxaGZZcW82Tmt5REV1alBsUnc3aGJvV0Z0Q0JHR3RrLThfeHAtZTE2WktFdUhsSFgtWnpzek1tcnd2M3hSalZjRlVmaTY1b3RlcWxybTZzSlRveWdJT2hNNndFVm02TXR6RkJvWWxkZzhWQjJzYVV3VnNBRk11UmVpSUQwSDNoUFpndk83QWNVZEVCcVh2V3NVQlRrVjU0RGJOS1k1MXVaU3UxQ05PM2lmMHk3X3NsUGFQMFFQRi1XOE90VlExRWJrTVlZak5TN2VXbXhXcWpjLXBuQ1RaTm5iUzYzUzVWTzUwVVp5Zg?oc=5"
     },
     {
-      "id": "df4c439eb55b33a0",
-      "theme": "Microsoft",
-      "tagCls": "b-blue",
-      "title": "Microsoft publie son guide de l'IA pour les écoles - Brief IA",
-      "excerpt": "OpenAI et Anthropic ont indiqué qu'ils discutaient aussi d'accords de sécurité et de confidentialité avec le syndicat américain des enseignants. Mais Google, principal fournisseur…",
-      "source": "Brief IA",
-      "pubDate": "Sat, 05 Dec 2026 10:09:09 GMT",
-      "pubTs": 1796465349,
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOU3hpQk1iUTlHU09fYnF4U25NLS1nWG1lc2xIVGZ1VDZPNFZfYVl0dUk0ZWxaaXdVdWQ4d2FVSjJqR0ZSaS1KSk1zdGd4bjN1emh6TkRZZ3R6NDNTcTFFbkhvc3VrUDRDV0J6QWNkaXNZcU1QdEFwRG9IUmMtdEQ2MjhOcTRlWl9B?oc=5"
-    },
-    {
       "id": "a90486987d5fdb74",
       "theme": "Semi-conducteurs (TSMC / ASML)",
       "tagCls": "b-blue",
       "title": "TSMC annonce 100 milliards de dollars d'investissements supplémentaires aux USA - Zonebourse",
-      "excerpt": "Le patron du géant des semi-conducteurs TSMC, C.C. Wei, a annoncé vendredi que l'entreprise taïwanaise allait investir 100 milliards de dollars supplémentaires dans la construction…",
+      "excerpt": "Le patron du géant des puces électronique TSMC a annoncé vouloir investir 100 milliards de dollars de plus que prévu pour son gigantesque campus installé en Arizona.",
       "source": "Zonebourse",
       "pubDate": "Sat, 05 Dec 2026 10:04:25 GMT",
       "pubTs": 1796465065,
       "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUkVTYUxYMGxxV3ZSY1JpZ2s4V01fMzllODVNUTBlQ2hvcktLQndfcU5PcnlDcDNxRnVaVXI5N0twMTRSYlE0MXp0WDdfZ213U1Y1b2lnQllxMDZ6Smx2Y1VFV055WDd1bDdWRFZqREVEQk83RDdCZHBSNlNZZFJFSWVFSGNGUEVKUnp0NkY4SkN5ZGo5LXFXZDUzSHBzUEcwelFpTFMzZE54QXAwbm1HNkx5clhrNElIUlZyWHZrZUkwZ0l4M0FJNm5QTVExSXZFdlZiOFpyZw?oc=5"
     },
     {
+      "id": "e36c3df4725fc930",
+      "theme": "BYD",
+      "tagCls": "b-green",
+      "title": "Price to earnings forward de Beyond Discovery Limited – ASX:BYD - TradingView",
+      "excerpt": "Beyond Discovery Limited: Actualités, news et informations Action Beyond Discovery Limited | BYD | AU0000506289 | Australian S.E.",
+      "source": "TradingView",
+      "pubDate": "Sat, 05 Dec 2026 08:21:57 GMT",
+      "pubTs": 1796458917,
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOX3J5RHJhU0V3N2xudEJQYzU3WS1Va3pycmtaYXdDYldfUExKS0J5Q2JLUE1uOHNwTnVMbjZTSXJVZkhfVVJxcjBOeDRiTDVHVUpmRGZWRElvSHdCcHU5R2FLSnNNV0lkVnhnOW5CalppbzhhZE13c0xrSlo4b3g5MWlfb2QyMnltVzBmUWVuSzJ5UGJ5TW9PMmdYYw?oc=5"
+    },
+    {
       "id": "8ce87cd5d679c42e",
       "theme": "Macro & Wall Street",
       "tagCls": "b-amber",
       "title": "Bourse : Wall Street décroche, le monde rebondit - Le Revenu",
-      "excerpt": "Les principaux indices de Wall Street ont rebondi lundi, le repli des prix du pétrole ayant apaisé les inquiétudes des investisseurs après les ventes massives de la semaine…",
+      "excerpt": "Les marchés américains tentent de se redresser après plusieurs séances difficiles pour les valeurs technologiques. Les investisseurs attendent les résultats des élections de…",
       "source": "Le Revenu",
       "pubDate": "Sat, 05 Dec 2026 06:09:00 GMT",
       "pubTs": 1796450940,
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNS2Zybnd2UGRKS1Zsak10bjU5WEoyTERnX2YyVi0ydVVlTUdvLWIwZEpTWGNNTEowU1Ayd2p4MENYeWNBN2JKQkRFYzhjcXRxVGNDVGY2MExqeklIX1R1emRoSDBnd0YtUFVoVnNFVTdsVHR6Nkt5aklRWVpYdU9hdWU4anVwNk90Wk5pU1h5MA?oc=5"
-    },
-    {
-      "id": "fd6d184cc7525d62",
-      "theme": "Macro & Wall Street",
-      "tagCls": "b-amber",
-      "title": "Décision de la Fed le 9 décembre : le bitcoin avant le CPI - CryptoTicker.io",
-      "excerpt": "Le Bitcoin évolue en légère hausse avant la décision de politique monétaire de la Réserve fédérale américaine (Fed), un rendez-vous très attendu par les investisseurs. Les marchés…",
-      "source": "CryptoTicker.io",
-      "pubDate": "Sat, 05 Dec 2026 03:38:19 GMT",
-      "pubTs": 1796441899,
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTFZVTmlhX3hjaUVtbVl4SE5BdWNRN29nbl9zYmU2NW1VVGRmYTRtRUFVZHRVX2xYQnNHWG42SGw0bDNWc1phckNTS0xmWkxRZ0M0dEtTY2VqbG4wMHI5NVdCdGVsTGx4OWtieVFvakl1dGMzU0FvYkdvN3BGOFJOaXZXUnpFcmU3YktFNnhYeVJKUQ?oc=5"
     },
     {
       "id": "c65a781f0b6ea495",
@@ -190,23 +201,9 @@
       "pubDate": "Fri, 04 Dec 2026 23:20:00 GMT",
       "pubTs": 1796426400,
       "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNZ1FpcjhlWHppSmRILXExWjZELWE1OVVYN1ZmelVSQmZzY0lVa0tQR0J2cGd2WXI4Vm9EbEJJSzlHWUdCRjR1SHR1d1RpNmotSml3cFk4Z0Z4Z1ROS1hZUzRwa2wtUllqZDBhZGxvMU5hLW1SNlRHSFg1dWhBRHJqZzNGeXBkTk9HdW1YcFp4RTlyaDdRUUVQSUdNbk80SWVWMmdNUXN3RUJEaE5ROHRBN2RUWE1WNzRxSDVfMl9Ld19NeTkwUmxqbUdsLTZPbC0zRHhuYnMtYWhFSHAtVWZ1X3RlTkhSOWltR2JQalprdVMtWVJMMC0wMTl5TWNTYldyY05kNHJRal9UTU1fS3otY2tHNktIVWFvTmRpLXliOGFoOURXOUhhNmM4ZnhTTy0tR1Q5cVFHLVdxWVoyZm1manhB?oc=5"
-    },
-    {
-      "id": "ebe1eaad22c0bdc2",
-      "theme": "NVIDIA",
-      "tagCls": "b-purple",
-      "title": "Wall Street ouvre dans le désordre, Nvidia pèse à nouveau sur le Nasdaq - Les Echos",
-      "excerpt": "4 décembre (Reuters) - La Bourse de New York a ouvert en ordre dispersé vendredi, le Nasdaq étant de nouveau plombé par les inquiétudes liées à l'IA, Nvidia perdant plus de 7% après…",
-      "source": "Les Echos",
-      "pubDate": "Fri, 04 Dec 2026 14:55:24 GMT",
-      "pubTs": 1796396124,
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPYlZBMHg1dWx2dDZkLXdRYVd0RnZsYk9OOUpGZ2JKb0VmUWg2TXNjVnR5TDg4WHRkLWFSMTBRakV4NGkxY2RnWk5zUHFyc2lTUkZlSkMzOEdydkV4eU5YV2FZSWNIbGE3bzJRWVVmOHpzTUl4Yi1tU29zV0JLcUQtYW92NW5TN0htcDhjN1dEZDMwQ0o3V01CTkhta2h2ZmN2MGc5MUh5Z3hhZzZtaVRIaUptalpXZk1xQVRrQXNGSkRVOEJpeko1dVZHdzl5Y3FXSFo3ZUc1LW0?oc=5"
     }
   ],
   "notifiedIds": [
-    "3020c9547e4d9816",
-    "75dddc61dcf54ed5",
-    "7acea9574c120914",
     "49e388f1f26488bd",
     "61f5e87790ee54fe",
     "ee6d601f0e258e1b",
@@ -353,6 +350,9 @@
     "801f713fe081381b",
     "df4c439eb55b33a0",
     "a90486987d5fdb74",
-    "8ce87cd5d679c42e"
+    "8ce87cd5d679c42e",
+    "08eb453a121033fa",
+    "31259703cc24279a",
+    "e36c3df4725fc930"
   ]
 }
