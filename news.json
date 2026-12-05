@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T23:10:21Z",
+  "updatedAt": "2026-12-05T04:17:37Z",
   "upcomingEarnings": [
     {
       "id": "earn_NYSE:BLK_20270121",
@@ -94,7 +94,7 @@
   ],
   "majorMoves": [
     {
-      "id": "move_drop_NASDAQ:MSTR_20261204",
+      "id": "move_drop_NASDAQ:MSTR_20261205",
       "tv": "NASDAQ:MSTR",
       "name": "Strategy A",
       "weight": "2,0 %",
@@ -104,7 +104,7 @@
       "kind": "drop"
     },
     {
-      "id": "move_drop_NASDAQ:AMD_20261204",
+      "id": "move_drop_NASDAQ:AMD_20261205",
       "tv": "NASDAQ:AMD",
       "name": "AMD",
       "weight": "18,4 %",
@@ -114,7 +114,7 @@
       "kind": "drop"
     },
     {
-      "id": "move_drop_NASDAQ:NVDA_20261204",
+      "id": "move_drop_NASDAQ:NVDA_20261205",
       "tv": "NASDAQ:NVDA",
       "name": "NVIDIA",
       "weight": "13,0 %",
@@ -126,59 +126,48 @@
   ],
   "items": [
     {
-      "id": "1ab79d0dc67e670f",
-      "theme": "IPO & IA Mondiale",
-      "tagCls": "b-purple",
-      "title": "Le créateur de ChatGPT tente d'accélérer les rentrées d'argent avant l'IPO - Zonebourse",
-      "excerpt": "San Francisco - OpenAI, le créateur de ChatGPT, a demandé à ses salariés de privilégier le chiffre d'affaires à court terme plutôt que le nombre d'utilisateurs, face à des ventes…",
-      "source": "Zonebourse",
-      "pubDate": "Fri, 04 Dec 2026 22:24:17 GMT",
-      "pubTs": 1796423057,
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdzNpQzI5WXB6Wl8yYURmWDYyYzNaaXdpdk5PRldTX1VBT3Z4dEZWejZuNm42ZmgyWGI1Yno1b1FUbXY5WGhqVkVNcmVtWmlZRWZBSTFhVTlVdVY1NndLQmhlS2xDRGRWLWZmVU1Mb01TMi10SDUwTnYyNjRmcTVZdTl2N2lXaHd3Z2x2UjVuRVFiRkF2MGVCR29CaFBndEpnTjhrUzd4ZUNNUjlVdi1vcFNJbUxvRzZwd00zWG9GUThBeXhNSlk4UnNmWjZkZlg5?oc=5"
+      "id": "c65a781f0b6ea495",
+      "theme": "Xiaomi",
+      "tagCls": "b-green",
+      "title": "Le Xiaomi 18, modèle phare de la marque, se dévoile dans des fuites de résultats de benchmarks, les premières images de prise en main et des portraits professionnels signés Leica - Notebookcheck.fr",
+      "excerpt": "Moins de 24 heures après l’annonce officielle du Xiaomi 18, de nouvelles photos prises avec le smartphone ont fait leur apparition en ligne. Cette fois, deux photographes…",
+      "source": "Notebookcheck.fr",
+      "pubDate": "Sat, 05 Dec 2026 03:47:01 GMT",
+      "pubTs": 1796442421,
+      "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNZ1FpcjhlWHppSmRILXExWjZELWE1OVVYN1ZmelVSQmZzY0lVa0tQR0J2cGd2WXI4Vm9EbEJJSzlHWUdCRjR1SHR1d1RpNmotSml3cFk4Z0Z4Z1ROS1hZUzRwa2wtUllqZDBhZGxvMU5hLW1SNlRHSFg1dWhBRHJqZzNGeXBkTk9HdW1YcFp4RTlyaDdRUUVQSUdNbk80SWVWMmdNUXN3RUJEaE5ROHRBN2RUWE1WNzRxSDVfMl9Ld19NeTkwUmxqbUdsLTZPbC0zRHhuYnMtYWhFSHAtVWZ1X3RlTkhSOWltR2JQalprdVMtWVJMMC0wMTl5TWNTYldyY05kNHJRal9UTU1fS3otY2tHNktIVWFvTmRpLXliOGFoOURXOUhhNmM4ZnhTTy0tR1Q5cVFHLVdxWVoyZm1manhB?oc=5"
     },
     {
-      "id": "2152e3903ec2a149",
-      "theme": "Semi-conducteurs (TSMC / ASML)",
-      "tagCls": "b-blue",
-      "title": "Puces électroniques : TSMC annonce 100 milliards de dollars d'investissements supplémentaires aux États-Unis - Le Figaro",
-      "excerpt": "Le patron du géant des semi-conducteurs a annoncé vendredi que l’entreprise taïwanaise allait investir 100 milliards de dollars supplémentaires dans la construction de sites de…",
-      "source": "Le Figaro",
-      "pubDate": "Fri, 04 Dec 2026 22:05:15 GMT",
-      "pubTs": 1796421915,
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNZ205SmpmTTd3T1IwYlp0ckNHVHpoUERfRkYwemVqZHhwS1NRZ2dpVk1yUWRPZlVtQm90U0RQZXcxMUJWUVNOcFY0T0RiS21SeGZGWlVIVXlMMjV2N2RhanNLYUFmVjdKXzJPNDRrRnV1RjFtLTZrU0o2YzBCbThHbGdVSnF3OFBWNkRXYnBnMmlWay03dUIzQlhmVlNmSFlsd0hXdFFRdXFFdUcxVGI3NVdiaXdSQ3lnZkxMS21PZTVNWXBTMWhnQldkUVJrWExzVXlvR2RicFN5QnZ1Q1BTSmV6N1NXQTNFY0ZQX29B?oc=5"
-    },
-    {
-      "id": "e23317cbefcc8138",
+      "id": "fd6d184cc7525d62",
       "theme": "Macro & Wall Street",
       "tagCls": "b-amber",
-      "title": "Bourse: Wall Street finit dans le rouge - Les Affaires",
-      "excerpt": "La Bourse de New York a clôturé en net recul vendredi, tirée vers le bas par le secteur technologique, dont les difficultés s'accumulent, entre scandale Nvidia et inquiétudes…",
-      "source": "Les Affaires",
-      "pubDate": "Fri, 04 Dec 2026 21:53:00 GMT",
-      "pubTs": 1796421180,
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdWFxeUprb2xPbUlZR1VHcUJkd0RrLWh0QTJGVmxESnZuTHo5OE5GNmV0UGJKVHFDaG82YnRTUmlqLXN0blcweEN1WmhjZnNxRlpJOWZuLThuajBSR0NCNGJzcVJhcUlidnl5aFdaLWFERXFMRVgtd3J1TUhvWDlYV1Z6RUdYandJbjFzdnJzTkhUaUVDUzhObDVwVnJNdw?oc=5"
+      "title": "Décision de la Fed le 9 décembre : le bitcoin avant le CPI - CryptoTicker.io",
+      "excerpt": "Le Bitcoin évolue en légère hausse avant la décision de politique monétaire de la Réserve fédérale américaine (Fed), un rendez-vous très attendu par les investisseurs. Les marchés…",
+      "source": "CryptoTicker.io",
+      "pubDate": "Sat, 05 Dec 2026 03:38:19 GMT",
+      "pubTs": 1796441899,
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTFZVTmlhX3hjaUVtbVl4SE5BdWNRN29nbl9zYmU2NW1VVGRmYTRtRUFVZHRVX2xYQnNHWG42SGw0bDNWc1phckNTS0xmWkxRZ0M0dEtTY2VqbG4wMHI5NVdCdGVsTGx4OWtieVFvakl1dGMzU0FvYkdvN3BGOFJOaXZXUnpFcmU3YktFNnhYeVJKUQ?oc=5"
     },
     {
       "id": "9fee1d0bf7ce3d63",
       "theme": "NVIDIA • IPO & IA",
       "tagCls": "b-purple",
       "title": "NVIDIA Cours Action NVDA, Cotation Bourse NASDAQ - Boursorama",
-      "excerpt": "par Noel Randewich et Avinash P Wall Street a terminé la séance de mercredi sur une note mitigée, alors que Nvidia et d'autres valeurs liées à l'IA reculaient, tandis qu'Amgen…",
+      "excerpt": "(ABC Bourse) - Le retour de Jensen Huang à la tête de Nvidia provoque une envolée spectaculaire à Wall Street ce lundi 23 novembre 2026. Après plusieu - 23/11/2026…",
       "source": "Boursorama",
-      "pubDate": "Fri, 04 Dec 2026 20:44:48 GMT",
-      "pubTs": 1796417088,
+      "pubDate": "Sat, 05 Dec 2026 01:37:33 GMT",
+      "pubTs": 1796434653,
       "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1FY3p6cDdaTUwxUFkxZjNJcjdVd1YtTnJocUg0eEJhYjBhTUNsemQtbWVaMFh3TVVKRFBuQ203c2ZyNzdDMVpoOXU2YXpTNjg?oc=5"
     },
     {
-      "id": "377c816c67baa80d",
-      "theme": "Macro & Wall Street",
-      "tagCls": "b-amber",
-      "title": "Marchés à surveiller : Nasdaq 100, EUR/USD et bitcoin avant la Fed - XTB.com",
-      "excerpt": "",
-      "source": "XTB.com",
-      "pubDate": "Fri, 04 Dec 2026 17:45:00 GMT",
-      "pubTs": 1796406300,
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYW5pNWxuMzVxTk1NaEx0bVJIWEo2N0Y1QlhZMk00V1RSeHlXTm1ReDVzU3Fsa3hUSlUzdXNoZFVCa3NXclVmeVJPWlhkNHp5dTFuenNWY09hajlVcEdYSkNfRGUxa3pjSlBjbzZNY3VNLW9CdVc2UDIxSzNiekhOTDJzejcwOFF5NjI5bnlRYlc?oc=5"
+      "id": "d952d704e3f3af0f",
+      "theme": "Semi-conducteurs (TSMC / ASML)",
+      "tagCls": "b-blue",
+      "title": "TSMC affirme que son investissement officiel en Arizona reste de 265 milliards de dollars, après que Trump a évoqué un engagement de 365 milliards - Zonebourse Suisse",
+      "excerpt": "La société taïwanaise TSMC 2330.TW a déclaré n'avoir pas augmenté son investissement dans un site de production de puces en Arizona, précisant que le chiffre de 100 milliards de…",
+      "source": "Zonebourse Suisse",
+      "pubDate": "Sat, 05 Dec 2026 00:49:04 GMT",
+      "pubTs": 1796431744,
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOenVfS09xOGdwbjcwOEl0OWZIckZNTzFJMVZUQjNUMzBheFNhbVUtQ3FsZVBZNTZGRkV1N3NlbGhIYnNyTkhWdWNUNWhGSlBTd25wVWZhcUJET20zdFZsS2YwVmZmcHhaMnVkWWR1NUFESUd2VFV0ZW9lZk1yWE1Cd0dMVXgxN1h5QXNJekpUOEZPM1NaN21WQlFUV2RmanJ5YUZrNzA4UW95SUZuZk1FbkdOQmFZcTJpNGJkUlRiRXQ5RTNDZ2JYd0tIOUNUOE82RmFlN1hzSzcxUmpYMDFXR29mWTNNTV9yS091MXNNTW4?oc=5"
     },
     {
       "id": "50cbef3a69d7ab13",
@@ -190,6 +179,17 @@
       "pubDate": "Fri, 04 Dec 2026 15:29:00 GMT",
       "pubTs": 1796398140,
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdXF1UEV0M0hOb24yZXh3X1NsMWdtYk1iWnhRNEVLZTY5eTZkMUMwdHAyNVc0ZnhXOS1PQk1JUTVlMWhTa1JFTFBqODFVUXRWWkN0dzVjSUlPR1RyUTd5V2FnVHJBZG55dFZYcl9KTFg3blpDbkREZlhLQVhod3pYbk91R050ZlYyQWNuSXlLWXFpX0hEcWo4eUNXdWNrUEl4VzlEbk9fTk95LVpmaGh6RWI1TlY4d0VLZkRnZURtdw?oc=5"
+    },
+    {
+      "id": "26f62b73bbd9d571",
+      "theme": "Macro & Wall Street",
+      "tagCls": "b-amber",
+      "title": "Wall Street aimante les épargnants européens, ruée record sur les ETF - L'Agefi",
+      "excerpt": "",
+      "source": "L'Agefi",
+      "pubDate": "Fri, 04 Dec 2026 13:27:01 GMT",
+      "pubTs": 1796390821,
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNU0xrQ1RMekR2cDZJWmpFVFN1allxMkV2Zk9OWWJCZDBTdG1Ial9rekhxSUpYeHBhc1duNWlGdnhTNkMtWXdnXzQ5cGplbzk2Q1A3VDE1TnV6YnhPZlllbXd3OVdCNDlfYkxJMFV1RGZGUkRWSW9zVWs0dTNXTnZlbHpGVDVaR29JN0tub21GVUJUd3hTMVB5ZA?oc=5"
     },
     {
       "id": "92c101c10c8fc681",
@@ -204,13 +204,6 @@
     }
   ],
   "notifiedIds": [
-    "111d090300bc5698",
-    "move_drop_NASDAQ:GOOGL_20261125",
-    "c320de58bef2dfe4",
-    "dd25183048086152",
-    "f4899e1e8464f842",
-    "f33a549fe577ad65",
-    "318c6b71383a9eff",
     "13c3e74c8d6be447",
     "e58f5c3ba11ecbc4",
     "7d9a7c44bbb25404",
@@ -353,6 +346,13 @@
     "2152e3903ec2a149",
     "e23317cbefcc8138",
     "377c816c67baa80d",
-    "92c101c10c8fc681"
+    "92c101c10c8fc681",
+    "move_drop_NASDAQ:MSTR_20261205",
+    "move_drop_NASDAQ:AMD_20261205",
+    "move_drop_NASDAQ:NVDA_20261205",
+    "c65a781f0b6ea495",
+    "fd6d184cc7525d62",
+    "d952d704e3f3af0f",
+    "26f62b73bbd9d571"
   ]
 }
