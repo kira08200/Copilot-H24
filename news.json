@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T02:29:31Z",
+  "updatedAt": "2026-12-06T10:45:08Z",
   "upcomingEarnings": [
     {
       "id": "earn_NYSE:BLK_20270121",
@@ -126,26 +126,48 @@
   ],
   "items": [
     {
-      "id": "ce7475a92bdd99a8",
+      "id": "9d627e6c1960075f",
       "theme": "Macro & Wall Street",
       "tagCls": "b-amber",
-      "title": "Emploi américain: derniers chiffres clés avant la décision de la Fed - L'Echo",
-      "excerpt": "Ce vendredi, le Bureau of Labor Statistics (BLS) publie les chiffres de l’emploi aux États-Unis. La Fed aura alors toutes les cartes en main pour actualiser ses taux.",
-      "source": "L'Echo",
-      "pubDate": "Sun, 06 Dec 2026 02:02:05 GMT",
-      "pubTs": 1796522525,
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNWpvX2gtbjNlZlFGNW9VRkw2bFJKYWl0MHNLTWNnMWNWWU1fUktDTWNYNDdHaW9kNDY1WEg1SjFlUWpLYnRBRDZ1T1ZHb1lrMlRDcmthbERaSUdCSEJKd3NUVU9RZDl1NTB3NVZNSlVmMl9USjcwUWxQMnI0X3VIOWxmd2FvX1ItMGUxbXYtNzRrSTRjdEtXdVhsTzdJNUplZFhPMDM3d0RGQ0N3QjIyMVR2Q2g4ajdZTUM3LTByVGt3Tmt6emc?oc=5"
+      "title": "Bourse : Wall Street élargit ses horaires pour proposer des négociations presque 24h sur 24 - Le Figaro",
+      "excerpt": "Jusqu’alors, la séance boursière classique ne durait que de 9h30 à 16h. Toutefois, un système d’horaires élargis permettait de continuer à investir entre 4h du matin et 20h.",
+      "source": "Le Figaro",
+      "pubDate": "Sun, 06 Dec 2026 09:45:03 GMT",
+      "pubTs": 1796550303,
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQd2x2RjBYaGlKdUhFS29lV1cxUVhZdW9hOURkV2k3b1ptTGNMZjNaeHFnbW9VTUZGZ2VDV2JhYm51WHFYTnBaYklMZVNxN1pPOVdVcElYTC1DVHVFak1CYVdTa29SbUc2al9KZTVqV3g5RzAxcDBncE5iM2NHU1lmRVZMOXVwTGQ3M1dNRzZLVW5yb291RFhqTDVGRlFDM0xTaC1ETUxPNXVEZ1RkaXd2UENZRzNkdTUyMjZaUXpWZXhzRVh2WjdpWXZYdw?oc=5"
     },
     {
-      "id": "a11c7023685cbee6",
+      "id": "a710dbd58f26725b",
+      "theme": "Microsoft",
+      "tagCls": "b-blue",
+      "title": "Microsoft Teams : une IA avec un visage humain pourrait bientôt animer vos réunions - Le Café du Geek",
+      "excerpt": "Microsoft prépare une nouvelle fonction IA pour Teams. Son rôle : analyser les réunions en direct, repérer les questions sans réponse ou les signes d’incompréhension, puis…",
+      "source": "Le Café du Geek",
+      "pubDate": "Sun, 06 Dec 2026 09:00:50 GMT",
+      "pubTs": 1796547650,
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPb3N4eDZubkpqbHllSG9DSlIxVGdPQXBER19zX2RkMzdpNngzQTNsSklKWTBWQnQ4eTNsdnJaTjJjQjNrNGN2UjJGbXIzeG9sOUl3cWdrWGo1cVI1Wm5fQjZ5Z013a0ZZWHdYUkNWZTUyMWlkakFJRXhFeUZ2RmVpeU1Cb3o4dXN4UUc0MzlueEczTVhBUUppVzNnT295dDVIWEZ5NWhBVmdaUQ?oc=5"
+    },
+    {
+      "id": "bd34817cb8b7b32e",
       "theme": "IPO & IA Mondiale",
       "tagCls": "b-purple",
-      "title": "OpenAI manque son objectif, les revenus bloqués à 50 milliards de dollars - Pasquale Pillitteri",
-      "excerpt": "Avant sa probable introduction en Bourse, OpenAI demande à ses salariés de se concentrer sur les revenus plutôt que sur l'augmentation du nombre d'utilisateurs. La société dirigée…",
-      "source": "Pasquale Pillitteri",
-      "pubDate": "Sat, 05 Dec 2026 22:49:02 GMT",
-      "pubTs": 1796510942,
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMmhidHM3dVItZDVlT3AyMXdLZmRmTy1OV2M1a3J3eTFSQWFkZHVFeUtOQTJKdnRFaVpRVEhhMGR6ekpUaV8xSmR5Z25ZQWt5eDZZSkFvcHpKTWJaWUZyakw1S0RvT1Y4eW5yUXFReDBiS2FhY291Q1htdFBBNDdKcjhzbWhKRThuaUh6cE94R3c?oc=5"
+      "title": "Revenu actualisé : OpenAI en fait son indicateur avant l’IPO - business-times.fr",
+      "excerpt": "",
+      "source": "business-times.fr",
+      "pubDate": "Sun, 06 Dec 2026 05:32:00 GMT",
+      "pubTs": 1796535120,
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8wb2JQcFpjbjNaQVh1aGhVUGtBMG8tSFFJVDk3cGFoZjBtMHZyUHRkYVZvMUJWXzVEXzgtQmo5ZGhvd3RWeUxqZnB4SkI3OFhaOWlFLTdhZlRYWFE3LWdOQ3hNb013dXBHWGxuYktGVmNmbkJLdXdN?oc=5"
+    },
+    {
+      "id": "08eb453a121033fa",
+      "theme": "Macro & Wall Street",
+      "tagCls": "b-amber",
+      "title": "Fed du 9 décembre : le graphique à lire après la décision sur les taux américains - https://www.leconseilpatrimoine.fr/",
+      "excerpt": "Mercredi, la Réserve fédérale doit dévoiler ses projections trimestrielles. Une nouvelle médiane pour 2027 peut compter pour les marchés, même si le taux directeur reste inchangé.",
+      "source": "https://www.leconseilpatrimoine.fr/",
+      "pubDate": "Sat, 05 Dec 2026 20:02:27 GMT",
+      "pubTs": 1796500947,
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQ0lnY3c2X0YzQkNzVXZDbXkwSGpNWmFmeXBsUnM4TkZCc3RaVm9rNjJRLTctaHVGZlBYNndlYU52NkFzZjY4RlFocXFUM2tQV3JncGdlQnBXYU1wUU5iOUVBNUZ4Q0hXa2RGMzdfMkd4OTlRbURCQkQtTkt4S3Y2ZWdLZmtyRGVCYmFncm0xSExnd0RKWWFMenZ0WGJQRU1HbHpraUlGSGxVVmlyazBVRDgyNkQ?oc=5"
     },
     {
       "id": "31259703cc24279a",
@@ -159,55 +181,29 @@
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQWQ5N09Wbm8tT0xoZjRxdXhmbTlld1EtVndhSU5kUmZyNkpfbFVwRGNuTjAyTjU4cVBoU2dnRHowVnpSb2V0cnpONjFhUmNOcE43bkN5b196dV9URWdLUkl1WUNMaHoyWmswTWpHcUZZWW52TkxKd3FXeW5Zck5fcFBKT1FxZnhKLWxpclRacWhYeU9udW9XTWd5QmE?oc=5"
     },
     {
-      "id": "801f713fe081381b",
-      "theme": "IPO & IA Mondiale",
-      "tagCls": "b-purple",
-      "title": "Marché : Seulement la moitié des titres restent au-dessus de leur première clôture après trois mois...L'ivresse des records de SpaceX et d'Anthropic masque la fragilité du marché des introductions en Bourse - BFM Bourse",
-      "excerpt": "(BFM Bourse) - Après plusieurs années de disette, le marché mondial des introductions en Bourse a renoué avec des montants records en 2026, porté par…",
-      "source": "BFM Bourse",
-      "pubDate": "Sat, 05 Dec 2026 11:00:00 GMT",
-      "pubTs": 1796468400,
-      "link": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxQLWJSbjVVc2dJa0VQa3BaM20tYlFPOXdxYjRRcFlLcllPc0VjV25zY19oelhvNTFieFBENzQ0Qm9iS2FYTXpWbTRDVEs2MUNEekl0bHVqYW9tSm1EVHpIYmp5bWFiQjNlNnJma2lpd2xRa1huZ0dvb2MtQ09mLThhYTZQSkNYcEVTQTl5ZFdGRlhXbk45NTdxaGZZcW82Tmt5REV1alBsUnc3aGJvV0Z0Q0JHR3RrLThfeHAtZTE2WktFdUhsSFgtWnpzek1tcnd2M3hSalZjRlVmaTY1b3RlcWxybTZzSlRveWdJT2hNNndFVm02TXR6RkJvWWxkZzhWQjJzYVV3VnNBRk11UmVpSUQwSDNoUFpndk83QWNVZEVCcVh2V3NVQlRrVjU0RGJOS1k1MXVaU3UxQ05PM2lmMHk3X3NsUGFQMFFQRi1XOE90VlExRWJrTVlZak5TN2VXbXhXcWpjLXBuQ1RaTm5iUzYzUzVWTzUwVVp5Zg?oc=5"
-    },
-    {
-      "id": "a90486987d5fdb74",
+      "id": "38e85e2c8d6551a5",
       "theme": "Semi-conducteurs (TSMC / ASML)",
       "tagCls": "b-blue",
-      "title": "TSMC annonce 100 milliards de dollars d'investissements supplémentaires aux USA - Zonebourse",
+      "title": "Le géant des puces TSMC dégaine 100 milliards de dollars d'investissements supplémentaires aux États-Unis - La Tribune",
       "excerpt": "Le patron du géant des puces électronique TSMC a annoncé vouloir investir 100 milliards de dollars de plus que prévu pour son gigantesque campus installé en Arizona.",
-      "source": "Zonebourse",
-      "pubDate": "Sat, 05 Dec 2026 10:04:25 GMT",
-      "pubTs": 1796465065,
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUkVTYUxYMGxxV3ZSY1JpZ2s4V01fMzllODVNUTBlQ2hvcktLQndfcU5PcnlDcDNxRnVaVXI5N0twMTRSYlE0MXp0WDdfZ213U1Y1b2lnQllxMDZ6Smx2Y1VFV055WDd1bDdWRFZqREVEQk83RDdCZHBSNlNZZFJFSWVFSGNGUEVKUnp0NkY4SkN5ZGo5LXFXZDUzSHBzUEcwelFpTFMzZE54QXAwbm1HNkx5clhrNElIUlZyWHZrZUkwZ0l4M0FJNm5QTVExSXZFdlZiOFpyZw?oc=5"
+      "source": "La Tribune",
+      "pubDate": "Sat, 05 Dec 2026 08:51:36 GMT",
+      "pubTs": 1796460696,
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPbXhtZmpCYWlPTjlXQUg4eF9TQTd4a1hxTl9wb3l6QXJfQURoQy02T0N6eUpraHdzbHdyVU0wanJld2ctWGpMZk1OcFFNNUh4cUxZMTBYMUR1NDI0dWJXUXREVXpubW5sbEJ2Mm1ZZjFDbDJnclhFOTlYUlBMd2tkemwwWktHREZSc21oVDROdzNlVW02enhGU3hsLUJ1ZGhQX2IwazR1RTVKcURPNkdmSi13bmxXcnlhR05JMHdsQkpCQ2I2WEY2dUoyVjFJcGF0eUpCb1J5bWtUNy1MMkdfb2hLclBENURoaFQxcEVuUlpXVUVmYkE?oc=5"
     },
     {
-      "id": "e36c3df4725fc930",
-      "theme": "BYD",
-      "tagCls": "b-green",
-      "title": "Price to earnings forward de Beyond Discovery Limited – ASX:BYD - TradingView",
-      "excerpt": "Beyond Discovery Limited: Actualités, news et informations Action Beyond Discovery Limited | BYD | AU0000506289 | Australian S.E.",
-      "source": "TradingView",
-      "pubDate": "Sat, 05 Dec 2026 08:21:57 GMT",
-      "pubTs": 1796458917,
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOX3J5RHJhU0V3N2xudEJQYzU3WS1Va3pycmtaYXdDYldfUExKS0J5Q2JLUE1uOHNwTnVMbjZTSXJVZkhfVVJxcjBOeDRiTDVHVUpmRGZWRElvSHdCcHU5R2FLSnNNV0lkVnhnOW5CalppbzhhZE13c0xrSlo4b3g5MWlfb2QyMnltVzBmUWVuSzJ5UGJ5TW9PMmdYYw?oc=5"
-    },
-    {
-      "id": "8ce87cd5d679c42e",
-      "theme": "Macro & Wall Street",
-      "tagCls": "b-amber",
-      "title": "Bourse : Wall Street décroche, le monde rebondit - Le Revenu",
-      "excerpt": "Les marchés américains tentent de se redresser après plusieurs séances difficiles pour les valeurs technologiques. Les investisseurs attendent les résultats des élections de…",
+      "id": "50cbef3a69d7ab13",
+      "theme": "IPO & IA Mondiale",
+      "tagCls": "b-purple",
+      "title": "L’IPO d’Anthropic rapporte 60 millions de dollars à la ville New York - Le Revenu",
+      "excerpt": "Les bénéfices de Wall Street, soutenus par les investissements dans les entreprises d'IA, ont atteint 45,9 milliards de dollars au cours des six premiers mois de l'année, en hausse…",
       "source": "Le Revenu",
-      "pubDate": "Sat, 05 Dec 2026 06:09:00 GMT",
-      "pubTs": 1796450940,
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNS2Zybnd2UGRKS1Zsak10bjU5WEoyTERnX2YyVi0ydVVlTUdvLWIwZEpTWGNNTEowU1Ayd2p4MENYeWNBN2JKQkRFYzhjcXRxVGNDVGY2MExqeklIX1R1emRoSDBnd0YtUFVoVnNFVTdsVHR6Nkt5aklRWVpYdU9hdWU4anVwNk90Wk5pU1h5MA?oc=5"
+      "pubDate": "Fri, 04 Dec 2026 15:29:00 GMT",
+      "pubTs": 1796398140,
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdXF1UEV0M0hOb24yZXh3X1NsMWdtYk1iWnhRNEVLZTY5eTZkMUMwdHAyNVc0ZnhXOS1PQk1JUTVlMWhTa1JFTFBqODFVUXRWWkN0dzVjSUlPR1RyUTd5V2FnVHJBZG55dFZYcl9KTFg3blpDbkREZlhLQVhod3pYbk91R050ZlYyQWNuSXlLWXFpX0hEcWo4eUNXdWNrUEl4VzlEbk9fTk95LVpmaGh6RWI1TlY4d0VLZkRnZURtdw?oc=5"
     }
   ],
   "notifiedIds": [
-    "6ef78ca38293cd6e",
-    "ffd58b4a1c2ac02d",
-    "05c2b280ff66366b",
-    "92f0a91ae98a328f",
     "716ae06c7c90b123",
     "470d9c290b6e7c00",
     "bab51a66ac22a64f",
@@ -353,6 +349,10 @@
     "move_drop_NASDAQ:AMD_20261206",
     "move_drop_NASDAQ:NVDA_20261206",
     "ce7475a92bdd99a8",
-    "a11c7023685cbee6"
+    "a11c7023685cbee6",
+    "9d627e6c1960075f",
+    "a710dbd58f26725b",
+    "bd34817cb8b7b32e",
+    "38e85e2c8d6551a5"
   ]
 }
