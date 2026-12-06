@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T10:45:08Z",
+  "updatedAt": "2026-12-06T18:53:30Z",
   "upcomingEarnings": [
     {
       "id": "earn_NYSE:BLK_20270121",
@@ -8,7 +8,7 @@
       "weight": "3,9 %",
       "timestamp": 1800532800,
       "dateStr": "21/01/2027",
-      "daysLeft": 46
+      "daysLeft": 45
     },
     {
       "id": "earn_NASDAQ:MSFT_20270126",
@@ -17,7 +17,7 @@
       "weight": "2,7 %",
       "timestamp": 1800964800,
       "dateStr": "26/01/2027",
-      "daysLeft": 51
+      "daysLeft": 50
     },
     {
       "id": "earn_NASDAQ:AMD_20270202",
@@ -26,7 +26,7 @@
       "weight": "18,4 %",
       "timestamp": 1801569600,
       "dateStr": "02/02/2027",
-      "daysLeft": 58
+      "daysLeft": 57
     },
     {
       "id": "earn_NASDAQ:GOOGL_20270202",
@@ -35,7 +35,7 @@
       "weight": "0,1 %",
       "timestamp": 1801569600,
       "dateStr": "02/02/2027",
-      "daysLeft": 58
+      "daysLeft": 57
     },
     {
       "id": "earn_NASDAQ:QCOM_20270203",
@@ -44,7 +44,7 @@
       "weight": "0,3 %",
       "timestamp": 1801656000,
       "dateStr": "03/02/2027",
-      "daysLeft": 59
+      "daysLeft": 58
     },
     {
       "id": "earn_NASDAQ:AAPL_20270204",
@@ -53,7 +53,7 @@
       "weight": "0,4 %",
       "timestamp": 1801742400,
       "dateStr": "04/02/2027",
-      "daysLeft": 60
+      "daysLeft": 59
     },
     {
       "id": "earn_NASDAQ:AMZN_20270204",
@@ -62,7 +62,7 @@
       "weight": "0,3 %",
       "timestamp": 1801742400,
       "dateStr": "04/02/2027",
-      "daysLeft": 60
+      "daysLeft": 59
     },
     {
       "id": "earn_NASDAQ:MSTR_20270210",
@@ -71,7 +71,7 @@
       "weight": "2,0 %",
       "timestamp": 1802260800,
       "dateStr": "10/02/2027",
-      "daysLeft": 66
+      "daysLeft": 65
     },
     {
       "id": "earn_XETR:ENR_20270211",
@@ -80,7 +80,7 @@
       "weight": "4,8 %",
       "timestamp": 1802347200,
       "dateStr": "11/02/2027",
-      "daysLeft": 67
+      "daysLeft": 66
     },
     {
       "id": "earn_NYSE:KO_20270216",
@@ -89,7 +89,7 @@
       "weight": "0,1 %",
       "timestamp": 1802779200,
       "dateStr": "16/02/2027",
-      "daysLeft": 72
+      "daysLeft": 71
     }
   ],
   "majorMoves": [
@@ -126,6 +126,61 @@
   ],
   "items": [
     {
+      "id": "d0b26224ba4005ca",
+      "theme": "IPO & IA Mondiale",
+      "tagCls": "b-purple",
+      "title": "SpaceX - Tesla : quel potentiel en Bourse dans le cas, probable, d’une méga-fusion ? - Capital.fr",
+      "excerpt": "",
+      "source": "Capital.fr",
+      "pubDate": "Sun, 06 Dec 2026 18:00:00 GMT",
+      "pubTs": 1796580000,
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNY2publJTVm4ySEwwd3VOa1VjMFZFRXhyampSWjNweDZ1elh0TEwxVUZnOFowZ1hCOXdYTDFKZEpERVA1TWRNMnQtdzZVODhicGN3VUNvRXpuWC1IS1JldTlvX0NobWJXOXlaS1YtbUlaRzBvYlZRSGVRazFhbXRLWGpScEhwNHlCM2c5OElCY3JLT0pvcWk1aTQ5MER0M3JmaUVvYnlQNDcyZkNFcTJrTkotWUpLYVNXTnJINm4yd0Nna3g4?oc=5"
+    },
+    {
+      "id": "e65e57aaef5dc96d",
+      "theme": "Microsoft",
+      "tagCls": "b-blue",
+      "title": "Microsoft lance Freehand, l'harness qui laisse le modèle décider - Pasquale Pillitteri",
+      "excerpt": "",
+      "source": "Pasquale Pillitteri",
+      "pubDate": "Sun, 06 Dec 2026 16:23:55 GMT",
+      "pubTs": 1796574235,
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQclRlbE1TQnNodHMzdnZJUmJMTTVFLUlXc2pPQk1qdnN1UFVIc2xrZEhKS1pTSGxGZW5DYWhTOW9yNkdpQ0NlUTZoZ243ejZ0cGtVQ2RKc1l0TDVYZTVYdl90LVdBcHpmWDM0MWRmTjhhdUtlSjNYbnBZaTByQmptU1RLTGdzRTBQdUxiOU1pYldOYWxvTUdv?oc=5"
+    },
+    {
+      "id": "14d3e8a5d55e51c9",
+      "theme": "Macro & Wall Street",
+      "tagCls": "b-amber",
+      "title": "La Fed a les cartes en main pour relancer un cycle de hausse de taux - L'Agefi",
+      "excerpt": "Malgré un très mauvais rapport sur les créations d’emplois pour novembre, la croissance et l’inflation aux Etats-Unis devraient amener le Comité monétaire de la Fed à remonter deux…",
+      "source": "L'Agefi",
+      "pubDate": "Sun, 06 Dec 2026 15:00:00 GMT",
+      "pubTs": 1796569200,
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQ2lCWmhpN1FZUXdtbjhIbFlOZVpmUkpIc1dzZkpCVGtKMmZBaXJVUGxSM2J2eGxxRy01eVdzclZuS2JlcXMyN3VnQVRRSGU4RWdGbWg3d2ZZZHp4Y3czVkZPOGtBNWZGOVFfWm82azgxRURNbVZ0T1h5UkthU29xVEpKVm5Dd20tMWZMZExZbDBZUXpxNWY4RkoyNkV0S1B4UExuNkxESmFhanR3ZUFDWA?oc=5"
+    },
+    {
+      "id": "bd3aef6f01eb0099",
+      "theme": "IPO & IA Mondiale",
+      "tagCls": "b-purple",
+      "title": "Authentic Brands Group prépare une introduction en bourse à New York valorisée entre 25 et 30 milliards de dollars - Investing.com France",
+      "excerpt": "L’exploitant de chaînes de prêt-à-porter Authentic Brands Group mandate des banques en vue d’une introduction en Bourse à New York, qui pourrait valoriser l’entreprise entre 25 et…",
+      "source": "Investing.com France",
+      "pubDate": "Sun, 06 Dec 2026 12:32:00 GMT",
+      "pubTs": 1796560320,
+      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQWnpIS1ZwUmdhei1CZmVwMGdHc3hsdzNVZVB1TnRlV2VibDNSRVE2UlMyY3BGTUlWWjVlUS03ZHVBNmxVeWNxQjZ0Qk5pS3l6T3BaOEtpNzlHTUVkNVZvbERjcUVKOUhCWnhLOHlnenZSamRWTlpvcWh1OEJjaUhoVENVU19tVVpmX0NDaHBEckdMSl9lRmg0cDNSSkR4c0RTSnFWLTJUMlBvTVVBWXE2bHcyUXVMcDJnaUFKaUhGY1dIMzRNMTRvUnJLVkMyLTd2ZU5MajFGcFBWd2VVMkZzMVJGNHY5WTJOYzRidjhKWFlYWHg4cmNxYWdvTFRBdmc?oc=5"
+    },
+    {
+      "id": "f61c6f640d5b7e11",
+      "theme": "Amazon",
+      "tagCls": "b-blue",
+      "title": "« Nous continuerons d'investir dans nos modèles, ça ne veut pas dire que les gens n'aimeront plus Anthropic et OpenAI », raconte le patron d'Amazon Web Services - Les Echos",
+      "excerpt": "",
+      "source": "Les Echos",
+      "pubDate": "Sun, 06 Dec 2026 11:10:00 GMT",
+      "pubTs": 1796555400,
+      "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNVGdYNzFWbEZ6RWxLM0stYlVRM1UwOEp5aGViQlNLNklFU1NXblpVel8teW9uNXJPUFgzVzkzYjhEMHp5eEtMdC0wc2d6Vjc4ZFF1eVJQVFN6UkVJREg5STczTzg4bW56MWNNQ1NSNGZRRHlpNWdhV0QwSm9LM3B1aXk2NDkta3VZNEd2eW5WQWk3cFlCQmtwQ1cwZ0J3VVBmSldKR0o4Z0xPZERIeEtjMlhjQldERktWOGZBc1ZreU5lUzZNZGd5TVU4UFhRQ3pRWmlYa2VxaC1WMlVCbzZKd2RjNDdLcU41cjU1cGdpa09fR29oaThDamNCRW9OeW9rdXBLTkdRbVFKN2VoRG1KbGF4ckNuUklhSjBkb3ZNcHp5akZlUnEzX3hJN2U?oc=5"
+    },
+    {
       "id": "9d627e6c1960075f",
       "theme": "Macro & Wall Street",
       "tagCls": "b-amber",
@@ -137,79 +192,18 @@
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQd2x2RjBYaGlKdUhFS29lV1cxUVhZdW9hOURkV2k3b1ptTGNMZjNaeHFnbW9VTUZGZ2VDV2JhYm51WHFYTnBaYklMZVNxN1pPOVdVcElYTC1DVHVFak1CYVdTa29SbUc2al9KZTVqV3g5RzAxcDBncE5iM2NHU1lmRVZMOXVwTGQ3M1dNRzZLVW5yb291RFhqTDVGRlFDM0xTaC1ETUxPNXVEZ1RkaXd2UENZRzNkdTUyMjZaUXpWZXhzRVh2WjdpWXZYdw?oc=5"
     },
     {
-      "id": "a710dbd58f26725b",
-      "theme": "Microsoft",
-      "tagCls": "b-blue",
-      "title": "Microsoft Teams : une IA avec un visage humain pourrait bientôt animer vos réunions - Le Café du Geek",
-      "excerpt": "Microsoft prépare une nouvelle fonction IA pour Teams. Son rôle : analyser les réunions en direct, repérer les questions sans réponse ou les signes d’incompréhension, puis…",
-      "source": "Le Café du Geek",
-      "pubDate": "Sun, 06 Dec 2026 09:00:50 GMT",
-      "pubTs": 1796547650,
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPb3N4eDZubkpqbHllSG9DSlIxVGdPQXBER19zX2RkMzdpNngzQTNsSklKWTBWQnQ4eTNsdnJaTjJjQjNrNGN2UjJGbXIzeG9sOUl3cWdrWGo1cVI1Wm5fQjZ5Z013a0ZZWHdYUkNWZTUyMWlkakFJRXhFeUZ2RmVpeU1Cb3o4dXN4UUc0MzlueEczTVhBUUppVzNnT295dDVIWEZ5NWhBVmdaUQ?oc=5"
-    },
-    {
-      "id": "bd34817cb8b7b32e",
-      "theme": "IPO & IA Mondiale",
-      "tagCls": "b-purple",
-      "title": "Revenu actualisé : OpenAI en fait son indicateur avant l’IPO - business-times.fr",
-      "excerpt": "",
-      "source": "business-times.fr",
-      "pubDate": "Sun, 06 Dec 2026 05:32:00 GMT",
-      "pubTs": 1796535120,
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8wb2JQcFpjbjNaQVh1aGhVUGtBMG8tSFFJVDk3cGFoZjBtMHZyUHRkYVZvMUJWXzVEXzgtQmo5ZGhvd3RWeUxqZnB4SkI3OFhaOWlFLTdhZlRYWFE3LWdOQ3hNb013dXBHWGxuYktGVmNmbkJLdXdN?oc=5"
-    },
-    {
-      "id": "08eb453a121033fa",
-      "theme": "Macro & Wall Street",
-      "tagCls": "b-amber",
-      "title": "Fed du 9 décembre : le graphique à lire après la décision sur les taux américains - https://www.leconseilpatrimoine.fr/",
-      "excerpt": "Mercredi, la Réserve fédérale doit dévoiler ses projections trimestrielles. Une nouvelle médiane pour 2027 peut compter pour les marchés, même si le taux directeur reste inchangé.",
-      "source": "https://www.leconseilpatrimoine.fr/",
-      "pubDate": "Sat, 05 Dec 2026 20:02:27 GMT",
-      "pubTs": 1796500947,
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQ0lnY3c2X0YzQkNzVXZDbXkwSGpNWmFmeXBsUnM4TkZCc3RaVm9rNjJRLTctaHVGZlBYNndlYU52NkFzZjY4RlFocXFUM2tQV3JncGdlQnBXYU1wUU5iOUVBNUZ4Q0hXa2RGMzdfMkd4OTlRbURCQkQtTkt4S3Y2ZWdLZmtyRGVCYmFncm0xSExnd0RKWWFMenZ0WGJQRU1HbHpraUlGSGxVVmlyazBVRDgyNkQ?oc=5"
-    },
-    {
-      "id": "31259703cc24279a",
+      "id": "a919aba93585e53f",
       "theme": "NVIDIA",
       "tagCls": "b-purple",
-      "title": "Nvidia retarde son rapport trimestriel : L’affaire Jensen Huang dépasse désormais le PDG - Kingofgeek",
-      "excerpt": "Nvidia retarde son rapport trimestriel le 4 décembre. Explications sur les contrôles financiers, les exportations de puces et les conséquences possibles.",
-      "source": "Kingofgeek",
-      "pubDate": "Sat, 05 Dec 2026 18:10:46 GMT",
-      "pubTs": 1796494246,
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQWQ5N09Wbm8tT0xoZjRxdXhmbTlld1EtVndhSU5kUmZyNkpfbFVwRGNuTjAyTjU4cVBoU2dnRHowVnpSb2V0cnpONjFhUmNOcE43bkN5b196dV9URWdLUkl1WUNMaHoyWmswTWpHcUZZWW52TkxKd3FXeW5Zck5fcFBKT1FxZnhKLWxpclRacWhYeU9udW9XTWd5QmE?oc=5"
-    },
-    {
-      "id": "38e85e2c8d6551a5",
-      "theme": "Semi-conducteurs (TSMC / ASML)",
-      "tagCls": "b-blue",
-      "title": "Le géant des puces TSMC dégaine 100 milliards de dollars d'investissements supplémentaires aux États-Unis - La Tribune",
-      "excerpt": "Le patron du géant des puces électronique TSMC a annoncé vouloir investir 100 milliards de dollars de plus que prévu pour son gigantesque campus installé en Arizona.",
-      "source": "La Tribune",
-      "pubDate": "Sat, 05 Dec 2026 08:51:36 GMT",
-      "pubTs": 1796460696,
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPbXhtZmpCYWlPTjlXQUg4eF9TQTd4a1hxTl9wb3l6QXJfQURoQy02T0N6eUpraHdzbHdyVU0wanJld2ctWGpMZk1OcFFNNUh4cUxZMTBYMUR1NDI0dWJXUXREVXpubW5sbEJ2Mm1ZZjFDbDJnclhFOTlYUlBMd2tkemwwWktHREZSc21oVDROdzNlVW02enhGU3hsLUJ1ZGhQX2IwazR1RTVKcURPNkdmSi13bmxXcnlhR05JMHdsQkpCQ2I2WEY2dUoyVjFJcGF0eUpCb1J5bWtUNy1MMkdfb2hLclBENURoaFQxcEVuUlpXVUVmYkE?oc=5"
-    },
-    {
-      "id": "50cbef3a69d7ab13",
-      "theme": "IPO & IA Mondiale",
-      "tagCls": "b-purple",
-      "title": "L’IPO d’Anthropic rapporte 60 millions de dollars à la ville New York - Le Revenu",
-      "excerpt": "Les bénéfices de Wall Street, soutenus par les investissements dans les entreprises d'IA, ont atteint 45,9 milliards de dollars au cours des six premiers mois de l'année, en hausse…",
-      "source": "Le Revenu",
-      "pubDate": "Fri, 04 Dec 2026 15:29:00 GMT",
-      "pubTs": 1796398140,
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdXF1UEV0M0hOb24yZXh3X1NsMWdtYk1iWnhRNEVLZTY5eTZkMUMwdHAyNVc0ZnhXOS1PQk1JUTVlMWhTa1JFTFBqODFVUXRWWkN0dzVjSUlPR1RyUTd5V2FnVHJBZG55dFZYcl9KTFg3blpDbkREZlhLQVhod3pYbk91R050ZlYyQWNuSXlLWXFpX0hEcWo4eUNXdWNrUEl4VzlEbk9fTk95LVpmaGh6RWI1TlY4d0VLZkRnZURtdw?oc=5"
+      "title": "Nvidia ne respecte pas la date limite de dépôt de son rapport trimestriel, invoquant des faiblesses - NHKニュース",
+      "excerpt": "Investing.com - Les actions Nvidia ont chuté de 6,5% vendredi après que Semafor a rapporté que le fabricant de puces devrait retarder le dépôt de son rapport trimestriel 10-Q…",
+      "source": "NHKニュース",
+      "pubDate": "Sun, 06 Dec 2026 05:06:33 GMT",
+      "pubTs": 1796533593,
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBubTlCWjNVaVZsSVpQNGtWb1VEOUJJTlpCOTJ3YWVYLW9ZLVhDUDlBeTh2cTZaSURzaVNwdDZNZUctcnVWV2poM3hiTGpzUHNnYTRNcEFXMHFSajdHQlVvX1lfM1c?oc=5"
     }
   ],
   "notifiedIds": [
-    "716ae06c7c90b123",
-    "470d9c290b6e7c00",
-    "bab51a66ac22a64f",
-    "d8e22f0bd38e5542",
-    "8d7a21857bb353e2",
-    "53714ebdce64bf41",
     "2ca3b720b23607b3",
     "f4f07c8ebb8eb12f",
     "e84d66f216e8030f",
@@ -353,6 +347,12 @@
     "9d627e6c1960075f",
     "a710dbd58f26725b",
     "bd34817cb8b7b32e",
-    "38e85e2c8d6551a5"
+    "38e85e2c8d6551a5",
+    "d0b26224ba4005ca",
+    "e65e57aaef5dc96d",
+    "14d3e8a5d55e51c9",
+    "bd3aef6f01eb0099",
+    "f61c6f640d5b7e11",
+    "a919aba93585e53f"
   ]
 }
