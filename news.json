@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T21:24:34Z",
+  "updatedAt": "2026-12-06T02:29:31Z",
   "upcomingEarnings": [
     {
       "id": "earn_NYSE:BLK_20270121",
@@ -94,7 +94,7 @@
   ],
   "majorMoves": [
     {
-      "id": "move_drop_NASDAQ:MSTR_20261205",
+      "id": "move_drop_NASDAQ:MSTR_20261206",
       "tv": "NASDAQ:MSTR",
       "name": "Strategy A",
       "weight": "2,0 %",
@@ -104,7 +104,7 @@
       "kind": "drop"
     },
     {
-      "id": "move_drop_NASDAQ:AMD_20261205",
+      "id": "move_drop_NASDAQ:AMD_20261206",
       "tv": "NASDAQ:AMD",
       "name": "AMD",
       "weight": "18,4 %",
@@ -114,7 +114,7 @@
       "kind": "drop"
     },
     {
-      "id": "move_drop_NASDAQ:NVDA_20261205",
+      "id": "move_drop_NASDAQ:NVDA_20261206",
       "tv": "NASDAQ:NVDA",
       "name": "NVIDIA",
       "weight": "13,0 %",
@@ -126,15 +126,26 @@
   ],
   "items": [
     {
-      "id": "08eb453a121033fa",
+      "id": "ce7475a92bdd99a8",
       "theme": "Macro & Wall Street",
       "tagCls": "b-amber",
-      "title": "Fed du 9 décembre : le graphique à lire après la décision sur les taux américains - https://www.leconseilpatrimoine.fr/",
-      "excerpt": "Mercredi, la Réserve fédérale doit dévoiler ses projections trimestrielles. Une nouvelle médiane pour 2027 peut compter pour les marchés, même si le taux directeur reste inchangé.",
-      "source": "https://www.leconseilpatrimoine.fr/",
-      "pubDate": "Sat, 05 Dec 2026 20:02:27 GMT",
-      "pubTs": 1796500947,
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQ0lnY3c2X0YzQkNzVXZDbXkwSGpNWmFmeXBsUnM4TkZCc3RaVm9rNjJRLTctaHVGZlBYNndlYU52NkFzZjY4RlFocXFUM2tQV3JncGdlQnBXYU1wUU5iOUVBNUZ4Q0hXa2RGMzdfMkd4OTlRbURCQkQtTkt4S3Y2ZWdLZmtyRGVCYmFncm0xSExnd0RKWWFMenZ0WGJQRU1HbHpraUlGSGxVVmlyazBVRDgyNkQ?oc=5"
+      "title": "Emploi américain: derniers chiffres clés avant la décision de la Fed - L'Echo",
+      "excerpt": "Ce vendredi, le Bureau of Labor Statistics (BLS) publie les chiffres de l’emploi aux États-Unis. La Fed aura alors toutes les cartes en main pour actualiser ses taux.",
+      "source": "L'Echo",
+      "pubDate": "Sun, 06 Dec 2026 02:02:05 GMT",
+      "pubTs": 1796522525,
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNWpvX2gtbjNlZlFGNW9VRkw2bFJKYWl0MHNLTWNnMWNWWU1fUktDTWNYNDdHaW9kNDY1WEg1SjFlUWpLYnRBRDZ1T1ZHb1lrMlRDcmthbERaSUdCSEJKd3NUVU9RZDl1NTB3NVZNSlVmMl9USjcwUWxQMnI0X3VIOWxmd2FvX1ItMGUxbXYtNzRrSTRjdEtXdVhsTzdJNUplZFhPMDM3d0RGQ0N3QjIyMVR2Q2g4ajdZTUM3LTByVGt3Tmt6emc?oc=5"
+    },
+    {
+      "id": "a11c7023685cbee6",
+      "theme": "IPO & IA Mondiale",
+      "tagCls": "b-purple",
+      "title": "OpenAI manque son objectif, les revenus bloqués à 50 milliards de dollars - Pasquale Pillitteri",
+      "excerpt": "Avant sa probable introduction en Bourse, OpenAI demande à ses salariés de se concentrer sur les revenus plutôt que sur l'augmentation du nombre d'utilisateurs. La société dirigée…",
+      "source": "Pasquale Pillitteri",
+      "pubDate": "Sat, 05 Dec 2026 22:49:02 GMT",
+      "pubTs": 1796510942,
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMmhidHM3dVItZDVlT3AyMXdLZmRmTy1OV2M1a3J3eTFSQWFkZHVFeUtOQTJKdnRFaVpRVEhhMGR6ekpUaV8xSmR5Z25ZQWt5eDZZSkFvcHpKTWJaWUZyakw1S0RvT1Y4eW5yUXFReDBiS2FhY291Q1htdFBBNDdKcjhzbWhKRThuaUh6cE94R3c?oc=5"
     },
     {
       "id": "31259703cc24279a",
@@ -190,25 +201,9 @@
       "pubDate": "Sat, 05 Dec 2026 06:09:00 GMT",
       "pubTs": 1796450940,
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNS2Zybnd2UGRKS1Zsak10bjU5WEoyTERnX2YyVi0ydVVlTUdvLWIwZEpTWGNNTEowU1Ayd2p4MENYeWNBN2JKQkRFYzhjcXRxVGNDVGY2MExqeklIX1R1emRoSDBnd0YtUFVoVnNFVTdsVHR6Nkt5aklRWVpYdU9hdWU4anVwNk90Wk5pU1h5MA?oc=5"
-    },
-    {
-      "id": "c65a781f0b6ea495",
-      "theme": "Xiaomi",
-      "tagCls": "b-green",
-      "title": "Le Xiaomi 18, modèle phare de la marque, se dévoile dans des fuites de résultats de benchmarks, les premières images de prise en main et des portraits professionnels signés Leica - Notebookcheck.fr",
-      "excerpt": "Moins de 24 heures après l’annonce officielle du Xiaomi 18, de nouvelles photos prises avec le smartphone ont fait leur apparition en ligne. Cette fois, deux photographes…",
-      "source": "Notebookcheck.fr",
-      "pubDate": "Fri, 04 Dec 2026 23:20:00 GMT",
-      "pubTs": 1796426400,
-      "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNZ1FpcjhlWHppSmRILXExWjZELWE1OVVYN1ZmelVSQmZzY0lVa0tQR0J2cGd2WXI4Vm9EbEJJSzlHWUdCRjR1SHR1d1RpNmotSml3cFk4Z0Z4Z1ROS1hZUzRwa2wtUllqZDBhZGxvMU5hLW1SNlRHSFg1dWhBRHJqZzNGeXBkTk9HdW1YcFp4RTlyaDdRUUVQSUdNbk80SWVWMmdNUXN3RUJEaE5ROHRBN2RUWE1WNzRxSDVfMl9Ld19NeTkwUmxqbUdsLTZPbC0zRHhuYnMtYWhFSHAtVWZ1X3RlTkhSOWltR2JQalprdVMtWVJMMC0wMTl5TWNTYldyY05kNHJRal9UTU1fS3otY2tHNktIVWFvTmRpLXliOGFoOURXOUhhNmM4ZnhTTy0tR1Q5cVFHLVdxWVoyZm1manhB?oc=5"
     }
   ],
   "notifiedIds": [
-    "49e388f1f26488bd",
-    "61f5e87790ee54fe",
-    "ee6d601f0e258e1b",
-    "54f1450f77dba7e5",
-    "13fa9ea61bec610a",
     "6ef78ca38293cd6e",
     "ffd58b4a1c2ac02d",
     "05c2b280ff66366b",
@@ -353,6 +348,11 @@
     "8ce87cd5d679c42e",
     "08eb453a121033fa",
     "31259703cc24279a",
-    "e36c3df4725fc930"
+    "e36c3df4725fc930",
+    "move_drop_NASDAQ:MSTR_20261206",
+    "move_drop_NASDAQ:AMD_20261206",
+    "move_drop_NASDAQ:NVDA_20261206",
+    "ce7475a92bdd99a8",
+    "a11c7023685cbee6"
   ]
 }
