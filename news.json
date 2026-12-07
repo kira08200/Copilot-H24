@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T09:00:25Z",
+  "updatedAt": "2026-12-07T22:40:23Z",
   "upcomingEarnings": [
     {
       "id": "earn_NYSE:BLK_20270121",
@@ -8,7 +8,7 @@
       "weight": "3,9 %",
       "timestamp": 1800532800,
       "dateStr": "21/01/2027",
-      "daysLeft": 45
+      "daysLeft": 44
     },
     {
       "id": "earn_NASDAQ:MSFT_20270126",
@@ -17,7 +17,7 @@
       "weight": "2,7 %",
       "timestamp": 1800964800,
       "dateStr": "26/01/2027",
-      "daysLeft": 50
+      "daysLeft": 49
     },
     {
       "id": "earn_NASDAQ:AMD_20270202",
@@ -26,7 +26,7 @@
       "weight": "18,4 %",
       "timestamp": 1801569600,
       "dateStr": "02/02/2027",
-      "daysLeft": 57
+      "daysLeft": 56
     },
     {
       "id": "earn_NASDAQ:GOOGL_20270202",
@@ -35,7 +35,7 @@
       "weight": "0,1 %",
       "timestamp": 1801569600,
       "dateStr": "02/02/2027",
-      "daysLeft": 57
+      "daysLeft": 56
     },
     {
       "id": "earn_NASDAQ:QCOM_20270203",
@@ -44,7 +44,7 @@
       "weight": "0,3 %",
       "timestamp": 1801656000,
       "dateStr": "03/02/2027",
-      "daysLeft": 58
+      "daysLeft": 57
     },
     {
       "id": "earn_NASDAQ:AAPL_20270204",
@@ -53,7 +53,7 @@
       "weight": "0,4 %",
       "timestamp": 1801742400,
       "dateStr": "04/02/2027",
-      "daysLeft": 59
+      "daysLeft": 58
     },
     {
       "id": "earn_NASDAQ:AMZN_20270204",
@@ -62,7 +62,7 @@
       "weight": "0,3 %",
       "timestamp": 1801742400,
       "dateStr": "04/02/2027",
-      "daysLeft": 59
+      "daysLeft": 58
     },
     {
       "id": "earn_NASDAQ:MSTR_20270210",
@@ -71,7 +71,7 @@
       "weight": "2,0 %",
       "timestamp": 1802260800,
       "dateStr": "10/02/2027",
-      "daysLeft": 65
+      "daysLeft": 64
     },
     {
       "id": "earn_XETR:ENR_20270211",
@@ -80,7 +80,7 @@
       "weight": "4,8 %",
       "timestamp": 1802347200,
       "dateStr": "11/02/2027",
-      "daysLeft": 66
+      "daysLeft": 65
     },
     {
       "id": "earn_NYSE:KO_20270216",
@@ -89,7 +89,7 @@
       "weight": "0,1 %",
       "timestamp": 1802779200,
       "dateStr": "16/02/2027",
-      "daysLeft": 71
+      "daysLeft": 70
     }
   ],
   "majorMoves": [
@@ -104,120 +104,85 @@
       "kind": "drop"
     },
     {
-      "id": "move_drop_NASDAQ:MSTR_20261207",
-      "tv": "NASDAQ:MSTR",
-      "name": "Strategy A",
-      "weight": "2,0 %",
-      "changePct": -9.24,
-      "price": 64.4,
-      "currency": "USD",
-      "kind": "drop"
-    },
-    {
-      "id": "move_drop_NASDAQ:AMD_20261207",
-      "tv": "NASDAQ:AMD",
-      "name": "AMD",
-      "weight": "18,4 %",
-      "changePct": -8.01,
-      "price": 451.14,
-      "currency": "USD",
-      "kind": "drop"
-    },
-    {
       "id": "move_drop_NASDAQ:NVDA_20261207",
       "tv": "NASDAQ:NVDA",
       "name": "NVIDIA",
       "weight": "13,0 %",
-      "changePct": -7.81,
-      "price": 138.81,
+      "changePct": -5.72,
+      "price": 130.87,
       "currency": "USD",
       "kind": "drop"
     }
   ],
   "items": [
     {
-      "id": "28f035b7330e5726",
-      "theme": "IPO & IA Mondiale",
-      "tagCls": "b-purple",
-      "title": "InCred : l’introduction en Bourse du prêteur indien soutenu par KKR s’ouvre mercredi - business-times.fr",
-      "excerpt": "InCred Holdings, soutenu par KKR, lancera son introduction en Bourse le 9 décembre, avec notamment une émission d’actions nouvelles d’une valeur de 7,5 milliards de roupies , selon…",
-      "source": "business-times.fr",
-      "pubDate": "Mon, 07 Dec 2026 06:58:00 GMT",
-      "pubTs": 1796626680,
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNa3dBZWR4b2FoNVQ0WFJ2MEo1OWJqanJYQjAtSGMweF9BOTBFNFYySDctSkVYbHotT3hfX1AtaE0wamhKT0Vabjd6MzI1YTRub0h4YTNNWXRrUWhOZlhhMzVTbDR1cHpfdW9Bc1h4SUh4ZTNTTDVpZFhQSml1Nm5wTDV3bzFlQ1FEQXc?oc=5"
+      "id": "8b573f264dc05c1e",
+      "theme": "NVIDIA, Microsoft",
+      "tagCls": "b-blue",
+      "title": "Nvidia, OpenAI et Microsoft forment un consortium pour connecter les agents d'IA. - Quartz en Français",
+      "excerpt": "Nvidia NVDA.O , Microsoft MSFT.O et OpenAI forment un consortium destiné à aider les utilisateurs à échanger des données entre différents agents d’intelligence artificielle, selon…",
+      "source": "Quartz en Français",
+      "pubDate": "Mon, 07 Dec 2026 20:54:29 GMT",
+      "pubTs": 1796676869,
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9OOFRMWkI1OVVWTmFoMGFjTGs2OWtmai14ZHNWQXkwX0hmNVFTeU16VDNscUI1TWxpRm04WWh4NWpzaGlUZ0JTMDY4MHNWSUpOWkpIZW5IZV9SbGQyaTVfdFljUlZfa0hmQktydldrU0tSVm1qNVhYSQ?oc=5"
     },
     {
-      "id": "e4084f32d212eb5c",
+      "id": "491da4c8e5360e14",
       "theme": "IPO & IA Mondiale",
       "tagCls": "b-purple",
-      "title": "La société mère d’Oyo Hotels, Prism, lancera une introduction en Bourse (IPO) de 360 millions de dollars en Inde le 11 décembre, selon un document déposé - Zonebourse Suisse",
-      "excerpt": "La société mère de la chaîne indienne d’hôtels économiques Oyo Hotels, Prism, a quasiment réduit de moitié la taille de son projet d’introduction en Bourse (IPO), selon un document…",
+      "title": "Authentic Brands s’entoure de banques pour son introduction en bourse à New York, selon Sky News (6 décembre) - Zonebourse Suisse",
+      "excerpt": "Authentic Brands Group s’entoure de banques en vue d’une introduction en bourse à New York, qui pourrait valoriser l’entreprise entre 25 et 30 milliards de dollars, a rapporté Sky…",
       "source": "Zonebourse Suisse",
-      "pubDate": "Mon, 07 Dec 2026 02:02:18 GMT",
-      "pubTs": 1796608938,
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPZ3hyeTdfeTNEdkoyb0ZCT1NwUk5ZQUE3RVNHbldwMUZrLWx0ZFo5dW9kRjMxQTJfVDJUb1dPME5ta0toV252ZmFwUU1pRzA1WXRlOVEtd2d4SEl2NEp1LU5yRzFMSlNXb1dYOVhMdHlTcnIzeXVfZmYzaGItVEtUNkRkZGpwcFhKU1c0ZlZ2MEdabzhlWUt5X2s0TFZDYWl6RmdfN2RvQnlOQmNiME1TMTJENGt2QjluZFlFZ2VPczRoWmI0RldVQzM2amhfM3FKWnRIR1V2cDFDVUNlcVNSekdwaTM1dGlWeEhR?oc=5"
+      "pubDate": "Mon, 07 Dec 2026 18:54:13 GMT",
+      "pubTs": 1796669653,
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNcjRUWE4taGJLbk81VzVEcHRFdU5GRnpqbHlmODBXbU5ZR1JtN3lKZ3JVbTVqbk1iZExfR2M0M0lpWTMtbnpMXzIweFlKNkFJOHN3RmgtLVpndVJsN0NiUm1Xck5idjJKY0dxaFZtNGcwU29PX0xtNkdLVDFEa2JzMGM2MU1QeFVTZ21sZ2ptOVp2TElPYzkzTGJ4R01JUDM3dkhnV3l5bnRoUW9sWmptdmsyeEFtN1B3eHFZYlkxTDFFYVB4d1FIakZKa2NwR2JuTmhDQXZlQ2dGNU1tdkdMM0hzY2RycTBEeFlSMzB3?oc=5"
     },
     {
-      "id": "72210af7d2b67288",
-      "theme": "AMD",
-      "tagCls": "b-purple",
-      "title": "$1,000 in AMD 10 Years Ago Is Worth $52,889 Today. $1,000 in the S&P 500? Just $3,329 - TIKR.com",
-      "excerpt": "",
-      "source": "TIKR.com",
-      "pubDate": "Mon, 07 Dec 2026 01:50:12 GMT",
-      "pubTs": 1796608212,
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWW5pUVU5NEllUmFod2RXcGNIdUF3U25VSkl1Y2RVcDU1SDh1V0RCSUkxUHBWTmdNOXhTeGJqUTNYWndxQU5ldU00V0FZZkx3ODU1TkZqNG1malAwSlAxY3BSZHo5QTFndHdMUjY2UFhqWnExV0l6UHpJWjNkUEdmb1k1SGVTZEw5NjlrR0NVdm91Q05zUHVuSG4zRnVjRE5haFdLckxjcw?oc=5"
-    },
-    {
-      "id": "b9ee74de171cd710",
+      "id": "f63f8daf7a03087a",
       "theme": "Macro & Wall Street",
       "tagCls": "b-amber",
-      "title": "La roupie et les obligations réagiront à la décision de la Fed sur les taux et aux flux de portefeuille - Zonebourse Suisse",
-      "excerpt": "La décision de politique monétaire de la Réserve fédérale américaine cette semaine sera déterminante pour la roupie indienne et les obligations d’État, tandis que les intervenants…",
-      "source": "Zonebourse Suisse",
-      "pubDate": "Mon, 07 Dec 2026 01:37:17 GMT",
-      "pubTs": 1796607437,
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQa0UtVFp6VkktLVoyNTVhbVJhOWZ5TWttMmV2WWQ1YXMzX0lSYngzeDk2VW4yYWx2MkZYXzhUcFExSnhJNDN6bkIta0d1Ukl3ZWpqaHFlY2JYTU9uNmpGRVpPeVZVMlBpNWlGQ21odmZQekRDbnllUE43amtocFBBdVRzUjFZLU5aMHRHV3I3dVBIay1mRW1aVUxGYnlibGI2NzFTSEt2RHl6SUR2ckR1QVltTXdXMG8zUWUxQXozUjdEQjB2dVRQYmE3UmZ1NUs2OHJVc2JyOUs5SXpDbklPSDFVTzFPajlDX2lzSHNsbmo4UQ?oc=5"
+      "title": "L’or repasse sous les 3 800 $ à l’approche de la décision de la Fed et de l’IPC américain - www.tmgm.com",
+      "excerpt": "",
+      "source": "www.tmgm.com",
+      "pubDate": "Mon, 07 Dec 2026 18:38:42 GMT",
+      "pubTs": 1796668722,
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZnFSUFMwTkNJOEhiSjNEcElfLWZrWGEzNWFmMUZUaVRNZ0JEbkh0MlBIS1Zpa2RvdnV4c2lUSFplT1poUXZSaVZFOENUVHc1QnktWDhwU251REQtNWIwOFFrd3JWOG5MUENmVzMzNGljZlFWY3NFeEFRSVVYNVUwNndkUzZNc2pXTFdoem56MEdaRWZpUnF1S3NPUF80eUFTazd5dml4U0FmMy1iQW9xT01hTHVxTVQ3NjVPLXhn?oc=5"
     },
     {
-      "id": "5addfb78bed38ffb",
+      "id": "36441ff4cb77ba4c",
       "theme": "IPO & IA Mondiale",
       "tagCls": "b-purple",
-      "title": "Avant son entrée en Bourse, OpenAI fait du chiffre d’affaires sa priorité - The Media Leader",
-      "excerpt": "CNBC a rapporté le 4 décembre 2026 avoir consulté une note envoyée le 3 décembre 2026, dans laquelle le président d’OpenAI, Greg Brockman, demandait aux employés de se préparer à…",
-      "source": "The Media Leader",
-      "pubDate": "Sun, 06 Dec 2026 23:02:00 GMT",
-      "pubTs": 1796598120,
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPM3hzb2dINm5NNnpNSkNRLVJ6OTU5dGdjNnNSazJHYU9JVnRZanhaeGZFMGZKTGVlNlUwSDJsMW9OS2dYNHlzdk5NOUtLLVhlZlAtMUpkdnpXb3prcElzejQ5SGZrQlZBNzVaVm5ORW9KU3B6TjQ1NVJIckxUbDQ3NWFsaGtZQ0c1amlsekNFd0RZXzBlZHl3MTM4TGxBZkJJVUZycg?oc=5"
+      "title": "Incapables de se mettre d’accord sur une valorisation, Tesla et SpaceX abandonnent leur projet de fusion - L'Usine Nouvelle",
+      "excerpt": "Les comités spéciaux chargés d’examiner les conditions d’une fusion entre Tesla et SpaceX ont rejetté cette option.",
+      "source": "L'Usine Nouvelle",
+      "pubDate": "Mon, 07 Dec 2026 16:10:00 GMT",
+      "pubTs": 1796659800,
+      "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNT0NnQThOOXRCTmFuNXZjbkIydV9mcjlkSkhVOVdUTnE2c1JEQ0tyaGVxQW1oRkxWcm9hTGR6TXJ2Q3Y5THRnYkF3ZTFMU1FiV3Y3LVFIb0Q2T0Q2QVg2bnk2S1N2OG9KOG13bVQxcEozTFViN2ZZRVp3V3NSeFY4cUdqSFVXaFVkVXpZeGljeHFZc0pxaHpYOUxOeF9NOEc3NFpGR3lpVVpIV3VYY3VqZGJOeUZsSDZoS0dxSlZxaEs3Sy1yUDh4Z01WZEt6UDVBRl91MGNqdVpWOU9iUG53UUkyWkVRTFlTUHc0cXQ1TVNNdG42elptVGx5ZXRWaTNyYkpJY05vQ1UzajdaUE1wRUlwdXJZeVF4?oc=5"
     },
     {
-      "id": "d0b26224ba4005ca",
-      "theme": "IPO & IA Mondiale",
-      "tagCls": "b-purple",
-      "title": "SpaceX - Tesla : quel potentiel en Bourse dans le cas, probable, d’une méga-fusion ? - Capital.fr",
-      "excerpt": "La probable fusion entre Tesla et SpaceX suscite l’intérêt des marchés. Quelles sont les synergies envisagées pour ce projet hors norme, qui présente de fortes incertitudes ? Quel…",
-      "source": "Capital.fr",
-      "pubDate": "Sun, 06 Dec 2026 18:00:00 GMT",
-      "pubTs": 1796580000,
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNY2publJTVm4ySEwwd3VOa1VjMFZFRXhyampSWjNweDZ1elh0TEwxVUZnOFowZ1hCOXdYTDFKZEpERVA1TWRNMnQtdzZVODhicGN3VUNvRXpuWC1IS1JldTlvX0NobWJXOXlaS1YtbUlaRzBvYlZRSGVRazFhbXRLWGpScEhwNHlCM2c5OElCY3JLT0pvcWk1aTQ5MER0M3JmaUVvYnlQNDcyZkNFcTJrTkotWUpLYVNXTnJINm4yd0Nna3g4?oc=5"
+      "id": "e36c3df4725fc930",
+      "theme": "BYD",
+      "tagCls": "b-green",
+      "title": "Price to earnings forward de Beyond Discovery Limited – ASX:BYD - TradingView",
+      "excerpt": "Beyond Discovery Limited: Actualités, news et informations Action Beyond Discovery Limited | BYD | AU0000506289 | Australian S.E.",
+      "source": "TradingView",
+      "pubDate": "Sat, 05 Dec 2026 08:21:57 GMT",
+      "pubTs": 1796458917,
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOX3J5RHJhU0V3N2xudEJQYzU3WS1Va3pycmtaYXdDYldfUExKS0J5Q2JLUE1uOHNwTnVMbjZTSXJVZkhfVVJxcjBOeDRiTDVHVUpmRGZWRElvSHdCcHU5R2FLSnNNV0lkVnhnOW5CalppbzhhZE13c0xrSlo4b3g5MWlfb2QyMnltVzBmUWVuSzJ5UGJ5TW9PMmdYYw?oc=5"
     },
     {
-      "id": "ebe1eaad22c0bdc2",
-      "theme": "NVIDIA",
-      "tagCls": "b-purple",
-      "title": "Wall Street ouvre dans le désordre, Nvidia pèse à nouveau sur le Nasdaq - Les Echos",
-      "excerpt": "4 décembre (Reuters) - La Bourse de New York a ouvert en ordre dispersé vendredi, le Nasdaq étant de nouveau plombé par les inquiétudes liées à l'IA, Nvidia perdant plus de 7% après…",
-      "source": "Les Echos",
-      "pubDate": "Fri, 04 Dec 2026 14:55:24 GMT",
-      "pubTs": 1796396124,
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPYlZBMHg1dWx2dDZkLXdRYVd0RnZsYk9OOUpGZ2JKb0VmUWg2TXNjVnR5TDg4WHRkLWFSMTBRakV4NGkxY2RnWk5zUHFyc2lTUkZlSkMzOEdydkV4eU5YV2FZSWNIbGE3bzJRWVVmOHpzTUl4Yi1tU29zV0JLcUQtYW92NW5TN0htcDhjN1dEZDMwQ0o3V01CTkhta2h2ZmN2MGc5MUh5Z3hhZzZtaVRIaUptalpXZk1xQVRrQXNGSkRVOEJpeko1dVZHdzl5Y3FXSFo3ZUc1LW0?oc=5"
+      "id": "c65a781f0b6ea495",
+      "theme": "Xiaomi",
+      "tagCls": "b-green",
+      "title": "Le Xiaomi 18, modèle phare de la marque, se dévoile dans des fuites de résultats de benchmarks, les premières images de prise en main et des portraits professionnels signés Leica - Notebookcheck.fr",
+      "excerpt": "Moins de 24 heures après l’annonce officielle du Xiaomi 18, de nouvelles photos prises avec le smartphone ont fait leur apparition en ligne. Cette fois, deux photographes…",
+      "source": "Notebookcheck.fr",
+      "pubDate": "Fri, 04 Dec 2026 23:20:00 GMT",
+      "pubTs": 1796426400,
+      "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNZ1FpcjhlWHppSmRILXExWjZELWE1OVVYN1ZmelVSQmZzY0lVa0tQR0J2cGd2WXI4Vm9EbEJJSzlHWUdCRjR1SHR1d1RpNmotSml3cFk4Z0Z4Z1ROS1hZUzRwa2wtUllqZDBhZGxvMU5hLW1SNlRHSFg1dWhBRHJqZzNGeXBkTk9HdW1YcFp4RTlyaDdRUUVQSUdNbk80SWVWMmdNUXN3RUJEaE5ROHRBN2RUWE1WNzRxSDVfMl9Ld19NeTkwUmxqbUdsLTZPbC0zRHhuYnMtYWhFSHAtVWZ1X3RlTkhSOWltR2JQalprdVMtWVJMMC0wMTl5TWNTYldyY05kNHJRal9UTU1fS3otY2tHNktIVWFvTmRpLXliOGFoOURXOUhhNmM4ZnhTTy0tR1Q5cVFHLVdxWVoyZm1manhB?oc=5"
     }
   ],
   "notifiedIds": [
-    "2a0b32ac89b2a754",
-    "0da6d0525d5153f2",
-    "834a049f934fd862",
-    "1287f49aea28b342",
     "e7efcc7170d8660b",
     "ffbcececf7bc3144",
     "3b325f9f140e82c6",
@@ -363,6 +328,10 @@
     "e4084f32d212eb5c",
     "72210af7d2b67288",
     "b9ee74de171cd710",
-    "5addfb78bed38ffb"
+    "5addfb78bed38ffb",
+    "8b573f264dc05c1e",
+    "491da4c8e5360e14",
+    "f63f8daf7a03087a",
+    "36441ff4cb77ba4c"
   ]
 }
