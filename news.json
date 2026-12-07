@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T18:53:30Z",
+  "updatedAt": "2026-12-07T00:45:47Z",
   "upcomingEarnings": [
     {
       "id": "earn_NYSE:BLK_20270121",
@@ -94,7 +94,7 @@
   ],
   "majorMoves": [
     {
-      "id": "move_drop_NASDAQ:MSTR_20261206",
+      "id": "move_drop_NASDAQ:MSTR_20261207",
       "tv": "NASDAQ:MSTR",
       "name": "Strategy A",
       "weight": "2,0 %",
@@ -104,7 +104,17 @@
       "kind": "drop"
     },
     {
-      "id": "move_drop_NASDAQ:AMD_20261206",
+      "id": "move_drop_ASX:DRO_20261207",
+      "tv": "ASX:DRO",
+      "name": "DroneShield",
+      "weight": "0,8 %",
+      "changePct": -8.59,
+      "price": 1.33,
+      "currency": "AUD",
+      "kind": "drop"
+    },
+    {
+      "id": "move_drop_NASDAQ:AMD_20261207",
       "tv": "NASDAQ:AMD",
       "name": "AMD",
       "weight": "18,4 %",
@@ -114,7 +124,7 @@
       "kind": "drop"
     },
     {
-      "id": "move_drop_NASDAQ:NVDA_20261206",
+      "id": "move_drop_NASDAQ:NVDA_20261207",
       "tv": "NASDAQ:NVDA",
       "name": "NVIDIA",
       "weight": "13,0 %",
@@ -130,22 +140,11 @@
       "theme": "IPO & IA Mondiale",
       "tagCls": "b-purple",
       "title": "SpaceX - Tesla : quel potentiel en Bourse dans le cas, probable, d’une méga-fusion ? - Capital.fr",
-      "excerpt": "",
+      "excerpt": "La probable fusion entre Tesla et SpaceX suscite l’intérêt des marchés. Quelles sont les synergies envisagées pour ce projet hors norme, qui présente de fortes incertitudes ? Quel…",
       "source": "Capital.fr",
       "pubDate": "Sun, 06 Dec 2026 18:00:00 GMT",
       "pubTs": 1796580000,
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNY2publJTVm4ySEwwd3VOa1VjMFZFRXhyampSWjNweDZ1elh0TEwxVUZnOFowZ1hCOXdYTDFKZEpERVA1TWRNMnQtdzZVODhicGN3VUNvRXpuWC1IS1JldTlvX0NobWJXOXlaS1YtbUlaRzBvYlZRSGVRazFhbXRLWGpScEhwNHlCM2c5OElCY3JLT0pvcWk1aTQ5MER0M3JmaUVvYnlQNDcyZkNFcTJrTkotWUpLYVNXTnJINm4yd0Nna3g4?oc=5"
-    },
-    {
-      "id": "e65e57aaef5dc96d",
-      "theme": "Microsoft",
-      "tagCls": "b-blue",
-      "title": "Microsoft lance Freehand, l'harness qui laisse le modèle décider - Pasquale Pillitteri",
-      "excerpt": "",
-      "source": "Pasquale Pillitteri",
-      "pubDate": "Sun, 06 Dec 2026 16:23:55 GMT",
-      "pubTs": 1796574235,
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQclRlbE1TQnNodHMzdnZJUmJMTTVFLUlXc2pPQk1qdnN1UFVIc2xrZEhKS1pTSGxGZW5DYWhTOW9yNkdpQ0NlUTZoZ243ejZ0cGtVQ2RKc1l0TDVYZTVYdl90LVdBcHpmWDM0MWRmTjhhdUtlSjNYbnBZaTByQmptU1RLTGdzRTBQdUxiOU1pYldOYWxvTUdv?oc=5"
     },
     {
       "id": "14d3e8a5d55e51c9",
@@ -170,17 +169,6 @@
       "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQWnpIS1ZwUmdhei1CZmVwMGdHc3hsdzNVZVB1TnRlV2VibDNSRVE2UlMyY3BGTUlWWjVlUS03ZHVBNmxVeWNxQjZ0Qk5pS3l6T3BaOEtpNzlHTUVkNVZvbERjcUVKOUhCWnhLOHlnenZSamRWTlpvcWh1OEJjaUhoVENVU19tVVpmX0NDaHBEckdMSl9lRmg0cDNSSkR4c0RTSnFWLTJUMlBvTVVBWXE2bHcyUXVMcDJnaUFKaUhGY1dIMzRNMTRvUnJLVkMyLTd2ZU5MajFGcFBWd2VVMkZzMVJGNHY5WTJOYzRidjhKWFlYWHg4cmNxYWdvTFRBdmc?oc=5"
     },
     {
-      "id": "f61c6f640d5b7e11",
-      "theme": "Amazon",
-      "tagCls": "b-blue",
-      "title": "« Nous continuerons d'investir dans nos modèles, ça ne veut pas dire que les gens n'aimeront plus Anthropic et OpenAI », raconte le patron d'Amazon Web Services - Les Echos",
-      "excerpt": "",
-      "source": "Les Echos",
-      "pubDate": "Sun, 06 Dec 2026 11:10:00 GMT",
-      "pubTs": 1796555400,
-      "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNVGdYNzFWbEZ6RWxLM0stYlVRM1UwOEp5aGViQlNLNklFU1NXblpVel8teW9uNXJPUFgzVzkzYjhEMHp5eEtMdC0wc2d6Vjc4ZFF1eVJQVFN6UkVJREg5STczTzg4bW56MWNNQ1NSNGZRRHlpNWdhV0QwSm9LM3B1aXk2NDkta3VZNEd2eW5WQWk3cFlCQmtwQ1cwZ0J3VVBmSldKR0o4Z0xPZERIeEtjMlhjQldERktWOGZBc1ZreU5lUzZNZGd5TVU4UFhRQ3pRWmlYa2VxaC1WMlVCbzZKd2RjNDdLcU41cjU1cGdpa09fR29oaThDamNCRW9OeW9rdXBLTkdRbVFKN2VoRG1KbGF4ckNuUklhSjBkb3ZNcHp5akZlUnEzX3hJN2U?oc=5"
-    },
-    {
       "id": "9d627e6c1960075f",
       "theme": "Macro & Wall Street",
       "tagCls": "b-amber",
@@ -192,22 +180,40 @@
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQd2x2RjBYaGlKdUhFS29lV1cxUVhZdW9hOURkV2k3b1ptTGNMZjNaeHFnbW9VTUZGZ2VDV2JhYm51WHFYTnBaYklMZVNxN1pPOVdVcElYTC1DVHVFak1CYVdTa29SbUc2al9KZTVqV3g5RzAxcDBncE5iM2NHU1lmRVZMOXVwTGQ3M1dNRzZLVW5yb291RFhqTDVGRlFDM0xTaC1ETUxPNXVEZ1RkaXd2UENZRzNkdTUyMjZaUXpWZXhzRVh2WjdpWXZYdw?oc=5"
     },
     {
-      "id": "a919aba93585e53f",
+      "id": "bd34817cb8b7b32e",
+      "theme": "IPO & IA Mondiale",
+      "tagCls": "b-purple",
+      "title": "Revenu actualisé : OpenAI en fait son indicateur avant l’IPO - business-times.fr",
+      "excerpt": "",
+      "source": "business-times.fr",
+      "pubDate": "Sun, 06 Dec 2026 05:32:00 GMT",
+      "pubTs": 1796535120,
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8wb2JQcFpjbjNaQVh1aGhVUGtBMG8tSFFJVDk3cGFoZjBtMHZyUHRkYVZvMUJWXzVEXzgtQmo5ZGhvd3RWeUxqZnB4SkI3OFhaOWlFLTdhZlRYWFE3LWdOQ3hNb013dXBHWGxuYktGVmNmbkJLdXdN?oc=5"
+    },
+    {
+      "id": "38e85e2c8d6551a5",
+      "theme": "Semi-conducteurs (TSMC / ASML)",
+      "tagCls": "b-blue",
+      "title": "Le géant des puces TSMC dégaine 100 milliards de dollars d'investissements supplémentaires aux États-Unis - La Tribune",
+      "excerpt": "Le patron du géant des puces électronique TSMC a annoncé vouloir investir 100 milliards de dollars de plus que prévu pour son gigantesque campus installé en Arizona.",
+      "source": "La Tribune",
+      "pubDate": "Sat, 05 Dec 2026 08:51:36 GMT",
+      "pubTs": 1796460696,
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPbXhtZmpCYWlPTjlXQUg4eF9TQTd4a1hxTl9wb3l6QXJfQURoQy02T0N6eUpraHdzbHdyVU0wanJld2ctWGpMZk1OcFFNNUh4cUxZMTBYMUR1NDI0dWJXUXREVXpubW5sbEJ2Mm1ZZjFDbDJnclhFOTlYUlBMd2tkemwwWktHREZSc21oVDROdzNlVW02enhGU3hsLUJ1ZGhQX2IwazR1RTVKcURPNkdmSi13bmxXcnlhR05JMHdsQkpCQ2I2WEY2dUoyVjFJcGF0eUpCb1J5bWtUNy1MMkdfb2hLclBENURoaFQxcEVuUlpXVUVmYkE?oc=5"
+    },
+    {
+      "id": "ebe1eaad22c0bdc2",
       "theme": "NVIDIA",
       "tagCls": "b-purple",
-      "title": "Nvidia ne respecte pas la date limite de dépôt de son rapport trimestriel, invoquant des faiblesses - NHKニュース",
-      "excerpt": "Investing.com - Les actions Nvidia ont chuté de 6,5% vendredi après que Semafor a rapporté que le fabricant de puces devrait retarder le dépôt de son rapport trimestriel 10-Q…",
-      "source": "NHKニュース",
-      "pubDate": "Sun, 06 Dec 2026 05:06:33 GMT",
-      "pubTs": 1796533593,
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBubTlCWjNVaVZsSVpQNGtWb1VEOUJJTlpCOTJ3YWVYLW9ZLVhDUDlBeTh2cTZaSURzaVNwdDZNZUctcnVWV2poM3hiTGpzUHNnYTRNcEFXMHFSajdHQlVvX1lfM1c?oc=5"
+      "title": "Wall Street ouvre dans le désordre, Nvidia pèse à nouveau sur le Nasdaq - Les Echos",
+      "excerpt": "4 décembre (Reuters) - La Bourse de New York a ouvert en ordre dispersé vendredi, le Nasdaq étant de nouveau plombé par les inquiétudes liées à l'IA, Nvidia perdant plus de 7% après…",
+      "source": "Les Echos",
+      "pubDate": "Fri, 04 Dec 2026 14:55:24 GMT",
+      "pubTs": 1796396124,
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPYlZBMHg1dWx2dDZkLXdRYVd0RnZsYk9OOUpGZ2JKb0VmUWg2TXNjVnR5TDg4WHRkLWFSMTBRakV4NGkxY2RnWk5zUHFyc2lTUkZlSkMzOEdydkV4eU5YV2FZSWNIbGE3bzJRWVVmOHpzTUl4Yi1tU29zV0JLcUQtYW92NW5TN0htcDhjN1dEZDMwQ0o3V01CTkhta2h2ZmN2MGc5MUh5Z3hhZzZtaVRIaUptalpXZk1xQVRrQXNGSkRVOEJpeko1dVZHdzl5Y3FXSFo3ZUc1LW0?oc=5"
     }
   ],
   "notifiedIds": [
-    "2ca3b720b23607b3",
-    "f4f07c8ebb8eb12f",
-    "e84d66f216e8030f",
-    "958c075c04a7b187",
     "18119041f60365d2",
     "5ebe59c5c5cfb7da",
     "10fd15edeb013725",
@@ -353,6 +359,10 @@
     "14d3e8a5d55e51c9",
     "bd3aef6f01eb0099",
     "f61c6f640d5b7e11",
-    "a919aba93585e53f"
+    "a919aba93585e53f",
+    "move_drop_NASDAQ:MSTR_20261207",
+    "move_drop_ASX:DRO_20261207",
+    "move_drop_NASDAQ:AMD_20261207",
+    "move_drop_NASDAQ:NVDA_20261207"
   ]
 }
