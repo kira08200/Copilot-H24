@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T00:45:47Z",
+  "updatedAt": "2026-12-07T09:00:25Z",
   "upcomingEarnings": [
     {
       "id": "earn_NYSE:BLK_20270121",
@@ -94,6 +94,16 @@
   ],
   "majorMoves": [
     {
+      "id": "move_drop_ASX:DRO_20261207",
+      "tv": "ASX:DRO",
+      "name": "DroneShield",
+      "weight": "0,8 %",
+      "changePct": -11.34,
+      "price": 1.29,
+      "currency": "AUD",
+      "kind": "drop"
+    },
+    {
       "id": "move_drop_NASDAQ:MSTR_20261207",
       "tv": "NASDAQ:MSTR",
       "name": "Strategy A",
@@ -101,16 +111,6 @@
       "changePct": -9.24,
       "price": 64.4,
       "currency": "USD",
-      "kind": "drop"
-    },
-    {
-      "id": "move_drop_ASX:DRO_20261207",
-      "tv": "ASX:DRO",
-      "name": "DroneShield",
-      "weight": "0,8 %",
-      "changePct": -8.59,
-      "price": 1.33,
-      "currency": "AUD",
       "kind": "drop"
     },
     {
@@ -136,6 +136,61 @@
   ],
   "items": [
     {
+      "id": "28f035b7330e5726",
+      "theme": "IPO & IA Mondiale",
+      "tagCls": "b-purple",
+      "title": "InCred : l’introduction en Bourse du prêteur indien soutenu par KKR s’ouvre mercredi - business-times.fr",
+      "excerpt": "InCred Holdings, soutenu par KKR, lancera son introduction en Bourse le 9 décembre, avec notamment une émission d’actions nouvelles d’une valeur de 7,5 milliards de roupies , selon…",
+      "source": "business-times.fr",
+      "pubDate": "Mon, 07 Dec 2026 06:58:00 GMT",
+      "pubTs": 1796626680,
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNa3dBZWR4b2FoNVQ0WFJ2MEo1OWJqanJYQjAtSGMweF9BOTBFNFYySDctSkVYbHotT3hfX1AtaE0wamhKT0Vabjd6MzI1YTRub0h4YTNNWXRrUWhOZlhhMzVTbDR1cHpfdW9Bc1h4SUh4ZTNTTDVpZFhQSml1Nm5wTDV3bzFlQ1FEQXc?oc=5"
+    },
+    {
+      "id": "e4084f32d212eb5c",
+      "theme": "IPO & IA Mondiale",
+      "tagCls": "b-purple",
+      "title": "La société mère d’Oyo Hotels, Prism, lancera une introduction en Bourse (IPO) de 360 millions de dollars en Inde le 11 décembre, selon un document déposé - Zonebourse Suisse",
+      "excerpt": "La société mère de la chaîne indienne d’hôtels économiques Oyo Hotels, Prism, a quasiment réduit de moitié la taille de son projet d’introduction en Bourse (IPO), selon un document…",
+      "source": "Zonebourse Suisse",
+      "pubDate": "Mon, 07 Dec 2026 02:02:18 GMT",
+      "pubTs": 1796608938,
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPZ3hyeTdfeTNEdkoyb0ZCT1NwUk5ZQUE3RVNHbldwMUZrLWx0ZFo5dW9kRjMxQTJfVDJUb1dPME5ta0toV252ZmFwUU1pRzA1WXRlOVEtd2d4SEl2NEp1LU5yRzFMSlNXb1dYOVhMdHlTcnIzeXVfZmYzaGItVEtUNkRkZGpwcFhKU1c0ZlZ2MEdabzhlWUt5X2s0TFZDYWl6RmdfN2RvQnlOQmNiME1TMTJENGt2QjluZFlFZ2VPczRoWmI0RldVQzM2amhfM3FKWnRIR1V2cDFDVUNlcVNSekdwaTM1dGlWeEhR?oc=5"
+    },
+    {
+      "id": "72210af7d2b67288",
+      "theme": "AMD",
+      "tagCls": "b-purple",
+      "title": "$1,000 in AMD 10 Years Ago Is Worth $52,889 Today. $1,000 in the S&P 500? Just $3,329 - TIKR.com",
+      "excerpt": "",
+      "source": "TIKR.com",
+      "pubDate": "Mon, 07 Dec 2026 01:50:12 GMT",
+      "pubTs": 1796608212,
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWW5pUVU5NEllUmFod2RXcGNIdUF3U25VSkl1Y2RVcDU1SDh1V0RCSUkxUHBWTmdNOXhTeGJqUTNYWndxQU5ldU00V0FZZkx3ODU1TkZqNG1malAwSlAxY3BSZHo5QTFndHdMUjY2UFhqWnExV0l6UHpJWjNkUEdmb1k1SGVTZEw5NjlrR0NVdm91Q05zUHVuSG4zRnVjRE5haFdLckxjcw?oc=5"
+    },
+    {
+      "id": "b9ee74de171cd710",
+      "theme": "Macro & Wall Street",
+      "tagCls": "b-amber",
+      "title": "La roupie et les obligations réagiront à la décision de la Fed sur les taux et aux flux de portefeuille - Zonebourse Suisse",
+      "excerpt": "La décision de politique monétaire de la Réserve fédérale américaine cette semaine sera déterminante pour la roupie indienne et les obligations d’État, tandis que les intervenants…",
+      "source": "Zonebourse Suisse",
+      "pubDate": "Mon, 07 Dec 2026 01:37:17 GMT",
+      "pubTs": 1796607437,
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQa0UtVFp6VkktLVoyNTVhbVJhOWZ5TWttMmV2WWQ1YXMzX0lSYngzeDk2VW4yYWx2MkZYXzhUcFExSnhJNDN6bkIta0d1Ukl3ZWpqaHFlY2JYTU9uNmpGRVpPeVZVMlBpNWlGQ21odmZQekRDbnllUE43amtocFBBdVRzUjFZLU5aMHRHV3I3dVBIay1mRW1aVUxGYnlibGI2NzFTSEt2RHl6SUR2ckR1QVltTXdXMG8zUWUxQXozUjdEQjB2dVRQYmE3UmZ1NUs2OHJVc2JyOUs5SXpDbklPSDFVTzFPajlDX2lzSHNsbmo4UQ?oc=5"
+    },
+    {
+      "id": "5addfb78bed38ffb",
+      "theme": "IPO & IA Mondiale",
+      "tagCls": "b-purple",
+      "title": "Avant son entrée en Bourse, OpenAI fait du chiffre d’affaires sa priorité - The Media Leader",
+      "excerpt": "CNBC a rapporté le 4 décembre 2026 avoir consulté une note envoyée le 3 décembre 2026, dans laquelle le président d’OpenAI, Greg Brockman, demandait aux employés de se préparer à…",
+      "source": "The Media Leader",
+      "pubDate": "Sun, 06 Dec 2026 23:02:00 GMT",
+      "pubTs": 1796598120,
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPM3hzb2dINm5NNnpNSkNRLVJ6OTU5dGdjNnNSazJHYU9JVnRZanhaeGZFMGZKTGVlNlUwSDJsMW9OS2dYNHlzdk5NOUtLLVhlZlAtMUpkdnpXb3prcElzejQ5SGZrQlZBNzVaVm5ORW9KU3B6TjQ1NVJIckxUbDQ3NWFsaGtZQ0c1amlsekNFd0RZXzBlZHl3MTM4TGxBZkJJVUZycg?oc=5"
+    },
+    {
       "id": "d0b26224ba4005ca",
       "theme": "IPO & IA Mondiale",
       "tagCls": "b-purple",
@@ -145,61 +200,6 @@
       "pubDate": "Sun, 06 Dec 2026 18:00:00 GMT",
       "pubTs": 1796580000,
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNY2publJTVm4ySEwwd3VOa1VjMFZFRXhyampSWjNweDZ1elh0TEwxVUZnOFowZ1hCOXdYTDFKZEpERVA1TWRNMnQtdzZVODhicGN3VUNvRXpuWC1IS1JldTlvX0NobWJXOXlaS1YtbUlaRzBvYlZRSGVRazFhbXRLWGpScEhwNHlCM2c5OElCY3JLT0pvcWk1aTQ5MER0M3JmaUVvYnlQNDcyZkNFcTJrTkotWUpLYVNXTnJINm4yd0Nna3g4?oc=5"
-    },
-    {
-      "id": "14d3e8a5d55e51c9",
-      "theme": "Macro & Wall Street",
-      "tagCls": "b-amber",
-      "title": "La Fed a les cartes en main pour relancer un cycle de hausse de taux - L'Agefi",
-      "excerpt": "Malgré un très mauvais rapport sur les créations d’emplois pour novembre, la croissance et l’inflation aux Etats-Unis devraient amener le Comité monétaire de la Fed à remonter deux…",
-      "source": "L'Agefi",
-      "pubDate": "Sun, 06 Dec 2026 15:00:00 GMT",
-      "pubTs": 1796569200,
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQ2lCWmhpN1FZUXdtbjhIbFlOZVpmUkpIc1dzZkpCVGtKMmZBaXJVUGxSM2J2eGxxRy01eVdzclZuS2JlcXMyN3VnQVRRSGU4RWdGbWg3d2ZZZHp4Y3czVkZPOGtBNWZGOVFfWm82azgxRURNbVZ0T1h5UkthU29xVEpKVm5Dd20tMWZMZExZbDBZUXpxNWY4RkoyNkV0S1B4UExuNkxESmFhanR3ZUFDWA?oc=5"
-    },
-    {
-      "id": "bd3aef6f01eb0099",
-      "theme": "IPO & IA Mondiale",
-      "tagCls": "b-purple",
-      "title": "Authentic Brands Group prépare une introduction en bourse à New York valorisée entre 25 et 30 milliards de dollars - Investing.com France",
-      "excerpt": "L’exploitant de chaînes de prêt-à-porter Authentic Brands Group mandate des banques en vue d’une introduction en Bourse à New York, qui pourrait valoriser l’entreprise entre 25 et…",
-      "source": "Investing.com France",
-      "pubDate": "Sun, 06 Dec 2026 12:32:00 GMT",
-      "pubTs": 1796560320,
-      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQWnpIS1ZwUmdhei1CZmVwMGdHc3hsdzNVZVB1TnRlV2VibDNSRVE2UlMyY3BGTUlWWjVlUS03ZHVBNmxVeWNxQjZ0Qk5pS3l6T3BaOEtpNzlHTUVkNVZvbERjcUVKOUhCWnhLOHlnenZSamRWTlpvcWh1OEJjaUhoVENVU19tVVpmX0NDaHBEckdMSl9lRmg0cDNSSkR4c0RTSnFWLTJUMlBvTVVBWXE2bHcyUXVMcDJnaUFKaUhGY1dIMzRNMTRvUnJLVkMyLTd2ZU5MajFGcFBWd2VVMkZzMVJGNHY5WTJOYzRidjhKWFlYWHg4cmNxYWdvTFRBdmc?oc=5"
-    },
-    {
-      "id": "9d627e6c1960075f",
-      "theme": "Macro & Wall Street",
-      "tagCls": "b-amber",
-      "title": "Bourse : Wall Street élargit ses horaires pour proposer des négociations presque 24h sur 24 - Le Figaro",
-      "excerpt": "Jusqu’alors, la séance boursière classique ne durait que de 9h30 à 16h. Toutefois, un système d’horaires élargis permettait de continuer à investir entre 4h du matin et 20h.",
-      "source": "Le Figaro",
-      "pubDate": "Sun, 06 Dec 2026 09:45:03 GMT",
-      "pubTs": 1796550303,
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQd2x2RjBYaGlKdUhFS29lV1cxUVhZdW9hOURkV2k3b1ptTGNMZjNaeHFnbW9VTUZGZ2VDV2JhYm51WHFYTnBaYklMZVNxN1pPOVdVcElYTC1DVHVFak1CYVdTa29SbUc2al9KZTVqV3g5RzAxcDBncE5iM2NHU1lmRVZMOXVwTGQ3M1dNRzZLVW5yb291RFhqTDVGRlFDM0xTaC1ETUxPNXVEZ1RkaXd2UENZRzNkdTUyMjZaUXpWZXhzRVh2WjdpWXZYdw?oc=5"
-    },
-    {
-      "id": "bd34817cb8b7b32e",
-      "theme": "IPO & IA Mondiale",
-      "tagCls": "b-purple",
-      "title": "Revenu actualisé : OpenAI en fait son indicateur avant l’IPO - business-times.fr",
-      "excerpt": "",
-      "source": "business-times.fr",
-      "pubDate": "Sun, 06 Dec 2026 05:32:00 GMT",
-      "pubTs": 1796535120,
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8wb2JQcFpjbjNaQVh1aGhVUGtBMG8tSFFJVDk3cGFoZjBtMHZyUHRkYVZvMUJWXzVEXzgtQmo5ZGhvd3RWeUxqZnB4SkI3OFhaOWlFLTdhZlRYWFE3LWdOQ3hNb013dXBHWGxuYktGVmNmbkJLdXdN?oc=5"
-    },
-    {
-      "id": "38e85e2c8d6551a5",
-      "theme": "Semi-conducteurs (TSMC / ASML)",
-      "tagCls": "b-blue",
-      "title": "Le géant des puces TSMC dégaine 100 milliards de dollars d'investissements supplémentaires aux États-Unis - La Tribune",
-      "excerpt": "Le patron du géant des puces électronique TSMC a annoncé vouloir investir 100 milliards de dollars de plus que prévu pour son gigantesque campus installé en Arizona.",
-      "source": "La Tribune",
-      "pubDate": "Sat, 05 Dec 2026 08:51:36 GMT",
-      "pubTs": 1796460696,
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPbXhtZmpCYWlPTjlXQUg4eF9TQTd4a1hxTl9wb3l6QXJfQURoQy02T0N6eUpraHdzbHdyVU0wanJld2ctWGpMZk1OcFFNNUh4cUxZMTBYMUR1NDI0dWJXUXREVXpubW5sbEJ2Mm1ZZjFDbDJnclhFOTlYUlBMd2tkemwwWktHREZSc21oVDROdzNlVW02enhGU3hsLUJ1ZGhQX2IwazR1RTVKcURPNkdmSi13bmxXcnlhR05JMHdsQkpCQ2I2WEY2dUoyVjFJcGF0eUpCb1J5bWtUNy1MMkdfb2hLclBENURoaFQxcEVuUlpXVUVmYkE?oc=5"
     },
     {
       "id": "ebe1eaad22c0bdc2",
@@ -214,11 +214,6 @@
     }
   ],
   "notifiedIds": [
-    "18119041f60365d2",
-    "5ebe59c5c5cfb7da",
-    "10fd15edeb013725",
-    "d792afce04cd26fe",
-    "d67669c2f142308d",
     "2a0b32ac89b2a754",
     "0da6d0525d5153f2",
     "834a049f934fd862",
@@ -363,6 +358,11 @@
     "move_drop_NASDAQ:MSTR_20261207",
     "move_drop_ASX:DRO_20261207",
     "move_drop_NASDAQ:AMD_20261207",
-    "move_drop_NASDAQ:NVDA_20261207"
+    "move_drop_NASDAQ:NVDA_20261207",
+    "28f035b7330e5726",
+    "e4084f32d212eb5c",
+    "72210af7d2b67288",
+    "b9ee74de171cd710",
+    "5addfb78bed38ffb"
   ]
 }
