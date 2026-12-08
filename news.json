@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T07:52:27Z",
+  "updatedAt": "2026-12-08T19:49:29Z",
   "upcomingEarnings": [
     {
       "id": "earn_NYSE:BLK_20270121",
@@ -8,7 +8,7 @@
       "weight": "3,9 %",
       "timestamp": 1800532800,
       "dateStr": "21/01/2027",
-      "daysLeft": 44
+      "daysLeft": 43
     },
     {
       "id": "earn_NASDAQ:MSFT_20270126",
@@ -17,7 +17,7 @@
       "weight": "2,7 %",
       "timestamp": 1800964800,
       "dateStr": "26/01/2027",
-      "daysLeft": 49
+      "daysLeft": 48
     },
     {
       "id": "earn_NASDAQ:AMD_20270202",
@@ -26,7 +26,7 @@
       "weight": "18,4 %",
       "timestamp": 1801569600,
       "dateStr": "02/02/2027",
-      "daysLeft": 56
+      "daysLeft": 55
     },
     {
       "id": "earn_NASDAQ:GOOGL_20270202",
@@ -35,7 +35,7 @@
       "weight": "0,1 %",
       "timestamp": 1801569600,
       "dateStr": "02/02/2027",
-      "daysLeft": 56
+      "daysLeft": 55
     },
     {
       "id": "earn_NASDAQ:QCOM_20270203",
@@ -44,7 +44,7 @@
       "weight": "0,3 %",
       "timestamp": 1801656000,
       "dateStr": "03/02/2027",
-      "daysLeft": 57
+      "daysLeft": 56
     },
     {
       "id": "earn_NASDAQ:AAPL_20270204",
@@ -53,7 +53,7 @@
       "weight": "0,4 %",
       "timestamp": 1801742400,
       "dateStr": "04/02/2027",
-      "daysLeft": 58
+      "daysLeft": 57
     },
     {
       "id": "earn_NASDAQ:AMZN_20270204",
@@ -62,7 +62,7 @@
       "weight": "0,3 %",
       "timestamp": 1801742400,
       "dateStr": "04/02/2027",
-      "daysLeft": 58
+      "daysLeft": 57
     },
     {
       "id": "earn_NASDAQ:MSTR_20270210",
@@ -71,7 +71,7 @@
       "weight": "2,0 %",
       "timestamp": 1802260800,
       "dateStr": "10/02/2027",
-      "daysLeft": 64
+      "daysLeft": 63
     },
     {
       "id": "earn_XETR:ENR_20270211",
@@ -80,7 +80,7 @@
       "weight": "4,8 %",
       "timestamp": 1802347200,
       "dateStr": "11/02/2027",
-      "daysLeft": 65
+      "daysLeft": 64
     },
     {
       "id": "earn_NYSE:KO_20270216",
@@ -89,108 +89,90 @@
       "weight": "0,1 %",
       "timestamp": 1802779200,
       "dateStr": "16/02/2027",
-      "daysLeft": 70
+      "daysLeft": 69
     }
   ],
-  "majorMoves": [
-    {
-      "id": "move_drop_NASDAQ:NVDA_20261208",
-      "tv": "NASDAQ:NVDA",
-      "name": "NVIDIA",
-      "weight": "13,0 %",
-      "changePct": -5.72,
-      "price": 130.87,
-      "currency": "USD",
-      "kind": "drop"
-    }
-  ],
+  "majorMoves": [],
   "items": [
     {
-      "id": "ca66a30748658706",
+      "id": "99c1ebfbb8439d65",
+      "theme": "IPO & IA Mondiale",
+      "tagCls": "b-purple",
+      "title": "Tesla dérape en bourse et SpaceX vacille, après l’impasse sur leur projet de fusion - L'Echo",
+      "excerpt": "(Actualisé tout du long avec commentaires d’analystes et contexte) 7 décembre (Reuters) - Tesla et SpaceX ont mis fin à plusieurs mois de discussions en vue d'une fusion, faute…",
+      "source": "L'Echo",
+      "pubDate": "Tue, 08 Dec 2026 17:16:23 GMT",
+      "pubTs": 1796750183,
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPLURQSFFOWC1LbWN2ZzhWQ2pQLVgxeDU5QXhlM3h3YWxseHBzOTZwNktrUUI3ZXZhSVlMUUtMSEpOS2xid0NfeUtUbUg2SVlqVVRlT01zTUhGZjNST1lGd3F0UW9JUFIwX2ZHSmZna3BZci1mLWdXUWNkTm0wZzNNT2kzX2NvWjl6aXVpVUNNdWlyTzJYVEdwTmlCSjJrcm5TcXU4ZXJFXzFOU3FobmI2eldEd0dMM2tab05VYWNvOTNUdmpfUWh0THhvaUw0QXpFNU1IVE52S0lKeDRZVHdCVXZsUk1HWFI0bEpxbzhWZnl1S1k?oc=5"
+    },
+    {
+      "id": "05a5ac04f3f6e1c0",
+      "theme": "AMD",
+      "tagCls": "b-purple",
+      "title": "Opinion: 26x Earnings Would Put AMD Stock Back at $649. Its 5-Year Average Is 34x - TIKR.com",
+      "excerpt": "Key TakeawaysAMD fell 9% after a report that OpenAI’s revenue had stalled, and Broadcom fell 8%, leaving AMD 30% below its October high of $649. 42.",
+      "source": "TIKR.com",
+      "pubDate": "Tue, 08 Dec 2026 16:29:29 GMT",
+      "pubTs": 1796747369,
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcUViTS1HQUZPUUZ1S2hWMmotZWZtZFpTNjAxMDAwSXg4a3FfbFBNTXpTckVZNkdLWW1lUlI3ZE0zelktS1JwUXZQMFprb0JWMlNGS3hDQTZTZllxTTNiWmwtdHhNWWk1Rkd5LTczVHVuNzVMMlUxYmdYMWtya3FPaG1DLXp0elA2cGhDdkhOeGZKYzVYZ0E2VHlPTTNtZlpvVF8wRDhWTkJSS1BR?oc=5"
+    },
+    {
+      "id": "bb40b9558f3bd7fc",
       "theme": "Macro & Wall Street",
       "tagCls": "b-amber",
-      "title": "Le secteur technologique américain prêt à repartir à la hausse, le Cac 40 bien orienté à la veille de la décision de la Fed - Les Echos",
-      "excerpt": "Les valeurs liées à l'IA rebondissent après les ventes des dernières séances, avec un rebond de Nvidia dans les échanges nocturnes à Wall Street. Le Cac 40 devrait suivre le…",
-      "source": "Les Echos",
-      "pubDate": "Tue, 08 Dec 2026 07:31:27 GMT",
-      "pubTs": 1796715087,
-      "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxOODlRYkNEa254empRMTl5dnR0ZmRJbmZVOVdycXUyd2V0eW8xMHd4Wm5oSVNDMHBnTS1oVU5YVEhXN1REZkhKTUIxTkFZX3A3Y2RPa0RPS3J2NFc4VmgzNVBnNEVndmhIQnhJSkRWYzhTOTZQVjd6clJic1R3WnBFT1pfVENIS1NqcFJZYW5xOVdkSzl1MVUyaXZnamx3XzM0QllsWkt6alZNNEg3NUlSR2FNVTNDTXpJcW1CeHhmazg3dmJzSmhTN04zRkxrZlJRUVVHMGVqUUNiVkM2S0g4OEF5Q3RON3V2SUZPUGt2NFA0dWZHaHZva0tlb0dHRVVQaWoxWmNNbG51VDI5b2N4em9PLWFyY0FoT1V3TDFR?oc=5"
+      "title": "Fed du 9 décembre : le scénario rêvé pour le Bitcoin ? L'analyse de Vincent Ganne - Cryptoast",
+      "excerpt": "La Réserve fédérale des États-Unis annonce sa décision de politique monétaire ce mercredi 9 décembre à 20 heures, heure de Paris. Kevin Warsh tiendra ensuite sa conférence de presse…",
+      "source": "Cryptoast",
+      "pubDate": "Tue, 08 Dec 2026 15:31:35 GMT",
+      "pubTs": 1796743895,
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSENKUmlPNUlQV1JWcVMzTk9xVlROeXZTRDZqbERDOGtfRTJFOGdNYkVCOTVUdFo2UlNkQnlaMHVtaUw0WjhqRlZXZ2NmMmk0X2dQenVCSG40bEhVQVRLNVYtdDAyU0ZLRHEzMGJyMG5oN1F2Qjc1bDd4VHBRaFNUSkJqSnE1bEFGVDdoY2JOV2pJSXhWbWZiOXM3bzFIaFE?oc=5"
     },
     {
-      "id": "0fc6623558469548",
-      "theme": "IPO & IA Mondiale",
-      "tagCls": "b-purple",
-      "title": "Fusion Tesla et SpaceX : Elon Musk voit s'effondrer son projet à 3 500 milliards de dollars - ZDNET",
-      "excerpt": "Les deux sociétés d'Elon Musk ont mis fin aux négociations d'un rapprochement qui aurait donné naissance à un groupe valant environ 3 500 milliards de dollars. Faute d'accord sur…",
-      "source": "ZDNET",
-      "pubDate": "Tue, 08 Dec 2026 06:01:28 GMT",
-      "pubTs": 1796709688,
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRHgtamxoSXNXbkRfcFZtQi02X0Q3eGVwQTRJdk5YMFNtSkRXbTB1ZndLLVNESldaMGZaTllKblpRdFRWclJJbUtjbjFoQWhzZDlodXVWeUprVWRfTjhReS14TkdOcEdPNVRxUnY0d1ZYbGR0eUloWUJWWE9IaWVOODdlRWNReS04TjRQZUlhZGh3dkw2bUpfSlJUck9rS2ZiY2E5WE4zV00tTGhjLVVqOTZINFlUMXIwWGdWaDBSd1V6NVI0Y0JnQV9TWQ?oc=5"
-    },
-    {
-      "id": "9cda465caf5b1f8c",
-      "theme": "BYD",
-      "tagCls": "b-green",
-      "title": "Malgré des ventes records en Europe, BYD repousse encore la production de son usine en Hongrie - 01net.com",
-      "excerpt": "188 000 voitures vendues en Europe l'an dernier, zéro produite en série sur le continent. L'usine géante de Szeged, promise pour fin 2025, attendra 2027. L'annonce vient du Premier…",
-      "source": "01net.com",
-      "pubDate": "Tue, 08 Dec 2026 06:00:57 GMT",
-      "pubTs": 1796709657,
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNclZLbHpPSEJIWFlSYVJuRUNPYWVFWGxxMXhpbUdzclRnZWpNZU5UaVNEMkVuZUpoMUlQcjFLY3VNeVZKSEdwYjU4cExhS1R2a2tqX3hxNGRyWHlWbC15LUFVeHR2VWNvLUhSc1NrR2hxOHhjVzVtaTBCMDBfMGxVSjE3NEk3b1UwVGNzQnJILUszNjFXOVpSZllBcTVSS05aN0E?oc=5"
-    },
-    {
-      "id": "041d2c123ed3a7f1",
-      "theme": "IPO & IA Mondiale",
-      "tagCls": "b-purple",
-      "title": "Quobly lève des fonds en vue d'une introduction en bourse aux États-Unis et en Europe vers 2030 - Boursorama",
-      "excerpt": "La start-up française d’informatique quantique Quobly a levé 25 millions d’euros supplémentaires , portant à 140 millions d’euros le montant total de son tour de financement de…",
-      "source": "Boursorama",
-      "pubDate": "Tue, 08 Dec 2026 06:00:29 GMT",
-      "pubTs": 1796709629,
-      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQc3VrcVdIZ1RrMFRWZE9MbXc1YTBBVThtc0pwN3o2UEo0SXE5TjFTdGptOVdhdUF1aWtIV1psQUFPcG5sbklZM3laWTNaeUhCS3QtZExiajJBZjhyZHVDeVhFYnFPMU1JNVNwcXB5TGU1UHp0WDF6amgySUZyUEN2R2pmQjl6MGVuRTRSZVNyc3BGdERoR1Jxb0JNLTZoaldXZlBXS2w3c05vdHZpYXFVUkpnZTBUaVN5YmI0VThydmNucHNVcld3TTctLXAwY1ZrOW9jdmx2OUFUY1JrRDg5NnpwYWVOblJhdllmN2xJQ0trNkpqSFpxUU9aUDBSQVljeHBz0gGIAkFVX3lxTE44MHJjeDdJRVZOVzJPUGJpUWJ2dENzNVNDLTdMdnNYVnAtTWNOa3FtODBIaG9pbUNoNEJWenRCODgzZjRKQ0ZfNzY2R2dBcVBVcEpyb05vdTEzdUJZWGN4eE5MV0dwYmo5am5wUkhXUk1DRXFRTFN0MEM3LTRtRllJRmVuQ1U5MEoyZk93YnhWU0hLdmFxNTMzc2dzNXpqbzVFWnF2SUJfQzFhb0tTYURkSk9OM0ZnT2ZMSk5TbDJrbjkxdVp3TFVJcjdVdGo0LXZTWEVidWpzVjJuSFJHRFZKZVFCZjdQQ0ZMbno4b1RFclBaZHNUcEpMaXVCa01MZGNXTXFjcm55Vw?oc=5"
-    },
-    {
-      "id": "4f08ea9958348318",
-      "theme": "IPO & IA Mondiale",
-      "tagCls": "b-purple",
-      "title": "TSMC ADR WRT 435C 0927 (MT1TE0) - Cours Warrant | DE000MT1TE02 - Cotation BOERSE STUTTGART - Bourse Direct",
-      "excerpt": "",
-      "source": "Bourse Direct",
-      "pubDate": "Tue, 08 Dec 2026 02:29:36 GMT",
-      "pubTs": 1796696976,
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOLWpjbVZDS1BIUjVYcVlQYW1yeEp1ZThuSTZLakpnOENCdzNmTnZmbG1HN05JOHNJUDdwa1hvYzd3M3BYamx5MzVFd0pLbUNXazBQUHg3ZlJmVW9JSnlsU1VtaGJ4dGhxTGlzOHByMnI0Mk5HR1J2cmNEUUVkQTBGSWthZEhsOG05LUdNYUVBT05GMkltVGh2VjMxeHNpc00wZGtkUS1WUm00T1NCeGpwVkN3QQ?oc=5"
-    },
-    {
-      "id": "0b3442fc616a3231",
-      "theme": "IPO & IA Mondiale",
-      "tagCls": "b-purple",
-      "title": "La maison mère d’Oyo Hotels, Prism, lance une introduction en Bourse (IPO) de 33,5 milliards de roupies en Inde - Zonebourse Suisse",
-      "excerpt": "Prism, la maison mère de la plateforme hôtelière Oyo Hotels, cherche à lever 33,5 milliards de roupies dans le cadre de son introduction en Bourse en Inde, selon une annonce publiée…",
+      "id": "a06234ae163883d3",
+      "theme": "Macro & Wall Street",
+      "tagCls": "b-amber",
+      "title": "Les méga-introductions en Bourse menacent de submerger Wall Street - DJ Plus - Zonebourse Suisse",
+      "excerpt": "Par Telis Demos Le problème de l'euphorie boursière pourrait-il constituer son propre remède? Les gigantesques émissions d'actions qui arrivent sur le marché pourraient bien avoir…",
       "source": "Zonebourse Suisse",
-      "pubDate": "Tue, 08 Dec 2026 01:43:08 GMT",
-      "pubTs": 1796694188,
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPMGJ2bzJ5dTFOZ0Nva05SM2RtczhkQnBxOUw5Q3RibG1LM011dW82eFZXSTNLQ0locHBncFRGYTZEQXFOVHN1OXpKTW80OWY3TFBVekRRNlJNN2hHc1QtemxDb0JnMjk0VnlSZGZfYkhocGpVMFFmcDYtS3dLNTR4MThWRlBHNnladVVpU2NWWXZVUG1EODRMbW1kQ2piWFl5VkJkZlZaOHJLR1ZMNDcwUmRQYnZVbHMxZnRzc2M1MEJDLTZDSXpzSWdOS24yOHlDRGNrMFJtdDBzSFRMNG1kalFPUDFocVQwaXlB?oc=5"
+      "pubDate": "Tue, 08 Dec 2026 14:05:18 GMT",
+      "pubTs": 1796738718,
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZ1dVN2NOa3dvUmdNTGtHaU1odGxudU8xTm9KTnBpZ1YtalRyeTZOdEt5WldKckc1UkFnS1ZIZVdJXzFUT0djeVktYXFTUDU3UG9xdmRJd2l5VGY1UXF2bllma2JTdU40bGtoLXBPa2QxR3VJYTdVc1NLU0hPZmNXeUR0V0xSRl9oUkZHSkJFcWtkSHF0dUlLZkFGVjljaWxwb0VKdG00OGR6WGV6V3FPSzBKekltV0tYaXpiMTZONGJMYnFzRXJLdXFWeU1aQUE?oc=5"
     },
     {
-      "id": "8b573f264dc05c1e",
+      "id": "ab090eb16d3f1e00",
+      "theme": "Semi-conducteurs (TSMC / ASML)",
+      "tagCls": "b-blue",
+      "title": "Lutnick Says “50% of Our Demand” Will Be Built in America. TSMC Still Says $265 Billion, Not $365 Billion - TIKR.com",
+      "excerpt": "Key TakeawaysLutnick says half of US chip demand will be made in America, and the White House puts TSMC’s Arizona investment at $365 billion. TSMC says $265 billion, and that’s the…",
+      "source": "TIKR.com",
+      "pubDate": "Tue, 08 Dec 2026 13:41:15 GMT",
+      "pubTs": 1796737275,
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONE1GYmlHbnJXMWVZdkNyaW02bXAtRjBZTERHRnRQV2JZNGdTeWlXNkUySUxxcVBsZ1pFZjg5VHpRbXZmMkhFUkpfSGN3cEhCY2o1VVN4NmtaOHNnMVJXQU9KSHNuNm44UWJGMV9iaHJLcjdlVHEwejRrYmFqcEE4TW9zX01HMWhERWlrWXpVLVZBVjY0NUVDajRjYXgtUmJycC1WRDdYUTE2aHBFQ1pIUTZGYjF1aEZfb1JkTWhndXhUNE5TMlE?oc=5"
+    },
+    {
+      "id": "c3cc3196c33b74ea",
       "theme": "NVIDIA, Microsoft",
       "tagCls": "b-blue",
-      "title": "Nvidia, OpenAI et Microsoft forment un consortium pour connecter les agents d'IA. - Quartz en Français",
-      "excerpt": "Nvidia NVDA.O , Microsoft MSFT.O et OpenAI forment un consortium destiné à aider les utilisateurs à échanger des données entre différents agents d’intelligence artificielle, selon…",
-      "source": "Quartz en Français",
-      "pubDate": "Mon, 07 Dec 2026 22:54:29 GMT",
-      "pubTs": 1796684069,
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9OOFRMWkI1OVVWTmFoMGFjTGs2OWtmai14ZHNWQXkwX0hmNVFTeU16VDNscUI1TWxpRm04WWh4NWpzaGlUZ0JTMDY4MHNWSUpOWkpIZW5IZV9SbGQyaTVfdFljUlZfa0hmQktydldrU0tSVm1qNVhYSQ?oc=5"
+      "title": "OpenAI, Microsoft et Nvidia veulent faciliter le passage d’un agent IA à un autre - MacGeneration",
+      "excerpt": "OpenAI, Microsoft, Nvidia et Notion s'associent pour lancer l'initiative Interoperable Context. Ce projet entend harmoniser le partage des instructions et compétences entre les…",
+      "source": "MacGeneration",
+      "pubDate": "Tue, 08 Dec 2026 12:14:00 GMT",
+      "pubTs": 1796732040,
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNzZkbXVkSkxmZE9WVW5KcHozMFgxUDJJVmhOUmFmMjhnWVYzUC00M1VfT21fajdPYzNwTFZkUGVFYUE4OVlpeEItdnM1YTZ3N1RBTktZalBuQmNqdDdTUDEwcnA1T0pVd2VkT1pycU0tTWRhS3lWblhiNTB2bWtJUVI5Rnd3TGxZbm5IZnlqdDlJVDVvZV9YRGZsZ2kyZU54Vko2Z0tsVzZHR3BQNWtseVIwVGtERE1remdMYjhYSDhoT0R5WGNWM19FbU50aVBkM3k3aw?oc=5"
+    },
+    {
+      "id": "a254b5d39aabbc67",
+      "theme": "IPO & IA Mondiale",
+      "tagCls": "b-purple",
+      "title": "Derrière la spectaculaire cotation d'Anthropic, les reports d'IPO se multiplient dans la tech - Les Echos",
+      "excerpt": "De nombreuses entreprises de l'intelligence artificielle prévoyaient de se coter cette année. Les turbulences sur les marchés et le manque d'intérêt des investisseurs compliquent…",
+      "source": "Les Echos",
+      "pubDate": "Tue, 08 Dec 2026 09:00:38 GMT",
+      "pubTs": 1796720438,
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPVkc2SDZ6cVZsTjJHWnFGM2MydG10bDA1Z3YwUjRPVGJyb0dTYWhiXzdTUjM4b3Q0YTZ6RkdkTFFzTTZpU3VqNDMzeDZ2ZlFNd1RDOFFFZXh0b21DQ0xraHlKMF9wUVJpajVkcXItU2xxTEVPMmhvRGgtMVlhYXZMY3ZWTlVSZ2hoQzVoVEZRX0JlQlJrUzdXeFpVcVJPdUJ6YnRSbWNPMlFLYjZOV3NoUm0yX0VOTXVKQU42M1o5YWYzMWg3SEJXbjJ4VjJON0xVR2xMNlhlOHJ4SUpOZWlScFFmYzQ0R1NoX25XUlhR?oc=5"
     }
   ],
   "notifiedIds": [
-    "fd54e36a26003909",
-    "a37509be64e5e2e5",
-    "1fea5b6f91191a1f",
-    "479391475e74cad7",
-    "1dad80215b8db908",
-    "74cb0142c7a8ff2d",
-    "87711cd98481ae1b",
     "b0eb128bc26fd3be",
     "153b047c71c3204d",
     "7004557d8223bc83",
@@ -333,6 +315,13 @@
     "9cda465caf5b1f8c",
     "041d2c123ed3a7f1",
     "4f08ea9958348318",
-    "0b3442fc616a3231"
+    "0b3442fc616a3231",
+    "99c1ebfbb8439d65",
+    "05a5ac04f3f6e1c0",
+    "bb40b9558f3bd7fc",
+    "a06234ae163883d3",
+    "ab090eb16d3f1e00",
+    "c3cc3196c33b74ea",
+    "a254b5d39aabbc67"
   ]
 }
