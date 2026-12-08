@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T22:40:23Z",
+  "updatedAt": "2026-12-08T07:52:27Z",
   "upcomingEarnings": [
     {
       "id": "earn_NYSE:BLK_20270121",
@@ -94,17 +94,7 @@
   ],
   "majorMoves": [
     {
-      "id": "move_drop_ASX:DRO_20261207",
-      "tv": "ASX:DRO",
-      "name": "DroneShield",
-      "weight": "0,8 %",
-      "changePct": -11.34,
-      "price": 1.29,
-      "currency": "AUD",
-      "kind": "drop"
-    },
-    {
-      "id": "move_drop_NASDAQ:NVDA_20261207",
+      "id": "move_drop_NASDAQ:NVDA_20261208",
       "tv": "NASDAQ:NVDA",
       "name": "NVIDIA",
       "weight": "13,0 %",
@@ -116,80 +106,84 @@
   ],
   "items": [
     {
+      "id": "ca66a30748658706",
+      "theme": "Macro & Wall Street",
+      "tagCls": "b-amber",
+      "title": "Le secteur technologique américain prêt à repartir à la hausse, le Cac 40 bien orienté à la veille de la décision de la Fed - Les Echos",
+      "excerpt": "Les valeurs liées à l'IA rebondissent après les ventes des dernières séances, avec un rebond de Nvidia dans les échanges nocturnes à Wall Street. Le Cac 40 devrait suivre le…",
+      "source": "Les Echos",
+      "pubDate": "Tue, 08 Dec 2026 07:31:27 GMT",
+      "pubTs": 1796715087,
+      "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxOODlRYkNEa254empRMTl5dnR0ZmRJbmZVOVdycXUyd2V0eW8xMHd4Wm5oSVNDMHBnTS1oVU5YVEhXN1REZkhKTUIxTkFZX3A3Y2RPa0RPS3J2NFc4VmgzNVBnNEVndmhIQnhJSkRWYzhTOTZQVjd6clJic1R3WnBFT1pfVENIS1NqcFJZYW5xOVdkSzl1MVUyaXZnamx3XzM0QllsWkt6alZNNEg3NUlSR2FNVTNDTXpJcW1CeHhmazg3dmJzSmhTN04zRkxrZlJRUVVHMGVqUUNiVkM2S0g4OEF5Q3RON3V2SUZPUGt2NFA0dWZHaHZva0tlb0dHRVVQaWoxWmNNbG51VDI5b2N4em9PLWFyY0FoT1V3TDFR?oc=5"
+    },
+    {
+      "id": "0fc6623558469548",
+      "theme": "IPO & IA Mondiale",
+      "tagCls": "b-purple",
+      "title": "Fusion Tesla et SpaceX : Elon Musk voit s'effondrer son projet à 3 500 milliards de dollars - ZDNET",
+      "excerpt": "Les deux sociétés d'Elon Musk ont mis fin aux négociations d'un rapprochement qui aurait donné naissance à un groupe valant environ 3 500 milliards de dollars. Faute d'accord sur…",
+      "source": "ZDNET",
+      "pubDate": "Tue, 08 Dec 2026 06:01:28 GMT",
+      "pubTs": 1796709688,
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRHgtamxoSXNXbkRfcFZtQi02X0Q3eGVwQTRJdk5YMFNtSkRXbTB1ZndLLVNESldaMGZaTllKblpRdFRWclJJbUtjbjFoQWhzZDlodXVWeUprVWRfTjhReS14TkdOcEdPNVRxUnY0d1ZYbGR0eUloWUJWWE9IaWVOODdlRWNReS04TjRQZUlhZGh3dkw2bUpfSlJUck9rS2ZiY2E5WE4zV00tTGhjLVVqOTZINFlUMXIwWGdWaDBSd1V6NVI0Y0JnQV9TWQ?oc=5"
+    },
+    {
+      "id": "9cda465caf5b1f8c",
+      "theme": "BYD",
+      "tagCls": "b-green",
+      "title": "Malgré des ventes records en Europe, BYD repousse encore la production de son usine en Hongrie - 01net.com",
+      "excerpt": "188 000 voitures vendues en Europe l'an dernier, zéro produite en série sur le continent. L'usine géante de Szeged, promise pour fin 2025, attendra 2027. L'annonce vient du Premier…",
+      "source": "01net.com",
+      "pubDate": "Tue, 08 Dec 2026 06:00:57 GMT",
+      "pubTs": 1796709657,
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNclZLbHpPSEJIWFlSYVJuRUNPYWVFWGxxMXhpbUdzclRnZWpNZU5UaVNEMkVuZUpoMUlQcjFLY3VNeVZKSEdwYjU4cExhS1R2a2tqX3hxNGRyWHlWbC15LUFVeHR2VWNvLUhSc1NrR2hxOHhjVzVtaTBCMDBfMGxVSjE3NEk3b1UwVGNzQnJILUszNjFXOVpSZllBcTVSS05aN0E?oc=5"
+    },
+    {
+      "id": "041d2c123ed3a7f1",
+      "theme": "IPO & IA Mondiale",
+      "tagCls": "b-purple",
+      "title": "Quobly lève des fonds en vue d'une introduction en bourse aux États-Unis et en Europe vers 2030 - Boursorama",
+      "excerpt": "La start-up française d’informatique quantique Quobly a levé 25 millions d’euros supplémentaires , portant à 140 millions d’euros le montant total de son tour de financement de…",
+      "source": "Boursorama",
+      "pubDate": "Tue, 08 Dec 2026 06:00:29 GMT",
+      "pubTs": 1796709629,
+      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQc3VrcVdIZ1RrMFRWZE9MbXc1YTBBVThtc0pwN3o2UEo0SXE5TjFTdGptOVdhdUF1aWtIV1psQUFPcG5sbklZM3laWTNaeUhCS3QtZExiajJBZjhyZHVDeVhFYnFPMU1JNVNwcXB5TGU1UHp0WDF6amgySUZyUEN2R2pmQjl6MGVuRTRSZVNyc3BGdERoR1Jxb0JNLTZoaldXZlBXS2w3c05vdHZpYXFVUkpnZTBUaVN5YmI0VThydmNucHNVcld3TTctLXAwY1ZrOW9jdmx2OUFUY1JrRDg5NnpwYWVOblJhdllmN2xJQ0trNkpqSFpxUU9aUDBSQVljeHBz0gGIAkFVX3lxTE44MHJjeDdJRVZOVzJPUGJpUWJ2dENzNVNDLTdMdnNYVnAtTWNOa3FtODBIaG9pbUNoNEJWenRCODgzZjRKQ0ZfNzY2R2dBcVBVcEpyb05vdTEzdUJZWGN4eE5MV0dwYmo5am5wUkhXUk1DRXFRTFN0MEM3LTRtRllJRmVuQ1U5MEoyZk93YnhWU0hLdmFxNTMzc2dzNXpqbzVFWnF2SUJfQzFhb0tTYURkSk9OM0ZnT2ZMSk5TbDJrbjkxdVp3TFVJcjdVdGo0LXZTWEVidWpzVjJuSFJHRFZKZVFCZjdQQ0ZMbno4b1RFclBaZHNUcEpMaXVCa01MZGNXTXFjcm55Vw?oc=5"
+    },
+    {
+      "id": "4f08ea9958348318",
+      "theme": "IPO & IA Mondiale",
+      "tagCls": "b-purple",
+      "title": "TSMC ADR WRT 435C 0927 (MT1TE0) - Cours Warrant | DE000MT1TE02 - Cotation BOERSE STUTTGART - Bourse Direct",
+      "excerpt": "",
+      "source": "Bourse Direct",
+      "pubDate": "Tue, 08 Dec 2026 02:29:36 GMT",
+      "pubTs": 1796696976,
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOLWpjbVZDS1BIUjVYcVlQYW1yeEp1ZThuSTZLakpnOENCdzNmTnZmbG1HN05JOHNJUDdwa1hvYzd3M3BYamx5MzVFd0pLbUNXazBQUHg3ZlJmVW9JSnlsU1VtaGJ4dGhxTGlzOHByMnI0Mk5HR1J2cmNEUUVkQTBGSWthZEhsOG05LUdNYUVBT05GMkltVGh2VjMxeHNpc00wZGtkUS1WUm00T1NCeGpwVkN3QQ?oc=5"
+    },
+    {
+      "id": "0b3442fc616a3231",
+      "theme": "IPO & IA Mondiale",
+      "tagCls": "b-purple",
+      "title": "La maison mère d’Oyo Hotels, Prism, lance une introduction en Bourse (IPO) de 33,5 milliards de roupies en Inde - Zonebourse Suisse",
+      "excerpt": "Prism, la maison mère de la plateforme hôtelière Oyo Hotels, cherche à lever 33,5 milliards de roupies dans le cadre de son introduction en Bourse en Inde, selon une annonce publiée…",
+      "source": "Zonebourse Suisse",
+      "pubDate": "Tue, 08 Dec 2026 01:43:08 GMT",
+      "pubTs": 1796694188,
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPMGJ2bzJ5dTFOZ0Nva05SM2RtczhkQnBxOUw5Q3RibG1LM011dW82eFZXSTNLQ0locHBncFRGYTZEQXFOVHN1OXpKTW80OWY3TFBVekRRNlJNN2hHc1QtemxDb0JnMjk0VnlSZGZfYkhocGpVMFFmcDYtS3dLNTR4MThWRlBHNnladVVpU2NWWXZVUG1EODRMbW1kQ2piWFl5VkJkZlZaOHJLR1ZMNDcwUmRQYnZVbHMxZnRzc2M1MEJDLTZDSXpzSWdOS24yOHlDRGNrMFJtdDBzSFRMNG1kalFPUDFocVQwaXlB?oc=5"
+    },
+    {
       "id": "8b573f264dc05c1e",
       "theme": "NVIDIA, Microsoft",
       "tagCls": "b-blue",
       "title": "Nvidia, OpenAI et Microsoft forment un consortium pour connecter les agents d'IA. - Quartz en Français",
       "excerpt": "Nvidia NVDA.O , Microsoft MSFT.O et OpenAI forment un consortium destiné à aider les utilisateurs à échanger des données entre différents agents d’intelligence artificielle, selon…",
       "source": "Quartz en Français",
-      "pubDate": "Mon, 07 Dec 2026 20:54:29 GMT",
-      "pubTs": 1796676869,
+      "pubDate": "Mon, 07 Dec 2026 22:54:29 GMT",
+      "pubTs": 1796684069,
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9OOFRMWkI1OVVWTmFoMGFjTGs2OWtmai14ZHNWQXkwX0hmNVFTeU16VDNscUI1TWxpRm04WWh4NWpzaGlUZ0JTMDY4MHNWSUpOWkpIZW5IZV9SbGQyaTVfdFljUlZfa0hmQktydldrU0tSVm1qNVhYSQ?oc=5"
-    },
-    {
-      "id": "491da4c8e5360e14",
-      "theme": "IPO & IA Mondiale",
-      "tagCls": "b-purple",
-      "title": "Authentic Brands s’entoure de banques pour son introduction en bourse à New York, selon Sky News (6 décembre) - Zonebourse Suisse",
-      "excerpt": "Authentic Brands Group s’entoure de banques en vue d’une introduction en bourse à New York, qui pourrait valoriser l’entreprise entre 25 et 30 milliards de dollars, a rapporté Sky…",
-      "source": "Zonebourse Suisse",
-      "pubDate": "Mon, 07 Dec 2026 18:54:13 GMT",
-      "pubTs": 1796669653,
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNcjRUWE4taGJLbk81VzVEcHRFdU5GRnpqbHlmODBXbU5ZR1JtN3lKZ3JVbTVqbk1iZExfR2M0M0lpWTMtbnpMXzIweFlKNkFJOHN3RmgtLVpndVJsN0NiUm1Xck5idjJKY0dxaFZtNGcwU29PX0xtNkdLVDFEa2JzMGM2MU1QeFVTZ21sZ2ptOVp2TElPYzkzTGJ4R01JUDM3dkhnV3l5bnRoUW9sWmptdmsyeEFtN1B3eHFZYlkxTDFFYVB4d1FIakZKa2NwR2JuTmhDQXZlQ2dGNU1tdkdMM0hzY2RycTBEeFlSMzB3?oc=5"
-    },
-    {
-      "id": "f63f8daf7a03087a",
-      "theme": "Macro & Wall Street",
-      "tagCls": "b-amber",
-      "title": "L’or repasse sous les 3 800 $ à l’approche de la décision de la Fed et de l’IPC américain - www.tmgm.com",
-      "excerpt": "",
-      "source": "www.tmgm.com",
-      "pubDate": "Mon, 07 Dec 2026 18:38:42 GMT",
-      "pubTs": 1796668722,
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZnFSUFMwTkNJOEhiSjNEcElfLWZrWGEzNWFmMUZUaVRNZ0JEbkh0MlBIS1Zpa2RvdnV4c2lUSFplT1poUXZSaVZFOENUVHc1QnktWDhwU251REQtNWIwOFFrd3JWOG5MUENmVzMzNGljZlFWY3NFeEFRSVVYNVUwNndkUzZNc2pXTFdoem56MEdaRWZpUnF1S3NPUF80eUFTazd5dml4U0FmMy1iQW9xT01hTHVxTVQ3NjVPLXhn?oc=5"
-    },
-    {
-      "id": "36441ff4cb77ba4c",
-      "theme": "IPO & IA Mondiale",
-      "tagCls": "b-purple",
-      "title": "Incapables de se mettre d’accord sur une valorisation, Tesla et SpaceX abandonnent leur projet de fusion - L'Usine Nouvelle",
-      "excerpt": "Les comités spéciaux chargés d’examiner les conditions d’une fusion entre Tesla et SpaceX ont rejetté cette option.",
-      "source": "L'Usine Nouvelle",
-      "pubDate": "Mon, 07 Dec 2026 16:10:00 GMT",
-      "pubTs": 1796659800,
-      "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNT0NnQThOOXRCTmFuNXZjbkIydV9mcjlkSkhVOVdUTnE2c1JEQ0tyaGVxQW1oRkxWcm9hTGR6TXJ2Q3Y5THRnYkF3ZTFMU1FiV3Y3LVFIb0Q2T0Q2QVg2bnk2S1N2OG9KOG13bVQxcEozTFViN2ZZRVp3V3NSeFY4cUdqSFVXaFVkVXpZeGljeHFZc0pxaHpYOUxOeF9NOEc3NFpGR3lpVVpIV3VYY3VqZGJOeUZsSDZoS0dxSlZxaEs3Sy1yUDh4Z01WZEt6UDVBRl91MGNqdVpWOU9iUG53UUkyWkVRTFlTUHc0cXQ1TVNNdG42elptVGx5ZXRWaTNyYkpJY05vQ1UzajdaUE1wRUlwdXJZeVF4?oc=5"
-    },
-    {
-      "id": "e36c3df4725fc930",
-      "theme": "BYD",
-      "tagCls": "b-green",
-      "title": "Price to earnings forward de Beyond Discovery Limited – ASX:BYD - TradingView",
-      "excerpt": "Beyond Discovery Limited: Actualités, news et informations Action Beyond Discovery Limited | BYD | AU0000506289 | Australian S.E.",
-      "source": "TradingView",
-      "pubDate": "Sat, 05 Dec 2026 08:21:57 GMT",
-      "pubTs": 1796458917,
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOX3J5RHJhU0V3N2xudEJQYzU3WS1Va3pycmtaYXdDYldfUExKS0J5Q2JLUE1uOHNwTnVMbjZTSXJVZkhfVVJxcjBOeDRiTDVHVUpmRGZWRElvSHdCcHU5R2FLSnNNV0lkVnhnOW5CalppbzhhZE13c0xrSlo4b3g5MWlfb2QyMnltVzBmUWVuSzJ5UGJ5TW9PMmdYYw?oc=5"
-    },
-    {
-      "id": "c65a781f0b6ea495",
-      "theme": "Xiaomi",
-      "tagCls": "b-green",
-      "title": "Le Xiaomi 18, modèle phare de la marque, se dévoile dans des fuites de résultats de benchmarks, les premières images de prise en main et des portraits professionnels signés Leica - Notebookcheck.fr",
-      "excerpt": "Moins de 24 heures après l’annonce officielle du Xiaomi 18, de nouvelles photos prises avec le smartphone ont fait leur apparition en ligne. Cette fois, deux photographes…",
-      "source": "Notebookcheck.fr",
-      "pubDate": "Fri, 04 Dec 2026 23:20:00 GMT",
-      "pubTs": 1796426400,
-      "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNZ1FpcjhlWHppSmRILXExWjZELWE1OVVYN1ZmelVSQmZzY0lVa0tQR0J2cGd2WXI4Vm9EbEJJSzlHWUdCRjR1SHR1d1RpNmotSml3cFk4Z0Z4Z1ROS1hZUzRwa2wtUllqZDBhZGxvMU5hLW1SNlRHSFg1dWhBRHJqZzNGeXBkTk9HdW1YcFp4RTlyaDdRUUVQSUdNbk80SWVWMmdNUXN3RUJEaE5ROHRBN2RUWE1WNzRxSDVfMl9Ld19NeTkwUmxqbUdsLTZPbC0zRHhuYnMtYWhFSHAtVWZ1X3RlTkhSOWltR2JQalprdVMtWVJMMC0wMTl5TWNTYldyY05kNHJRal9UTU1fS3otY2tHNktIVWFvTmRpLXliOGFoOURXOUhhNmM4ZnhTTy0tR1Q5cVFHLVdxWVoyZm1manhB?oc=5"
     }
   ],
   "notifiedIds": [
-    "e7efcc7170d8660b",
-    "ffbcececf7bc3144",
-    "3b325f9f140e82c6",
-    "0c37572a91f5190c",
-    "202d7daeec1b98bc",
-    "ec59c0a6347ccc19",
-    "e089c382d4fa8979",
     "fd54e36a26003909",
     "a37509be64e5e2e5",
     "1fea5b6f91191a1f",
@@ -332,6 +326,13 @@
     "8b573f264dc05c1e",
     "491da4c8e5360e14",
     "f63f8daf7a03087a",
-    "36441ff4cb77ba4c"
+    "36441ff4cb77ba4c",
+    "move_drop_NASDAQ:NVDA_20261208",
+    "ca66a30748658706",
+    "0fc6623558469548",
+    "9cda465caf5b1f8c",
+    "041d2c123ed3a7f1",
+    "4f08ea9958348318",
+    "0b3442fc616a3231"
   ]
 }
