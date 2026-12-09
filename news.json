@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T19:49:29Z",
+  "updatedAt": "2026-12-09T04:21:28Z",
   "upcomingEarnings": [
     {
       "id": "earn_NYSE:BLK_20270121",
@@ -95,59 +95,59 @@
   "majorMoves": [],
   "items": [
     {
-      "id": "99c1ebfbb8439d65",
+      "id": "39c80ad28966a601",
+      "theme": "Macro & Wall Street",
+      "tagCls": "b-amber",
+      "title": "Les actions indiennes progressent légèrement avant la décision de la Fed sur les taux - Zonebourse Suisse",
+      "excerpt": "Les actions indiennes ont ouvert en légère hausse mercredi, avant la décision de la Réserve fédérale américaine sur les taux d’intérêt, qui incite les investisseurs à la prudence et…",
+      "source": "Zonebourse Suisse",
+      "pubDate": "Wed, 09 Dec 2026 03:57:14 GMT",
+      "pubTs": 1796788634,
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNa2hiQ0l1bE12UUl1U01VbjRIQTFoM0RxS1FfNTRLWXgwTmhKSWZjdkYxc0d5Sk1sWWQ0T2FWMkxBZktvbjJWamRfRnVCY2N5WTI2UTNGVFVBSGdYZ1I5N285Ykt5Y09GM2tSa3g4RXhUbm53UmhRYmRNZG1Ucm13LWZ3VXNCOWtBZVBUQ251bVB3eEhlVExJcGtDUldtQWpYRUMxNjBNeXZaN1JmS0V4YjRkT0VHSUJhQmJGYTg4TzI4WXhNRHZrYXA0bUhxMW5FWHl6NElyT1I4b2RfQ0E?oc=5"
+    },
+    {
+      "id": "4c96ec8082abfb72",
       "theme": "IPO & IA Mondiale",
       "tagCls": "b-purple",
-      "title": "Tesla dérape en bourse et SpaceX vacille, après l’impasse sur leur projet de fusion - L'Echo",
-      "excerpt": "(Actualisé tout du long avec commentaires d’analystes et contexte) 7 décembre (Reuters) - Tesla et SpaceX ont mis fin à plusieurs mois de discussions en vue d'une fusion, faute…",
-      "source": "L'Echo",
-      "pubDate": "Tue, 08 Dec 2026 17:16:23 GMT",
-      "pubTs": 1796750183,
-      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPLURQSFFOWC1LbWN2ZzhWQ2pQLVgxeDU5QXhlM3h3YWxseHBzOTZwNktrUUI3ZXZhSVlMUUtMSEpOS2xid0NfeUtUbUg2SVlqVVRlT01zTUhGZjNST1lGd3F0UW9JUFIwX2ZHSmZna3BZci1mLWdXUWNkTm0wZzNNT2kzX2NvWjl6aXVpVUNNdWlyTzJYVEdwTmlCSjJrcm5TcXU4ZXJFXzFOU3FobmI2eldEd0dMM2tab05VYWNvOTNUdmpfUWh0THhvaUw0QXpFNU1IVE52S0lKeDRZVHdCVXZsUk1HWFI0bEpxbzhWZnl1S1k?oc=5"
+      "title": "TSMC ADR WRT 380C 0628 (MT1TD5) - Cours Warrant | DE000MT1TD52 - Cotation BOERSE STUTTGART - Bourse Direct",
+      "excerpt": "",
+      "source": "Bourse Direct",
+      "pubDate": "Wed, 09 Dec 2026 01:46:59 GMT",
+      "pubTs": 1796780819,
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORjJOdjFESUhHU1B3dFA4MmFmY2RXZU05Sl91aURTVm1tR2x0N1pSUER3dnIzUVdYVE1SUkl6NFIzTHVGN1Z3eFZpMXY0QkVBWWdYeWpQa1plWmdhelZ1YzNaU0N5eVctY1RfNGduSGoxY0pkQVdsRzZpRlo4bEpXX1RkeG9pTEdJR29tMlFySE5VWHI4bHAybTNiRnJVMFlPOEFHdklkbExzYU9oZTQxd0JoSQ?oc=5"
     },
     {
-      "id": "05a5ac04f3f6e1c0",
+      "id": "05a605f2eacae32b",
+      "theme": "Macro & Wall Street",
+      "tagCls": "b-amber",
+      "title": "China’s CPI inflation eases to 0.6% YoY in November, as expected - tmgm.com",
+      "excerpt": "",
+      "source": "tmgm.com",
+      "pubDate": "Wed, 09 Dec 2026 01:38:12 GMT",
+      "pubTs": 1796780292,
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNW1WWlY3bVVCbEljY2NPTEJJN2dwZE5DVk5UQklveGlUcVJPSTNDMjNMa3NpaDY0cGZDNkVHa24tbkRVTmYtQTNzLVhIQ1BGODRSMW9LRlBRTllZVTZfcVhza3pFSTYycHJfcXlZOGxEYVhha1NXcTNCTDVzeXhnX0JpWEVmN09iUjZJbGphYnBBdk1MS1h4V0FHV3VzbEJQUFNSQXRqbXA1MlltTWMzczFTQlNjMEpnNm5OMFR0bmtYaHBD?oc=5"
+    },
+    {
+      "id": "caeab32eaa23abe1",
       "theme": "AMD",
       "tagCls": "b-purple",
-      "title": "Opinion: 26x Earnings Would Put AMD Stock Back at $649. Its 5-Year Average Is 34x - TIKR.com",
-      "excerpt": "Key TakeawaysAMD fell 9% after a report that OpenAI’s revenue had stalled, and Broadcom fell 8%, leaving AMD 30% below its October high of $649. 42.",
-      "source": "TIKR.com",
-      "pubDate": "Tue, 08 Dec 2026 16:29:29 GMT",
-      "pubTs": 1796747369,
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcUViTS1HQUZPUUZ1S2hWMmotZWZtZFpTNjAxMDAwSXg4a3FfbFBNTXpTckVZNkdLWW1lUlI3ZE0zelktS1JwUXZQMFprb0JWMlNGS3hDQTZTZllxTTNiWmwtdHhNWWk1Rkd5LTczVHVuNzVMMlUxYmdYMWtya3FPaG1DLXp0elA2cGhDdkhOeGZKYzVYZ0E2VHlPTTNtZlpvVF8wRDhWTkJSS1BR?oc=5"
+      "title": "Prévisions AMD 2027 : baisse des unités PC prévue - NeoTeo",
+      "excerpt": "",
+      "source": "NeoTeo",
+      "pubDate": "Tue, 08 Dec 2026 21:52:36 GMT",
+      "pubTs": 1796766756,
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOHdEZk5VREFGNER5VDhQX1RudGJsYnQwTl9QLXE2U0xURlpKVHNMY0pWM3dPLVRvMWwwTFZwWXV0MHo0ckFwbms4WjAyTXZiUEZBVktzMkZlcHdJbkFldmI2UVNiNE5kSy1KVUZib3o3bmw3c2VYXzZNQWg5Y1ZJcFdOd0pVVGYyTzktS210OEQ1enk5UUVFOTNLMGk0VTAxV1kzcV9fLU02dFNxdlJoSE5Vaw?oc=5"
     },
     {
-      "id": "bb40b9558f3bd7fc",
-      "theme": "Macro & Wall Street",
-      "tagCls": "b-amber",
-      "title": "Fed du 9 décembre : le scénario rêvé pour le Bitcoin ? L'analyse de Vincent Ganne - Cryptoast",
-      "excerpt": "La Réserve fédérale des États-Unis annonce sa décision de politique monétaire ce mercredi 9 décembre à 20 heures, heure de Paris. Kevin Warsh tiendra ensuite sa conférence de presse…",
-      "source": "Cryptoast",
-      "pubDate": "Tue, 08 Dec 2026 15:31:35 GMT",
-      "pubTs": 1796743895,
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSENKUmlPNUlQV1JWcVMzTk9xVlROeXZTRDZqbERDOGtfRTJFOGdNYkVCOTVUdFo2UlNkQnlaMHVtaUw0WjhqRlZXZ2NmMmk0X2dQenVCSG40bEhVQVRLNVYtdDAyU0ZLRHEzMGJyMG5oN1F2Qjc1bDd4VHBRaFNUSkJqSnE1bEFGVDdoY2JOV2pJSXhWbWZiOXM3bzFIaFE?oc=5"
-    },
-    {
-      "id": "a06234ae163883d3",
-      "theme": "Macro & Wall Street",
-      "tagCls": "b-amber",
-      "title": "Les méga-introductions en Bourse menacent de submerger Wall Street - DJ Plus - Zonebourse Suisse",
-      "excerpt": "Par Telis Demos Le problème de l'euphorie boursière pourrait-il constituer son propre remède? Les gigantesques émissions d'actions qui arrivent sur le marché pourraient bien avoir…",
-      "source": "Zonebourse Suisse",
-      "pubDate": "Tue, 08 Dec 2026 14:05:18 GMT",
-      "pubTs": 1796738718,
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZ1dVN2NOa3dvUmdNTGtHaU1odGxudU8xTm9KTnBpZ1YtalRyeTZOdEt5WldKckc1UkFnS1ZIZVdJXzFUT0djeVktYXFTUDU3UG9xdmRJd2l5VGY1UXF2bllma2JTdU40bGtoLXBPa2QxR3VJYTdVc1NLU0hPZmNXeUR0V0xSRl9oUkZHSkJFcWtkSHF0dUlLZkFGVjljaWxwb0VKdG00OGR6WGV6V3FPSzBKekltV0tYaXpiMTZONGJMYnFzRXJLdXFWeU1aQUE?oc=5"
-    },
-    {
-      "id": "ab090eb16d3f1e00",
-      "theme": "Semi-conducteurs (TSMC / ASML)",
-      "tagCls": "b-blue",
-      "title": "Lutnick Says “50% of Our Demand” Will Be Built in America. TSMC Still Says $265 Billion, Not $365 Billion - TIKR.com",
-      "excerpt": "Key TakeawaysLutnick says half of US chip demand will be made in America, and the White House puts TSMC’s Arizona investment at $365 billion. TSMC says $265 billion, and that’s the…",
-      "source": "TIKR.com",
-      "pubDate": "Tue, 08 Dec 2026 13:41:15 GMT",
-      "pubTs": 1796737275,
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONE1GYmlHbnJXMWVZdkNyaW02bXAtRjBZTERHRnRQV2JZNGdTeWlXNkUySUxxcVBsZ1pFZjg5VHpRbXZmMkhFUkpfSGN3cEhCY2o1VVN4NmtaOHNnMVJXQU9KSHNuNm44UWJGMV9iaHJLcjdlVHEwejRrYmFqcEE4TW9zX01HMWhERWlrWXpVLVZBVjY0NUVDajRjYXgtUmJycC1WRDdYUTE2aHBFQ1pIUTZGYjF1aEZfb1JkTWhndXhUNE5TMlE?oc=5"
+      "id": "49b0dd875a953700",
+      "theme": "IPO & IA Mondiale",
+      "tagCls": "b-purple",
+      "title": "Tesla-SpaceX : les désaccords qui ont fait capoter la fusion du siècle - L'Express",
+      "excerpt": "Les deux entreprises ont annoncé lundi avoir mis fin à leurs discussions, faute d'accord notamment sur leur valorisation respective. Cette décision porte un coup dur aux projets…",
+      "source": "L'Express",
+      "pubDate": "Tue, 08 Dec 2026 19:56:58 GMT",
+      "pubTs": 1796759818,
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaVFfNjhGV0N6a2hwUUhlX3NBdHNSenRnWU85U1lGdGVmYWFsOVcwSGtiY3pWR041czRkN0ZHSmhFdWN4WVE1ZHZFYWVUck90bEY3eGZtX0N4NTZaYXE2MktvNVp6SVM3ZzlkVEwyZVQ0TGE1OEZIbWRwOVkxd2xMWThFVGc5OXhRX2JmbXl3QTZTeEk5M3FSOURrR3RuMEtYR0dWZDRzY3hON2Z0QXR2d0FqcFdGZWNxMTZhaFkyYkVBLWZKbEh5WFdiR3Q3YVJlT1FhMnVn?oc=5"
     },
     {
       "id": "c3cc3196c33b74ea",
@@ -173,11 +173,6 @@
     }
   ],
   "notifiedIds": [
-    "b0eb128bc26fd3be",
-    "153b047c71c3204d",
-    "7004557d8223bc83",
-    "c93052c45221908e",
-    "40463622bc6e93cb",
     "f4b3649e74d53b20",
     "eb487511f4aa59ee",
     "d7396a68741c09eb",
@@ -322,6 +317,11 @@
     "a06234ae163883d3",
     "ab090eb16d3f1e00",
     "c3cc3196c33b74ea",
-    "a254b5d39aabbc67"
+    "a254b5d39aabbc67",
+    "39c80ad28966a601",
+    "4c96ec8082abfb72",
+    "05a605f2eacae32b",
+    "caeab32eaa23abe1",
+    "49b0dd875a953700"
   ]
 }
