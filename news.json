@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T04:21:28Z",
+  "updatedAt": "2026-12-09T18:04:37Z",
   "upcomingEarnings": [
     {
       "id": "earn_NYSE:BLK_20270121",
@@ -8,7 +8,7 @@
       "weight": "3,9 %",
       "timestamp": 1800532800,
       "dateStr": "21/01/2027",
-      "daysLeft": 43
+      "daysLeft": 42
     },
     {
       "id": "earn_NASDAQ:MSFT_20270126",
@@ -17,7 +17,7 @@
       "weight": "2,7 %",
       "timestamp": 1800964800,
       "dateStr": "26/01/2027",
-      "daysLeft": 48
+      "daysLeft": 47
     },
     {
       "id": "earn_NASDAQ:AMD_20270202",
@@ -26,7 +26,7 @@
       "weight": "18,4 %",
       "timestamp": 1801569600,
       "dateStr": "02/02/2027",
-      "daysLeft": 55
+      "daysLeft": 54
     },
     {
       "id": "earn_NASDAQ:GOOGL_20270202",
@@ -35,7 +35,7 @@
       "weight": "0,1 %",
       "timestamp": 1801569600,
       "dateStr": "02/02/2027",
-      "daysLeft": 55
+      "daysLeft": 54
     },
     {
       "id": "earn_NASDAQ:QCOM_20270203",
@@ -44,7 +44,7 @@
       "weight": "0,3 %",
       "timestamp": 1801656000,
       "dateStr": "03/02/2027",
-      "daysLeft": 56
+      "daysLeft": 55
     },
     {
       "id": "earn_NASDAQ:AAPL_20270204",
@@ -53,7 +53,7 @@
       "weight": "0,4 %",
       "timestamp": 1801742400,
       "dateStr": "04/02/2027",
-      "daysLeft": 57
+      "daysLeft": 56
     },
     {
       "id": "earn_NASDAQ:AMZN_20270204",
@@ -62,7 +62,7 @@
       "weight": "0,3 %",
       "timestamp": 1801742400,
       "dateStr": "04/02/2027",
-      "daysLeft": 57
+      "daysLeft": 56
     },
     {
       "id": "earn_NASDAQ:MSTR_20270210",
@@ -71,7 +71,7 @@
       "weight": "2,0 %",
       "timestamp": 1802260800,
       "dateStr": "10/02/2027",
-      "daysLeft": 63
+      "daysLeft": 62
     },
     {
       "id": "earn_XETR:ENR_20270211",
@@ -80,7 +80,7 @@
       "weight": "4,8 %",
       "timestamp": 1802347200,
       "dateStr": "11/02/2027",
-      "daysLeft": 64
+      "daysLeft": 63
     },
     {
       "id": "earn_NYSE:KO_20270216",
@@ -89,97 +89,101 @@
       "weight": "0,1 %",
       "timestamp": 1802779200,
       "dateStr": "16/02/2027",
-      "daysLeft": 69
+      "daysLeft": 68
     }
   ],
-  "majorMoves": [],
+  "majorMoves": [
+    {
+      "id": "move_jump_NASDAQ:MSTR_20261209",
+      "tv": "NASDAQ:MSTR",
+      "name": "Strategy A",
+      "weight": "2,0 %",
+      "changePct": 7.41,
+      "price": 69.17,
+      "currency": "USD",
+      "kind": "jump"
+    }
+  ],
   "items": [
     {
-      "id": "39c80ad28966a601",
-      "theme": "Macro & Wall Street",
-      "tagCls": "b-amber",
-      "title": "Les actions indiennes progressent légèrement avant la décision de la Fed sur les taux - Zonebourse Suisse",
-      "excerpt": "Les actions indiennes ont ouvert en légère hausse mercredi, avant la décision de la Réserve fédérale américaine sur les taux d’intérêt, qui incite les investisseurs à la prudence et…",
-      "source": "Zonebourse Suisse",
-      "pubDate": "Wed, 09 Dec 2026 03:57:14 GMT",
-      "pubTs": 1796788634,
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNa2hiQ0l1bE12UUl1U01VbjRIQTFoM0RxS1FfNTRLWXgwTmhKSWZjdkYxc0d5Sk1sWWQ0T2FWMkxBZktvbjJWamRfRnVCY2N5WTI2UTNGVFVBSGdYZ1I5N285Ykt5Y09GM2tSa3g4RXhUbm53UmhRYmRNZG1Ucm13LWZ3VXNCOWtBZVBUQ251bVB3eEhlVExJcGtDUldtQWpYRUMxNjBNeXZaN1JmS0V4YjRkT0VHSUJhQmJGYTg4TzI4WXhNRHZrYXA0bUhxMW5FWHl6NElyT1I4b2RfQ0E?oc=5"
-    },
-    {
-      "id": "4c96ec8082abfb72",
+      "id": "359e358241dfcd81",
       "theme": "IPO & IA Mondiale",
       "tagCls": "b-purple",
-      "title": "TSMC ADR WRT 380C 0628 (MT1TD5) - Cours Warrant | DE000MT1TD52 - Cotation BOERSE STUTTGART - Bourse Direct",
-      "excerpt": "",
-      "source": "Bourse Direct",
-      "pubDate": "Wed, 09 Dec 2026 01:46:59 GMT",
-      "pubTs": 1796780819,
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORjJOdjFESUhHU1B3dFA4MmFmY2RXZU05Sl91aURTVm1tR2x0N1pSUER3dnIzUVdYVE1SUkl6NFIzTHVGN1Z3eFZpMXY0QkVBWWdYeWpQa1plWmdhelZ1YzNaU0N5eVctY1RfNGduSGoxY0pkQVdsRzZpRlo4bEpXX1RkeG9pTEdJR29tMlFySE5VWHI4bHAybTNiRnJVMFlPOEFHdklkbExzYU9oZTQxd0JoSQ?oc=5"
+      "title": "Après l’IPO réussie du milliardaire Aliko Dangote, l’Afrique pourra-t-elle reproduire cet exploit? - Le Temps",
+      "excerpt": "Une semaine après avoir réalisé la plus importante introduction en Bourse d’Afrique, le magnat nigérian Aliko Dangote, a dévoilé de vastes projets d’expansion en Afrique, notamment…",
+      "source": "Le Temps",
+      "pubDate": "Wed, 09 Dec 2026 17:17:04 GMT",
+      "pubTs": 1796836624,
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOOEkxV00xYkVER2Z4QXF4M1dyT1R3MW5STnpFOUgxdXZCNm5WM09FTG5adzNVemxBelZhR2xzbzFzSnhVN1lLRXAxeFhLSUdLbmpkWWxOdmY1NWIyVDhFNmFTR0NId0FGYTdsQ0ZKU1hLczM0RU42N1lPYkVKd1RfSHk4S1AtYzVHMWV0aFA3MHdXS0VUVV93dlczcFFMSERScXZONjhIdE1wTVlHbEZuTmFXanlxckYwTDBtOGdCTDlJMTNmdHVjMUVQMFlRa3hrVHc?oc=5"
     },
     {
-      "id": "05a605f2eacae32b",
+      "id": "baaf27e5f7198aef",
       "theme": "Macro & Wall Street",
       "tagCls": "b-amber",
-      "title": "China’s CPI inflation eases to 0.6% YoY in November, as expected - tmgm.com",
-      "excerpt": "",
-      "source": "tmgm.com",
-      "pubDate": "Wed, 09 Dec 2026 01:38:12 GMT",
-      "pubTs": 1796780292,
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNW1WWlY3bVVCbEljY2NPTEJJN2dwZE5DVk5UQklveGlUcVJPSTNDMjNMa3NpaDY0cGZDNkVHa24tbkRVTmYtQTNzLVhIQ1BGODRSMW9LRlBRTllZVTZfcVhza3pFSTYycHJfcXlZOGxEYVhha1NXcTNCTDVzeXhnX0JpWEVmN09iUjZJbGphYnBBdk1MS1h4V0FHV3VzbEJQUFNSQXRqbXA1MlltTWMzczFTQlNjMEpnNm5OMFR0bmtYaHBD?oc=5"
+      "title": "Manchester United racheté par l'Arabie Saoudite? Le titre flambe à Wall Street - Bourse Direct",
+      "excerpt": "L'action du club anglais a fini en hausse de 14%, à 24,26 dollars, mardi à la Bourse de New York. Selon le quotidien The Telegraph, des investisseurs saoudiens envisagent un rachat…",
+      "source": "Bourse Direct",
+      "pubDate": "Wed, 09 Dec 2026 16:50:00 GMT",
+      "pubTs": 1796835000,
+      "link": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxQSUlENldTMUNrX3NST2x4Q1VrdzR5MzcyWTBTeHpJQk5mZmlWVm1mck85eWVuTHlQa3BvQ0ZvTmVlekRfeGhQUkd2OW4tdnV6WDJBLTU5OVZuV29PYjRXeUJTb0lJc2NpVnJQRGVtY3lkemlmYTh6YnBBUlVtMlQ4WWRUVGNjM3NhaHlpcm1iYVNkMGdvVGZtRmJfVTJkZGtPYk4tQzJvU3A2LXp3eDFmdVBIbjlOQnJpcXREUmlZXzF3c1BOR1g3dlhKRTlzc0N1eHBnazdBRENZWWxOdnlBZ3gzUzc3YU1yRFQ0XzdBdzJxcUVFSTBPaVlTU184V3BOVDc1Y2hESFFSMURYeDAtdUx6Q1YteVQyMTVkVExOSHRUMGlxVU50WTdHYjFXUHFoTURNOHg1b3RJZ2tOa0N3MkNWREo5SjFrd2YyOEl2YmZHdV9oS25Ucm5WTzZQUFU?oc=5"
     },
     {
-      "id": "caeab32eaa23abe1",
+      "id": "65f5b0d37e72315a",
+      "theme": "Microsoft",
+      "tagCls": "b-blue",
+      "title": "Sans lois pour l’encadrer, l’IA nous mène à la “catastrophe”, alerte Microsoft - Courrier international",
+      "excerpt": "Brad Smith, président de Microsoft, appelle le Congrès américain à légiférer rapidement pour éviter que l’intelligence artificielle “échappe à notre contrôle”.",
+      "source": "Courrier international",
+      "pubDate": "Wed, 09 Dec 2026 16:39:37 GMT",
+      "pubTs": 1796834377,
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaHJ6azE2bDFqcW9SMjl6MF82UDZVSDFpa3BSWXVZbE9CMzloQ2lycmxfYzZaOVRBR3lhWVBvRW1lQXJiTXBnbmk4SWVMMFZnWlRBNWtNaW92ZnUxaVBETnVneG91SlRlT0tfUTA1MTJ2LURaVjh5QUdTenZvUkJpOTZRd2JwbmxnRU5Vb25YTVJuSUVSZ3NqcFhscXJQZExrdXljV1FRNk5sMkt2UlljcEJnZTAyMGE5RWNpNm10UG9STm9aUWVLTlB3eGxPVjVNVUJnbg?oc=5"
+    },
+    {
+      "id": "080bd2e3a8af3046",
+      "theme": "Macro & Wall Street",
+      "tagCls": "b-amber",
+      "title": "L'inflation américaine et la décision de la Banque nationale suisse au programme ce jeudi - Les Echos",
+      "excerpt": "L'indice des prix à la consommation devrait révéler un retour de l'inflation en territoire négatif en novembre sur un mois, grâce à la baisse des prix de l'essence. Cela étant dit…",
+      "source": "Les Echos",
+      "pubDate": "Wed, 09 Dec 2026 14:55:46 GMT",
+      "pubTs": 1796828146,
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOZFMtSG1YakZEMVhVQ2FGSkh2OGs4cXhYY3FiYUJpc2sxRk5wTjNWaGJ4MVNDZkRtVHp2emQ1UUFUVU5oaTNDVHFoX2FBbEJVNml4WW5BVmx6WmlMcVl6SThDbERLVlAxaVRTdm82YXpzTFhfQTNLX3djcDJmWDdOc2d4OVJFQUtxcHdFa04wa3ZOTkQtV29SelZFVzdlNWczVzB4TFNnT2lpMFl1TnpuNUFFSVp5bm9WSm9hSWMtTjdiVmppVjdDc3Rxd19GZkMzZmZMTGdSbXFqQ2dFb2N5dmFHSGkya2xOYXYxaU5EdlY?oc=5"
+    },
+    {
+      "id": "8ef2aaebeece7667",
+      "theme": "IPO & IA Mondiale",
+      "tagCls": "b-purple",
+      "title": "Cryptographie : Anthropic verrouille l'accès de Claude aux nouvelles méthodes de déchiffrement - Le Revenu",
+      "excerpt": "Anthropic interdit l'utilisation de Claude pour développer de nouvelles méthodes de cassage du chiffrement, face aux progrès de l'IA.",
+      "source": "Le Revenu",
+      "pubDate": "Wed, 09 Dec 2026 14:50:00 GMT",
+      "pubTs": 1796827800,
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPWjFGcjEzWFI5Umc2Rl9OdGJoaTd3Rjg4cnlZNkVzRGgtVHZPdVFORnlXRWZEcUJkMWNTNlc4TlUzUmtZWXBMNWZpOEV3WUlTQnpwWGwxTWFxYVEzUEpZQUtMaFlWandMbWZkOGpaZVhHZVJtdFZqYm40c1BUWHVJNWtTaWJ1a3dBWVpSVWJyN01YU2taMTNVTTYtbTdicGQ5bjd6aE16NmcwYnFFdDRrT0dDaW5aanBYNU4zWlNhYS1qNktrZW1BcC1HT0IxeUcyZ3lJUHJURVZ0NmcyOWhGY0dzd2ZHUQ?oc=5"
+    },
+    {
+      "id": "50fc37d36509485a",
+      "theme": "NVIDIA",
+      "tagCls": "b-purple",
+      "title": "La tech américaine reste sous pression avant les comptes de Nvidia et la Fed, le Cac 40, sans états d'âme, progresse - Les Echos",
+      "excerpt": "Sous le feu des projecteurs, Nvidia doit publier un rapport financier ce mercredi alors que des failles dans ses contrôles internes inquiètent. Une affaire d'exportations illégales…",
+      "source": "Les Echos",
+      "pubDate": "Wed, 09 Dec 2026 11:34:33 GMT",
+      "pubTs": 1796816073,
+      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPWEp2YW5RN0JCMFVtWnNNV2RQYmdtaGdWeWJ1MjFKQTI5MEh0NUdqNkFNYWt1YUcyLUEwVkc5ZXc1Rl8tYVFNUzBNQURndldZWmhsOC1oazg2VkR5Ty1fVnItVTZpemQySE9ac2FUWG9XTU1meHlvQi1PSUJSMFBlSmxtc2dDNzRCT2w2amZQS3ljZWRaM0FVWVhKTXJldXp4WjB6cVNkbURaZlRhZ0EwbEdEdHp2b29QSDNfUnJMOW52TTlGdDBxaHJ0WTF0X2JiRTlJTFNkR08zdzZBZG5ZUmlRMVJTdWpYUDZnSkt2b1hybWN3Nnkwa3BKaTlGU1JJY3pIS1A3TW5LbUFIaUk3bA?oc=5"
+    },
+    {
+      "id": "05a5ac04f3f6e1c0",
       "theme": "AMD",
       "tagCls": "b-purple",
-      "title": "Prévisions AMD 2027 : baisse des unités PC prévue - NeoTeo",
-      "excerpt": "",
-      "source": "NeoTeo",
-      "pubDate": "Tue, 08 Dec 2026 21:52:36 GMT",
-      "pubTs": 1796766756,
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOHdEZk5VREFGNER5VDhQX1RudGJsYnQwTl9QLXE2U0xURlpKVHNMY0pWM3dPLVRvMWwwTFZwWXV0MHo0ckFwbms4WjAyTXZiUEZBVktzMkZlcHdJbkFldmI2UVNiNE5kSy1KVUZib3o3bmw3c2VYXzZNQWg5Y1ZJcFdOd0pVVGYyTzktS210OEQ1enk5UUVFOTNLMGk0VTAxV1kzcV9fLU02dFNxdlJoSE5Vaw?oc=5"
-    },
-    {
-      "id": "49b0dd875a953700",
-      "theme": "IPO & IA Mondiale",
-      "tagCls": "b-purple",
-      "title": "Tesla-SpaceX : les désaccords qui ont fait capoter la fusion du siècle - L'Express",
-      "excerpt": "Les deux entreprises ont annoncé lundi avoir mis fin à leurs discussions, faute d'accord notamment sur leur valorisation respective. Cette décision porte un coup dur aux projets…",
-      "source": "L'Express",
-      "pubDate": "Tue, 08 Dec 2026 19:56:58 GMT",
-      "pubTs": 1796759818,
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaVFfNjhGV0N6a2hwUUhlX3NBdHNSenRnWU85U1lGdGVmYWFsOVcwSGtiY3pWR041czRkN0ZHSmhFdWN4WVE1ZHZFYWVUck90bEY3eGZtX0N4NTZaYXE2MktvNVp6SVM3ZzlkVEwyZVQ0TGE1OEZIbWRwOVkxd2xMWThFVGc5OXhRX2JmbXl3QTZTeEk5M3FSOURrR3RuMEtYR0dWZDRzY3hON2Z0QXR2d0FqcFdGZWNxMTZhaFkyYkVBLWZKbEh5WFdiR3Q3YVJlT1FhMnVn?oc=5"
-    },
-    {
-      "id": "c3cc3196c33b74ea",
-      "theme": "NVIDIA, Microsoft",
-      "tagCls": "b-blue",
-      "title": "OpenAI, Microsoft et Nvidia veulent faciliter le passage d’un agent IA à un autre - MacGeneration",
-      "excerpt": "OpenAI, Microsoft, Nvidia et Notion s'associent pour lancer l'initiative Interoperable Context. Ce projet entend harmoniser le partage des instructions et compétences entre les…",
-      "source": "MacGeneration",
-      "pubDate": "Tue, 08 Dec 2026 12:14:00 GMT",
-      "pubTs": 1796732040,
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNzZkbXVkSkxmZE9WVW5KcHozMFgxUDJJVmhOUmFmMjhnWVYzUC00M1VfT21fajdPYzNwTFZkUGVFYUE4OVlpeEItdnM1YTZ3N1RBTktZalBuQmNqdDdTUDEwcnA1T0pVd2VkT1pycU0tTWRhS3lWblhiNTB2bWtJUVI5Rnd3TGxZbm5IZnlqdDlJVDVvZV9YRGZsZ2kyZU54Vko2Z0tsVzZHR3BQNWtseVIwVGtERE1remdMYjhYSDhoT0R5WGNWM19FbU50aVBkM3k3aw?oc=5"
-    },
-    {
-      "id": "a254b5d39aabbc67",
-      "theme": "IPO & IA Mondiale",
-      "tagCls": "b-purple",
-      "title": "Derrière la spectaculaire cotation d'Anthropic, les reports d'IPO se multiplient dans la tech - Les Echos",
-      "excerpt": "De nombreuses entreprises de l'intelligence artificielle prévoyaient de se coter cette année. Les turbulences sur les marchés et le manque d'intérêt des investisseurs compliquent…",
-      "source": "Les Echos",
-      "pubDate": "Tue, 08 Dec 2026 09:00:38 GMT",
-      "pubTs": 1796720438,
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPVkc2SDZ6cVZsTjJHWnFGM2MydG10bDA1Z3YwUjRPVGJyb0dTYWhiXzdTUjM4b3Q0YTZ6RkdkTFFzTTZpU3VqNDMzeDZ2ZlFNd1RDOFFFZXh0b21DQ0xraHlKMF9wUVJpajVkcXItU2xxTEVPMmhvRGgtMVlhYXZMY3ZWTlVSZ2hoQzVoVEZRX0JlQlJrUzdXeFpVcVJPdUJ6YnRSbWNPMlFLYjZOV3NoUm0yX0VOTXVKQU42M1o5YWYzMWg3SEJXbjJ4VjJON0xVR2xMNlhlOHJ4SUpOZWlScFFmYzQ0R1NoX25XUlhR?oc=5"
+      "title": "Opinion: 26x Earnings Would Put AMD Stock Back at $649. Its 5-Year Average Is 34x - TIKR.com",
+      "excerpt": "Key TakeawaysAMD fell 9% after a report that OpenAI’s revenue had stalled, and Broadcom fell 8%, leaving AMD 30% below its October high of $649. 42.",
+      "source": "TIKR.com",
+      "pubDate": "Tue, 08 Dec 2026 21:45:00 GMT",
+      "pubTs": 1796766300,
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQT3N2TGhtaEVLVUgyZk5CMW9mTHgwR3hsM1ZIalBtRkprZTdPaXN6Tm1SS3BFN1NjcnMyeWg1UllSaWh2a2VGR2ZOUlJIenVpTjJ2SVNCcEFYeGRxb2xvRXM3N3cwLUZ4Yi1xOTUwYlJERmFkZUQyYThhTjFKNm5kMkE3b1RzekJ0azNoN3ExaTBEbHJoalJiOENzRDZjSjd1LTMxancxLTBCbHM?oc=5"
     }
   ],
   "notifiedIds": [
-    "f4b3649e74d53b20",
-    "eb487511f4aa59ee",
-    "d7396a68741c09eb",
-    "4983955e9202d767",
-    "ebe9297065a979c0",
-    "d36be958648c05aa",
-    "10258a2f3b714474",
     "db2a2233174e0993",
     "7ed7ec3bfef721d3",
     "f62208298cd41a6c",
@@ -322,6 +326,13 @@
     "4c96ec8082abfb72",
     "05a605f2eacae32b",
     "caeab32eaa23abe1",
-    "49b0dd875a953700"
+    "49b0dd875a953700",
+    "move_jump_NASDAQ:MSTR_20261209",
+    "359e358241dfcd81",
+    "baaf27e5f7198aef",
+    "65f5b0d37e72315a",
+    "080bd2e3a8af3046",
+    "8ef2aaebeece7667",
+    "50fc37d36509485a"
   ]
 }
