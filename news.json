@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T07:32:48Z",
+  "updatedAt": "2026-12-11T00:34:34Z",
   "upcomingEarnings": [
     {
       "id": "earn_NYSE:BLK_20270121",
@@ -8,7 +8,7 @@
       "weight": "3,9 %",
       "timestamp": 1800532800,
       "dateStr": "21/01/2027",
-      "daysLeft": 42
+      "daysLeft": 41
     },
     {
       "id": "earn_NASDAQ:MSFT_20270126",
@@ -17,7 +17,7 @@
       "weight": "2,7 %",
       "timestamp": 1800964800,
       "dateStr": "26/01/2027",
-      "daysLeft": 47
+      "daysLeft": 46
     },
     {
       "id": "earn_NASDAQ:AMD_20270202",
@@ -26,7 +26,7 @@
       "weight": "18,4 %",
       "timestamp": 1801569600,
       "dateStr": "02/02/2027",
-      "daysLeft": 54
+      "daysLeft": 53
     },
     {
       "id": "earn_NASDAQ:GOOGL_20270202",
@@ -35,7 +35,7 @@
       "weight": "0,1 %",
       "timestamp": 1801569600,
       "dateStr": "02/02/2027",
-      "daysLeft": 54
+      "daysLeft": 53
     },
     {
       "id": "earn_NASDAQ:QCOM_20270203",
@@ -44,7 +44,7 @@
       "weight": "0,3 %",
       "timestamp": 1801656000,
       "dateStr": "03/02/2027",
-      "daysLeft": 55
+      "daysLeft": 54
     },
     {
       "id": "earn_NASDAQ:AAPL_20270204",
@@ -53,7 +53,7 @@
       "weight": "0,4 %",
       "timestamp": 1801742400,
       "dateStr": "04/02/2027",
-      "daysLeft": 56
+      "daysLeft": 55
     },
     {
       "id": "earn_NASDAQ:AMZN_20270204",
@@ -62,7 +62,7 @@
       "weight": "0,3 %",
       "timestamp": 1801742400,
       "dateStr": "04/02/2027",
-      "daysLeft": 56
+      "daysLeft": 55
     },
     {
       "id": "earn_NASDAQ:MSTR_20270210",
@@ -71,7 +71,7 @@
       "weight": "2,0 %",
       "timestamp": 1802260800,
       "dateStr": "10/02/2027",
-      "daysLeft": 62
+      "daysLeft": 61
     },
     {
       "id": "earn_XETR:ENR_20270211",
@@ -80,7 +80,7 @@
       "weight": "4,8 %",
       "timestamp": 1802347200,
       "dateStr": "11/02/2027",
-      "daysLeft": 63
+      "daysLeft": 62
     },
     {
       "id": "earn_NYSE:KO_20270216",
@@ -89,113 +89,141 @@
       "weight": "0,1 %",
       "timestamp": 1802779200,
       "dateStr": "16/02/2027",
-      "daysLeft": 68
+      "daysLeft": 67
     }
   ],
   "majorMoves": [
     {
-      "id": "move_jump_NASDAQ:MSTR_20261210",
+      "id": "move_drop_NASDAQ:MSTR_20261211",
       "tv": "NASDAQ:MSTR",
       "name": "Strategy A",
       "weight": "2,0 %",
-      "changePct": 8.85,
-      "price": 70.1,
+      "changePct": -8.23,
+      "price": 64.33,
       "currency": "USD",
-      "kind": "jump"
+      "kind": "drop"
+    },
+    {
+      "id": "move_drop_NASDAQ:AMD_20261211",
+      "tv": "NASDAQ:AMD",
+      "name": "AMD",
+      "weight": "18,4 %",
+      "changePct": -6.94,
+      "price": 407.45,
+      "currency": "USD",
+      "kind": "drop"
+    },
+    {
+      "id": "move_drop_ASX:DRO_20261211",
+      "tv": "ASX:DRO",
+      "name": "DroneShield",
+      "weight": "0,8 %",
+      "changePct": -5.82,
+      "price": 1.295,
+      "currency": "AUD",
+      "kind": "drop"
+    },
+    {
+      "id": "move_drop_NASDAQ:QCOM_20261211",
+      "tv": "NASDAQ:QCOM",
+      "name": "Qualcomm",
+      "weight": "0,3 %",
+      "changePct": -5.6,
+      "price": 151.96,
+      "currency": "USD",
+      "kind": "drop"
+    },
+    {
+      "id": "move_drop_NASDAQ:NVDA_20261211",
+      "tv": "NASDAQ:NVDA",
+      "name": "NVIDIA",
+      "weight": "13,0 %",
+      "changePct": -5.46,
+      "price": 125.57,
+      "currency": "USD",
+      "kind": "drop"
     }
   ],
   "items": [
     {
-      "id": "f5fc0505996eedd1",
-      "theme": "Macro & Wall Street",
-      "tagCls": "b-amber",
-      "title": "Hier à Wall Street - Bourse Direct",
-      "excerpt": "16:41 Le S&P 500 et le Nasdaq progressent légèrement, les géants du cloud menant le rebond avant la réunion de la Fed RE 16:16 Les Bourses mondiales dispersées avant la Fed AW 15:41…",
-      "source": "Bourse Direct",
-      "pubDate": "Thu, 10 Dec 2026 07:30:00 GMT",
-      "pubTs": 1796887800,
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNby1QR0E3NnlZM2JvVmZ4bkthcGVSQnY4c0dnc2N6cW1QY2cyeEtkc0dWUG5TaUxRSVVPenoybFV5NFQ4UDlQc0hxb3N5VXl3Y3Bfazd1N2dZYUVRd1dnU1FTMzZicU9mX3lYWjRRQ0hYUDl2SW94d3BPdUtKTVZzcmVIVkRyUVRpcDZVaW9jaW9VNFlxaFZnLTEtWkI2TW9tSExxY2s5TVZ3VmljT1c5d1NnUWN5NkN5YUdxamNEWTZjVGIwdEJWMGpSMkZUZ0dJRm84?oc=5"
-    },
-    {
-      "id": "d0052110c5aa805f",
-      "theme": "Macro & Wall Street",
-      "tagCls": "b-amber",
-      "title": "Sans surprise, la Fed relève ses taux directeurs à 4,25 %, les hausses de taux devraient perdurer en 2027 - FranceTransactions.com",
-      "excerpt": "La Réserve fédérale américaine (Fed) a relevé ses taux directeurs de 25 points de base, mercredi 9 décembre 2026, portant leur fourchette de 4 % à 4,25…",
-      "source": "FranceTransactions.com",
-      "pubDate": "Thu, 10 Dec 2026 06:08:13 GMT",
-      "pubTs": 1796882893,
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYjEtY0JJakhrZW50THRad1VnSU5iekc1X3ZaUGRaemNnWF9jQjZkUmdZc2JaZjY2UWFEd3pjX2lfeVJSNjhaZHI5dTF3S3BKYm5HZGdlY2lHOGM2elZXbzBKNjdBZnJoU241aWFBQTBHRmp2Y1ZNcUlYTWNnN3RXV3pTN0EtVmNLODdwZHl3?oc=5"
-    },
-    {
-      "id": "d16e8b4d49bf82f5",
-      "theme": "Semi-conducteurs (TSMC / ASML)",
-      "tagCls": "b-blue",
-      "title": "TSMC annonce un chiffre d’affaires de 561,91 milliards de dollars taïwanais en novembre, contre 343,61 milliards un an plus tôt - Zonebourse Suisse",
-      "excerpt": "Taiwan Semiconductor Manufacturing Co Ltd est un prestataire de services de fonderie de circuits intégrés basé à Taïwan. La société est principalement active dans les services de…",
-      "source": "Zonebourse Suisse",
-      "pubDate": "Thu, 10 Dec 2026 05:35:03 GMT",
-      "pubTs": 1796880903,
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPVW5HWFlmOEN5ZVpXMFVnc2tBY1lIY2ZXY2lNdVpWbnhqcFdycHpBRm1tMDYwR29UU2hPUUhRQklUaDVWZlE0UF9saWs4d0pSQ043cTh0Zkp6dTVXaUJ3MkZjUGRXM2YzVXJxWlUzNjBFTEFiRVN0LUtrNk1sWXd6YlV3Ykx1RjRkdDdjWEUzV3M5QTJQZU55bTA1aTFRd0Q2Q29YQXpJS1NYN0dQdjVvSTNqR2Rwa0hMNVFYOFc4bVhkUW9FMWJhc3NpSHNnRmpwVG8xaTVhd0haTjBpV1YzTkl5eEZsQkNOQ053c2k3Zw?oc=5"
-    },
-    {
-      "id": "9fee1d0bf7ce3d63",
-      "theme": "NVIDIA • IPO & IA",
-      "tagCls": "b-purple",
-      "title": "NVIDIA Cours Action NVDA, Cotation Bourse NASDAQ - Boursorama",
-      "excerpt": "par Noel Randewich et Avinash P Wall Street a terminé la séance de mercredi sur une note mitigée, alors que Nvidia et d'autres valeurs liées à l'IA reculaient, tandis qu'Amgen…",
-      "source": "Boursorama",
-      "pubDate": "Thu, 10 Dec 2026 04:31:23 GMT",
-      "pubTs": 1796877083,
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1FY3p6cDdaTUwxUFkxZjNJcjdVd1YtTnJocUg0eEJhYjBhTUNsemQtbWVaMFh3TVVKRFBuQ203c2ZyNzdDMVpoOXU2YXpTNjg?oc=5"
-    },
-    {
-      "id": "359e358241dfcd81",
+      "id": "b8fa6c98815e5f35",
       "theme": "IPO & IA Mondiale",
       "tagCls": "b-purple",
-      "title": "Après l’IPO réussie du milliardaire Aliko Dangote, l’Afrique pourra-t-elle reproduire cet exploit? - Le Temps",
-      "excerpt": "Dangote prévoit d’investir au moins 68 milliards de dollars en Afrique d’ici 2030. Un plan d'investissement hors norme dévoilé ce mardi à Lagos en présence du milliardaire Aliko…",
-      "source": "Le Temps",
-      "pubDate": "Wed, 09 Dec 2026 17:17:04 GMT",
-      "pubTs": 1796836624,
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOOEkxV00xYkVER2Z4QXF4M1dyT1R3MW5STnpFOUgxdXZCNm5WM09FTG5adzNVemxBelZhR2xzbzFzSnhVN1lLRXAxeFhLSUdLbmpkWWxOdmY1NWIyVDhFNmFTR0NId0FGYTdsQ0ZKU1hLczM0RU42N1lPYkVKd1RfSHk4S1AtYzVHMWV0aFA3MHdXS0VUVV93dlczcFFMSERScXZONjhIdE1wTVlHbEZuTmFXanlxckYwTDBtOGdCTDlJMTNmdHVjMUVQMFlRa3hrVHc?oc=5"
+      "title": "SpaceX et Anthropic établissent des records d'introduction en bourse avant le dépôt de Momentive. - fr.qz.com",
+      "excerpt": "(BFM Bourse) - Après plusieurs années de disette, le marché mondial des introductions en Bourse a renoué avec des montants records en 2026, porté par…",
+      "source": "fr.qz.com",
+      "pubDate": "Thu, 10 Dec 2026 22:35:28 GMT",
+      "pubTs": 1796942128,
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQY3BOSGo0ZGZKYkU3WW5KaHFHVzNRUW03Nk5iblRKRk0xU09YRnBaZHdFS1JHLUloR05mWkFWZ2k4d3ZHOUhqTHk3SUtmQWIyWUtUanAwUlU2cEJ6YlBvVXQxSl9rWDdDYnl6UkZHY1Z2UGZmUmZHWlFweWk1eEtoMmYwU3hJRDNjd2dsbjJ2R0R3QQ?oc=5"
     },
     {
-      "id": "d88ef5f7c1c9d494",
-      "theme": "Alphabet (A) • IPO & IA",
+      "id": "a4c3d8fa3c9ac039",
+      "theme": "IPO & IA Mondiale",
       "tagCls": "b-purple",
-      "title": "Google’s Top Stories, Searches for 2026: SpaceX IPO, Jensen Huang, Gold Top Financial Terms - TradingView",
-      "excerpt": "Internet search giant Google, which is owned by Alphabet Inc (NASDAQ:GOOG)(NASDAQ:GOOGL), has released its annual list of the most-searched news, people and topics across several…",
-      "source": "TradingView",
-      "pubDate": "Wed, 09 Dec 2026 16:57:22 GMT",
-      "pubTs": 1796835442,
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPNXRCY1g1T0N2eDh2TFRuLUlFd1l1Tm1LOFdTeGdvbmNPajRIU3lVaHZPSmpESWpBTW5GLW5mSm0zME5aUE1VeUFfTUdXeG9oTV8yRTBBSDBxUHNIQThhX3JKZExBQkFOZDhPVXBzbGYtTWp3TFhGR0JMMEZ1T2lSamRPRmZWRVo5WUhxODJBSl9hNUlZRjVIeVJfWWtfdW1Zei1QQ3VOZllicHNVMlN4YnJYTGpIa3NHN09kVi1nQmVZVWxseHEtelQ4ODEtMUNkTmdhcEY0bkVFYy16d2c?oc=5"
+      "title": "Shree Balajee Tapes And Packaging Limited a réalisé une introduction en bourse (IPO) d’un montant de 165,3912 millions d’INR. - Zonebourse Suisse",
+      "excerpt": "",
+      "source": "Zonebourse Suisse",
+      "pubDate": "Thu, 10 Dec 2026 21:21:19 GMT",
+      "pubTs": 1796937679,
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPWV9oWTQxSTFGZFdDSFlUZjZ4Q280Ukdqb2l1YnNqcFB3MTRXMDZyN0pZNTB1eUloSUtxZ1RaYUN5SENMbmRPSGszREF3NWwzdmlhQnZQQmJXcWRkc3FWdUVVX1Q1NTdvQWhlWXZleVZQUkhaUGlfX2V0bkZWaGZNbTMybTF3aVNsNEdHMTVtd21oV05mWmwwaENuN1g3dUx0ODUzTlBORjEwUmVfWmJtdnM4bl9RdXBJWHZVdWd5OVducDhqTHlMakNzZ29aUjRWTUZOMG5tN09QVWpablVlUjFtbThIRUI3Q253Xw?oc=5"
     },
     {
-      "id": "65f5b0d37e72315a",
-      "theme": "Microsoft",
+      "id": "a91bfd2b9a7e42ee",
+      "theme": "Macro & Wall Street",
+      "tagCls": "b-amber",
+      "title": "Les derniers chiffres de l'inflation américaine ne changent pas grand-chose pour la Fed - WSJ - Zonebourse Suisse",
+      "excerpt": "Par Nick Timiraos La baisse des prix à la consommation en novembre due à un recul des prix de l'essence ne changera pas grand-chose aux réflexions de la Fed quant à ses prochaines…",
+      "source": "Zonebourse Suisse",
+      "pubDate": "Thu, 10 Dec 2026 16:41:17 GMT",
+      "pubTs": 1796920877,
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPTm1kVGlRWkNOT2RQay1kek5BV3ZBRTlzdHRCUWFBQW13b0t6UTI5c1dHYWV1bG5xWW50U0hNS0FqZzhFTjVDaUVfbkdISnl0bFh5ZzNLMmNJQWtjcC1OTjFEbS1OOEJLaUU1c045bF9UdzJHYzJyN2RZcFh3dDZITncwems1MHZlSTc1NzgyLVFaMFVFQllmV0c2dloxY1htZWM1cE10eEF3N2tiY3RSYWRVYnRJelJGZ2tfWmdJQzJWanVmM2Jfd29RT2NSUEhDeXA1RUJXSmdkOHZhX0hpX052bEIxdw?oc=5"
+    },
+    {
+      "id": "6565365049d12598",
+      "theme": "Macro & Wall Street",
+      "tagCls": "b-amber",
+      "title": "Wall Street ouvre en baisse, l'inflation conforte les paris de nouvelles hausses des taux - Les Echos",
+      "excerpt": "10 décembre (Reuters) - La Bourse de New York a ouvert en baisse jeudi, au lendemain de la hausse des taux d'intérêt décidée par la Réserve fédérale (Fed) et alors que les dernières…",
+      "source": "Les Echos",
+      "pubDate": "Thu, 10 Dec 2026 14:51:00 GMT",
+      "pubTs": 1796914260,
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPU21zeE9FdHZpTVllcFJvc3MySldIRVlvbWlCUHh4WXVVWVRzZkNFNDVtSVpNSzJ4LWdLeFhZVFE0N19sSlVzNlU1XzRKNG1XNXUwNkNBa2ZyTURwYkZCQURtWVg4RlRkZE1NR0FqZU5XeTRjaUc3R3k0YjZ1eGNHV0dCTEE5UG90WWwycmM4MFU5TXVzZWNEMlpiTkF2RlZSMXUwcEo4d0NaOUtCdDB2a0FMVUJpVGRmNG41N3dzdEhJVDYtTk05a3ZLUlByLXBrOXN4Z2Zic3BTLXU4X2llUmQ0eEdiOWZlNW1VeFIyWQ?oc=5"
+    },
+    {
+      "id": "180142e489a3ae51",
+      "theme": "IPO & IA Mondiale",
+      "tagCls": "b-purple",
+      "title": "DeepSeek envisagerait une valorisation de 250 milliards de dollars pour son introduction en Bourse et prévoit - Boursorama",
+      "excerpt": "La start-up chinoise spécialisée dans l'IA DeepSeek vise une valorisation d'environ 250 milliards de dollars lors de son introduction en Bourse et prévoit de déposer les documents…",
+      "source": "Boursorama",
+      "pubDate": "Thu, 10 Dec 2026 14:32:52 GMT",
+      "pubTs": 1796913172,
+      "link": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxPVzBWT21jMnJ5cDVEeHVxWTB1RmgyTWl3ZmV6OVFqQlZ0aWZxV2dHcV81cWFXb1c2VjhzR1BBcFVBY1F6d2JVemFYUmdSaFRodWpaNlBUcFl0aDhFU201YU1jaUU5ejlUTU11QUFRaEtNN19mUXZHTXpBZG9sRVFwRnJEc040S25nS0ZpbXlFajQ2cmZIS0t0bXB6a0Jra21USkU3ZlpFeHl4RXh4ZG5pRUVlalZpTjRYcWZ2SFRyWXZDaVVsdjFuR0F6X3hFY2J3Wm0wYXZScUU4amFyZXRWVzFGSDVnT2F4SWVXYjVVcnZyLTBMMURCMnBKamgtNVhJaW51Z2ItQjEwV3NOVDlBZ0llU29jRHc1UDh4SHg4TXRWbkh4ZVc2Z2RTb3BBcGs5UWlKZ1VyOUJrOHp1UGUzSkU3eWFoNXBfakJQeWNncjR6TXlMVVFNc1VmMllfOTUyQVdMMDBaRWVPSDVGUV9J0gH0AkFVX3lxTFBNUUcwaWh6ZXpzRXhwR0pmM0ZCNXNaM3p6VVZpV1paYmtscVB6NGRkRGFDeDJDQVNoMGV4djlGYm9ZWUFRY0RvSF9nZGU4LUVxZG9KcVdHYVhraFFOcnZMV0lUYWpfQ2dlS0pxVXcwR3A0STF3akx5N1FHSEFEMmlwVlgwWjFYOExCSlg2MllpQTJ0ZHF3SW5nLUNvb2VreDNpdjZZWV9CYUpFNGZLZGRkQ0ExMXJnSl95SmtPeDRCeVhzaTI5LXNjVFJHNWZWanNqR2pvYWhsMkRmUDNRUW1LaUtYV1NTdWtKQ3JtSDhyRk8tUHEyWEthZk1OYm80bWJRallMVENUUldoYU1SWUJjRzdGenhGUkJOdnlrUEtOd18wYVJxMTdiemJyMGh0NXZGaU9LQmdPdFZWY19EbHBDQzNoaEFuZjNqdlpxYURGal9acTNfaFRWYzJ3ektRNUxJamNxeXp5VkxDZUZ2MmoyMUYxVQ?oc=5"
+    },
+    {
+      "id": "5c385913e7fb56dc",
+      "theme": "NVIDIA, Microsoft",
       "tagCls": "b-blue",
-      "title": "Sans lois pour l’encadrer, l’IA nous mène à la “catastrophe”, alerte Microsoft - Courrier international",
-      "excerpt": "Brad Smith, président de Microsoft, appelle le Congrès américain à légiférer rapidement pour éviter que l’intelligence artificielle “échappe à notre contrôle”.",
-      "source": "Courrier international",
-      "pubDate": "Wed, 09 Dec 2026 16:39:37 GMT",
-      "pubTs": 1796834377,
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaHJ6azE2bDFqcW9SMjl6MF82UDZVSDFpa3BSWXVZbE9CMzloQ2lycmxfYzZaOVRBR3lhWVBvRW1lQXJiTXBnbmk4SWVMMFZnWlRBNWtNaW92ZnUxaVBETnVneG91SlRlT0tfUTA1MTJ2LURaVjh5QUdTenZvUkJpOTZRd2JwbmxnRU5Vb25YTVJuSUVSZ3NqcFhscXJQZExrdXljV1FRNk5sMkt2UlljcEJnZTAyMGE5RWNpNm10UG9STm9aUWVLTlB3eGxPVjVNVUJnbg?oc=5"
+      "title": "OpenAI, Microsoft et Nvidia veulent rendre les agents d’IA interchangeables, mais pas leur mémoire - InformatiqueNews",
+      "excerpt": "Les agents d'IA deviennent portables, mais leur mémoire reste privée : le contexte devient l'enjeu du verrouillage.",
+      "source": "InformatiqueNews",
+      "pubDate": "Thu, 10 Dec 2026 11:30:00 GMT",
+      "pubTs": 1796902200,
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOc2pZZmRwTHBEa2ZaZ2Q1dTN3YlJzV0V1Zk9idXJkN1M4dkkyTnkwaU1nRVdxNlMySXJqSDRGcENfcW1MWnBYWUIyelBfYXIwdmw4MmJCWGR3U0JmenlmQ2s0aGg2YVBKNmJrRThORWdOSWd6SGVZZGJpV0VYTi1rYjVyXy1jTk81?oc=5"
+    },
+    {
+      "id": "c1fdb0128a3995bc",
+      "theme": "BYD",
+      "tagCls": "b-green",
+      "title": "BYD : l’objectif annuel de ventes s’éloigne - Le Blog Auto",
+      "excerpt": "BYD voit son action chuter après des ventes insuffisantes en novembre, tandis que les barrières commerciales menacent ses exportations. Le constructeur…",
+      "source": "Le Blog Auto",
+      "pubDate": "Thu, 10 Dec 2026 05:12:00 GMT",
+      "pubTs": 1796879520,
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOHRjNUJfQ1JtNVBVRlEzSFZyaXpxYWNKcGNqMFBwMmRLUFJPTUVRVXkwUTE4YTlNUnlDOWNhTXB1SndvbU9taEZyeGthMHQtTU1aejRUek9heXJUd0Q3dDE1Y2FOWVpxVTZDWm5QLTFaNExLVXk2VUk0TjdFQWNfS0VaYnY?oc=5"
     }
   ],
   "notifiedIds": [
-    "4f659097f779a48e",
-    "cbd6e563a6705da0",
-    "2df6d680700e1169",
-    "19b28c389b1d8960",
-    "d218d22d4c14eb76",
-    "ebf0a42d846a4a0a",
-    "3473217590ab37ce",
-    "78b3f0b733491399",
-    "0e5cd76b5f36dd06",
-    "e8c09f7d7adb0830",
-    "dfb1d67a73d497c1",
-    "d130f071f52ff94b",
     "a1343f54427d860d",
     "6f8eaaae66bd7cab",
     "10feb77091e9aa44",
@@ -333,6 +361,18 @@
     "f5fc0505996eedd1",
     "d0052110c5aa805f",
     "d16e8b4d49bf82f5",
-    "d88ef5f7c1c9d494"
+    "d88ef5f7c1c9d494",
+    "move_drop_NASDAQ:MSTR_20261211",
+    "move_drop_NASDAQ:AMD_20261211",
+    "move_drop_ASX:DRO_20261211",
+    "move_drop_NASDAQ:QCOM_20261211",
+    "move_drop_NASDAQ:NVDA_20261211",
+    "b8fa6c98815e5f35",
+    "a4c3d8fa3c9ac039",
+    "a91bfd2b9a7e42ee",
+    "6565365049d12598",
+    "180142e489a3ae51",
+    "5c385913e7fb56dc",
+    "c1fdb0128a3995bc"
   ]
 }
