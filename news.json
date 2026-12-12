@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T15:42:16Z",
+  "updatedAt": "2026-12-12T07:51:46Z",
   "upcomingEarnings": [
     {
       "id": "earn_NYSE:BLK_20270121",
@@ -94,7 +94,7 @@
   ],
   "majorMoves": [
     {
-      "id": "move_drop_ASX:DRO_20261211",
+      "id": "move_drop_ASX:DRO_20261212",
       "tv": "ASX:DRO",
       "name": "DroneShield",
       "weight": "0,8 %",
@@ -104,82 +104,82 @@
       "kind": "drop"
     },
     {
-      "id": "move_drop_XETR:F3C_20261211",
-      "tv": "XETR:F3C",
-      "name": "SFC Energy",
-      "weight": "0,03 %",
-      "changePct": -5.31,
-      "price": 19.08,
-      "currency": "EUR",
+      "id": "move_drop_NASDAQ:MSTR_20261212",
+      "tv": "NASDAQ:MSTR",
+      "name": "Strategy A",
+      "weight": "2,0 %",
+      "changePct": -6.48,
+      "price": 60.16,
+      "currency": "USD",
       "kind": "drop"
     }
   ],
   "items": [
     {
-      "id": "13bbd8a6e1d36d94",
-      "theme": "Macro & Wall Street",
-      "tagCls": "b-amber",
-      "title": "Bourse: Wall Street temporise après les secousses de la veille - Les Affaires",
-      "excerpt": "La Bourse de New York a ouvert sans grand dynamisme vendredi, le marché reprenant son souffle après avoir été percuté la veille par de vives inquiétudes sur la trajectoire des taux…",
-      "source": "Les Affaires",
-      "pubDate": "Fri, 11 Dec 2026 14:53:40 GMT",
-      "pubTs": 1797000820,
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSXIxVkpNeEh5Q3lfVUROOWFidmE2REVoeXoxbk1VNW9VWU5QMi1SZTBaaHNXOTlnSDB5WjNuLUxLQWtEWUotcmE3OEtIcDVSMjI1TEpkZlo2SkZiQkZxdXRuU2pRUmYycFVSOFUtUWdTODNRLVYxRFdkUGZwdWVmVE90MHM3bUJnc1BjWEplcnpJOFFLYlNodmtfRnREQQ?oc=5"
-    },
-    {
-      "id": "9bdc35bcb4972a31",
-      "theme": "Macro & Wall Street",
-      "tagCls": "b-amber",
-      "title": "Wall Street ouvre sur de faibles variations, rebond timide de l'IA - Les Echos",
-      "excerpt": "Dans les premiers échanges, l'indice Dow Jones perd 71,32 points, soit 0,15%, à 49.077,27 points, et le Standard & Poor's 500, plus large, recule de 0,03% à 7.044,15 points. Le…",
-      "source": "Les Echos",
-      "pubDate": "Fri, 11 Dec 2026 14:42:42 GMT",
-      "pubTs": 1797000162,
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZHVoRWp3OEhMdDVqcnVHVnhHRF92UHlyU1JYVlN1dHFRS0tkcTkzWDFqTDRjYUtKcWJOOFRFQzNKVm04N200OVNGNWZxcTFISHU1MWpfb0NLNEhXTXRCYnQ2TXAxSzhEeFR3MmVmS2poTEZhQ0pVUi1BSWMzRDBaY3kzZjJTd2xUWFBjOW5xUkV6TmxfbXZ6RXJCMVV4OXhMRExwQmZJTnhTci1HUTZiYzhFOWx1VTRvMDBYS3FBOGRWUkxZMV9peUR5ODRWYktG?oc=5"
-    },
-    {
-      "id": "b9d9b65706be0de7",
+      "id": "f691ac076393d57f",
       "theme": "IPO & IA Mondiale",
       "tagCls": "b-purple",
-      "title": "Plaid envisage une introduction en bourse dès début 2027 à plus de 15 milliards de dollars. - Quartz en Français",
-      "excerpt": "La société fintech a engagé des banquiers pour une offre qui pourrait avoir lieu au premier trimestre, et le calendrier ainsi que la valorisation pourraient changer.",
-      "source": "Quartz en Français",
-      "pubDate": "Fri, 11 Dec 2026 14:05:27 GMT",
-      "pubTs": 1796997927,
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBNOXZsVFdHNEhvNTVGTzZfSTJOQkw4SXkxdmVQSUR0RTd4NnBBNFZWMTdLVVVWQVVYMnVUWlpEaVFfVjlKU3QtZkdRQkNCMGc2N3VYbk5FemVtRm5NLU9SRUUxMUJBSE90RFNoWjMyemJWck9q?oc=5"
-    },
-    {
-      "id": "630fe62daeb7892b",
-      "theme": "IPO & IA Mondiale",
-      "tagCls": "b-purple",
-      "title": "Battery Smart : vers une IPO, revenus en hausse de 43,8 % - https://www.leconseilpatrimoine.fr/",
-      "excerpt": "",
+      "title": "OpenAI : une introduction en Bourse dès le premier semestre 2027 ? - https://www.leconseilpatrimoine.fr/",
+      "excerpt": "Le magazine Time nomme le patron d'Anthropic, Dario Amodei, \"personnalité de l'année\". Fondée en 2021 par des dissidents d'OpenAI, sa start-up, conceptrice de l'assistant Claude, a…",
       "source": "https://www.leconseilpatrimoine.fr/",
-      "pubDate": "Fri, 11 Dec 2026 14:05:04 GMT",
-      "pubTs": 1796997904,
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSmh6d3dWUi1MOGQ1RTQwek0tNWlKUUJ5b0M4OEVSeEc3aG5fWms5Y3Zya3FZVFgxVUYyUDRaLVc1X2ptQllmb05wNWplajZicV82eHRLOGtoTTE3STkwUWNvTllvdUR0MWxGTXhLTHhEWnpfODlfbktUOUZhdzRESUhxVXdEYUtIWDd3MmFITWl1a3lOX1owQUZpd0UyUGdQV0MwQmt3?oc=5"
+      "pubDate": "Sat, 12 Dec 2026 07:31:19 GMT",
+      "pubTs": 1797060679,
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPanZYeDVRdVJCUkJIWGxCdkxUd2tXM2t6Nnd4d1EyZDJMckpVc3dra3VOUTg0MU56WWtZazlWejZtTEtLd2xYYXdpZ1hVRzBKTFBUNW5YMXBuZHBnZ1FWWWVNSWZ6UV83czhvZjMwSm16WHYxU203bGFrU08yVDc0OEdZamZrNXZKQS1VZG9n?oc=5"
     },
     {
-      "id": "385a79eb76d9d720",
+      "id": "39cbb342334e75cd",
       "theme": "IPO & IA Mondiale",
       "tagCls": "b-purple",
-      "title": "Nscale suspend le chantier du centre de données promis à Anthropic en attendant son financement - ActuIA",
-      "excerpt": "Nscale annonce l'arrêt par étapes du chantier de Monarch, promis à Anthropic, en attendant son financement. Il reste environ 30 milliards de dollars à dépenser.",
-      "source": "ActuIA",
-      "pubDate": "Fri, 11 Dec 2026 12:04:18 GMT",
-      "pubTs": 1796990658,
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOd1VPVGFVU1o5aXBQQjBMQkM2bmY4S2F1MFlHUXR2TmE2ZU8yNWgxT2FzUHc5a3lXaVBNTlhHOU1ORGNGMkRMNFVXYm5kQ3M4Z19IR0ZwemQya3diM2FIUXdUNlpLQ1ZPbDJjc1BMTlJZbGRKdDQwSG1IMVlBMnVjcnFTOEdqaTdvaWd0NEh3VWtZS0toaWtjbXkxZ0FKWUt4YkJwYk5Fb1NWemFORTBEekZPdFoyMU9fT1E2dk5jQnM0UTlmWHRKOQ?oc=5"
+      "title": "SpaceX valide un campus IA de 50 milliards en Arizona - Brief IA",
+      "excerpt": "En dépit d'une opposition locale portant sur la consommation électrique et l'eau, la commission du comté de Cochise a validé l'usage des sols pour le futur complexe Colossus 3 de…",
+      "source": "Brief IA",
+      "pubDate": "Sat, 12 Dec 2026 07:01:42 GMT",
+      "pubTs": 1797058902,
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNOXFmai1OZFVGTFhyUXI0eWtlVmpUdnhxV3FLVHFRLWFDQnVseFhKOXFxYm1hbzNTbmN5WVo0bjdzNjNBRXN6QTM5ZnRTc2pZNzRtM25xMGdTR2JnMzFpYWZxem5qWkJtbVllTnlqOG5VUUxtTTR4MlhfdnhGTG5IMlVIdw?oc=5"
     },
     {
-      "id": "ef9243749f3dbc76",
-      "theme": "NVIDIA",
+      "id": "f630c446bad47d2f",
+      "theme": "Macro & Wall Street",
       "tagCls": "b-amber",
-      "title": "Wall Street : le Nasdaq plonge de 3 %, Nvidia et Ciena chutent - Le Revenu",
-      "excerpt": "Les trois grands indices américains perdent près de 3 % ou plus, pénalisés par les craintes sur les taux et le financement de l'IA. Broadcom résiste grâce à ses résultats.",
+      "title": "Wall Street : les banques s'effondrent, alors que le système fait tout pour éviter - Le Revenu",
+      "excerpt": "Les plus grandes banques de Wall Street veulent profiter de la vague de l’intelligence artificielle sans se laisser emporter par son contre-courant, alors que la promesse d’un essor…",
       "source": "Le Revenu",
-      "pubDate": "Fri, 11 Dec 2026 09:29:00 GMT",
-      "pubTs": 1796981340,
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZ3BCbFNrZ1lCSDFsaGViNEV5T0R0OFVscHRCaWtBOXQxUW81SWRYakZfUTdSeGYxNUNrVnllVmRwaUM2UXdoZ2VGYXFGMlR0cE9nbGg2bDlJZC00c2RBeUhjb1doako2NTEtTy05VUlnR29EWGZGcHdPT1hkT19UWGg2Vm9sRE1Oa1N6Q0U0TWtmUU9iQnB6TEtvMktXeEZXemhzZWZwYWZRYVN5TjZmMA?oc=5"
+      "pubDate": "Sat, 12 Dec 2026 05:20:00 GMT",
+      "pubTs": 1797052800,
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVmoxRERmXzhYV3JqRE01WjQzc2V4RVIzMmVTZ3pfS0l5NENsenMyZ3QtUU80ekNxak01X256MGt2cXoxajEzbkQxc21yQVg1SkNBMzdhZTlzaDZwdFBHM052clRCeHh3YkVPU1BYeTZXbF9sRkhQWFdocEowaEF4ZmFFcVFyR3ZVei10LU12LUNFZExHcGUxQTV5SW9NdGNrX09NNVYyckRZTDRQUUZOOGxkblFXYjBma3A1bGc1bXMzaGNYNzZXbzlWTTBodHRZ?oc=5"
+    },
+    {
+      "id": "96ae80430431088c",
+      "theme": "IPO & IA Mondiale",
+      "tagCls": "b-purple",
+      "title": "Anthropic rejoindra les poids lourds de la technologie au sein du Nasdaq 100 le 21 décembre - Zonebourse Suisse",
+      "excerpt": "L’opérateur boursier Nasdaq a annoncé vendredi que l’entreprise américaine d’intelligence artificielle Anthropic serait intégrée à l’indice Nasdaq 100, à compter de l’ouverture des…",
+      "source": "Zonebourse Suisse",
+      "pubDate": "Sat, 12 Dec 2026 04:03:17 GMT",
+      "pubTs": 1797048197,
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNVGhHaTFGZWxCTFZqeE1Calg2V200dThOQWZNMGZaU2t0VmNlS01wRUU4Tkw0S3VhZGZNS2FRVnp1Y090YTduQnVfVnBXMlhqOWxYcGRyQmxlYzBkWUloR3lfLWFfNEZBWUVscW9IX21TVTB2Wm9qblhrWGVaZVNwZXl1ZDJ6dmRrczRhZFgwUHNJdW5YUUtsNUx3Qjg2MVNfemVrQkxWMTh2RmRaSm1kOXkwa3pUVDMyaHQyS3dvWVBVNnJRRkJFank0ajN4MXRDdFdYYm1JdWlfODF4UlQyRGI4VE5SZw?oc=5"
+    },
+    {
+      "id": "b968dc5fa5aa890a",
+      "theme": "Macro & Wall Street",
+      "tagCls": "b-amber",
+      "title": "Wall Street temporise après les secousses de la veille - Bourse Direct",
+      "excerpt": "La Bourse de New York a ouvert sans grand dynamisme vendredi, le marché reprenant son souffle après avoir été percuté la veille par de vives inquiétudes sur la trajectoire des taux…",
+      "source": "Bourse Direct",
+      "pubDate": "Sat, 12 Dec 2026 02:03:00 GMT",
+      "pubTs": 1797040980,
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxONEFvdEY1LXV2aDVld0JBMkZPZ2xiMUF6S0RZbjBfam5vUHdwNW5NT2E5M2dtUmU2M1lLWGhUVlg5TU5UUG80cGh1M2hfMkF2TjdWbFh3Y3ZzdUFfb1ZCOGFaSG9BSXN2NGxiWXR0X1hRRGpvSjRseDc2NmpoRjZUQTk4cVh4SUlkbzJ4Wm5DajFJTldEYU9XbWZHbElBRksxQXVfSkkxYlMtWTE0OUdRNEZsQ1N6aXFDTFNZYTVmV2pGNFpkM0k3SFI5SlMyQ1FBV3Q3dkNpOVJoY0JIajhHWmFHaTNRSkk1U2hvXzNUdGRydw?oc=5"
+    },
+    {
+      "id": "19397c9f2b31114f",
+      "theme": "AMD, NVIDIA",
+      "tagCls": "b-purple",
+      "title": "Chip Earnings Estimates Are “Just Too High for 2027,” per a Closing Bell Guest. Nvidia and AMD Have More Downside - TIKR.com",
+      "excerpt": "Key TakeawaysNewEdge Wealth’s Cameron Dawson said on CNBC’s Closing Bell that semiconductor earnings estimates are too high for 2027 and 2028. Analysts expect Nvidia’s normalized…",
+      "source": "TIKR.com",
+      "pubDate": "Fri, 11 Dec 2026 20:34:19 GMT",
+      "pubTs": 1797021259,
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPV1B0M0lWdk5pYzhCcXpFVUdBbFdFZ0JmRmNUV0ZPYmNGVV9pNFZ5RHFxcHVDS1VNOG5ZcWxXTnpaaXgxQ1p6bGg3bzRsa2ZSampGdF9UMlJxN3N2dkZUand4TEd6aEltbDd4R1JQaHRzU0ZpMTk5VmU0ZURuOWhXVl9SdHdkcG1vSTRRYThqYzRrRlVsd01PaFB6R3J5TTJtejlFWVlHLUI1TzlKREg0WF9aWkZWdUZyMkt1TWttbmU0OEJBSUFzRzVJZlpaWHhyU0UtWk1B?oc=5"
     },
     {
       "id": "6fbe338107eaf766",
@@ -194,14 +194,6 @@
     }
   ],
   "notifiedIds": [
-    "bb88ddd64f3d5772",
-    "6cfdc563ff4cb328",
-    "522bf5a1910cfa0f",
-    "move_jump_NASDAQ:GOOGL_20261130",
-    "86904f16ba33fd2c",
-    "7126f910e4a09048",
-    "04d9e0533542011c",
-    "73ebdde345674a0a",
     "a5df19b7ff3473c4",
     "05e8f364248d9eb9",
     "5efd362ad67815b6",
@@ -343,6 +335,14 @@
     "630fe62daeb7892b",
     "385a79eb76d9d720",
     "ef9243749f3dbc76",
-    "6fbe338107eaf766"
+    "6fbe338107eaf766",
+    "move_drop_ASX:DRO_20261212",
+    "move_drop_NASDAQ:MSTR_20261212",
+    "f691ac076393d57f",
+    "39cbb342334e75cd",
+    "f630c446bad47d2f",
+    "96ae80430431088c",
+    "b968dc5fa5aa890a",
+    "19397c9f2b31114f"
   ]
 }
