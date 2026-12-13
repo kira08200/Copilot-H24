@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T23:25:42Z",
+  "updatedAt": "2026-12-13T10:08:04Z",
   "upcomingEarnings": [
     {
       "id": "earn_NYSE:BLK_20270121",
@@ -94,7 +94,7 @@
   ],
   "majorMoves": [
     {
-      "id": "move_drop_ASX:DRO_20261212",
+      "id": "move_drop_ASX:DRO_20261213",
       "tv": "ASX:DRO",
       "name": "DroneShield",
       "weight": "0,8 %",
@@ -104,7 +104,7 @@
       "kind": "drop"
     },
     {
-      "id": "move_drop_NASDAQ:MSTR_20261212",
+      "id": "move_drop_NASDAQ:MSTR_20261213",
       "tv": "NASDAQ:MSTR",
       "name": "Strategy A",
       "weight": "2,0 %",
@@ -116,37 +116,37 @@
   ],
   "items": [
     {
-      "id": "cb4cb141b773110e",
+      "id": "ce3f5313e30d3d5b",
       "theme": "IPO & IA Mondiale",
       "tagCls": "b-purple",
-      "title": "Plaid : une introduction en Bourse à 15 milliards de dollars en 2027 ? Les dessous du pari sur l’open banking - www.leconseilpatrimoine.fr",
+      "title": "Anthropic intègre le Nasdaq 100 un mois seulement après son introduction en bourse. - Vietnam.vn",
+      "excerpt": "Anthropic rejoindra le Nasdaq 100 le 21 décembre 2026. Son intégration pourrait générer 12,7 milliards de dollars d'achats d'actions.",
+      "source": "Vietnam.vn",
+      "pubDate": "Sun, 13 Dec 2026 05:10:07 GMT",
+      "pubTs": 1797138607,
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcWZCdkFsV0NnWEFJOExPWW9QSTI3enExWlUzUTVzZWNsSDdKTnY0cXB3bml4Ymcydm5CR0N1ekcyaHFFZTFwdTN2N2FCa2NXalNTZVlER0xqYUlRUGUyUVpBRzA3U2RUd0RteWQxdXJmV3M0N096UjJxbjlnYVVCbTFNSWhUbm0y?oc=5"
+    },
+    {
+      "id": "3466ac9fa1914092",
+      "theme": "IPO & IA Mondiale",
+      "tagCls": "b-purple",
+      "title": "Plaid : une introduction en Bourse à 15 milliards de dollars en 2027 ? Les dessous du pari sur l’open banking - https://www.leconseilpatrimoine.fr/",
       "excerpt": "Plaid pourrait entrer en Bourse début 2027 à 15 Md$. RADAR analyse son modèle économique, l’évolution de sa valorisation et les risques de l’open banking.",
-      "source": "www.leconseilpatrimoine.fr",
+      "source": "https://www.leconseilpatrimoine.fr/",
       "pubDate": "Sat, 12 Dec 2026 17:33:49 GMT",
       "pubTs": 1797096829,
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOLVZ5U3dpdVJoNVJRMy0wV0lGWS1JeDYzdWpoZFNJZEJDWVlyVE4tQXFOZ251azJxWTJ0VnVCT1k4Mm40TktKdTlCRl9XUVllaW1hSFhScjRSQld3Z191UmpxS2RCWUtRYmtRWXhRalVET1RVdE5iM0R5amxKa1hSSmZqX1FROXB1V1VnVTBzU1JRSW5WYVR0Vjh5RzIzMTF0bE04MUoxVWpuQjVaZHc?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTV9iVHB2X3lzdkhwWFlqSldQZ2NLLUhwZ21MN3hsQktXa0FsVDZxMU5mcDY5SFpiMUVCX2tTZUhMRktDZ1RvUk50ei1UY1ZNSkVpSmRBS1dzdUNkZDd4V1MyUllPUVRYdkZ4SWJlOUdLX2Q3ZUcwV2l4T0p3a0ZSenJZNUFMWkNBb09ETGhuaVRwMk1NV3pwU19kenhJQ0FBVG80YjVsWU5BTUljd1pkNg?oc=5"
     },
     {
-      "id": "e45d8cc5b2302958",
+      "id": "aac06cfb63c50132",
       "theme": "Microsoft",
       "tagCls": "b-blue",
-      "title": "Les IA pourraient devenir bien plus puissantes en abandonnant le langage humain : c’est précisément ce que redoute Microsoft - Yahoo Life France",
+      "title": "Les IA pourraient devenir bien plus puissantes en abandonnant le langage humain : c’est précisément ce que redoute Microsoft - Futura, le média qui explore le monde",
       "excerpt": "Microsoft alerte sur les dangers d’une intelligence artificielle qui pourrait finir par échapper à toute supervision humaine. Son président, Brad Smith, pointe notamment une menace…",
-      "source": "Yahoo Life France",
-      "pubDate": "Sat, 12 Dec 2026 17:27:19 GMT",
-      "pubTs": 1797096439,
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOOU1Eb2VGT1VNaHZxNjBvM0FRRHVMZHVsNWlKM3ZSblE0STdSXzllNEduVGFDTGlKZlNSdEVQMkcxZWZ4MTlzdF9FbU9hZk9DQjR1dnhWbWxwRGJrMUFqU3RRWW9xRzBSY0g0U3dtblVzbkpiWDhaNDFHZHpuUkt6WUJEOUZqZw?oc=5"
-    },
-    {
-      "id": "ab0cb3f64af989be",
-      "theme": "NVIDIA",
-      "tagCls": "b-amber",
-      "title": "SpaceX Is the Real Loser in Nvidia’s Rent-Not-Sell Plan. Here’s the $40 Billion Problem - TIKR.com",
-      "excerpt": "Key TakeawaysNvidia CEO Jensen Huang told Congress on Dec. 10 that Nvidia will keep owning the systems it supplies to regional cloud providers, and Nebius fell 7% on Dec.",
-      "source": "TIKR.com",
-      "pubDate": "Sat, 12 Dec 2026 16:18:45 GMT",
-      "pubTs": 1797092325,
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNVFwWGpxUVhyVW1Hc0RnMXVSRHhqS3Rqa21YQXByTk1QODZWS09RWWNyU2hJSlc0QW4tejkydlhoanlrNWFsT2FyZWotbkp3M0JTQThqS0lUejhuYUFMUEJxTi1mWTdtZ1A1REZKUW1oVTVLZm90eks2VmNKOGNCMGNHY0JXdHNRbTF4cVV6NU1mUVhkajFSRF8yWmNRMXVCSWJZRXhSOG0wLWtkM0pBbGRn?oc=5"
+      "source": "Futura, le média qui explore le monde",
+      "pubDate": "Sat, 12 Dec 2026 17:27:00 GMT",
+      "pubTs": 1797096420,
+      "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOaXFBSHBoZk9NQmJZNzhxWWY0OFRDWG1SeHNtWUt3dG5wZFhzTnlGc0UtVnJBSUd2Y3lZUFdRcTF2QlpJLVJnd2pkYXR6dnE1NXpvQm9yZXlTVUtRYjc3bUNrVjdnQUw3MWFhN0I5aXEzeUZ5ZDNEdGdpQmVzOUFXR0xaaExhX3FKX2tPUXYyUGNWeHNzR1k2ejY0SjJDUTREWEd2UmpWVktIakh2by01S3dGelBRMEpLY1dRTml4WnA3S0phQ1NtLXdLbHRwRVkyZjh1T1oyVklRbHRxYmlSU2pWQzk2VU5zMWN2ZzRmSWIzclJlSDlWWF9tTExBdWJINjFvNWVveUYydGt4Qm80Y0dYSzdwd2RG?oc=5"
     },
     {
       "id": "bd369957282b8c3a",
@@ -160,47 +160,40 @@
       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPbjdyeTVzQ0w5OG1odnhVaXNyTHZiV2twRUc1RjF6RHFvSlZHRmMxZWRudHBRZlNtQThyOXhJN1BZNFRCVnZBb2hka0pkX2t4Z2k0c2lIcy1MTFpUWUhKc3UtckJDSFNGVXppVlM4YnJuY1hreTFSZmt5bW8wRExVVUtjbXUwa0VSVmU3OTVsNE1fcmRja2FFd0FwVUl3SDdsS0ZMa1NDTy1WWklzcTVQR3BNNDRiQUVkWEpfTjdDZ3ZtVC1WWFhsSzFiWmlqQ0ZYRXVz?oc=5"
     },
     {
-      "id": "d02d665c1f138823",
-      "theme": "IPO & IA Mondiale",
+      "id": "19397c9f2b31114f",
+      "theme": "AMD, NVIDIA",
       "tagCls": "b-purple",
-      "title": "OpenAI vise la Bourse en 2027 malgré ses objectifs manqués - Brief IA",
-      "excerpt": "OpenAI a raté presque tous ses objectifs trimestriels de novembre, avec un retard de 42 % dans l'entreprise, selon des chiffres examinés par…",
-      "source": "Brief IA",
-      "pubDate": "Sat, 12 Dec 2026 12:11:13 GMT",
-      "pubTs": 1797077473,
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRkM2NGlqR18takVRT1lsTWJBZFNYbHU5cm5jc1prRU5JM3NMLTZ6SHNrZmNoN2JId3l2MnRBWV9zV1FodWxIbFc1Ujk5Qy1Xd1k5bks4VDd3dkhwSHJER1dmSDhxdHZkWWZwVjMtd092MTR4VWd6REtPTk5GOThzZUtfQktRaldfbVFwbTNqUzVhOEE?oc=5"
+      "title": "Chip Earnings Estimates Are “Just Too High for 2027,” per a Closing Bell Guest. Nvidia and AMD Have More Downside - TIKR.com",
+      "excerpt": "Key TakeawaysNewEdge Wealth’s Cameron Dawson said on CNBC’s Closing Bell that semiconductor earnings estimates are too high for 2027 and 2028. Analysts expect Nvidia’s normalized…",
+      "source": "TIKR.com",
+      "pubDate": "Fri, 11 Dec 2026 20:34:19 GMT",
+      "pubTs": 1797021259,
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPV1B0M0lWdk5pYzhCcXpFVUdBbFdFZ0JmRmNUV0ZPYmNGVV9pNFZ5RHFxcHVDS1VNOG5ZcWxXTnpaaXgxQ1p6bGg3bzRsa2ZSampGdF9UMlJxN3N2dkZUand4TEd6aEltbDd4R1JQaHRzU0ZpMTk5VmU0ZURuOWhXVl9SdHdkcG1vSTRRYThqYzRrRlVsd01PaFB6R3J5TTJtejlFWVlHLUI1TzlKREg0WF9aWkZWdUZyMkt1TWttbmU0OEJBSUFzRzVJZlpaWHhyU0UtWk1B?oc=5"
     },
     {
-      "id": "f630c446bad47d2f",
+      "id": "c1dc785fb2e38e1a",
       "theme": "Macro & Wall Street",
       "tagCls": "b-amber",
-      "title": "Wall Street : les banques s'effondrent, alors que le système fait tout pour éviter - Le Revenu",
-      "excerpt": "Les grandes banques américaines s’apprêtent à remporter une victoire majeure jeudi, les régulateurs du président Donald Trump devant adopter une vaste réglementation qui réduira les…",
-      "source": "Le Revenu",
-      "pubDate": "Sat, 12 Dec 2026 05:20:00 GMT",
-      "pubTs": 1797052800,
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVmoxRERmXzhYV3JqRE01WjQzc2V4RVIzMmVTZ3pfS0l5NENsenMyZ3QtUU80ekNxak01X256MGt2cXoxajEzbkQxc21yQVg1SkNBMzdhZTlzaDZwdFBHM052clRCeHh3YkVPU1BYeTZXbF9sRkhQWFdocEowaEF4ZmFFcVFyR3ZVei10LU12LUNFZExHcGUxQTV5SW9NdGNrX09NNVYyckRZTDRQUUZOOGxkblFXYjBma3A1bGc1bXMzaGNYNzZXbzlWTTBodHRZ?oc=5"
+      "title": "Headline CPI eases slightly in November, as expected; inflation remains elevated - TradingView",
+      "excerpt": "M/M vs. -0.1% consensus and +0.4% prior, according to data released by the U.S. Bureau of Labor Statistics on Thursday. +3.7% Y/Y vs. +3.7% consensus. There was no Y/Y increase…",
+      "source": "TradingView",
+      "pubDate": "Thu, 10 Dec 2026 13:32:24 GMT",
+      "pubTs": 1796909544,
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQbmp2N3c5bVZJc0U4V2Z2R0NPUlpMUHlQYk9PYkFiN19EZl90UUJEeE01V18tNEVyY1VwYmJPWHVMQWVmRUMyVUUtd25lU0JwTFZMTGlWdDBGeHpGN3VBQjRGTGI2WWs4T25SVjhGTDhBVnJfUGxib05GNnN2WHFlRDZnSEU0SUR3b21ZUzVBd0R0ZmZ3QzVHbFNKR0QyWTg1NVJYU0JqOXNoaUNDYUZ6dUJ4bWEtUENUNDByc3o4NnV2b002ektUZ0doc2pvdU9CMDR4NTVvOA?oc=5"
     },
     {
-      "id": "0c6d8e4b7fd337b8",
+      "id": "505cd397930365e4",
       "theme": "Macro & Wall Street",
       "tagCls": "b-amber",
-      "title": "L'inflation et la décision de la Fed inquiètent Wall Street - La Libre.be",
-      "excerpt": "La Bourse de New York a ouvert en recul ce jeudi. (AP Photo/Seth Wenig) ©Copyright 2026 The Associated Press. All rights reserved. La Bourse de New York a ouvert en recul jeudi…",
-      "source": "La Libre.be",
-      "pubDate": "Thu, 10 Dec 2026 15:00:00 GMT",
-      "pubTs": 1796914800,
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOYlNHdWVCb2J1dGdUc0VpS2xRcnozUXRpeUNleXlQUTl6WklZVXhCZl9uUm5tTzNSMnh1VXJKQ2l5R19MU1M4SGJ2eDRXYVFYOHlMZHBwYzlVNDJYWFJCeEhlQndFeUdKc1VjQTdoejNxc2RTMUFRajRUMkQySEtCX2R0TURCaE5TV0I0UnpGNHd5Z1lNa1EtS3ZxZkJzbzFUUEp1ZGpnQWQ2N2dRVnVBRnBMVTVfTVFZdkNoOG1jVWRJLWUtcW9qM1EwNTNQNG5haHM0akx1dw?oc=5"
+      "title": "Elle avait fait trembler Wall Street début 2025… DeepSeek, l'alternative chinoise à ChatGPT, prépare son entrée en Bourse début 2027 avec une valorisation record de 250 milliards de dollars - BFM Bourse",
+      "excerpt": "(BFM Bourse) - La société chinoise DeepSeek, qui a développé un modèle l'intelligence artificielle (IA) comparable et moins coûteux que le mastodonte…",
+      "source": "BFM Bourse",
+      "pubDate": "Thu, 10 Dec 2026 11:00:10 GMT",
+      "pubTs": 1796900410,
+      "link": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxPc28xUXdwTGdYMzdpWXl2NVMtZUJZMmpzYjlxY1BXaUN6anFVZXNWRmRfY0RKdWs0YTNZR0F3MzllSnJzRmRYbmkzN1dFWXRndWJraVNtc3Y5NllrZlF1SjlxUnZPcWd3cmVXcUZqM2pGaV9NYk83anRSZ0ZqZDBnaFk3RW52ZlZYWkZINUJyVHBlQ0tuS2tQUUd6WHFEUzJEUGVRYkJpa3FqWmRibVZ3WE1VTVA2ZTZyaFhWSlU5MTB2bmxlRENEMEY3UkNrbzdNcHNFRERvckdwTzRPMjNrMWxHTVpUYTlFZHRlOWFWM1JTYlNNTy1zZE1SUVd2b3pGdmRFSGFFQm1oQUFDX0pKdmE1dUtXbGFQYlNiQkpqaC0yaHI1WEhlYWszMUhPRkg3Z1c3Y29aeWUzbjlRbXpERDgwazlIVUhTTFBkQkRPck1fR0dCQTZZRTcwbGxkLV9yV3FaQmdXT1hkcFRRZFBZWUdmMGFHZw?oc=5"
     }
   ],
   "notifiedIds": [
-    "32f220181f9b1202",
-    "f67963f0ba89066d",
-    "9ee67eb4037aaafd",
-    "move_jump_NASDAQ:AMD_20261202",
-    "move_jump_NASDAQ:MSTR_20261202",
-    "move_drop_HKEX:1211_20261202",
-    "aade4a549f69eb10",
     "fa71339932c4a412",
     "e1e151dd32a3a90b",
     "85ae2a6a163cf7f6",
@@ -343,6 +336,13 @@
     "ab0cb3f64af989be",
     "bd369957282b8c3a",
     "d02d665c1f138823",
-    "0c6d8e4b7fd337b8"
+    "0c6d8e4b7fd337b8",
+    "move_drop_ASX:DRO_20261213",
+    "move_drop_NASDAQ:MSTR_20261213",
+    "ce3f5313e30d3d5b",
+    "3466ac9fa1914092",
+    "aac06cfb63c50132",
+    "c1dc785fb2e38e1a",
+    "505cd397930365e4"
   ]
 }
