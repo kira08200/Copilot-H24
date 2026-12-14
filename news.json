@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T10:08:04Z",
+  "updatedAt": "2026-12-14T01:50:33Z",
   "upcomingEarnings": [
     {
       "id": "earn_NYSE:BLK_20270121",
@@ -8,7 +8,7 @@
       "weight": "3,9 %",
       "timestamp": 1800532800,
       "dateStr": "21/01/2027",
-      "daysLeft": 39
+      "daysLeft": 38
     },
     {
       "id": "earn_NASDAQ:MSFT_20270126",
@@ -17,7 +17,7 @@
       "weight": "2,7 %",
       "timestamp": 1800964800,
       "dateStr": "26/01/2027",
-      "daysLeft": 44
+      "daysLeft": 43
     },
     {
       "id": "earn_NASDAQ:AMD_20270202",
@@ -26,7 +26,7 @@
       "weight": "18,4 %",
       "timestamp": 1801569600,
       "dateStr": "02/02/2027",
-      "daysLeft": 51
+      "daysLeft": 50
     },
     {
       "id": "earn_NASDAQ:GOOGL_20270202",
@@ -35,7 +35,7 @@
       "weight": "0,1 %",
       "timestamp": 1801569600,
       "dateStr": "02/02/2027",
-      "daysLeft": 51
+      "daysLeft": 50
     },
     {
       "id": "earn_NASDAQ:QCOM_20270203",
@@ -44,7 +44,7 @@
       "weight": "0,3 %",
       "timestamp": 1801656000,
       "dateStr": "03/02/2027",
-      "daysLeft": 52
+      "daysLeft": 51
     },
     {
       "id": "earn_NASDAQ:AAPL_20270204",
@@ -53,7 +53,7 @@
       "weight": "0,4 %",
       "timestamp": 1801742400,
       "dateStr": "04/02/2027",
-      "daysLeft": 53
+      "daysLeft": 52
     },
     {
       "id": "earn_NASDAQ:AMZN_20270204",
@@ -62,7 +62,7 @@
       "weight": "0,3 %",
       "timestamp": 1801742400,
       "dateStr": "04/02/2027",
-      "daysLeft": 53
+      "daysLeft": 52
     },
     {
       "id": "earn_NASDAQ:MSTR_20270210",
@@ -71,7 +71,7 @@
       "weight": "2,0 %",
       "timestamp": 1802260800,
       "dateStr": "10/02/2027",
-      "daysLeft": 59
+      "daysLeft": 58
     },
     {
       "id": "earn_XETR:ENR_20270211",
@@ -80,7 +80,7 @@
       "weight": "4,8 %",
       "timestamp": 1802347200,
       "dateStr": "11/02/2027",
-      "daysLeft": 60
+      "daysLeft": 59
     },
     {
       "id": "earn_NYSE:KO_20270216",
@@ -89,22 +89,12 @@
       "weight": "0,1 %",
       "timestamp": 1802779200,
       "dateStr": "16/02/2027",
-      "daysLeft": 65
+      "daysLeft": 64
     }
   ],
   "majorMoves": [
     {
-      "id": "move_drop_ASX:DRO_20261213",
-      "tv": "ASX:DRO",
-      "name": "DroneShield",
-      "weight": "0,8 %",
-      "changePct": -6.91,
-      "price": 1.28,
-      "currency": "AUD",
-      "kind": "drop"
-    },
-    {
-      "id": "move_drop_NASDAQ:MSTR_20261213",
+      "id": "move_drop_NASDAQ:MSTR_20261214",
       "tv": "NASDAQ:MSTR",
       "name": "Strategy A",
       "weight": "2,0 %",
@@ -116,92 +106,84 @@
   ],
   "items": [
     {
-      "id": "ce3f5313e30d3d5b",
+      "id": "9cc3fdd087ff4533",
       "theme": "IPO & IA Mondiale",
       "tagCls": "b-purple",
-      "title": "Anthropic intègre le Nasdaq 100 un mois seulement après son introduction en bourse. - Vietnam.vn",
-      "excerpt": "Anthropic rejoindra le Nasdaq 100 le 21 décembre 2026. Son intégration pourrait générer 12,7 milliards de dollars d'achats d'actions.",
-      "source": "Vietnam.vn",
-      "pubDate": "Sun, 13 Dec 2026 05:10:07 GMT",
-      "pubTs": 1797138607,
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcWZCdkFsV0NnWEFJOExPWW9QSTI3enExWlUzUTVzZWNsSDdKTnY0cXB3bml4Ymcydm5CR0N1ekcyaHFFZTFwdTN2N2FCa2NXalNTZVlER0xqYUlRUGUyUVpBRzA3U2RUd0RteWQxdXJmV3M0N096UjJxbjlnYVVCbTFNSWhUbm0y?oc=5"
+      "title": "OpenAI manque ses objectifs, une IPO possible en 2027 - KarloBag.eu",
+      "excerpt": "OpenAI a raté presque tous ses objectifs trimestriels de novembre, avec un retard de 42 % dans l'entreprise, selon des chiffres examinés par…",
+      "source": "KarloBag.eu",
+      "pubDate": "Sun, 13 Dec 2026 20:10:44 GMT",
+      "pubTs": 1797192644,
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbHFpTFJWWDFmQUxsQTBiMm1IUnJ1cXB4cTNtYTdRZFhVWnhuellUZHdrWFlKWEV2a2dXVHdGQ0dSS1AxMnhhdXIwTWFHVl9TbW1LdDNCNFgzd2JRcDFPa1NIUExXT1lhc0JyV2pEeTNzd1pUX0gyS3p4VW1zWk5EVzV3c2I0ZXFzVWxtSGxGWGhfVEsxek5vS05RN3o4YU5BZHV4ZldqNm1zdkw2XzVFTS14XzEwMGR1T242YVduWQ?oc=5"
     },
     {
-      "id": "3466ac9fa1914092",
-      "theme": "IPO & IA Mondiale",
+      "id": "bceef6a09947ede2",
+      "theme": "NVIDIA",
       "tagCls": "b-purple",
-      "title": "Plaid : une introduction en Bourse à 15 milliards de dollars en 2027 ? Les dessous du pari sur l’open banking - https://www.leconseilpatrimoine.fr/",
-      "excerpt": "Plaid pourrait entrer en Bourse début 2027 à 15 Md$. RADAR analyse son modèle économique, l’évolution de sa valorisation et les risques de l’open banking.",
-      "source": "https://www.leconseilpatrimoine.fr/",
-      "pubDate": "Sat, 12 Dec 2026 17:33:49 GMT",
-      "pubTs": 1797096829,
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTV9iVHB2X3lzdkhwWFlqSldQZ2NLLUhwZ21MN3hsQktXa0FsVDZxMU5mcDY5SFpiMUVCX2tTZUhMRktDZ1RvUk50ei1UY1ZNSkVpSmRBS1dzdUNkZDd4V1MyUllPUVRYdkZ4SWJlOUdLX2Q3ZUcwV2l4T0p3a0ZSenJZNUFMWkNBb09ETGhuaVRwMk1NV3pwU19kenhJQ0FBVG80YjVsWU5BTUljd1pkNg?oc=5"
+      "title": "Opinion: China Alone Means “a 40 to 50% Decline in Nvidia Profitability,” per George Noble. Estimates Don’t Show It - TIKR.com",
+      "excerpt": "",
+      "source": "TIKR.com",
+      "pubDate": "Sun, 13 Dec 2026 20:05:54 GMT",
+      "pubTs": 1797192354,
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNaUxwbC00cy1GRjAzM0paLW1kRWhwVWcxTTdZLVFvVmxqdm1VTV9CQzJZVjB0eFpHZGlUZ3lyeGZkSjZGTnJGS3RIOGNUY2pmMkF3RGZSQlg0QXlvZXBOeEdHeFhmV2VXNXlQTGI5Q2ZDdzZBOVphbmhLQnhVRWtDV2E4bFMzWlVubkJpdHBobk41QS1SSjh4bEFzTzgwcnNhQmgzTm5XWUhabVR3cDB3NGxDakJaYUpDclhXbk5sNnczV25OdFNFbEtPZmFMZWtqdlFpdA?oc=5"
     },
     {
-      "id": "aac06cfb63c50132",
+      "id": "d88a6e51b5b9ab7a",
       "theme": "Microsoft",
       "tagCls": "b-blue",
-      "title": "Les IA pourraient devenir bien plus puissantes en abandonnant le langage humain : c’est précisément ce que redoute Microsoft - Futura, le média qui explore le monde",
-      "excerpt": "Microsoft alerte sur les dangers d’une intelligence artificielle qui pourrait finir par échapper à toute supervision humaine. Son président, Brad Smith, pointe notamment une menace…",
-      "source": "Futura, le média qui explore le monde",
-      "pubDate": "Sat, 12 Dec 2026 17:27:00 GMT",
-      "pubTs": 1797096420,
-      "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOaXFBSHBoZk9NQmJZNzhxWWY0OFRDWG1SeHNtWUt3dG5wZFhzTnlGc0UtVnJBSUd2Y3lZUFdRcTF2QlpJLVJnd2pkYXR6dnE1NXpvQm9yZXlTVUtRYjc3bUNrVjdnQUw3MWFhN0I5aXEzeUZ5ZDNEdGdpQmVzOUFXR0xaaExhX3FKX2tPUXYyUGNWeHNzR1k2ejY0SjJDUTREWEd2UmpWVktIakh2by01S3dGelBRMEpLY1dRTml4WnA3S0phQ1NtLXdLbHRwRVkyZjh1T1oyVklRbHRxYmlSU2pWQzk2VU5zMWN2ZzRmSWIzclJlSDlWWF9tTExBdWJINjFvNWVveUYydGt4Qm80Y0dYSzdwd2RG?oc=5"
+      "title": "L'Ukraine abat un Geran-5 de front grâce à l'IA, Microsoft alerte sur le « neuralese », NemesIIS expose les serveurs Windows : on vous raconte la semaine Cyberguerre - Numerama",
+      "excerpt": "Trois actualités à retenir cette semaine dans le cyberespace, un drone intercepteur guidé par l'IA qui aurait détruit un drone russe à réaction que les opérateurs humains ne peuvent…",
+      "source": "Numerama",
+      "pubDate": "Sun, 13 Dec 2026 17:42:00 GMT",
+      "pubTs": 1797183720,
+      "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNejNPMF9QWEQtOWJOZ3FET1dpWGJ0Mk4yVmNkaEVFVGFfT3E2aWRKLTZIcldHOEpmLXRpbEZWaDBqSlAwZlJkdjZMNnBXM3ZDWWFGdDRReVJ3Y2NBR1hiY2FNODB1WGlEb3lGWHlVSHNiOFlzaEVDblVpNW5vTjdPWFVBel9QY3BDazJmaFdzNi1PcDZGWG1HcXp1Z0VWbVdhU3BIbjZmTDFZVEpSSUs5aXV3bkREUHhSRTZhQXZxNldaaDJ4QjNsaVNYeHNMeTJ3ZEpoMmJfWUtFWlZQNkZGRkdSbE1LY2dpdDBmNThFNVhaQmYzNnVUT1lhb3FMR1lWa3ZBdzl6aGN6blBBVmJXbGRtN3F0Q1dZVWEweGdyNEVRaUY4dmo1NnFnRW5xQQ?oc=5"
     },
     {
-      "id": "bd369957282b8c3a",
-      "theme": "Xiaomi, Amazon",
-      "tagCls": "b-green",
-      "title": "Le Xiaomi Smart Band 11 est à 54,99 € chez Amazon : 8 % sous le prix conseillé, ce qu’il faut en penser - Clubic.com",
-      "excerpt": "Le Xiaomi Smart Band 11 est à 54,99 € chez Amazon, contre 59,99 € de prix conseillé. Écran AMOLED, 21 jours d’autonomie annoncés : notre analyse de l’offre.",
-      "source": "Clubic.com",
-      "pubDate": "Sat, 12 Dec 2026 15:21:00 GMT",
-      "pubTs": 1797088860,
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPbjdyeTVzQ0w5OG1odnhVaXNyTHZiV2twRUc1RjF6RHFvSlZHRmMxZWRudHBRZlNtQThyOXhJN1BZNFRCVnZBb2hka0pkX2t4Z2k0c2lIcy1MTFpUWUhKc3UtckJDSFNGVXppVlM4YnJuY1hreTFSZmt5bW8wRExVVUtjbXUwa0VSVmU3OTVsNE1fcmRja2FFd0FwVUl3SDdsS0ZMa1NDTy1WWklzcTVQR3BNNDRiQUVkWEpfTjdDZ3ZtVC1WWFhsSzFiWmlqQ0ZYRXVz?oc=5"
-    },
-    {
-      "id": "19397c9f2b31114f",
-      "theme": "AMD, NVIDIA",
-      "tagCls": "b-purple",
-      "title": "Chip Earnings Estimates Are “Just Too High for 2027,” per a Closing Bell Guest. Nvidia and AMD Have More Downside - TIKR.com",
-      "excerpt": "Key TakeawaysNewEdge Wealth’s Cameron Dawson said on CNBC’s Closing Bell that semiconductor earnings estimates are too high for 2027 and 2028. Analysts expect Nvidia’s normalized…",
+      "id": "e9c3cb1894ab3f15",
+      "theme": "Alphabet (A)",
+      "tagCls": "b-amber",
+      "title": "Anthropic Has Committed at Least $121.3 Billion to Google Cloud. That’s Great News for Alphabet - TIKR.com",
+      "excerpt": "Key TakeawaysIn its IPO filing, Anthropic commits to spend at least $121. 3 billion on Google Cloud through July 2033.",
       "source": "TIKR.com",
-      "pubDate": "Fri, 11 Dec 2026 20:34:19 GMT",
-      "pubTs": 1797021259,
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPV1B0M0lWdk5pYzhCcXpFVUdBbFdFZ0JmRmNUV0ZPYmNGVV9pNFZ5RHFxcHVDS1VNOG5ZcWxXTnpaaXgxQ1p6bGg3bzRsa2ZSampGdF9UMlJxN3N2dkZUand4TEd6aEltbDd4R1JQaHRzU0ZpMTk5VmU0ZURuOWhXVl9SdHdkcG1vSTRRYThqYzRrRlVsd01PaFB6R3J5TTJtejlFWVlHLUI1TzlKREg0WF9aWkZWdUZyMkt1TWttbmU0OEJBSUFzRzVJZlpaWHhyU0UtWk1B?oc=5"
+      "pubDate": "Sun, 13 Dec 2026 14:26:15 GMT",
+      "pubTs": 1797171975,
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUVFReFlFMTBaRDR5RldfVHBZcWY0eDdzVXFNcUZRYzFwLWluaEUzc1Y5U2NUemp0WEE3OTR3ZDZSdDNkdlFOeFoxNUlmdWJPS19Wc0VXVUNJUGRvVWl6TlFIa1RKNEl5T1BlakM1T0tpX0FfZkFHajZxZFdJUVp6ekZkbkg1VkRqOFpqWGNRa2NReU94Q1AtMDQ0ZnBJcFNzVGUyVmZwX2t5bUJTODNxbV83SlVRdVZYUUhPOW5R?oc=5"
     },
     {
-      "id": "c1dc785fb2e38e1a",
-      "theme": "Macro & Wall Street",
-      "tagCls": "b-amber",
-      "title": "Headline CPI eases slightly in November, as expected; inflation remains elevated - TradingView",
-      "excerpt": "M/M vs. -0.1% consensus and +0.4% prior, according to data released by the U.S. Bureau of Labor Statistics on Thursday. +3.7% Y/Y vs. +3.7% consensus. There was no Y/Y increase…",
-      "source": "TradingView",
-      "pubDate": "Thu, 10 Dec 2026 13:32:24 GMT",
-      "pubTs": 1796909544,
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQbmp2N3c5bVZJc0U4V2Z2R0NPUlpMUHlQYk9PYkFiN19EZl90UUJEeE01V18tNEVyY1VwYmJPWHVMQWVmRUMyVUUtd25lU0JwTFZMTGlWdDBGeHpGN3VBQjRGTGI2WWs4T25SVjhGTDhBVnJfUGxib05GNnN2WHFlRDZnSEU0SUR3b21ZUzVBd0R0ZmZ3QzVHbFNKR0QyWTg1NVJYU0JqOXNoaUNDYUZ6dUJ4bWEtUENUNDByc3o4NnV2b002ektUZ0doc2pvdU9CMDR4NTVvOA?oc=5"
+      "id": "ab09f0ed5bb24eb9",
+      "theme": "Xiaomi",
+      "tagCls": "b-green",
+      "title": "Depuis 8h ce matin, Carrefour brise le prix du smartphone Xiaomi 15 conçu avec Leica plébiscité par les amateurs de photo - Le Parisien",
+      "excerpt": "",
+      "source": "Le Parisien",
+      "pubDate": "Sun, 13 Dec 2026 10:30:00 GMT",
+      "pubTs": 1797157800,
+      "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxPSFRBX1dCb1JhbnZXUmo3T254VU1tWTRYUjMxOXRjRFp3THdYYkhTTGhIdF9WUVdSS2JweVRiTEZGaUZ5ZGZibS1pczNVdzlWTlVncmZFSWgyT20zSUpxc0NIRGM5VlJEeDhZLUhfX2JxWGF3QzlKQ3BzNnFlUVY0VEZiWWpfeVFzZzV6MS1wSWttOWhXOFcyVVdlNGNlMHVndUlqelpCczFyS0dTc2ppQ2ZEUElzYzRNVmxEdkhsUFBUSzFTNzN1X2FiRXp5Skp2bHJzM0NBU3RNZ0RHRlpGMTE0RmstZEVvTnJWUFhHbnVxdGNza1NkRUpFM2poWGYtVGVwZS1hYVdfLVVlclh0NkNJN2ZDbFU5VERta3ZVR1QzV0ZJeDktMjZlb3BPM2I3TGdMZVMzTC0yZnhYT3RpR0lCV2xfazlp?oc=5"
     },
     {
-      "id": "505cd397930365e4",
+      "id": "5026fe0e85e84e21",
+      "theme": "BYD",
+      "tagCls": "b-green",
+      "title": "BYD fait tomber Tesla dans 4 grands pays européens, mais les chiffres cachent un détail clé - 01net.com",
+      "excerpt": "BYD poursuit sa croissance en Europe en dépassant Tesla sur quatre marchés clés. La marque chinoise confirme ainsi son développement sur le Vieux Continent, même si une nuance…",
+      "source": "01net.com",
+      "pubDate": "Fri, 11 Dec 2026 07:27:10 GMT",
+      "pubTs": 1796974030,
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORGdKSDNxWlZQZ3ZFU3ZZcWVpMkM0WVFWZFlwQVdROFdLNHUwLWtVTl9YRmxWS1hFbGFiQlBHRzUyTGVxbHRKZ3JiQV80VHRvYUs0cWRKQ2prRFMxV3lQSXY4WkQzckhtVHZycHhHS2JEQmxmd2x0cGVjN2l1OTB3ZmFvVEt3cC1nLTlOSkZVYTVyaC12SmRRN2xkVHVVRVJtbk4yZkF1UXYzcnFTLTg2U042X1A4LTA?oc=5"
+    },
+    {
+      "id": "c18ed020e4f052da",
       "theme": "Macro & Wall Street",
       "tagCls": "b-amber",
-      "title": "Elle avait fait trembler Wall Street début 2025… DeepSeek, l'alternative chinoise à ChatGPT, prépare son entrée en Bourse début 2027 avec une valorisation record de 250 milliards de dollars - BFM Bourse",
-      "excerpt": "(BFM Bourse) - La société chinoise DeepSeek, qui a développé un modèle l'intelligence artificielle (IA) comparable et moins coûteux que le mastodonte…",
-      "source": "BFM Bourse",
-      "pubDate": "Thu, 10 Dec 2026 11:00:10 GMT",
-      "pubTs": 1796900410,
-      "link": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxPc28xUXdwTGdYMzdpWXl2NVMtZUJZMmpzYjlxY1BXaUN6anFVZXNWRmRfY0RKdWs0YTNZR0F3MzllSnJzRmRYbmkzN1dFWXRndWJraVNtc3Y5NllrZlF1SjlxUnZPcWd3cmVXcUZqM2pGaV9NYk83anRSZ0ZqZDBnaFk3RW52ZlZYWkZINUJyVHBlQ0tuS2tQUUd6WHFEUzJEUGVRYkJpa3FqWmRibVZ3WE1VTVA2ZTZyaFhWSlU5MTB2bmxlRENEMEY3UkNrbzdNcHNFRERvckdwTzRPMjNrMWxHTVpUYTlFZHRlOWFWM1JTYlNNTy1zZE1SUVd2b3pGdmRFSGFFQm1oQUFDX0pKdmE1dUtXbGFQYlNiQkpqaC0yaHI1WEhlYWszMUhPRkg3Z1c3Y29aeWUzbjlRbXpERDgwazlIVUhTTFBkQkRPck1fR0dCQTZZRTcwbGxkLV9yV3FaQmdXT1hkcFRRZFBZWUdmMGFHZw?oc=5"
+      "title": "L'or se replie après les chiffres de l'inflation américaine - ABC Bourse",
+      "excerpt": "PARIS --Le cours de l'or se montre volatil jeudi après-midi alors que les investisseurs cherchent à interpréter des signaux contradictoires en matière de politique monétaire et…",
+      "source": "ABC Bourse",
+      "pubDate": "Thu, 10 Dec 2026 15:16:31 GMT",
+      "pubTs": 1796915791,
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZ0RMXzY4ak4tVkRONVFNbTlxMTNycUltSDBqQnVmamxSbWRUYlZUaTZzLW82RmpnRFdmQjZuVGVQYjF4dnVheE9YVGJmc3ZLRHQ1aUV2blpxd3draDhoX3cyVjJENEw5NVJObGY1Z3JMc1FyUFNobkxWWWprSEE0b3ZQU2V4SHAzdkhncjR3VG51SXhCQkE5TThsWXBKZ1pEbkE?oc=5"
     }
   ],
   "notifiedIds": [
-    "fa71339932c4a412",
-    "e1e151dd32a3a90b",
-    "85ae2a6a163cf7f6",
-    "d7cd08d562d4045d",
-    "1fc0530d7b36cba4",
-    "74f70c3fbc3caa98",
-    "move_jump_ASX:DRO_20261203",
-    "b9f7a1f1d4b832aa",
     "aba177ac29d3d4c0",
     "bee073a9ab9bae9f",
     "8904c51ab0ef5df8",
@@ -343,6 +325,14 @@
     "3466ac9fa1914092",
     "aac06cfb63c50132",
     "c1dc785fb2e38e1a",
-    "505cd397930365e4"
+    "505cd397930365e4",
+    "move_drop_NASDAQ:MSTR_20261214",
+    "9cc3fdd087ff4533",
+    "bceef6a09947ede2",
+    "d88a6e51b5b9ab7a",
+    "e9c3cb1894ab3f15",
+    "ab09f0ed5bb24eb9",
+    "5026fe0e85e84e21",
+    "c18ed020e4f052da"
   ]
 }
