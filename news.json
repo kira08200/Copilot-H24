@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T16:25:13Z",
+  "updatedAt": "2026-12-15T12:53:58Z",
   "upcomingEarnings": [
     {
       "id": "earn_NYSE:BLK_20270121",
@@ -8,7 +8,7 @@
       "weight": "3,9 %",
       "timestamp": 1800532800,
       "dateStr": "21/01/2027",
-      "daysLeft": 37
+      "daysLeft": 36
     },
     {
       "id": "earn_NASDAQ:MSFT_20270126",
@@ -17,7 +17,7 @@
       "weight": "2,7 %",
       "timestamp": 1800964800,
       "dateStr": "26/01/2027",
-      "daysLeft": 42
+      "daysLeft": 41
     },
     {
       "id": "earn_NASDAQ:AMD_20270202",
@@ -26,7 +26,7 @@
       "weight": "18,4 %",
       "timestamp": 1801569600,
       "dateStr": "02/02/2027",
-      "daysLeft": 49
+      "daysLeft": 48
     },
     {
       "id": "earn_NASDAQ:GOOGL_20270202",
@@ -35,7 +35,7 @@
       "weight": "0,1 %",
       "timestamp": 1801569600,
       "dateStr": "02/02/2027",
-      "daysLeft": 49
+      "daysLeft": 48
     },
     {
       "id": "earn_NASDAQ:QCOM_20270203",
@@ -44,7 +44,7 @@
       "weight": "0,3 %",
       "timestamp": 1801656000,
       "dateStr": "03/02/2027",
-      "daysLeft": 50
+      "daysLeft": 49
     },
     {
       "id": "earn_NASDAQ:AAPL_20270204",
@@ -53,7 +53,7 @@
       "weight": "0,4 %",
       "timestamp": 1801742400,
       "dateStr": "04/02/2027",
-      "daysLeft": 51
+      "daysLeft": 50
     },
     {
       "id": "earn_NASDAQ:AMZN_20270204",
@@ -62,7 +62,7 @@
       "weight": "0,3 %",
       "timestamp": 1801742400,
       "dateStr": "04/02/2027",
-      "daysLeft": 51
+      "daysLeft": 50
     },
     {
       "id": "earn_NASDAQ:MSTR_20270210",
@@ -71,7 +71,7 @@
       "weight": "2,0 %",
       "timestamp": 1802260800,
       "dateStr": "10/02/2027",
-      "daysLeft": 57
+      "daysLeft": 56
     },
     {
       "id": "earn_XETR:ENR_20270211",
@@ -80,7 +80,7 @@
       "weight": "4,8 %",
       "timestamp": 1802347200,
       "dateStr": "11/02/2027",
-      "daysLeft": 58
+      "daysLeft": 57
     },
     {
       "id": "earn_NYSE:KO_20270216",
@@ -89,96 +89,90 @@
       "weight": "0,1 %",
       "timestamp": 1802779200,
       "dateStr": "16/02/2027",
-      "daysLeft": 63
+      "daysLeft": 62
     }
   ],
   "majorMoves": [],
   "items": [
     {
-      "id": "345832335c6b4337",
-      "theme": "IPO & IA Mondiale",
-      "tagCls": "b-purple",
-      "title": "Une rafale d'initiations de brokers propulse Anthropic dans le vert - Bourse Direct",
-      "excerpt": "(Zonebourse.com) - Après de premiers échanges dans le rouge ce lundi à Wall Street, Anthropic se hisse nettement en territoire positif avec un gain de…",
-      "source": "Bourse Direct",
-      "pubDate": "Mon, 14 Dec 2026 15:45:00 GMT",
-      "pubTs": 1797263100,
-      "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxQeDFsMzZwVmx3c19QbFluUG1GNXVOcF9PMFBlRnkyUTRabkk5RTlncEFLeTBPZEJ5M2stbE1KWkh2QlYxUFpaZThUZGdHQkh5QWlDSHFuUUpkc1hNdEQxOEd0Zlc0bktxT1hHel9fdzlrWDh0YlhRbzlpZi05NzJTZVZ4S0Ixc1VzZkdUejNNdW96d0xMRHNtcWluRUpKMnlQdkFleXJZeDlhRm1aeFZiMnA1bk1EMUtYcWo3Y1BoVVhVcmxKNEhZUmdpLWNaSElSX0ZtNzdmZV8zcTRMQ1I3OGxMSEhPbzRrVGpNYkdSakhzZ2gyRVBpOUE4OUlmT0pRWHY2TEU4UDhicl8xUXQ1TVdsSTVmc3hOc2dmY2FoUFMybWpISW1LWVJMNnNhemNPVHZ6eW0yeHk?oc=5"
-    },
-    {
-      "id": "3d523e8a6934f581",
-      "theme": "Macro & Wall Street",
-      "tagCls": "b-amber",
-      "title": "Wall Street ouvre en légère hausse, la \"tech\" tente un rebond - Investir Les Echos",
-      "excerpt": "14 décembre (Reuters) - La Bourse de New York a ouvert en légère hausse lundi, les valeurs liées à l'IA tentant un rebond après la vague de ventes provoquée par les inquiétudes…",
-      "source": "Investir Les Echos",
-      "pubDate": "Mon, 14 Dec 2026 14:53:07 GMT",
-      "pubTs": 1797259987,
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRDFPY0NkYXdWMi1OQS1Ud0gxeEtKNkxXWlRjQUFXQ3FISTlqWGwwM1E5eHNQanFvUXZwOTRPTUU1QVZkM1BhUGdQUDFpUXZiaXJ3eV85QXJwTUJaLTJsZ0pfTnZRdWRlbjA2cUxqTm9vRXhObDNIa1pROGpURFZSZXR3X28zb0gxMDA1eXY5WVVrZHpWWk4xOTEzUHZFNTRLSTd5WGtORUR3dlRPeWlHRHdCRE5RYU9TYmwwd3lBQmdoUzcwYUs4NA?oc=5"
-    },
-    {
-      "id": "360659301cb22fc2",
-      "theme": "NVIDIA",
-      "tagCls": "b-purple",
-      "title": "“Just Under 80 Percent” of 2027’s Expected 16% Earnings Growth Is Tech, per Liz Ann Sonders. Nvidia Has to Deliver - TIKR.com",
-      "excerpt": "",
-      "source": "TIKR.com",
-      "pubDate": "Mon, 14 Dec 2026 14:51:42 GMT",
-      "pubTs": 1797259902,
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOR3h1bW0zczNPUkZXZk9tU0ZCLXRpOW5UcXpuby1ybWRxdU1RM1h1VWFtOEswVFBwaTJLSV9fQk10LUdVTEdoekRWZi1vRTFzalBqMlJrZF9VYjc3SUNzczF3QjJLckhxMTFveUNYYTh1U2pRUGc0ZzExVmM3VmhwMlpvSDdhNDRleGxfMUs4Z3poVGpidXN1cG10Y2tSQ2Z3RkhnSGlyM1l3ODFDUlVlOWF1UzU3WlVmTVgxWWlxeGlKbjJfOTUyZXhmRWVaMDdqa3lLNA?oc=5"
-    },
-    {
-      "id": "878d928f774fe659",
+      "id": "012909b7bd326ab0",
       "theme": "AMD",
       "tagCls": "b-purple",
-      "title": "Prévisions hebdomadaires de l’action AMD : le repli se poursuit, la volatilité reste élevée et le support autour de 403 $ est à surveiller - Traders Union",
+      "title": "AMD Keeps Sliding While Its Earnings Estimates Climb: Why Stifel Sees 73% Upside - TIKR.com",
       "excerpt": "",
-      "source": "Traders Union",
-      "pubDate": "Mon, 14 Dec 2026 14:24:55 GMT",
-      "pubTs": 1797258295,
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNW5hU19WbWZBMVJMMTRNNVRDWnFNQ3Jlc1JYR2JidTk1bW5KR0RjZUUxc3dmLU9YUzNiU2RnNlhBU3NBN2hJYllHbG9IWDlVNWFSRHFXdkFGTTl1VjV2WnAwQTJFbUZjYVlFcTM5NTJ0SmI4TGIxNnpMNVFFTzI4NWh0bS1taGxWb3NYZg?oc=5"
+      "source": "TIKR.com",
+      "pubDate": "Tue, 15 Dec 2026 12:33:42 GMT",
+      "pubTs": 1797338022,
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdDgwMWdKTHQ3ay1FbjE1c3daNnFvbFVrMDM0T2FROHB6MklVclFKaVpWbGNUN2ZfZXFkNVVmSmpBUEttUnp2czlDZ29xZjAyRktDRzRSVWdMZ19TdlZacmlMZXRGZE8wM1luS1J0c1VwbTN2d3VsRy0zZm9QQ1VQS2ZLVHh1a2pJN19DQmZPX0tEdE1VUDlCRWdhbXNMWlc2S0VGR0psSXNnZEtY?oc=5"
     },
     {
-      "id": "8d6b6c70e27bdf47",
+      "id": "9346188df708da34",
       "theme": "IPO & IA Mondiale",
       "tagCls": "b-purple",
-      "title": "La plateforme de données ClickHouse vise une introduction en Bourse en 2028 - Bloomberg News - TradingView",
-      "excerpt": "ClickHouse négocierait une levée de 500 M$ à une valorisation de 25 Md$. Analyse des enjeux liés aux données et à Goldman Sachs.",
-      "source": "TradingView",
-      "pubDate": "Mon, 14 Dec 2026 14:08:37 GMT",
-      "pubTs": 1797257317,
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1HTWtQTGhyT2N4VUNZaGJHSHFXOEJ5TXBJWW9hbWhzNHlodk9TVmxadFBJWHJxV3JxSzRLTWM4WVo1T2JNOGQtVVd1STFEZ3AtUkllT242U3RpX1hRblBaOGR4bDNzcUpqUTRFRHYyZWJoZ3VfbGZ3?oc=5"
+      "title": "OpenAI propose Primrose, un projet à 8 milliards au Texas - Brief IA",
+      "excerpt": "",
+      "source": "Brief IA",
+      "pubDate": "Tue, 15 Dec 2026 10:19:05 GMT",
+      "pubTs": 1797329945,
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOeURkZjJYT0xsaTg0d0pwUFp6ejMwU1pTaW80VTI3NHZDUU5zUWpiSjEydkEyRVdadExtYkVMRmVlZUFyOVlJYWs5cXR1UWVFdFg5SFZFbDBOa1d5d2paNVQ2RmlJRnFabWlRUDFzSEF0R2NVODNEdEtNN3JLWDJubEVsZUhrZVUyLTJKQ05yclU?oc=5"
     },
     {
-      "id": "2808382e5a421725",
-      "theme": "IPO & IA Mondiale",
-      "tagCls": "b-purple",
-      "title": "Intelligence Artificielle : un sérieux coup de frein commercial pour OpenAI - Le Revenu",
-      "excerpt": "DÉCRYPTAGE - Loin du « job apocalypse » annoncé par certains gourous du secteur, l’intelligence artificielle touche tout de même certains métiers, notamment en ce qui concerne le…",
-      "source": "Le Revenu",
-      "pubDate": "Mon, 14 Dec 2026 12:45:00 GMT",
-      "pubTs": 1797252300,
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNnBzTE5LV2VTVFV5cUZqSG1PVG80dTd0cHJjVDRMdGpPV1JsTm1tam5hSHE0ZEhUN3hTTE96MFBXRnFaTVlLOUtKU1AyX2hqXzRGX0NwNkNzSXYyOE5SRnJNOXROMmZrQ0RvaVFkUHRHWlF1OWo3dktqaVZqa0dKbUpDMHRhWmhfWmdMWTBySVMzanFKWnA5QmwzRUo5c3VDRUR5OGhfUms3OUUtV0w0NEUwNjZJSjFmNlBHc2MwV21XRzYzVnJKMWZqTmQ?oc=5"
-    },
-    {
-      "id": "2c1e4643591b8c59",
+      "id": "fb91e14ab3bc9630",
       "theme": "Macro & Wall Street",
       "tagCls": "b-amber",
-      "title": "L'Europe hésite avant la décision de la BCE - Zonebourse",
-      "excerpt": "A la mi-séance ce lundi, les Bourses européennes évoluent en ordre dispersé avant la dernière décision de politique monétaire de la BCE de l'année 2026 ce jeudi. Après deux séances…",
-      "source": "Zonebourse",
-      "pubDate": "Mon, 14 Dec 2026 11:19:21 GMT",
-      "pubTs": 1797247161,
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeExWRlRtSFlrQmdpMEVkaU1xd19MUHZtX0NmeUYzNjBSb0d0a0JCa21fbXFUSlphQUxtWE44X2ZKUHhQMm91aHdkZkRxUzNWcVZCZGVCU1BOdzJBaUNKQS1MYTVFQjBlSzE1S1IzS01xenNNNDZZYjNKWS1HQldpR3RCdEhSMzVkQzJlOUp1cUpjTjV6TXJMLXhNM09NMDBWN3U0My10Yw?oc=5"
+      "title": "Cours de l’or : le métal jaune rebondit avant les chiffres de l’inflation - Le Revenu",
+      "excerpt": "Le cours de l’or remonte à 3 695 dollars l’once. L’inflation américaine et les prochaines décisions de la Fed pourraient orienter les prix.",
+      "source": "Le Revenu",
+      "pubDate": "Tue, 15 Dec 2026 09:32:00 GMT",
+      "pubTs": 1797327120,
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOTVprbmFhMnJjRmQwNE5iYW1KcXQ4aDd0M1ZvaTRwMUxfam5aRXN1UUY1bENyaHNCbDZPaDdPbUZBRkdfTkZmdXZhLU9oclhiRHBxS3JjSG5FUGFHdFhlUUtnU2lOZXFwM3I4SmNrR1JxMTZHbjZISUNNaElERV9pU0pQbFFCdFFkdkF1MXp2Ny1YMGRHY3NNTEJ6emdpUHJ6ZlhKSExfc2QxUkplMHBvSENpMDR2bm9xd1JFaUYwYnpybmtkQktSWVZFUmYtV0xSbFRINnJRVjBWS05LMXo0?oc=5"
+    },
+    {
+      "id": "5b0e54ba95307948",
+      "theme": "Macro & Wall Street",
+      "tagCls": "b-amber",
+      "title": "Clôture Wall Street : le S&P 500 repasse sous les 7.000 points, la tech reste sous pression - Le Revenu",
+      "excerpt": "Du côté des marchés obligataires, le T-Bond à 10 ans américain se tasse finalement à 4,85%. L'indice dollar avance de 0,4% face à un panier de devises. Le pétrole se raffermit après…",
+      "source": "Le Revenu",
+      "pubDate": "Tue, 15 Dec 2026 09:05:00 GMT",
+      "pubTs": 1797325500,
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOb2txcnQtOXVIMS1uLUVHdjQ4cnowdEhvUjMwejQ2djZUM2RhdVRqZng2MUR0dkxIQ0dreUVBWE9DTEhHMEVLa2I4dHJybC1CR0tEaWZFMVl1eWluN3gtdElHWjdaNUlVUVJsMldZMUo5VVNNcE9YMTJYdk1WNzNDaHhoQjBFRGV3MG9UQmNwbGpEWmVUTmhpakkxOHo3Q2R3XzktcmM1bXhfMXdFTFFXdnZ4QQ?oc=5"
+    },
+    {
+      "id": "37aec6717267cdc3",
+      "theme": "IPO & IA Mondiale",
+      "tagCls": "b-purple",
+      "title": "Les banques qui ont introduit Anthropic en Bourse lancent leur suivi du titre à l'achat - ActuIA",
+      "excerpt": "Toutes à l'achat, objectifs de 140 à 185 dollars, 60 milliards de trésorerie consommée en 2027 : les banques de l'introduction d'Anthropic publient leurs analyses.",
+      "source": "ActuIA",
+      "pubDate": "Tue, 15 Dec 2026 07:58:11 GMT",
+      "pubTs": 1797321491,
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMWhNZml0eU1FbVFmU0ZmQ0Q3QWdyVko3dXZTNjNUWktIS1lNd2Fpbmx4ME1keE1IUWZrbC1iRlFLeUN1SmIyUGgtVEx6UmhXNExpbUZGTklnaF9Kb193Vzl5V0xYbi1ZYUdqVURibWUyNkhvRnNUVzM5dEpnekNfUnRzV2MycUprandOM1VQYXk1dWJpaFFXSkI5LW9NbXhHNGVxcXJmSktLRUF0MnJwZFJYTnd4c0w3WUdZbQ?oc=5"
+    },
+    {
+      "id": "9cdc9e5dc841dbc3",
+      "theme": "NVIDIA",
+      "tagCls": "b-purple",
+      "title": "Et si Nvidia devait couper dans ses prévisions pour rebondir en bourse ? - Trends-Tendances",
+      "excerpt": "Cela peut paraître contre-intuitif, mais Nvidia pourrait rebondir en bourse en réduisant ses prévisions. Et par la même occasion porter tout le secteur vers le haut. L’affaire…",
+      "source": "Trends-Tendances",
+      "pubDate": "Mon, 14 Dec 2026 17:00:00 GMT",
+      "pubTs": 1797267600,
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNG4wZTNMS3NLQUVHRk83akY3T3F6aThEN2h0X1lMRXRtcVpraFQ3Tk9mR21UWm9RYXkyVENiN1dJT0pGakFwQ1hRQmNwc1A4UTRUajl1d0dzaGRqbTNzMHBfQ2lIQ3Zud3VDbHZ1VmpIMi0teFlSY0lvWXljbFEwLWQ2Ni1TNDZNQTJoaUFVTFpjU3Fka0QydjdYZw?oc=5"
+    },
+    {
+      "id": "bd369957282b8c3a",
+      "theme": "Xiaomi, Amazon",
+      "tagCls": "b-green",
+      "title": "Le Xiaomi Smart Band 11 est à 54,99 € chez Amazon : 8 % sous le prix conseillé, ce qu’il faut en penser - Clubic.com",
+      "excerpt": "Le Xiaomi Smart Band 11 est à 54,99 € chez Amazon, contre 59,99 € de prix conseillé. Écran AMOLED, 21 jours d’autonomie annoncés : notre analyse de l’offre.",
+      "source": "Clubic.com",
+      "pubDate": "Sat, 12 Dec 2026 15:21:00 GMT",
+      "pubTs": 1797088860,
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPbjdyeTVzQ0w5OG1odnhVaXNyTHZiV2twRUc1RjF6RHFvSlZHRmMxZWRudHBRZlNtQThyOXhJN1BZNFRCVnZBb2hka0pkX2t4Z2k0c2lIcy1MTFpUWUhKc3UtckJDSFNGVXppVlM4YnJuY1hreTFSZmt5bW8wRExVVUtjbXUwa0VSVmU3OTVsNE1fcmRja2FFd0FwVUl3SDdsS0ZMa1NDTy1WWklzcTVQR3BNNDRiQUVkWEpfTjdDZ3ZtVC1WWFhsSzFiWmlqQ0ZYRXVz?oc=5"
     }
   ],
   "notifiedIds": [
-    "move_jump_NASDAQ:AMD_20261204",
-    "9fee1d0bf7ce3d63",
-    "86a1282aea7ef4ce",
-    "81aa9a7eea692e8a",
-    "65175752b5fa1e21",
-    "d99895434ca38c60",
     "89f848102a07127c",
     "6a4114b3dcfd9d47",
     "move_drop_NASDAQ:AMD_20261204",
@@ -322,6 +316,12 @@
     "878d928f774fe659",
     "8d6b6c70e27bdf47",
     "2808382e5a421725",
-    "2c1e4643591b8c59"
+    "2c1e4643591b8c59",
+    "012909b7bd326ab0",
+    "9346188df708da34",
+    "fb91e14ab3bc9630",
+    "5b0e54ba95307948",
+    "37aec6717267cdc3",
+    "9cdc9e5dc841dbc3"
   ]
 }
