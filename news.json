@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T17:11:47Z",
+  "updatedAt": "2026-12-16T23:26:01Z",
   "upcomingEarnings": [
     {
       "id": "earn_NYSE:BLK_20270121",
@@ -94,60 +94,102 @@
   ],
   "majorMoves": [
     {
+      "id": "move_jump_NASDAQ:AMD_20261216",
+      "tv": "NASDAQ:AMD",
+      "name": "AMD",
+      "weight": "18,4 %",
+      "changePct": 9.3,
+      "price": 454.45,
+      "currency": "USD",
+      "kind": "jump"
+    },
+    {
+      "id": "move_jump_NASDAQ:QCOM_20261216",
+      "tv": "NASDAQ:QCOM",
+      "name": "Qualcomm",
+      "weight": "0,3 %",
+      "changePct": 7.69,
+      "price": 157.21,
+      "currency": "USD",
+      "kind": "jump"
+    },
+    {
       "id": "move_drop_NASDAQ:MSTR_20261216",
       "tv": "NASDAQ:MSTR",
       "name": "Strategy A",
       "weight": "2,0 %",
-      "changePct": -7.95,
-      "price": 52.25,
+      "changePct": -5.51,
+      "price": 53.63,
       "currency": "USD",
       "kind": "drop"
     }
   ],
   "items": [
     {
-      "id": "ed03768c05a0bf7e",
+      "id": "35e547108f5ae39a",
       "theme": "IPO & IA Mondiale",
       "tagCls": "b-purple",
-      "title": "OpenAI envisage une introduction en bourse au printemps - Investing.com France",
-      "excerpt": "Microsoft Corporation est le n° 1 mondial de la conception, du développement et de la commercialisation de systèmes d'exploitation et de logiciels pour PC et serveurs. Le groupe…",
-      "source": "Investing.com France",
-      "pubDate": "Wed, 16 Dec 2026 17:05:00 GMT",
-      "pubTs": 1797440700,
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSzdXT3VlYktQYlBld2gxS056My1hbllYX2ZfTnJUMUJoZl9WcEEtM2RLeHB2eF9mTGJyVzlmZGNDUjI5U1hOQ0dFUFRFMkpQallIUUptblBnb0dRVlE0U2pmdzhLQ3R2bjBoWE5iSVI3NW54YXZuc0NRYnktRjZ2UTFKTmRFNXh1QjZNVElNSXREakVxc0RKWnJyaS1KRDRKLWZUbTItSmhnVElJWEMyVA?oc=5"
+      "title": "Anthropic cherche 17 milliards de dollars pour des puces - Brief IA",
+      "excerpt": "Anthropic est en discussion pour lever environ 17 milliards de dollars afin d’acheter des puces Nvidia dans le cadre de la plateforme de financement de 500 milliards de dollars du…",
+      "source": "Brief IA",
+      "pubDate": "Wed, 16 Dec 2026 23:06:55 GMT",
+      "pubTs": 1797462415,
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSVpkQzVUV0gyaEw5S0xpM01oeERBM0plSUlfQW52ZmFnSUlMQl8tbXZNaE5IYWplODh4MzdGZVEzS1ktbEVfRGV3VF8zNTdPSzFSM080c3J5UHhiY0o2NHlZTVh3QVdzdVlJVHk2aHJhUnB5eURScHAxVDBOWGIyZ1hrV1AwTVMwR1p1ZjlyaFU?oc=5"
     },
     {
-      "id": "fe3d42e5365c002c",
-      "theme": "NVIDIA",
+      "id": "c3a336e3632d8d56",
+      "theme": "Semi-conducteurs (TSMC / ASML)",
+      "tagCls": "b-blue",
+      "title": "Vague de Wolfe ASML - Bourse Direct",
+      "excerpt": "Les journalistes d’Investir vous proposent un nouveau match, entre deux grandes techs engagées dans la course à l’intelligence artificielle, le néerlandais ASML Holding et…",
+      "source": "Bourse Direct",
+      "pubDate": "Wed, 16 Dec 2026 22:13:00 GMT",
+      "pubTs": 1797459180,
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSnRqcGF0V1I1bW9GcG90cDg0RmFYOE9lZEFXZG9JNDd3N2dkTjAwR01PMnc5akhYakFWc3hvamo3QlFQU2d0MmdrcGprZ3RRajJWUEg0UDlYR3pJZVdVUXBMQlVYUWt2WVF2b0J4d3kwY1ZubzVmcXpoUWNvOUEwaVFFUWRYZTU4LTVxUzgyNVdtTW9pVVFaQmNubTJkZ0J1ZnhWUURaaXF3ZjV5d2d6MGNONjR5a1ZnYUNlUTZQdURlTnlJT1RvaWx0enc5U1dy?oc=5"
+    },
+    {
+      "id": "349b5f6249853258",
+      "theme": "Macro & Wall Street",
       "tagCls": "b-amber",
-      "title": "Anthropic en discussions pour un financement de 17 milliards de dollars afin d’acheter des puces Nvidia, rapporte Bloomberg News - Zonebourse Suisse",
-      "excerpt": "Goldman Sachs GS.N , Apollo Global Management APO.N et Blackstone BX.N seraient en pourparlers pour mettre en place un financement d'environ 17 milliards de dollars afin de…",
+      "title": "Wall Street clôture en hausse, la tech réussit son rebond - tv5monde",
+      "excerpt": "La Bourse de New York a terminé en hausse mercredi grâce à la reprise du secteur technologique, au centre des récentes inquiétudes des investisseurs, avant plusieurs rendez-vous…",
+      "source": "tv5monde",
+      "pubDate": "Wed, 16 Dec 2026 21:11:00 GMT",
+      "pubTs": 1797455460,
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMElmclFyUVBLVkdieldJbGtYQjA5UDgwVl9CZVhVdjNMUFJZVHNDM3NFWGxvZnloNDA3MDF1UjJnMS1IYTc5YThzM3pOVGRvTnFEbFl0dWh4ZzhnZFEtUUR5VjJZbXdiRDFBTDc4NHVDb1NkcWdJcE5fUXNYSmlhLWtVM0lPSG1tWGlvMXIyNmtzcDJYSmFYX0RSUXVudVRkYmRJV3dUamN1QQ?oc=5"
+    },
+    {
+      "id": "4e9058d2eae1581c",
+      "theme": "NVIDIA, Microsoft",
+      "tagCls": "b-purple",
+      "title": "S&P Tech Is “Supposed to Grow 44%” in Earnings Next Year, per CNBC’s Closing Bell. Can Nvidia, Microsoft Deliver? - TIKR.com",
+      "excerpt": "Key TakeawaysThe bottom-up consensus has S&P 500 tech earnings growing 44% next year, a guest on CNBC’s Closing Bell said last week. Most of that growth has to come from Nvidia…",
+      "source": "TIKR.com",
+      "pubDate": "Wed, 16 Dec 2026 20:12:05 GMT",
+      "pubTs": 1797451925,
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNTBxa2NzcTJFVXk5Tl9XWTBRZE5rX25BaHVuWkVCZEw0UVZDVkFpYmdKSElwYlN3SzR6S2VxMUNtZzQxRWFYNlRkM3FtbTg2TUo5dE1NOWszbGxzQlJQVTdoZDNJckc0NWVpN0FWTzVvNkZrNWhleFBjV014RVp3ZXpoUDBocURRblBTM0NmVXRPb1E5Z2Fzb0RkRTdrb2U2aFBPX1pxOE1CTHFWaHpVQTJTYUdiazA5WXdyblFkZkQzRjBUMXJjbmpOVmVxRWM?oc=5"
+    },
+    {
+      "id": "23ef334cc4b1fcc7",
+      "theme": "IPO & IA Mondiale",
+      "tagCls": "b-purple",
+      "title": "Les dirigeants d’OpenAI ont évoqué une possible introduction en bourse (IPO) au printemps - Zonebourse Suisse",
+      "excerpt": "Les dirigeants d’OpenAI, soutenue par Microsoft , ont évoqué le dépôt public d’un dossier d’introduction en bourse dès la fin février, ce qui ouvrirait la voie à une possible IPO au…",
       "source": "Zonebourse Suisse",
-      "pubDate": "Wed, 16 Dec 2026 17:03:43 GMT",
-      "pubTs": 1797440623,
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNc0ozMktMMWlkT2xtTmNCMTlJclVoUEJOWndxYzVEV2txU2ZlbFhKRE1TUk0yLTY3YVJGN3Y4eE9YaDdRSTFBbEt3c2d4QlZQVWFXOTM5dEM1OXhGejNqYlhXQXl0VWZLVDY4RGtBRjBub25LTXN4TThrM2pLSjQ0XzV6aVRDYTRfYjA5ODdXcW9QZy1hdWpEMjA2eTNyVXluMm5FWkxaN2M5YWFhMWtXMGw0RmRLbHRJakxsRFNBdC1peTkxOVc0bjZTT0VZd2ItNUFWQWNMM2RUZU56TDc0RU1ycjZGSkttcnR2eHZDSkc?oc=5"
+      "pubDate": "Wed, 16 Dec 2026 17:37:20 GMT",
+      "pubTs": 1797442640,
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPelJEbGlfWFZOMHBlMnEwZUZPdkNaMnBjWW03RjNTRlRxUmdZdXB5S2NFTTE3Y0FDX21HbV9QVEVGU3dBZjV2Z2dzN0x1TF9FZGhXd3pZMzNzQzd3bExNdTBXNXc4U2EySWkySXZ1czMybmRkWHpDLWRVbEdsdjllSmY5ZFo2TWF4ZEhkb2RQN1FHeDQ3TWlud1Q1ZEI3OW5lYTd0Q3VVN0gtTVdmVzZ1eTJrSWpkYVA2eVc1Q0ZNMFJIeFQySy13emh5aFdBZFdwX2hfcS1lZXdaRXhraGttVFZ3?oc=5"
     },
     {
-      "id": "56e207690979a66f",
+      "id": "007c8dee8b185879",
       "theme": "Macro & Wall Street",
       "tagCls": "b-amber",
-      "title": "Bourse: Wall Street ouvre en ordre dispersé, la tech avance - Les Affaires",
-      "excerpt": "Washington - La Bourse de New York évoluait sans direction claire mercredi. Le rebond des valeurs de l'intelligence artificielle soutenait le secteur technologique dans son ensemble…",
-      "source": "Les Affaires",
-      "pubDate": "Wed, 16 Dec 2026 16:14:44 GMT",
-      "pubTs": 1797437684,
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQ2Y5R2dvaTVEVU1vZi1uSU55SlpTTTV0Ykx1dGxzN2pBeVB0MWdVeFFROF9BVGpjTHNkZmZKODBEd3VRVGtQMEl5dTNzcjRqa2hRWlBmLXY2U2FrM05HWmxTX1p0MFRyZldDV3JqWDVxNEw2RjU1RWpybVpfNUhUT1p3ME12bTVJbFEyQ1Bia2tCVG5mbkd2TDM1YnlQcWM?oc=5"
-    },
-    {
-      "id": "e0bf4df0a2aaf724",
-      "theme": "Macro & Wall Street",
-      "tagCls": "b-amber",
-      "title": "La BCE devrait encore relever ses taux ce jeudi, mais les arguments poursuivre les resserrement monétaire commencent à manquer - Les Echos",
-      "excerpt": "La Banque centrale européenne s'apprête à décider d'une nouvelle hausse de ses taux directeurs, peut-être la dernière avant une pause. Avec une inflation sous-jacente en repli et…",
-      "source": "Les Echos",
-      "pubDate": "Wed, 16 Dec 2026 14:55:34 GMT",
-      "pubTs": 1797432934,
-      "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNd3ZwVUxrMUNDUXFDWTdHZUJ4czgzLS1XUF9tTkNnWFFWZVZpYV9nbTNCOG8zcWRRaHNJRVY1aURUMS03SzhNQWFPNXc1dF8xaURUUEViX3VSZUJpMlhqY25QWTFFYm9Va0R0V0hJUUtVczRTWGdUS0tub01Fd09iazlkVHlrcUtnbFpQT3A4VnhpWktndHZ4UUs2eTF2Wi01azYwX0dSTVc2cnltQU9oQXRhUVVIZGRWTmEwbkdubkswUWZnT3h3b0hGRE55eF9UZmY0WUs2cmg0bTVWanNWOFVrY0Z6WXNUTC1Lc3BzLTU4WU1kaE1sa0Q0TTdidzRSeVlTX1BuYzR3bW80NDlaVlFpQWJwMDlXNnQxZVFLRTAwdw?oc=5"
+      "title": "Wall Street : Jabil bondit, les indices hésitent avant la Fed - Le Revenu",
+      "excerpt": "Le S&P 500 et le Nasdaq progressent légèrement, tandis que le Dow Jones recule. Les craintes sur l'inflation et les taux freinent les marchés.",
+      "source": "Le Revenu",
+      "pubDate": "Wed, 16 Dec 2026 17:28:00 GMT",
+      "pubTs": 1797442080,
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVWVaOExRbHdXQXQ3RG4zb2JLbndSRGt2M1FGSUgzZk5rUkpHTW41YVloOENyUHNWRXFBT01FWkNvZDQ3UnZJeVJqSnlQank2dEE1UnpDWkJ0MmZxckRlb2hqZkUzOUNlZXZiRVhGZmZMUnRHMGpUODFwYzhjbHE3YU1JOEJWWV9DRG9MX0YxandxWkF1dzdMQXM1WjFOZEtTbTRzeVVvYlcxQmM?oc=5"
     },
     {
       "id": "c8e104dc06dbde0f",
@@ -159,39 +201,9 @@
       "pubDate": "Wed, 16 Dec 2026 11:44:22 GMT",
       "pubTs": 1797421462,
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNnE4dmpzLUlpU2lPWk10d0FNVVNWdHlidTdNVk9yTThsTUpsZm40TjJ5bDVuS213YUlwR2RBazE0cFhZOG9Ha2FzMXM5TlpxdWJ4UG5xaS03emhsTFlUakZJWDh5QWxwOFdzaldjWVhMbjkwUC05c0M5UDNLVkljbmhINA?oc=5"
-    },
-    {
-      "id": "bc54c9dc2aaa3490",
-      "theme": "Semi-conducteurs (TSMC / ASML)",
-      "tagCls": "b-blue",
-      "title": "Le géant taïwanais des puces TSMC va investir 22 milliards de dollars pour produire au Texas - Les Echos",
-      "excerpt": "Le principal fabricant de puces de Nvidia va construire une nouvelle usine de production de puces aux Etats-Unis. Ce projet scelle une victoire majeure pour le gouvernement…",
-      "source": "Les Echos",
-      "pubDate": "Wed, 16 Dec 2026 10:07:43 GMT",
-      "pubTs": 1797415663,
-      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQMWZ6amFnNlAtR1d3X2ZrQ0JzSDA4dE02Ty1UOGtNLUl2b2NMS0RBWXJEV2N2OS1CUlhSeE5ZeWRIdjVwdFpRaHJCejk5OXhpTkFfYzNCVnQ3LU5oR0FKTDBKSUdtdFNETGtNY2tGZU0weVVPWXd3RUNtc2lCZmJocV84M00tanF5QWQ2UEYwc29pdmhWWVN6WHo3QTk0U3JqRG9yZnFkaEFaeGlndGdhdk8zNUh0eFQ0cklVbXdZOHJnaXQ2UkFiUjl5R0YxdzNQNUg2RWRPLXB0WHB6VDRUOW02M0hFRHR1OUxoU2xsMkpkMk5P?oc=5"
-    },
-    {
-      "id": "d5c36a671bcd5216",
-      "theme": "IPO & IA Mondiale",
-      "tagCls": "b-purple",
-      "title": "IPO 2026 : le grand décrochage européen des introductions en bourse - FranceTransactions.com",
-      "excerpt": "Alors qu'Euronext se félicite de son leadership européen en matière d'introductions en Bourse, la comparaison avec les marchés américains…",
-      "source": "FranceTransactions.com",
-      "pubDate": "Wed, 16 Dec 2026 08:53:25 GMT",
-      "pubTs": 1797411205,
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTUV0TTJVZ0VaOXN0bUM5R3h5M2Y0TndaWXI5NXhtbFhldlp2QV8wUEpWUTRfSF9pa1VWNWxuZDNKeUxzbUdoa0FoTWwxR3dRN00zV2FtRTBBSjNUOWNBVGZKanA3RGhCdTFoOXR1Q3lNWEhiNUM3aEpGOHFOTi1abkZRZDcxcmlkaWowY1l2c0I?oc=5"
     }
   ],
   "notifiedIds": [
-    "92c101c10c8fc681",
-    "move_drop_NASDAQ:MSTR_20261205",
-    "move_drop_NASDAQ:AMD_20261205",
-    "move_drop_NASDAQ:NVDA_20261205",
-    "c65a781f0b6ea495",
-    "fd6d184cc7525d62",
-    "d952d704e3f3af0f",
-    "26f62b73bbd9d571",
     "801f713fe081381b",
     "df4c439eb55b33a0",
     "a90486987d5fdb74",
@@ -333,6 +345,14 @@
     "e0bf4df0a2aaf724",
     "c8e104dc06dbde0f",
     "bc54c9dc2aaa3490",
-    "d5c36a671bcd5216"
+    "d5c36a671bcd5216",
+    "move_jump_NASDAQ:AMD_20261216",
+    "move_jump_NASDAQ:QCOM_20261216",
+    "35e547108f5ae39a",
+    "c3a336e3632d8d56",
+    "349b5f6249853258",
+    "4e9058d2eae1581c",
+    "23ef334cc4b1fcc7",
+    "007c8dee8b185879"
   ]
 }
