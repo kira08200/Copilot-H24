@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T12:53:58Z",
+  "updatedAt": "2026-12-16T06:11:24Z",
   "upcomingEarnings": [
     {
       "id": "earn_NYSE:BLK_20270121",
@@ -95,48 +95,70 @@
   "majorMoves": [],
   "items": [
     {
-      "id": "012909b7bd326ab0",
-      "theme": "AMD",
-      "tagCls": "b-purple",
-      "title": "AMD Keeps Sliding While Its Earnings Estimates Climb: Why Stifel Sees 73% Upside - TIKR.com",
-      "excerpt": "",
-      "source": "TIKR.com",
-      "pubDate": "Tue, 15 Dec 2026 12:33:42 GMT",
-      "pubTs": 1797338022,
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdDgwMWdKTHQ3ay1FbjE1c3daNnFvbFVrMDM0T2FROHB6MklVclFKaVpWbGNUN2ZfZXFkNVVmSmpBUEttUnp2czlDZ29xZjAyRktDRzRSVWdMZ19TdlZacmlMZXRGZE8wM1luS1J0c1VwbTN2d3VsRy0zZm9QQ1VQS2ZLVHh1a2pJN19DQmZPX0tEdE1VUDlCRWdhbXNMWlc2S0VGR0psSXNnZEtY?oc=5"
+      "id": "6225aea004892a78",
+      "theme": "Semi-conducteurs (TSMC / ASML)",
+      "tagCls": "b-blue",
+      "title": "TSMC va investir 22,6 milliards de dollars dans un nouveau campus de production de semi-conducteurs au Texas - Zonebourse Suisse",
+      "excerpt": "Le fabricant taïwanais de puces Taiwan Semiconductor Manufacturing Company a choisi le comté de Brazos, au Texas, pour implanter un nouveau site de production de semi-conducteurs…",
+      "source": "Zonebourse Suisse",
+      "pubDate": "Wed, 16 Dec 2026 03:45:15 GMT",
+      "pubTs": 1797392715,
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOZXhjM3FDWVl0ekRrd1dHR3ZPSGxNWWppcFRBOTVkNEIwdjZFLUpUSFlFTDFUNnhHRF83OUlnRVVJU2FxdHZZXzUzbG1IVTdZa2VlRnZGZTZQOXViZVdTdFFISzlYWHJ4TGU4TmFxZDZqaXJieGZiU1BLZ3lRUW1QaVlqTERidkNWandmcE5tZXk1YUEyZ2htRUxXWkxvN0liUUI1QW96bkNwTk5zNHIyY3djWXI4bHdXaGVYUlpMaGdCVFNjUmQ2V3NJbHZyRk05VW0zZFZ5cG5MSzFnTlRIYVV5THdlTmttaS10cTd3OEU?oc=5"
     },
     {
-      "id": "9346188df708da34",
+      "id": "9fee1d0bf7ce3d63",
+      "theme": "NVIDIA • IPO & IA",
+      "tagCls": "b-purple",
+      "title": "NVIDIA Cours Action NVDA, Cotation Bourse NASDAQ - Boursorama",
+      "excerpt": "Nvidia Corporation: Cours de bourse, graphiques, cotations, conseils boursiers, données financières, analyses et actualités en temps réel Action Nvidia Corporation | | |…",
+      "source": "Boursorama",
+      "pubDate": "Wed, 16 Dec 2026 03:15:24 GMT",
+      "pubTs": 1797390924,
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1FY3p6cDdaTUwxUFkxZjNJcjdVd1YtTnJocUg0eEJhYjBhTUNsemQtbWVaMFh3TVVKRFBuQ203c2ZyNzdDMVpoOXU2YXpTNjg?oc=5"
+    },
+    {
+      "id": "38a9b647da14d91f",
+      "theme": "Macro & Wall Street",
+      "tagCls": "b-amber",
+      "title": "Wall Street : le rebond échoue une nouvelle fois, Oracle limite le repli du Nasdaq - Le Revenu",
+      "excerpt": "Les indices américains restent dans le rouge malgré les annonces d'Oracle. Les doutes sur le financement des investissements dans l'IA persistent.",
+      "source": "Le Revenu",
+      "pubDate": "Tue, 15 Dec 2026 18:23:00 GMT",
+      "pubTs": 1797358980,
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMi12WTJlT1NlcjItdTAtbjBZekIwSDhUTlhfYTQzcWRTZmdXWDhWS1FHTU1hbXIyUTJFaXZpQzNaOHE0UDNHdWZvUWgwcXhqMzhJY1loS0dtbnBVMnl0ZHVqNHpMNjJLODNNNG50MkdMZnNxaDVGcWJfRTljajhWSDkydms0eFVwY3lJeDktUG5BVWVDNGluN1BJSVBQOU93Vm5ZcA?oc=5"
+    },
+    {
+      "id": "6a539c74d01f4b50",
       "theme": "IPO & IA Mondiale",
       "tagCls": "b-purple",
-      "title": "OpenAI propose Primrose, un projet à 8 milliards au Texas - Brief IA",
-      "excerpt": "",
-      "source": "Brief IA",
-      "pubDate": "Tue, 15 Dec 2026 10:19:05 GMT",
-      "pubTs": 1797329945,
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOeURkZjJYT0xsaTg0d0pwUFp6ejMwU1pTaW80VTI3NHZDUU5zUWpiSjEydkEyRVdadExtYkVMRmVlZUFyOVlJYWs5cXR1UWVFdFg5SFZFbDBOa1d5d2paNVQ2RmlJRnFabWlRUDFzSEF0R2NVODNEdEtNN3JLWDJubEVsZUhrZVUyLTJKQ05yclU?oc=5"
+      "title": "Terra Quantum, basée en Suisse, reporte à 2027 son introduction en Bourse de 3,5 milliards de dollars - Boursorama",
+      "excerpt": "par Dave Graham La société suisse-allemande spécialisée dans les technologies quantiques, Terra Quantum, a annoncé mardi que son introduction en Bourse, d’un montant prévu de 3,5…",
+      "source": "Boursorama",
+      "pubDate": "Tue, 15 Dec 2026 15:47:20 GMT",
+      "pubTs": 1797349640,
+      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPS2dfWVRRQ2pqLU12NGdQSHVMcVpBMG1Cc01sZm91cXc3Z2VsUmJCOE5CRUh0NFhuTFVxQnJ2Y2FzZDk5UUFnWDNhMnlfRDY0R0dPQldpcE5sRDEyUXUxbE9SVG5rdndzQlpERGkwdEdCRUFTSkFvcURkMHdGa0ljVEpMcGpwbGRTSUlmNVprVFhuMmcwN29CaDNnUVdzVk5weTd1eTRlU0k1T2lZUXBVTWM3WmRrSktMVmxER1c3RFFoQUVCUDlGb1ZTVVNxTzlTNEp0NTRjTGRfMW5oMmt0S2pVYnBNUzRvU3VCNmtMc0duRmlnRmI5VXJOMmlfdW1mcFpidUZZTm7SAY4CQVVfeXFMTlM3bWRaREg3UkdGRGlfaEk0RlZyYUVCSjhwYko3dkx6RHRGeFk5Y1pTa2k3WmVzRVhnQzFhbGdOWGhBazVaUHliWFZBNHBmX2xBdGJ4UjJhMnJGaFJONVl2dVFFeUpIaVRTdEtnQWhLQlY0MVNGT2VvU3pOZ2x0Rlp6X21XOUtxTFdPSm1TbGo3MDV2ekJ2dW16VGZHV1pzS3p6eWU1TjUxc0g0UVJPYlRtUWczUnRNaEJNZUNiR3NWSmJqYnZtTlFiS1MtaXFRVFRMQnVMUkVfSEE4a2JaOUpDNWFLTVBGeVFacnZGYXJxUG1peEp3MW1xRFJtVW56WG9MdVB0c2JsdmpSQVd3?oc=5"
     },
     {
-      "id": "fb91e14ab3bc9630",
-      "theme": "Macro & Wall Street",
-      "tagCls": "b-amber",
-      "title": "Cours de l’or : le métal jaune rebondit avant les chiffres de l’inflation - Le Revenu",
-      "excerpt": "Le cours de l’or remonte à 3 695 dollars l’once. L’inflation américaine et les prochaines décisions de la Fed pourraient orienter les prix.",
-      "source": "Le Revenu",
-      "pubDate": "Tue, 15 Dec 2026 09:32:00 GMT",
-      "pubTs": 1797327120,
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOTVprbmFhMnJjRmQwNE5iYW1KcXQ4aDd0M1ZvaTRwMUxfam5aRXN1UUY1bENyaHNCbDZPaDdPbUZBRkdfTkZmdXZhLU9oclhiRHBxS3JjSG5FUGFHdFhlUUtnU2lOZXFwM3I4SmNrR1JxMTZHbjZISUNNaElERV9pU0pQbFFCdFFkdkF1MXp2Ny1YMGRHY3NNTEJ6emdpUHJ6ZlhKSExfc2QxUkplMHBvSENpMDR2bm9xd1JFaUYwYnpybmtkQktSWVZFUmYtV0xSbFRINnJRVjBWS05LMXo0?oc=5"
+      "id": "8428437916c1017f",
+      "theme": "Microsoft, Alphabet (A)",
+      "tagCls": "b-blue",
+      "title": "IA et pédocriminalité : Google, Meta et Microsoft pointés du doigt en Australie - Boursier.com",
+      "excerpt": "Le régulateur australien dénonce les lacunes de Google, Meta, Microsoft ou encore Apple dans la détection des contenus pédocriminels, notamment ceux créés par l'intelligence…",
+      "source": "Boursier.com",
+      "pubDate": "Tue, 15 Dec 2026 15:22:00 GMT",
+      "pubTs": 1797348120,
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOY3J5d1E0bklEcDVMU0ViVU8xSV9JbjBTWlVZOWg4SEcyV21xeHFvVzcyTXdYWlZZZkNKRDRKT3BWaUNmdkpNX2F6b0dodHd3N3BhTnlhcWFaUVJqRGtBUllGU2ZXQmY5R3FiOHlvYi1STUpVUWwwTm9veWRqV195SWJvUy1iQmpJbzRmaWw4VmNTVy15NW52YjhBY3QtMkxNWTFrQnV4VXRERWVKNTV1Z0thNlhwLWZQYWQzeGk5X2JONEQtVjBvVGF0YUk?oc=5"
     },
     {
-      "id": "5b0e54ba95307948",
+      "id": "4247b91d7a6c8150",
       "theme": "Macro & Wall Street",
       "tagCls": "b-amber",
-      "title": "Clôture Wall Street : le S&P 500 repasse sous les 7.000 points, la tech reste sous pression - Le Revenu",
-      "excerpt": "Du côté des marchés obligataires, le T-Bond à 10 ans américain se tasse finalement à 4,85%. L'indice dollar avance de 0,4% face à un panier de devises. Le pétrole se raffermit après…",
-      "source": "Le Revenu",
-      "pubDate": "Tue, 15 Dec 2026 09:05:00 GMT",
-      "pubTs": 1797325500,
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOb2txcnQtOXVIMS1uLUVHdjQ4cnowdEhvUjMwejQ2djZUM2RhdVRqZng2MUR0dkxIQ0dreUVBWE9DTEhHMEVLa2I4dHJybC1CR0tEaWZFMVl1eWluN3gtdElHWjdaNUlVUVJsMldZMUo5VVNNcE9YMTJYdk1WNzNDaHhoQjBFRGV3MG9UQmNwbGpEWmVUTmhpakkxOHo3Q2R3XzktcmM1bXhfMXdFTFFXdnZ4QQ?oc=5"
+      "title": "Or : rebond avant les chiffres de l’inflation américaine - L'Économiste Maghrébin",
+      "excerpt": "L’or au comptant gagnait 0,9 %, à 3 695,95 dollars l’once mardi 15 décembre, tandis que les contrats à terme américains progressaient…",
+      "source": "L'Économiste Maghrébin",
+      "pubDate": "Tue, 15 Dec 2026 14:35:09 GMT",
+      "pubTs": 1797345309,
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTEM2OUQwZ240VEE4Nzg4dmVYRE1FTEdVenRRVmtZWnVSUXl3dTd0ak13OGJTLTF6RFJIVTRRNFJUVmxiWWV4TWdtMEM5emJRTGVvSXR5WDNTU29pX2dzQ18wSFFrd3I5cFVyUVRPdjFDRTNYR2dHaGZQbnRuVko0dGM2WkdMWkE2a3lsTlktMTU4a2dnZGJTR1BYZ1MyWHQyZ0lKUg?oc=5"
     },
     {
       "id": "37aec6717267cdc3",
@@ -148,37 +170,9 @@
       "pubDate": "Tue, 15 Dec 2026 07:58:11 GMT",
       "pubTs": 1797321491,
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMWhNZml0eU1FbVFmU0ZmQ0Q3QWdyVko3dXZTNjNUWktIS1lNd2Fpbmx4ME1keE1IUWZrbC1iRlFLeUN1SmIyUGgtVEx6UmhXNExpbUZGTklnaF9Kb193Vzl5V0xYbi1ZYUdqVURibWUyNkhvRnNUVzM5dEpnekNfUnRzV2MycUprandOM1VQYXk1dWJpaFFXSkI5LW9NbXhHNGVxcXJmSktLRUF0MnJwZFJYTnd4c0w3WUdZbQ?oc=5"
-    },
-    {
-      "id": "9cdc9e5dc841dbc3",
-      "theme": "NVIDIA",
-      "tagCls": "b-purple",
-      "title": "Et si Nvidia devait couper dans ses prévisions pour rebondir en bourse ? - Trends-Tendances",
-      "excerpt": "Cela peut paraître contre-intuitif, mais Nvidia pourrait rebondir en bourse en réduisant ses prévisions. Et par la même occasion porter tout le secteur vers le haut. L’affaire…",
-      "source": "Trends-Tendances",
-      "pubDate": "Mon, 14 Dec 2026 17:00:00 GMT",
-      "pubTs": 1797267600,
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNG4wZTNMS3NLQUVHRk83akY3T3F6aThEN2h0X1lMRXRtcVpraFQ3Tk9mR21UWm9RYXkyVENiN1dJT0pGakFwQ1hRQmNwc1A4UTRUajl1d0dzaGRqbTNzMHBfQ2lIQ3Zud3VDbHZ1VmpIMi0teFlSY0lvWXljbFEwLWQ2Ni1TNDZNQTJoaUFVTFpjU3Fka0QydjdYZw?oc=5"
-    },
-    {
-      "id": "bd369957282b8c3a",
-      "theme": "Xiaomi, Amazon",
-      "tagCls": "b-green",
-      "title": "Le Xiaomi Smart Band 11 est à 54,99 € chez Amazon : 8 % sous le prix conseillé, ce qu’il faut en penser - Clubic.com",
-      "excerpt": "Le Xiaomi Smart Band 11 est à 54,99 € chez Amazon, contre 59,99 € de prix conseillé. Écran AMOLED, 21 jours d’autonomie annoncés : notre analyse de l’offre.",
-      "source": "Clubic.com",
-      "pubDate": "Sat, 12 Dec 2026 15:21:00 GMT",
-      "pubTs": 1797088860,
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPbjdyeTVzQ0w5OG1odnhVaXNyTHZiV2twRUc1RjF6RHFvSlZHRmMxZWRudHBRZlNtQThyOXhJN1BZNFRCVnZBb2hka0pkX2t4Z2k0c2lIcy1MTFpUWUhKc3UtckJDSFNGVXppVlM4YnJuY1hreTFSZmt5bW8wRExVVUtjbXUwa0VSVmU3OTVsNE1fcmRja2FFd0FwVUl3SDdsS0ZMa1NDTy1WWklzcTVQR3BNNDRiQUVkWEpfTjdDZ3ZtVC1WWFhsSzFiWmlqQ0ZYRXVz?oc=5"
     }
   ],
   "notifiedIds": [
-    "89f848102a07127c",
-    "6a4114b3dcfd9d47",
-    "move_drop_NASDAQ:AMD_20261204",
-    "move_drop_NASDAQ:NVDA_20261204",
-    "092a426bd38056be",
-    "50cbef3a69d7ab13",
     "8bbff54452556681",
     "ebe1eaad22c0bdc2",
     "20fd6eb6a3723938",
@@ -322,6 +316,12 @@
     "fb91e14ab3bc9630",
     "5b0e54ba95307948",
     "37aec6717267cdc3",
-    "9cdc9e5dc841dbc3"
+    "9cdc9e5dc841dbc3",
+    "6225aea004892a78",
+    "9fee1d0bf7ce3d63",
+    "38a9b647da14d91f",
+    "6a539c74d01f4b50",
+    "8428437916c1017f",
+    "4247b91d7a6c8150"
   ]
 }
