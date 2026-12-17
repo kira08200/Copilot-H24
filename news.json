@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T16:33:00Z",
+  "updatedAt": "2026-12-17T20:43:47Z",
   "upcomingEarnings": [
     {
       "id": "earn_NYSE:BLK_20270121",
@@ -98,18 +98,8 @@
       "tv": "NASDAQ:NVDA",
       "name": "NVIDIA",
       "weight": "13,0 %",
-      "changePct": 9.36,
-      "price": 134.82,
-      "currency": "USD",
-      "kind": "jump"
-    },
-    {
-      "id": "move_jump_NASDAQ:MSTR_20261217",
-      "tv": "NASDAQ:MSTR",
-      "name": "Strategy A",
-      "weight": "2,0 %",
-      "changePct": 8.43,
-      "price": 58.15,
+      "changePct": 12.19,
+      "price": 138.31,
       "currency": "USD",
       "kind": "jump"
     },
@@ -118,13 +108,56 @@
       "tv": "NASDAQ:AMD",
       "name": "AMD",
       "weight": "18,4 %",
-      "changePct": 8.36,
-      "price": 492.46,
+      "changePct": 10.96,
+      "price": 504.275,
+      "currency": "USD",
+      "kind": "jump"
+    },
+    {
+      "id": "move_jump_NASDAQ:MSTR_20261217",
+      "tv": "NASDAQ:MSTR",
+      "name": "Strategy A",
+      "weight": "2,0 %",
+      "changePct": 9.68,
+      "price": 58.82,
       "currency": "USD",
       "kind": "jump"
     }
   ],
   "items": [
+    {
+      "id": "f7256528ca41be9e",
+      "theme": "Semi-conducteurs (TSMC / ASML)",
+      "tagCls": "b-blue",
+      "title": "TSMC choisit le Texas pour une usine en 2 nm à 22,6 milliards de dollars d’investissement - Pause Hardware",
+      "excerpt": "Le fabricant taïwanais de semi-conducteurs Taiwan Semiconductor Manufacturing Company a confirmé jeudi qu’il investirait 22,6 milliards de dollars dans une nouvelle usine située…",
+      "source": "Pause Hardware",
+      "pubDate": "Thu, 17 Dec 2026 19:14:12 GMT",
+      "pubTs": 1797534852,
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1VZ2hKeWRxN0syM2poTXBzVWwzMC1WdUd2Y1B2VjVDeE9wenRuYlV3OE5IZnh2UnF1NzZScFN2YnlBNGRFZXFjaGU3MGdHNC16WnBoSkhwM3VPbDVTM0liejRWcGtaUQ?oc=5"
+    },
+    {
+      "id": "bd5147e1696ad8a2",
+      "theme": "Macro & Wall Street",
+      "tagCls": "b-amber",
+      "title": "Décision de la BCE: comme prévu et bon pour les obligations européennes - allnews.ch",
+      "excerpt": "",
+      "source": "allnews.ch",
+      "pubDate": "Thu, 17 Dec 2026 18:02:35 GMT",
+      "pubTs": 1797530555,
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOcDFJbEFSODlhYlJ3aW1pajk3OXB4cmE2M3k4emtxZDI0TFNtc2hHdUhlbHZIckdlamlocjhqQWhwZjd3clRsQUVreUFWYk1rajZxbG9qSFI0YkZvdllET3hnYkNFamc0WFRxRVZqalpnaEFBMTFFTWk4OTEzVkZMUnVzY19MSFRLMWRqNkd3YVFHN3FubjJhNEc1WGFjU1pXcDlQeXEwcmx5YlJ2SHhwemdKYzhha3VvZkdBdjdxQURLVU8zVmxob1Rn?oc=5"
+    },
+    {
+      "id": "5b247d3b10640d7f",
+      "theme": "IPO & IA Mondiale",
+      "tagCls": "b-purple",
+      "title": "Un bond de l'action de 80% en trois semaines… Après des débuts en dents de scie, Anthropic s'envole à Wall Street, ses revenus pourraient atteindre 1.000 milliards de dollars en 2031 (mais cette hyper-croissance aura un prix) - BFM Bourse",
+      "excerpt": "L'action de l'éditeur de l'assistant virtuel Claude, qui s'est introduit en Bourse le 19 novembre dernier, s'est envolée de 45 % par rapport à son prix initial de 83 dollars. Après…",
+      "source": "BFM Bourse",
+      "pubDate": "Thu, 17 Dec 2026 17:23:18 GMT",
+      "pubTs": 1797528198,
+      "link": "https://news.google.com/rss/articles/CBMioANBVV95cUxOWlJ0SlhoTjgyVlJIWTNZOTc4U1pGdjhQUkxzb0l2WXNRZ09QaXFGY3ZKQS1LTzN4WkFYTzhVeldCdlB0T2hBSmZDM1pDMm9UMTR4RXBzZGVneWo5ZVZ2cUs4TzZxR1VXSWhtSUxFOE1FeU1ucU9tTEo3cjNTRXItd3Q4aDJlM0dRaXZiRFl2Vkpza1J2ZEJpVGFtSEZPQzR4alVBQ3B5bXh3UzNyaVFhRGVyVTVzcFlCT3l2c0Jla1EwaUJBVTFWblhtNjNjOXdDMVIwdlQzWWF4NUJSWlE3bXlVOHhEQi1OXzduOGxlaC1ZcU9qY2s0bndENFhpZXBENlVwaVB1eHhoYk5HTU9neUNycGg1Ykd6MlpsNjFsNEdldDJqSkJvTW53QjFURk80aG5sakhWUXZLc0lDT2xIcjhQMjFnQ2RiSWgyYkp2SDZ6WFBPSlZzMnNtRTlnMnc0X0VHZmplYnpBLS1TdFFCU0dESkEyMV85VnFZdEtjenhxblROTjc4QWM3WGIyS0lXQ1ZrZHBfdzJKaGxCcWo0VA?oc=5"
+    },
     {
       "id": "79a3cbd767d13ee0",
       "theme": "Macro & Wall Street",
@@ -137,33 +170,11 @@
       "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNQlBNb1NTNW0tY2xRTDhsSWNUMWNHVExnb054bUktOG1VeC1fYlIxZ1NWV1paS1d2ZzlrNm9nbktOZVkySUVPZ2dfRXlBUjBGM3UtTHo2U3ZFd3dKNFRXS3RwOVh5RDNTak9HTldXMTdjdGdfalkzamRuNUlnMW55Rk1KQmxCS2tSdjdRYUF6aC1JM2JkaFB6SzdzelRoZ1BxLUVQU2FsLUFqRjR3X2VrRUpYbmxLSkM5S3Y0ZWdpU0pOdUh4cmZYYkktMmJyT09Gb2FVQzNuY0VLbDlSTC1tSl9kVjNFNWtkeDNSQWdtaktBb2QtblplN3dHNA?oc=5"
     },
     {
-      "id": "c8d0fc9e8ce6cc77",
-      "theme": "IPO & IA Mondiale",
-      "tagCls": "b-purple",
-      "title": "Anthropic, CXMT, SpaceX... : les Etats-Unis et la Chine ont fait exploser les montants des introductions en Bo - Boursorama",
-      "excerpt": "Plusieurs géants de l’intelligence artificielle sont poursuivis en justice pour leurs pratiques en matière de sécurité. Les plaignants réclament des audits indépendants obligatoires…",
-      "source": "Boursorama",
-      "pubDate": "Thu, 17 Dec 2026 14:42:40 GMT",
-      "pubTs": 1797518560,
-      "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPU0tqaFBKREpIM1hYWWQ1UnhHSkdGUy1mRWhqc3dUSlpiUVExQ2Z1RGo4enBMM0p4YU5WcVREMDFneDVGZlAxLWx3QlVja1JxWHdFSEQyUlRRZXRNQmpzMnYxc3JmNUtyOExZSW5NZ29jN2ZyNmhxMnJTbGNfZ0F4d0JhZmJNOGdXUDU2eU1fUjBaYlpxSkRWVXp1cDM2R3NVRTg2UjJHN3dRRU8wZHk2MlJKalY3SEdVNUExWVhpMUIwcVBLWlpKMHg2MlNoaGVKRlJvZkhzTGRhZzhaRkc5U2duT3VkV0xYVEpXa0FJVl9QNkJRUk5rUzEweE5aeUZsSmNTLTI5alJQQlN6ODdMX01VRFdaMWFmYzBMZGJIZ0FPZGRDNk9YS0VvV1VjbVRyMDhkamprejg0d9IBvwJBVV95cUxONDl1ejBXM1dCRW5PVzRkRGg1RFdCUmREQzBycTFQcUpmSFl4OTlJQWVtZnI1NTJqZzB0cjNzTFA4YzVOaTAtVm5mVmQ5LU5RaUZIS2tlY0s2bjdtVl9IcUxjWFdYMG5KeHYzQzY4MVByZkpjSDVaQUJGNTVrWDVmSHhZR3JGMm1xQUVnTC1qaTMwVVIxQWhqTU1tdVBUMm9DblUxNks4M080ZV9WakV4U2p6eXVhQ2cxQW1lSkRRb1NGSDg0cnRUZ3lkTDhiZUdnQmVORU1QSVZoTlNYM3RvYWtwRVp1WlpNT0pTUWk3Z19CaUJMNVVpb1FYSS1QT3pyY0lpQ3ZfejBHZzdUaDZ6dUpMWE9ybks3RThZRVRxbG4xMnVsTWRvTHhaelpuWXVpaWNxOGRuSmoyRkpWbXc0?oc=5"
-    },
-    {
-      "id": "4c5d94489387055c",
-      "theme": "Macro & Wall Street",
-      "tagCls": "b-amber",
-      "title": "La BCE relève ses taux pour la troisième fois de l'année - Les Echos",
-      "excerpt": "La Banque centrale européenne a porté son principal taux directeur à 2,75 % ce jeudi. Face à la persistance du choc énergétique, l'institution de Francfort s'apprête à changer de…",
-      "source": "Les Echos",
-      "pubDate": "Thu, 17 Dec 2026 13:17:31 GMT",
-      "pubTs": 1797513451,
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQVZkNjh4U2xDZTZ4cnBOUVNlcXM4N0xFMnlkek9BdGpCZUdtUnZablJhTjZ5Yi16dmFQY0o4ZkZxeUlIcnltOEdIWFlGdUpRM0Qwa0JoazRBSXZlNEE2elIwYTEzSFp1THlmNFltdVBMX2RTRjktVEVBMFRHOHgzQkZ6RFpLUmdKTEZ5RjhZeWFTQ2pxWmpQYkhCOWlSV2Q5V1B6eFE2ODN4VmptZEdjZnAyRzFOY2k3WlFRNTRmYw?oc=5"
-    },
-    {
       "id": "401f6e77b09758c7",
       "theme": "IPO & IA Mondiale",
       "tagCls": "b-purple",
       "title": "SMR : Otrera envisage une introduction en Bourse - GreenUnivers",
-      "excerpt": "Otrera pourrait toucher jusqu'à 20 M€ de la phase 2 de l'appel à projet nucléaire de France 2030. Elle réfléchit à une IPO.",
+      "excerpt": "Seule start-up française du nucléaire a avoir opté pour la technologie de réacteur à neutrons rapides refroidi au sodium, la deeptech poursuit la finalisation de son avant-projet…",
       "source": "GreenUnivers",
       "pubDate": "Thu, 17 Dec 2026 12:10:33 GMT",
       "pubTs": 1797509433,
@@ -190,23 +201,9 @@
       "pubDate": "Thu, 17 Dec 2026 05:45:00 GMT",
       "pubTs": 1797486300,
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTGs2X0hEaDFkWU1UOUtwNU41M0xjUG8yT3U3aUMzNVgyOVdNcUR2Rkg1RTlQeTVYT3FlSDg2aHEtLXNxLU5MU2MxTEtVU2xYTE5nMlRxd2YxeUdFR3ZUVktMMkZpMGk1N1dkR1FwU21kaDRhS0lRcDNiZzFaSVNNenNkdzBOelIwNzlQSjhhaUdaWWhHbzIyeTVRUlhyN056Tk5YZ25Renp6WDlFaUowRElvQ0ZuYWVpbENybXhyeE4?oc=5"
-    },
-    {
-      "id": "7228981a52d76452",
-      "theme": "IPO & IA Mondiale",
-      "tagCls": "b-purple",
-      "title": "OpenAI rencontre des résistances bancaires avant son entrée en Bourse... - Fortuneo",
-      "excerpt": "Alors que les doutes sur la rentabilité des géants de l'IA font grimper le risque de crédit perçu sur tout le secteur, les banques renâclent à accroître leur exposition à OpenAI.",
-      "source": "Fortuneo",
-      "pubDate": "Wed, 16 Dec 2026 19:20:00 GMT",
-      "pubTs": 1797448800,
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeTVBbS00OTNsSDdWSHAxRndRc19wR2UtZld2LU5scmlVWHlOTnh0M2tyaUcwRVFrM1J4Nk5zNFR4dVpxdkRwcWxDVE9nRzMzZTZoMmFwQllfaWRHcGlZVmhjdzVYaGExYWcxTzlhT0dxLVh4aFR0N0pQcFhPMkpLZmJDMlFCQzh5dktVTHpxUDhJMVhGNXFtcTR0YnFyQktiOWtpVnVSZzY4SmM5MWc3Mk5aNkdLZ9IBuwFBVV95cUxPNEthRmM1RU16VUdSdzJfM3k4ODkwbFBObjhEQU0yb1E1VE9qY014azh3dE5ZM2tFc3hKWHI3Z1BwbHpRX3JOQ19GSFlkV2ljdEVUMnZWMzc3YVJoVGpsVVpDTDI2NW5WWDlZU3IzUHdDNlRFRW5fVllYZHV1YmdQZUxVZG8wTVRtYThvUExpWHdYWk1Tak8wWG12TjFSZGxMbVNjd1l4d1lueTMtelB3U2RwdEs0bXIzTmpj?oc=5"
     }
   ],
   "notifiedIds": [
-    "bd3aef6f01eb0099",
-    "f61c6f640d5b7e11",
-    "a919aba93585e53f",
     "move_drop_NASDAQ:MSTR_20261207",
     "move_drop_ASX:DRO_20261207",
     "move_drop_NASDAQ:AMD_20261207",
@@ -353,6 +350,9 @@
     "401f6e77b09758c7",
     "47e29452115fdd4a",
     "9c75271b9fd07e61",
-    "7228981a52d76452"
+    "7228981a52d76452",
+    "f7256528ca41be9e",
+    "bd5147e1696ad8a2",
+    "5b247d3b10640d7f"
   ]
 }
