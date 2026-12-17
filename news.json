@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T23:26:01Z",
+  "updatedAt": "2026-12-17T03:23:38Z",
   "upcomingEarnings": [
     {
       "id": "earn_NYSE:BLK_20270121",
@@ -94,7 +94,7 @@
   ],
   "majorMoves": [
     {
-      "id": "move_jump_NASDAQ:AMD_20261216",
+      "id": "move_jump_NASDAQ:AMD_20261217",
       "tv": "NASDAQ:AMD",
       "name": "AMD",
       "weight": "18,4 %",
@@ -104,7 +104,7 @@
       "kind": "jump"
     },
     {
-      "id": "move_jump_NASDAQ:QCOM_20261216",
+      "id": "move_jump_NASDAQ:QCOM_20261217",
       "tv": "NASDAQ:QCOM",
       "name": "Qualcomm",
       "weight": "0,3 %",
@@ -114,7 +114,7 @@
       "kind": "jump"
     },
     {
-      "id": "move_drop_NASDAQ:MSTR_20261216",
+      "id": "move_drop_NASDAQ:MSTR_20261217",
       "tv": "NASDAQ:MSTR",
       "name": "Strategy A",
       "weight": "2,0 %",
@@ -126,15 +126,26 @@
   ],
   "items": [
     {
-      "id": "35e547108f5ae39a",
-      "theme": "IPO & IA Mondiale",
-      "tagCls": "b-purple",
-      "title": "Anthropic cherche 17 milliards de dollars pour des puces - Brief IA",
-      "excerpt": "Anthropic est en discussion pour lever environ 17 milliards de dollars afin d’acheter des puces Nvidia dans le cadre de la plateforme de financement de 500 milliards de dollars du…",
-      "source": "Brief IA",
-      "pubDate": "Wed, 16 Dec 2026 23:06:55 GMT",
-      "pubTs": 1797462415,
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSVpkQzVUV0gyaEw5S0xpM01oeERBM0plSUlfQW52ZmFnSUlMQl8tbXZNaE5IYWplODh4MzdGZVEzS1ktbEVfRGV3VF8zNTdPSzFSM080c3J5UHhiY0o2NHlZTVh3QVdzdVlJVHk2aHJhUnB5eURScHAxVDBOWGIyZ1hrV1AwTVMwR1p1ZjlyaFU?oc=5"
+      "id": "2fc1ea6a8a878b60",
+      "theme": "Semi-conducteurs (TSMC / ASML)",
+      "tagCls": "b-blue",
+      "title": "TSMC confirme la construction d'une nouvelle usine de 22,6 milliards de dollars au Texas - Boursorama",
+      "excerpt": "Le fabricant taïwanais de semi-conducteurs Taiwan Semiconductor Manufacturing Company a confirmé jeudi qu’il investirait 22,6 milliards de dollars dans une nouvelle usine située…",
+      "source": "Boursorama",
+      "pubDate": "Thu, 17 Dec 2026 01:37:12 GMT",
+      "pubTs": 1797471432,
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPd29kVENmWDZOSlZCX0p4VXRJS3dkTExuZWJmODVPVG5uUHM4NURpeTNFMEJXX0tCVFdubThnbTgwZkNoaVpCZ1hrekdyRkhuZmFHU20ybmIwSV9jYjZLTmRfSGVoZjI2SkdRS0dMRmVZaUV3MG90TEk4T0tBOUdTdnRpX3FhamI2TlJnaUoxVXdORkFEMmhRUG1Bb2pwUk1wakw0VjAzZ2l1OE1YNUc1ZzFNTV9IVGpQZ2YzeXY0R3h6OW50OW9OWlBxdGNqODZWNXQ5OFJGOXlyNkRMbHhGRG8zOFEzX2xHSFA1RllnOXE0Y2ZNUnJOSEN30gH_AUFVX3lxTE9ZdGphRUF6Q2pZN1dsaUwwcVRlQjdNd003Y3F4SzR2V1V2WFF2aFllSkZ3VjAzTGVHMjRSeE9BN2Q0Mzh2bWhBM0JYb0l4YnFPQzk5WXltemJFX2tuaEFsY3pLclR1aWFYYW85QmdQNE9lNi04NldZaGt5V0w5U3ZRNWNuYUxZZmZUbWhHUTdWR2RJV09MQTFmNFcteWt4SjRYajNFMUc2emVNUEJmbVEtTG9GLVJfMEx5TEpRNHM1a296eWxyaUowZ2NrU2k4MWJ0RDVoVktqNG5ucU1kNDZRdHEwREFLTVRFdUVSNGV1WlE2TWM5M3VjYnQ4T2pLbw?oc=5"
+    },
+    {
+      "id": "76d3c0dbf35bb6fd",
+      "theme": "Macro & Wall Street",
+      "tagCls": "b-amber",
+      "title": "Bourse: Wall Street connaît sa meilleure journée depuis des semaines - Les Affaires",
+      "excerpt": "REVUE DES MARCHÉS. La Bourse de New York a ouvert sans direction claire mercredi, le rebond des valeurs de l’intelligence artificielle (IA) soutenant le secteur technologique…",
+      "source": "Les Affaires",
+      "pubDate": "Wed, 16 Dec 2026 23:08:46 GMT",
+      "pubTs": 1797462526,
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQ2Y5R2dvaTVEVU1vZi1uSU55SlpTTTV0Ykx1dGxzN2pBeVB0MWdVeFFROF9BVGpjTHNkZmZKODBEd3VRVGtQMEl5dTNzcjRqa2hRWlBmLXY2U2FrM05HWmxTX1p0MFRyZldDV3JqWDVxNEw2RjU1RWpybVpfNUhUT1p3ME12bTVJbFEyQ1Bia2tCVG5mbkd2TDM1YnlQcWM?oc=5"
     },
     {
       "id": "c3a336e3632d8d56",
@@ -146,17 +157,6 @@
       "pubDate": "Wed, 16 Dec 2026 22:13:00 GMT",
       "pubTs": 1797459180,
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSnRqcGF0V1I1bW9GcG90cDg0RmFYOE9lZEFXZG9JNDd3N2dkTjAwR01PMnc5akhYakFWc3hvamo3QlFQU2d0MmdrcGprZ3RRajJWUEg0UDlYR3pJZVdVUXBMQlVYUWt2WVF2b0J4d3kwY1ZubzVmcXpoUWNvOUEwaVFFUWRYZTU4LTVxUzgyNVdtTW9pVVFaQmNubTJkZ0J1ZnhWUURaaXF3ZjV5d2d6MGNONjR5a1ZnYUNlUTZQdURlTnlJT1RvaWx0enc5U1dy?oc=5"
-    },
-    {
-      "id": "349b5f6249853258",
-      "theme": "Macro & Wall Street",
-      "tagCls": "b-amber",
-      "title": "Wall Street clôture en hausse, la tech réussit son rebond - tv5monde",
-      "excerpt": "La Bourse de New York a terminé en hausse mercredi grâce à la reprise du secteur technologique, au centre des récentes inquiétudes des investisseurs, avant plusieurs rendez-vous…",
-      "source": "tv5monde",
-      "pubDate": "Wed, 16 Dec 2026 21:11:00 GMT",
-      "pubTs": 1797455460,
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMElmclFyUVBLVkdieldJbGtYQjA5UDgwVl9CZVhVdjNMUFJZVHNDM3NFWGxvZnloNDA3MDF1UjJnMS1IYTc5YThzM3pOVGRvTnFEbFl0dWh4ZzhnZFEtUUR5VjJZbXdiRDFBTDc4NHVDb1NkcWdJcE5fUXNYSmlhLWtVM0lPSG1tWGlvMXIyNmtzcDJYSmFYX0RSUXVudVRkYmRJV3dUamN1QQ?oc=5"
     },
     {
       "id": "4e9058d2eae1581c",
@@ -204,11 +204,6 @@
     }
   ],
   "notifiedIds": [
-    "801f713fe081381b",
-    "df4c439eb55b33a0",
-    "a90486987d5fdb74",
-    "8ce87cd5d679c42e",
-    "08eb453a121033fa",
     "31259703cc24279a",
     "e36c3df4725fc930",
     "move_drop_NASDAQ:MSTR_20261206",
@@ -353,6 +348,11 @@
     "349b5f6249853258",
     "4e9058d2eae1581c",
     "23ef334cc4b1fcc7",
-    "007c8dee8b185879"
+    "007c8dee8b185879",
+    "move_jump_NASDAQ:AMD_20261217",
+    "move_jump_NASDAQ:QCOM_20261217",
+    "move_drop_NASDAQ:MSTR_20261217",
+    "2fc1ea6a8a878b60",
+    "76d3c0dbf35bb6fd"
   ]
 }
