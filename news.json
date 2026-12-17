@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T20:43:47Z",
+  "updatedAt": "2026-12-17T23:54:10Z",
   "upcomingEarnings": [
     {
       "id": "earn_NYSE:BLK_20270121",
@@ -98,8 +98,8 @@
       "tv": "NASDAQ:NVDA",
       "name": "NVIDIA",
       "weight": "13,0 %",
-      "changePct": 12.19,
-      "price": 138.31,
+      "changePct": 11.75,
+      "price": 137.77,
       "currency": "USD",
       "kind": "jump"
     },
@@ -108,8 +108,8 @@
       "tv": "NASDAQ:AMD",
       "name": "AMD",
       "weight": "18,4 %",
-      "changePct": 10.96,
-      "price": 504.275,
+      "changePct": 11.6,
+      "price": 507.18,
       "currency": "USD",
       "kind": "jump"
     },
@@ -118,13 +118,46 @@
       "tv": "NASDAQ:MSTR",
       "name": "Strategy A",
       "weight": "2,0 %",
-      "changePct": 9.68,
-      "price": 58.82,
+      "changePct": 9.64,
+      "price": 58.8,
       "currency": "USD",
       "kind": "jump"
     }
   ],
   "items": [
+    {
+      "id": "122ddddf7bb18ca9",
+      "theme": "IPO & IA Mondiale",
+      "tagCls": "b-purple",
+      "title": "Le butin record de 8 milliards de dollars des hackers nord-coréens, les IPO de l’IA pourraient toucher la crypto : Asia Express - TradingView",
+      "excerpt": "Nous générons pour vous un résumé de l’article grâce à une IA et nous le vérifions afin de nous assurer qu’il n’y ait aucune erreur, pour garantir l’authenticité de l’info. Un…",
+      "source": "TradingView",
+      "pubDate": "Thu, 17 Dec 2026 22:02:28 GMT",
+      "pubTs": 1797544948,
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1sbjdSWmpwVndlcTIwaV9GdUZ1blk5REpaMW0xNkcyazhZRVRxM2I4RVZ6VTNkbmJMVFNlLVR2bnFHVVUzQVh1bmNxNDk0Mk0tM2JEMExzRDBvb1ZieWRBT1lBbWNqeXF0Zk9EdS05cw?oc=5"
+    },
+    {
+      "id": "194f9d1195deaec8",
+      "theme": "AMD",
+      "tagCls": "b-purple",
+      "title": "AMD Is the Quiet Winner as Oracle Says Its AI Build Is “Fully Funded” - TIKR.com",
+      "excerpt": "Key TakeawaysOracle’s CFO said Monday that its AI build is fully funded through fiscal 2030, after the company raised $20 billion in stock and debt in the quarter. That makes…",
+      "source": "TIKR.com",
+      "pubDate": "Thu, 17 Dec 2026 22:00:07 GMT",
+      "pubTs": 1797544807,
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVEtGV1NBZzBSTURfLTBlNi1DSDZZeGVLcEUtUl9YSmx0Ul9Ielh1VUF3M1FXcWR1OEVUOGNmVk5SRHNpaEpKdFhFZW5ubmY5VGlseWZqd2ZJY3ZrWmdDSTdsMTJXajdnNkdOcC1xck95cGdKVW1tT09jeTFhcDV3S1NUbUl2TTVWMGRqLWpBTnVGZ2VDTy1GZ0YwVFM?oc=5"
+    },
+    {
+      "id": "79a3cbd767d13ee0",
+      "theme": "Macro & Wall Street",
+      "tagCls": "b-amber",
+      "title": "Wall Street ouvre en forte hausse, la tech poursuit son rebond - Bourse Direct",
+      "excerpt": "Washington - La Bourse de New York évoluait en nette hausse jeudi, portée par une accélération des achats dans le secteur technologique. Les investisseurs scrutaient dans le même…",
+      "source": "Bourse Direct",
+      "pubDate": "Thu, 17 Dec 2026 21:12:00 GMT",
+      "pubTs": 1797541920,
+      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNQlBNb1NTNW0tY2xRTDhsSWNUMWNHVExnb054bUktOG1VeC1fYlIxZ1NWV1paS1d2ZzlrNm9nbktOZVkySUVPZ2dfRXlBUjBGM3UtTHo2U3ZFd3dKNFRXS3RwOVh5RDNTak9HTldXMTdjdGdfalkzamRuNUlnMW55Rk1KQmxCS2tSdjdRYUF6aC1JM2JkaFB6SzdzelRoZ1BxLUVQU2FsLUFqRjR3X2VrRUpYbmxLSkM5S3Y0ZWdpU0pOdUh4cmZYYkktMmJyT09Gb2FVQzNuY0VLbDlSTC1tSl9kVjNFNWtkeDNSQWdtaktBb2QtblplN3dHNA?oc=5"
+    },
     {
       "id": "f7256528ca41be9e",
       "theme": "Semi-conducteurs (TSMC / ASML)",
@@ -152,61 +185,25 @@
       "theme": "IPO & IA Mondiale",
       "tagCls": "b-purple",
       "title": "Un bond de l'action de 80% en trois semaines… Après des débuts en dents de scie, Anthropic s'envole à Wall Street, ses revenus pourraient atteindre 1.000 milliards de dollars en 2031 (mais cette hyper-croissance aura un prix) - BFM Bourse",
-      "excerpt": "L'action de l'éditeur de l'assistant virtuel Claude, qui s'est introduit en Bourse le 19 novembre dernier, s'est envolée de 45 % par rapport à son prix initial de 83 dollars. Après…",
+      "excerpt": "",
       "source": "BFM Bourse",
       "pubDate": "Thu, 17 Dec 2026 17:23:18 GMT",
       "pubTs": 1797528198,
       "link": "https://news.google.com/rss/articles/CBMioANBVV95cUxOWlJ0SlhoTjgyVlJIWTNZOTc4U1pGdjhQUkxzb0l2WXNRZ09QaXFGY3ZKQS1LTzN4WkFYTzhVeldCdlB0T2hBSmZDM1pDMm9UMTR4RXBzZGVneWo5ZVZ2cUs4TzZxR1VXSWhtSUxFOE1FeU1ucU9tTEo3cjNTRXItd3Q4aDJlM0dRaXZiRFl2Vkpza1J2ZEJpVGFtSEZPQzR4alVBQ3B5bXh3UzNyaVFhRGVyVTVzcFlCT3l2c0Jla1EwaUJBVTFWblhtNjNjOXdDMVIwdlQzWWF4NUJSWlE3bXlVOHhEQi1OXzduOGxlaC1ZcU9qY2s0bndENFhpZXBENlVwaVB1eHhoYk5HTU9neUNycGg1Ykd6MlpsNjFsNEdldDJqSkJvTW53QjFURk80aG5sakhWUXZLc0lDT2xIcjhQMjFnQ2RiSWgyYkp2SDZ6WFBPSlZzMnNtRTlnMnc0X0VHZmplYnpBLS1TdFFCU0dESkEyMV85VnFZdEtjenhxblROTjc4QWM3WGIyS0lXQ1ZrZHBfdzJKaGxCcWo0VA?oc=5"
     },
     {
-      "id": "79a3cbd767d13ee0",
-      "theme": "Macro & Wall Street",
-      "tagCls": "b-amber",
-      "title": "Wall Street ouvre en forte hausse, la tech poursuit son rebond - Bourse Direct",
-      "excerpt": "Washington - La Bourse de New York évoluait en nette hausse jeudi, portée par une accélération des achats dans le secteur technologique. Les investisseurs scrutaient dans le même…",
-      "source": "Bourse Direct",
-      "pubDate": "Thu, 17 Dec 2026 15:21:00 GMT",
-      "pubTs": 1797520860,
-      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNQlBNb1NTNW0tY2xRTDhsSWNUMWNHVExnb054bUktOG1VeC1fYlIxZ1NWV1paS1d2ZzlrNm9nbktOZVkySUVPZ2dfRXlBUjBGM3UtTHo2U3ZFd3dKNFRXS3RwOVh5RDNTak9HTldXMTdjdGdfalkzamRuNUlnMW55Rk1KQmxCS2tSdjdRYUF6aC1JM2JkaFB6SzdzelRoZ1BxLUVQU2FsLUFqRjR3X2VrRUpYbmxLSkM5S3Y0ZWdpU0pOdUh4cmZYYkktMmJyT09Gb2FVQzNuY0VLbDlSTC1tSl9kVjNFNWtkeDNSQWdtaktBb2QtblplN3dHNA?oc=5"
-    },
-    {
-      "id": "401f6e77b09758c7",
-      "theme": "IPO & IA Mondiale",
+      "id": "27a06c9ec5fd1bc8",
+      "theme": "NVIDIA",
       "tagCls": "b-purple",
-      "title": "SMR : Otrera envisage une introduction en Bourse - GreenUnivers",
-      "excerpt": "Seule start-up française du nucléaire a avoir opté pour la technologie de réacteur à neutrons rapides refroidi au sodium, la deeptech poursuit la finalisation de son avant-projet…",
-      "source": "GreenUnivers",
-      "pubDate": "Thu, 17 Dec 2026 12:10:33 GMT",
-      "pubTs": 1797509433,
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObnlPSkxVNU45MVJxSXBmYWRQcms2WnpXYmFaVkVUcFBoSllUYlI5aXJPNm5Ld0o5QlhVN0t2eGZBc0VLV3BpNlV6dng2N3RGV2tQSW1XZDVxWWF0RHhHMUtfWkJRcGRfdXN1dDVxQWpIOG1VVzNjTzdHR21DeDhPVHZfYzlmZ1RpNFExZlJjRm1BLVFRSlhXVUc3RmdmV2FJcVAtc1B4cEdPTklDc2ZRRmNmZ2F4YlBBMWJ5TXBkczlKWk0?oc=5"
-    },
-    {
-      "id": "47e29452115fdd4a",
-      "theme": "NVIDIA, Microsoft",
-      "tagCls": "b-purple",
-      "title": "“82% of the Growth” in 2027 Earnings Comes From Tech, per Julian Emanuel. Nvidia and Microsoft Have to Deliver - TIKR.com",
-      "excerpt": "",
-      "source": "TIKR.com",
-      "pubDate": "Thu, 17 Dec 2026 12:01:11 GMT",
-      "pubTs": 1797508871,
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQXNBY3BnN2hVcExrSWdXcGw1QVJHVHQ3UXhqcEdFTzBpYS1OVEJWNWo5cE5oRFhUcXZ3NDltVmVXQnU3OWFkWUlDcXA0aGN0V0RhQmJOTVJKby1TZjV3U1g5ZlVMaTJic0c1dFo2eFFEQjZKVGstbGdiUnk2OTZKTVg5N0UzcjlacUdqdElrRFpmNXZPTDVpbFJ1RUxLemVlemlOWDlWOWlZTU1xcjBCc1NFbThIdm9Ba0JkOU10MElMYmVyakxXMlJpaUJCM0FM?oc=5"
-    },
-    {
-      "id": "9c75271b9fd07e61",
-      "theme": "IPO & IA Mondiale",
-      "tagCls": "b-purple",
-      "title": "Introduction en Bourse (IPO) : comment acheter des actions quand on est particulier - Capital.fr",
-      "excerpt": "À eux deux, SpaceX et Anthropic ont levé 145 milliards d'euros auprès des investisseurs lors de leur introduction en Bourse. Parmi eux, des banques et des acteurs financiers, mais…",
-      "source": "Capital.fr",
-      "pubDate": "Thu, 17 Dec 2026 05:45:00 GMT",
-      "pubTs": 1797486300,
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTGs2X0hEaDFkWU1UOUtwNU41M0xjUG8yT3U3aUMzNVgyOVdNcUR2Rkg1RTlQeTVYT3FlSDg2aHEtLXNxLU5MU2MxTEtVU2xYTE5nMlRxd2YxeUdFR3ZUVktMMkZpMGk1N1dkR1FwU21kaDRhS0lRcDNiZzFaSVNNenNkdzBOelIwNzlQSjhhaUdaWWhHbzIyeTVRUlhyN056Tk5YZ25Renp6WDlFaUowRElvQ0ZuYWVpbENybXhyeE4?oc=5"
+      "title": "Prévisions pour l’action CoreWeave en 2027 : le néocloud soutenu par Nvidia rebondira-t-il ? - Invezz",
+      "excerpt": "Le marché des infrastructures IA spécialisées traverse une zone de turbulences sévère. Les déclarations d'Elon Musk ce week-end ont déclenché un net mouvement vendeur sur les…",
+      "source": "Invezz",
+      "pubDate": "Thu, 17 Dec 2026 13:15:00 GMT",
+      "pubTs": 1797513300,
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbXNFMVl3eHRvU0Vrc19uak9qOW4tM3RlZVJqMDd6aU05czVvanZ5amhpYnRDamMtVzdaSGUzQWd2TnFVX3JBZHZuSTRfUjdtSzdnY3BvQ0M2VVN5SnF5TkwwLWF5U084TGhETXA4cXdsdWtqZFBZNVRiT0ticE54N25jTFREZkxhSHhOT3ZVNXNMeWMxWGVkQzVZUUZoc1NCS21hUFp3OVYwNWpVWlRpVkktcDFJeXg4MHpnaDZuTjVyNTV5TnUxYkNFdWM?oc=5"
     }
   ],
   "notifiedIds": [
-    "move_drop_NASDAQ:MSTR_20261207",
-    "move_drop_ASX:DRO_20261207",
-    "move_drop_NASDAQ:AMD_20261207",
     "move_drop_NASDAQ:NVDA_20261207",
     "28f035b7330e5726",
     "e4084f32d212eb5c",
@@ -353,6 +350,9 @@
     "7228981a52d76452",
     "f7256528ca41be9e",
     "bd5147e1696ad8a2",
-    "5b247d3b10640d7f"
+    "5b247d3b10640d7f",
+    "122ddddf7bb18ca9",
+    "194f9d1195deaec8",
+    "27a06c9ec5fd1bc8"
   ]
 }
