@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T03:23:38Z",
+  "updatedAt": "2026-12-17T10:12:22Z",
   "upcomingEarnings": [
     {
       "id": "earn_NYSE:BLK_20270121",
@@ -126,70 +126,70 @@
   ],
   "items": [
     {
-      "id": "2fc1ea6a8a878b60",
-      "theme": "Semi-conducteurs (TSMC / ASML)",
-      "tagCls": "b-blue",
-      "title": "TSMC confirme la construction d'une nouvelle usine de 22,6 milliards de dollars au Texas - Boursorama",
-      "excerpt": "Le fabricant taïwanais de semi-conducteurs Taiwan Semiconductor Manufacturing Company a confirmé jeudi qu’il investirait 22,6 milliards de dollars dans une nouvelle usine située…",
-      "source": "Boursorama",
-      "pubDate": "Thu, 17 Dec 2026 01:37:12 GMT",
-      "pubTs": 1797471432,
-      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPd29kVENmWDZOSlZCX0p4VXRJS3dkTExuZWJmODVPVG5uUHM4NURpeTNFMEJXX0tCVFdubThnbTgwZkNoaVpCZ1hrekdyRkhuZmFHU20ybmIwSV9jYjZLTmRfSGVoZjI2SkdRS0dMRmVZaUV3MG90TEk4T0tBOUdTdnRpX3FhamI2TlJnaUoxVXdORkFEMmhRUG1Bb2pwUk1wakw0VjAzZ2l1OE1YNUc1ZzFNTV9IVGpQZ2YzeXY0R3h6OW50OW9OWlBxdGNqODZWNXQ5OFJGOXlyNkRMbHhGRG8zOFEzX2xHSFA1RllnOXE0Y2ZNUnJOSEN30gH_AUFVX3lxTE9ZdGphRUF6Q2pZN1dsaUwwcVRlQjdNd003Y3F4SzR2V1V2WFF2aFllSkZ3VjAzTGVHMjRSeE9BN2Q0Mzh2bWhBM0JYb0l4YnFPQzk5WXltemJFX2tuaEFsY3pLclR1aWFYYW85QmdQNE9lNi04NldZaGt5V0w5U3ZRNWNuYUxZZmZUbWhHUTdWR2RJV09MQTFmNFcteWt4SjRYajNFMUc2emVNUEJmbVEtTG9GLVJfMEx5TEpRNHM1a296eWxyaUowZ2NrU2k4MWJ0RDVoVktqNG5ucU1kNDZRdHEwREFLTVRFdUVSNGV1WlE2TWM5M3VjYnQ4T2pLbw?oc=5"
-    },
-    {
-      "id": "76d3c0dbf35bb6fd",
-      "theme": "Macro & Wall Street",
-      "tagCls": "b-amber",
-      "title": "Bourse: Wall Street connaît sa meilleure journée depuis des semaines - Les Affaires",
-      "excerpt": "REVUE DES MARCHÉS. La Bourse de New York a ouvert sans direction claire mercredi, le rebond des valeurs de l’intelligence artificielle (IA) soutenant le secteur technologique…",
-      "source": "Les Affaires",
-      "pubDate": "Wed, 16 Dec 2026 23:08:46 GMT",
-      "pubTs": 1797462526,
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQ2Y5R2dvaTVEVU1vZi1uSU55SlpTTTV0Ykx1dGxzN2pBeVB0MWdVeFFROF9BVGpjTHNkZmZKODBEd3VRVGtQMEl5dTNzcjRqa2hRWlBmLXY2U2FrM05HWmxTX1p0MFRyZldDV3JqWDVxNEw2RjU1RWpybVpfNUhUT1p3ME12bTVJbFEyQ1Bia2tCVG5mbkd2TDM1YnlQcWM?oc=5"
-    },
-    {
-      "id": "c3a336e3632d8d56",
-      "theme": "Semi-conducteurs (TSMC / ASML)",
-      "tagCls": "b-blue",
-      "title": "Vague de Wolfe ASML - Bourse Direct",
-      "excerpt": "Les journalistes d’Investir vous proposent un nouveau match, entre deux grandes techs engagées dans la course à l’intelligence artificielle, le néerlandais ASML Holding et…",
-      "source": "Bourse Direct",
-      "pubDate": "Wed, 16 Dec 2026 22:13:00 GMT",
-      "pubTs": 1797459180,
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSnRqcGF0V1I1bW9GcG90cDg0RmFYOE9lZEFXZG9JNDd3N2dkTjAwR01PMnc5akhYakFWc3hvamo3QlFQU2d0MmdrcGprZ3RRajJWUEg0UDlYR3pJZVdVUXBMQlVYUWt2WVF2b0J4d3kwY1ZubzVmcXpoUWNvOUEwaVFFUWRYZTU4LTVxUzgyNVdtTW9pVVFaQmNubTJkZ0J1ZnhWUURaaXF3ZjV5d2d6MGNONjR5a1ZnYUNlUTZQdURlTnlJT1RvaWx0enc5U1dy?oc=5"
-    },
-    {
-      "id": "4e9058d2eae1581c",
-      "theme": "NVIDIA, Microsoft",
-      "tagCls": "b-purple",
-      "title": "S&P Tech Is “Supposed to Grow 44%” in Earnings Next Year, per CNBC’s Closing Bell. Can Nvidia, Microsoft Deliver? - TIKR.com",
-      "excerpt": "Key TakeawaysThe bottom-up consensus has S&P 500 tech earnings growing 44% next year, a guest on CNBC’s Closing Bell said last week. Most of that growth has to come from Nvidia…",
-      "source": "TIKR.com",
-      "pubDate": "Wed, 16 Dec 2026 20:12:05 GMT",
-      "pubTs": 1797451925,
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNTBxa2NzcTJFVXk5Tl9XWTBRZE5rX25BaHVuWkVCZEw0UVZDVkFpYmdKSElwYlN3SzR6S2VxMUNtZzQxRWFYNlRkM3FtbTg2TUo5dE1NOWszbGxzQlJQVTdoZDNJckc0NWVpN0FWTzVvNkZrNWhleFBjV014RVp3ZXpoUDBocURRblBTM0NmVXRPb1E5Z2Fzb0RkRTdrb2U2aFBPX1pxOE1CTHFWaHpVQTJTYUdiazA5WXdyblFkZkQzRjBUMXJjbmpOVmVxRWM?oc=5"
-    },
-    {
-      "id": "23ef334cc4b1fcc7",
+      "id": "4b6f24d7068cfb41",
       "theme": "IPO & IA Mondiale",
       "tagCls": "b-purple",
-      "title": "Les dirigeants d’OpenAI ont évoqué une possible introduction en bourse (IPO) au printemps - Zonebourse Suisse",
-      "excerpt": "Les dirigeants d’OpenAI, soutenue par Microsoft , ont évoqué le dépôt public d’un dossier d’introduction en bourse dès la fin février, ce qui ouvrirait la voie à une possible IPO au…",
-      "source": "Zonebourse Suisse",
-      "pubDate": "Wed, 16 Dec 2026 17:37:20 GMT",
-      "pubTs": 1797442640,
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPelJEbGlfWFZOMHBlMnEwZUZPdkNaMnBjWW03RjNTRlRxUmdZdXB5S2NFTTE3Y0FDX21HbV9QVEVGU3dBZjV2Z2dzN0x1TF9FZGhXd3pZMzNzQzd3bExNdTBXNXc4U2EySWkySXZ1czMybmRkWHpDLWRVbEdsdjllSmY5ZFo2TWF4ZEhkb2RQN1FHeDQ3TWlud1Q1ZEI3OW5lYTd0Q3VVN0gtTVdmVzZ1eTJrSWpkYVA2eVc1Q0ZNMFJIeFQySy13emh5aFdBZFdwX2hfcS1lZXdaRXhraGttVFZ3?oc=5"
+      "title": "Elon Musk veut offrir des actions SpaceX à… des millions d’enfants américains : un cadeau à plus de 20 milliards de dollars - RTL Info",
+      "excerpt": "Elon Musk annonce une distribution « très probablement » mardi 22 décembre. Gwynne Shotwell, la présidente de SpaceX, a déjà donné des actions à deux millions d'enfants.",
+      "source": "RTL Info",
+      "pubDate": "Thu, 17 Dec 2026 09:29:48 GMT",
+      "pubTs": 1797499788,
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMGNIVkxMRFFVSVBndXFPWl9EaW1scFJ2Qm00bXVxWEI1WFY1Z1hzQmlwNDVOX3JoQ3F0ZGUtamNnWGJ4dEpFRXZURzlOZW9UTGpIencwV0JPVF9wdkhSaUw1WXY4X1Q4aGFJdlBDU0trZ05VaG5LQ1JBcnpjQy00aHNpNzBEWFhQM3kyQUdVOHppcm9hOERiQzVBU2RfbUc3TWpjeVI1M3BqOWVwejRRcmsxbmswZWxMT3NIYzVUb1hIZUFNanBmdmR5TXA?oc=5"
     },
     {
-      "id": "007c8dee8b185879",
+      "id": "2c046d9e481efcd4",
+      "theme": "IPO & IA Mondiale",
+      "tagCls": "b-purple",
+      "title": "Clôture Wall Street : le Nasdaq rebondit, Anthropic atteint un nouveau record - Le Revenu",
+      "excerpt": "Les indices américains progressent, portés par les valeurs technologiques. Anthropic atteint 131,40 dollars, tandis que Jabil bondit après ses résultats.",
+      "source": "Le Revenu",
+      "pubDate": "Thu, 17 Dec 2026 09:16:00 GMT",
+      "pubTs": 1797498960,
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMnBPajN5UV93ZnE5ZVJIVkFESXY1UzVKNEZTYjF6X1ZOVkcxczV3MGdQVFo1c2JDckRReVV3d2FMdXA0RWU1bFlKcUdjNVpmTU5GaDVfZ1htT01LSXI4cWJkR0FFeWtSZUlmTW9rWTAzVEVKajkzX2VmWUxGeWtTYWpWQlpBcU1mOVlZbEdkWGFxanZWanJkZ1VicjFudVNpeHltbldzSzRYQmtscjZQUHZR?oc=5"
+    },
+    {
+      "id": "43f83e826cfad3f1",
       "theme": "Macro & Wall Street",
       "tagCls": "b-amber",
-      "title": "Wall Street : Jabil bondit, les indices hésitent avant la Fed - Le Revenu",
-      "excerpt": "Le S&P 500 et le Nasdaq progressent légèrement, tandis que le Dow Jones recule. Les craintes sur l'inflation et les taux freinent les marchés.",
-      "source": "Le Revenu",
-      "pubDate": "Wed, 16 Dec 2026 17:28:00 GMT",
-      "pubTs": 1797442080,
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVWVaOExRbHdXQXQ3RG4zb2JLbndSRGt2M1FGSUgzZk5rUkpHTW41YVloOENyUHNWRXFBT01FWkNvZDQ3UnZJeVJqSnlQank2dEE1UnpDWkJ0MmZxckRlb2hqZkUzOUNlZXZiRVhGZmZMUnRHMGpUODFwYzhjbHE3YU1JOEJWWV9DRG9MX0YxandxWkF1dzdMQXM1WjFOZEtTbTRzeVVvYlcxQmM?oc=5"
+      "title": "Bourse : L'Europe tente un sursaut après le rebond de Wall Street - BFM",
+      "excerpt": "Ce jeudi 17 décembre, le léger rebond du CAC 40 et sa sous-performance par rapport à l'Euro Stoxx ont été abordés par Jean-Louis Cussac, trader pour compte propre chez Perceval…",
+      "source": "BFM",
+      "pubDate": "Thu, 17 Dec 2026 08:48:22 GMT",
+      "pubTs": 1797497302,
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNUDJVRUVvVnpIbTZkdk5Na1JHS1RyR1BKeWtPZkFFNlFqMTJLRV81R1VvWlFMZG1mVk0ybzB6cW85MEJCVnhNVG9WeVB5aFZOMzQtRGNoM2p2cnUwMU4ybzNsRE5oQmRhYlFRM0pBX1dfbEo4SGU1NUt3anpSR28yWTFJVjBGTjFUYW10bFhXNklMR25yaS1rWGMtbmFEcmRXX3BYR1N6alBqcXZVSWh2bnNGZ25nTGFIRjhDbDlwZkxlS0N2ZzJzUDVkTmJNa2pHTlp6MHpGNE1CQkM0Q0dSR1lLendHTHhsc3E5cThORQ?oc=5"
+    },
+    {
+      "id": "f6bb266c178b1e36",
+      "theme": "Macro & Wall Street",
+      "tagCls": "b-amber",
+      "title": "CAC 40: La Bourse de Paris évolue en hausse dans le sillage de Wall Street et avant la BCE - ABC Bourse",
+      "excerpt": "La Bourse de Paris s'inscrit en hausse jeudi matin, au lendemain du rebond de Wall Street , porté par les valeurs technologiques, et avant la décision…",
+      "source": "ABC Bourse",
+      "pubDate": "Thu, 17 Dec 2026 08:13:03 GMT",
+      "pubTs": 1797495183,
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcEdyQVpvU1F2LUJ2a2QyYVVhOUM4UFdhemVjR183bG93U3FRTWF5cElSUmJRZ1pOZ2E1azhPbWJXUExBaF9JcG42cHp4b2xqUmpCUHpCYWVuenVSeEVYdDE0WUNSUmNZU0hwSWRrZUJiSGZGR0t1YXEzVlBXc2hsRFZHUDZUdVYxQ0ZENXZhUldhNFpQMlRIZ0xvU3VKUDFzTmFOc2MxaWV0LW4weVk2NkJvME5iTHJ6UHhlbg?oc=5"
+    },
+    {
+      "id": "9fee1d0bf7ce3d63",
+      "theme": "NVIDIA • IPO & IA",
+      "tagCls": "b-purple",
+      "title": "NVIDIA Cours Action NVDA, Cotation Bourse NASDAQ - Boursorama",
+      "excerpt": "Nvidia Corporation: Cours de bourse, graphiques, cotations, conseils boursiers, données financières, analyses et actualités en temps réel Action Nvidia Corporation | | |…",
+      "source": "Boursorama",
+      "pubDate": "Thu, 17 Dec 2026 07:41:43 GMT",
+      "pubTs": 1797493303,
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1FY3p6cDdaTUwxUFkxZjNJcjdVd1YtTnJocUg0eEJhYjBhTUNsemQtbWVaMFh3TVVKRFBuQ203c2ZyNzdDMVpoOXU2YXpTNjg?oc=5"
+    },
+    {
+      "id": "bac1643bcded093e",
+      "theme": "Microsoft, Amazon",
+      "tagCls": "b-blue",
+      "title": "Amazon et Microsoft vont rejoindre l’accord de la Maison Blanche sur l’IA - Anadolu Ajansı",
+      "excerpt": "Les deux groupes prendront les mêmes engagements que les entreprises signataires de l’accord conclu en septembre | Anadolu…",
+      "source": "Anadolu Ajansı",
+      "pubDate": "Thu, 17 Dec 2026 06:31:34 GMT",
+      "pubTs": 1797489094,
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeXB3UzJIMEVITlg4MG4tbnM5RjlEXy1fVHhmSFh3TFVPUktxT3JCYnZDekl3allObzZPeDdlZkdlSDB4VVkyaEpOcm45eFJHSmtfcmR5bnA4and2bWROWDZfR2R0eEpRNmUzR2c1YVQ3anJHT0U2N3BsLU40YmY4NVNPT0VMN3BuZF9uTEdxZzFVVWljWHFZSUIxX3o2clMxRlRlck9WYlV3MlVaZ1ZZZU9R?oc=5"
     },
     {
       "id": "c8e104dc06dbde0f",
@@ -204,11 +204,6 @@
     }
   ],
   "notifiedIds": [
-    "31259703cc24279a",
-    "e36c3df4725fc930",
-    "move_drop_NASDAQ:MSTR_20261206",
-    "move_drop_NASDAQ:AMD_20261206",
-    "move_drop_NASDAQ:NVDA_20261206",
     "ce7475a92bdd99a8",
     "a11c7023685cbee6",
     "9d627e6c1960075f",
@@ -353,6 +348,11 @@
     "move_jump_NASDAQ:QCOM_20261217",
     "move_drop_NASDAQ:MSTR_20261217",
     "2fc1ea6a8a878b60",
-    "76d3c0dbf35bb6fd"
+    "76d3c0dbf35bb6fd",
+    "4b6f24d7068cfb41",
+    "2c046d9e481efcd4",
+    "43f83e826cfad3f1",
+    "f6bb266c178b1e36",
+    "bac1643bcded093e"
   ]
 }
