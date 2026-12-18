@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T03:00:44Z",
+  "updatedAt": "2026-12-18T09:21:16Z",
   "upcomingEarnings": [
     {
       "id": "earn_NYSE:BLK_20270121",
@@ -126,6 +126,72 @@
   ],
   "items": [
     {
+      "id": "9b405fefb2a3c378",
+      "theme": "Macro & Wall Street",
+      "tagCls": "b-amber",
+      "title": "Les actions européennes stables après la décision de la BCE ; Novo Nordisk progresse - Zonebourse Suisse",
+      "excerpt": "Les actions européennes sont restées stables à l'ouverture vendredi, après le rebond de la séance précédente, les investisseurs digérant la décision de la Banque centrale européenne…",
+      "source": "Zonebourse Suisse",
+      "pubDate": "Fri, 18 Dec 2026 08:20:16 GMT",
+      "pubTs": 1797582016,
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNa2lfbml3Zng2TTBUZ0ZSNTUxRzRoZmMzTjFYdFlnYWw1N3ROVGd1RE1YY2F3TTQycGU1NDZYc28tTFRaSkExRmJXZnlvOW5YMHVuTngzOXVGR3F0OE9KU3B5US1iUHl1UXRtcC15dHBZN0hzd0xvbGFVWXNCd2pOeXhyV3R5UmlZaEJhLUVfY0szM2ZVanNfbVpSUXNEQjAzMWw5aGV3OWlsNER6R3hSRHd3U1U4dVM0Z3JuU0VWYlVmdUg2cmE4eTBNVEZjTU5CU3dub2JyYlI1dw?oc=5"
+    },
+    {
+      "id": "d3caa8a0b4707023",
+      "theme": "IPO & IA Mondiale",
+      "tagCls": "b-purple",
+      "title": "L’introduction en bourse de Svatantra Microfin, soutenue par Advent, entièrement souscrite lors de la dernière journée de souscription en Inde - Zonebourse Suisse",
+      "excerpt": "L’introduction en bourse de Svatantra Microfin, un prêteur non bancaire indien, d’un montant de 21,15 milliards de roupies , a été entièrement souscrite vendredi, lors de la…",
+      "source": "Zonebourse Suisse",
+      "pubDate": "Fri, 18 Dec 2026 07:55:17 GMT",
+      "pubTs": 1797580517,
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPN0F1SFh2WmRHa2lXek4yd1ZRRHdUeWx4aFNtdHBvcEQ3RS1pVEg4dGxHODdKMEhpQjJrT2l5NHdyQUdmdldNVGhFaHRkT3lUQlp1MDhMWDM2THBNdmkyNWZUQ21hSjNZbDVleUpmNTRKSHBUOHhQeHJ0b3FOeDdqTldCVzRoWGkwMENNb2RlSnota0VOcEYzZ0ZEQU44Vjd4QndnVG1RUmpoSU0xbjZKYURTQ08zV01pWThVOVNWRUhHcmYteHZkQVZ5NVdHR3dDTGFhbS00bGJZbVJJWWVwRUh2Z3QtUG1XWEQ1MUZB?oc=5"
+    },
+    {
+      "id": "9fee1d0bf7ce3d63",
+      "theme": "NVIDIA • IPO & IA",
+      "tagCls": "b-purple",
+      "title": "NVIDIA Cours Action NVDA, Cotation Bourse NASDAQ - Boursorama",
+      "excerpt": "Nvidia Corporation: Cours de bourse, graphiques, cotations, conseils boursiers, données financières, analyses et actualités en temps réel Action Nvidia Corporation | | |…",
+      "source": "Boursorama",
+      "pubDate": "Fri, 18 Dec 2026 06:21:54 GMT",
+      "pubTs": 1797574914,
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1FY3p6cDdaTUwxUFkxZjNJcjdVd1YtTnJocUg0eEJhYjBhTUNsemQtbWVaMFh3TVVKRFBuQ203c2ZyNzdDMVpoOXU2YXpTNjg?oc=5"
+    },
+    {
+      "id": "3abe43c4a75d45ee",
+      "theme": "Semi-conducteurs (TSMC / ASML)",
+      "tagCls": "b-blue",
+      "title": "Bourse : l’action ASML «redevient très attractive» selon Auris Gestion, le titan de la high-tech profite d’un monopole - Capital.fr",
+      "excerpt": "ASML, qui profite de positions concurrentielles enviables et notamment d’un monopole dans la lithographie EUV, profite d’une dynamique de forte croissance des profits. Et l’action…",
+      "source": "Capital.fr",
+      "pubDate": "Fri, 18 Dec 2026 06:00:00 GMT",
+      "pubTs": 1797573600,
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQbWszeXNEcnhZWjZVd3BxbDVJWGt3R2ZYVXA0RG1SRFh6U0hzeFVFUml2R1k5RnIxVkdpZ3g3dEpwMHZRQ1pEekhjMFpjakRWM2Y5SXlOR1F0OWxFQkdjbzhzSFlESXo5UTA0dm02Ml84bW41MXo0WEs4X3ZwUWUzelQ3dzhKVkprNjY5cEhVYmhNZzZ2bFR3MTNCRDFrVlUwbHBSeU1LdWh6SzlxSjctSWdyWC1YOG5Ib0h3RDl1RTBpd29ZaWV0bXRHMUU3V1ZiZEtOX3lmZkVkWm9xWEE1Ml92ZWhmUFFiUXdpd3NVS1hXdEZZ?oc=5"
+    },
+    {
+      "id": "5c4a8e4d78cfa2b4",
+      "theme": "Apple",
+      "tagCls": "b-blue",
+      "title": "OpenAI déploie ChatGPT sur Apple Watch avec les Dots - Brief IA",
+      "excerpt": "OpenAI déploie sa première application ChatGPT pour Apple Watch. Compatible avec watchOS 26 ou une version ultérieure, elle donne accès à votre…",
+      "source": "Brief IA",
+      "pubDate": "Fri, 18 Dec 2026 03:06:54 GMT",
+      "pubTs": 1797563214,
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTEh2Y0FSUDB0UFhVX0xSdVVNUnVyNE5IdGRyWG5IckM3a3lzU01rdS1rMWZuZ080anhJcWU5bk1NQTNKb0dkR0VpaUdmTlFtaVZZeTdYaHlIUl9WclJKT2Z0dWpmR1hOWU9MUG1HRlVLcm5OdG1PQXZhSXlEZjg4Si0zUFJEbXpTamZN?oc=5"
+    },
+    {
+      "id": "978cfbc86f52af7b",
+      "theme": "Macro & Wall Street",
+      "tagCls": "b-amber",
+      "title": "L'Europe attendue en légère hausse après le rally de la tech à Wall Street",
+      "excerpt": "Les marchés d'actions européens devraient ouvrir en hausse vendredi, soutenus par le rebond des indices à Wall Street . Les actions européennes…",
+      "source": "ABC Bourse",
+      "pubDate": "Fri, 18 Dec 2026 00:09:00 GMT",
+      "pubTs": 1797552540,
+      "link": "https://www.abcbourse.com/marches/l-europe-attendue-en-legere-hausse-apres-le-rally-de-la-tech-a-wall-street_707871"
+    },
+    {
       "id": "194f9d1195deaec8",
       "theme": "AMD",
       "tagCls": "b-purple",
@@ -135,80 +201,9 @@
       "pubDate": "Thu, 17 Dec 2026 22:00:07 GMT",
       "pubTs": 1797544807,
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVEtGV1NBZzBSTURfLTBlNi1DSDZZeGVLcEUtUl9YSmx0Ul9Ielh1VUF3M1FXcWR1OEVUOGNmVk5SRHNpaEpKdFhFZW5ubmY5VGlseWZqd2ZJY3ZrWmdDSTdsMTJXajdnNkdOcC1xck95cGdKVW1tT09jeTFhcDV3S1NUbUl2TTVWMGRqLWpBTnVGZ2VDTy1GZ0YwVFM?oc=5"
-    },
-    {
-      "id": "79a3cbd767d13ee0",
-      "theme": "Macro & Wall Street",
-      "tagCls": "b-amber",
-      "title": "Wall Street ouvre en forte hausse, la tech poursuit son rebond - Bourse Direct",
-      "excerpt": "Washington - La Bourse de New York évoluait en nette hausse jeudi, portée par une accélération des achats dans le secteur technologique. Les investisseurs scrutaient dans le même…",
-      "source": "Bourse Direct",
-      "pubDate": "Thu, 17 Dec 2026 21:12:00 GMT",
-      "pubTs": 1797541920,
-      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNQlBNb1NTNW0tY2xRTDhsSWNUMWNHVExnb054bUktOG1VeC1fYlIxZ1NWV1paS1d2ZzlrNm9nbktOZVkySUVPZ2dfRXlBUjBGM3UtTHo2U3ZFd3dKNFRXS3RwOVh5RDNTak9HTldXMTdjdGdfalkzamRuNUlnMW55Rk1KQmxCS2tSdjdRYUF6aC1JM2JkaFB6SzdzelRoZ1BxLUVQU2FsLUFqRjR3X2VrRUpYbmxLSkM5S3Y0ZWdpU0pOdUh4cmZYYkktMmJyT09Gb2FVQzNuY0VLbDlSTC1tSl9kVjNFNWtkeDNSQWdtaktBb2QtblplN3dHNA?oc=5"
-    },
-    {
-      "id": "0fe20fcb97f59d5e",
-      "theme": "Semi-conducteurs (TSMC / ASML)",
-      "tagCls": "b-blue",
-      "title": "TSMC prévoit une usine en 2 nm au Texas, avec 22,6 milliards de dollars d’investissement - Pause Hardware",
-      "excerpt": "Le fabricant taïwanais de semi-conducteurs Taiwan Semiconductor Manufacturing Company a confirmé jeudi qu’il investirait 22,6 milliards de dollars dans une nouvelle usine située…",
-      "source": "Pause Hardware",
-      "pubDate": "Thu, 17 Dec 2026 19:14:12 GMT",
-      "pubTs": 1797534852,
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1VZ2hKeWRxN0syM2poTXBzVWwzMC1WdUd2Y1B2VjVDeE9wenRuYlV3OE5IZnh2UnF1NzZScFN2YnlBNGRFZXFjaGU3MGdHNC16WnBoSkhwM3VPbDVTM0liejRWcGtaUQ?oc=5"
-    },
-    {
-      "id": "bd5147e1696ad8a2",
-      "theme": "Macro & Wall Street",
-      "tagCls": "b-amber",
-      "title": "Décision de la BCE: comme prévu et bon pour les obligations européennes - allnews.ch",
-      "excerpt": "",
-      "source": "allnews.ch",
-      "pubDate": "Thu, 17 Dec 2026 18:02:35 GMT",
-      "pubTs": 1797530555,
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOcDFJbEFSODlhYlJ3aW1pajk3OXB4cmE2M3k4emtxZDI0TFNtc2hHdUhlbHZIckdlamlocjhqQWhwZjd3clRsQUVreUFWYk1rajZxbG9qSFI0YkZvdllET3hnYkNFamc0WFRxRVZqalpnaEFBMTFFTWk4OTEzVkZMUnVzY19MSFRLMWRqNkd3YVFHN3FubjJhNEc1WGFjU1pXcDlQeXEwcmx5YlJ2SHhwemdKYzhha3VvZkdBdjdxQURLVU8zVmxob1Rn?oc=5"
-    },
-    {
-      "id": "5b247d3b10640d7f",
-      "theme": "IPO & IA Mondiale",
-      "tagCls": "b-purple",
-      "title": "Un bond de l'action de 80% en trois semaines… Après des débuts en dents de scie, Anthropic s'envole à Wall Street, ses revenus pourraient atteindre 1.000 milliards de dollars en 2031 (mais cette hyper-croissance aura un prix) - BFM Bourse",
-      "excerpt": "",
-      "source": "BFM Bourse",
-      "pubDate": "Thu, 17 Dec 2026 17:23:18 GMT",
-      "pubTs": 1797528198,
-      "link": "https://news.google.com/rss/articles/CBMioANBVV95cUxOWlJ0SlhoTjgyVlJIWTNZOTc4U1pGdjhQUkxzb0l2WXNRZ09QaXFGY3ZKQS1LTzN4WkFYTzhVeldCdlB0T2hBSmZDM1pDMm9UMTR4RXBzZGVneWo5ZVZ2cUs4TzZxR1VXSWhtSUxFOE1FeU1ucU9tTEo3cjNTRXItd3Q4aDJlM0dRaXZiRFl2Vkpza1J2ZEJpVGFtSEZPQzR4alVBQ3B5bXh3UzNyaVFhRGVyVTVzcFlCT3l2c0Jla1EwaUJBVTFWblhtNjNjOXdDMVIwdlQzWWF4NUJSWlE3bXlVOHhEQi1OXzduOGxlaC1ZcU9qY2s0bndENFhpZXBENlVwaVB1eHhoYk5HTU9neUNycGg1Ykd6MlpsNjFsNEdldDJqSkJvTW53QjFURk80aG5sakhWUXZLc0lDT2xIcjhQMjFnQ2RiSWgyYkp2SDZ6WFBPSlZzMnNtRTlnMnc0X0VHZmplYnpBLS1TdFFCU0dESkEyMV85VnFZdEtjenhxblROTjc4QWM3WGIyS0lXQ1ZrZHBfdzJKaGxCcWo0VA?oc=5"
-    },
-    {
-      "id": "dc1b6a5992ad1e47",
-      "theme": "Microsoft",
-      "tagCls": "b-blue",
-      "title": "Microsoft et Bosch étendent leur partenariat dans l’IA pour intégrer un assistant conversationnel aux fonctions des véhicules - Zonebourse Suisse",
-      "excerpt": "Microsoft et Bosch renforcent leur collaboration afin de développer un assistant embarqué dopé à l’intelligence artificielle , reliant les interactions vocales aux fonctions du…",
-      "source": "Zonebourse Suisse",
-      "pubDate": "Thu, 17 Dec 2026 13:44:57 GMT",
-      "pubTs": 1797515097,
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNQW5jVkNweEhIZ0VuMkdtUXpwS2VIbDhVam9sMEpDek9XYWhnbDcySmlheFJYYUxiTklmRnJKbnl0WVpDZWc3VWNiazVqbXlLcVFpT1JQbFZ4enZDMVQtcXdpamdOSTNJclNLb3RLRF94TjZ1dXZQTjVOdFkzemUwYjBnSEJzVkszVk5ZbUZyYkVzSzlTQW1ZYmcyajgxaUlhYVduQUJaRFhINmtSQkZza3JjMWdpc21ac1VoRnNmQi1vSThNc2xzWkhvdlJhcmFNVFNZX1RnU2xIYUVGNHlCZjBpbFUwODJEdUNJbFNVcw?oc=5"
-    },
-    {
-      "id": "27a06c9ec5fd1bc8",
-      "theme": "NVIDIA",
-      "tagCls": "b-purple",
-      "title": "Prévisions pour l’action CoreWeave en 2027 : le néocloud soutenu par Nvidia rebondira-t-il ? - Invezz",
-      "excerpt": "Le marché des infrastructures IA spécialisées traverse une zone de turbulences sévère. Les déclarations d'Elon Musk ce week-end ont déclenché un net mouvement vendeur sur les…",
-      "source": "Invezz",
-      "pubDate": "Thu, 17 Dec 2026 13:15:00 GMT",
-      "pubTs": 1797513300,
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbXNFMVl3eHRvU0Vrc19uak9qOW4tM3RlZVJqMDd6aU05czVvanZ5amhpYnRDamMtVzdaSGUzQWd2TnFVX3JBZHZuSTRfUjdtSzdnY3BvQ0M2VVN5SnF5TkwwLWF5U084TGhETXA4cXdsdWtqZFBZNVRiT0ticE54N25jTFREZkxhSHhOT3ZVNXNMeWMxWGVkQzVZUUZoc1NCS21hUFp3OVYwNWpVWlRpVkktcDFJeXg4MHpnaDZuTjVyNTV5TnUxYkNFdWM?oc=5"
     }
   ],
   "notifiedIds": [
-    "5addfb78bed38ffb",
-    "8b573f264dc05c1e",
-    "491da4c8e5360e14",
-    "f63f8daf7a03087a",
-    "36441ff4cb77ba4c",
     "move_drop_NASDAQ:NVDA_20261208",
     "ca66a30748658706",
     "0fc6623558469548",
@@ -353,6 +348,11 @@
     "move_jump_NASDAQ:AMD_20261218",
     "move_jump_NASDAQ:MSTR_20261218",
     "0fe20fcb97f59d5e",
-    "dc1b6a5992ad1e47"
+    "dc1b6a5992ad1e47",
+    "9b405fefb2a3c378",
+    "d3caa8a0b4707023",
+    "3abe43c4a75d45ee",
+    "5c4a8e4d78cfa2b4",
+    "978cfbc86f52af7b"
   ]
 }
