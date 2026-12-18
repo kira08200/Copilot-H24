@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T15:51:37Z",
+  "updatedAt": "2026-12-18T23:39:31Z",
   "upcomingEarnings": [
     {
       "id": "earn_NYSE:BLK_20270121",
@@ -95,48 +95,37 @@
   "majorMoves": [],
   "items": [
     {
-      "id": "bf99d153221371e4",
-      "theme": "Macro & Wall Street",
-      "tagCls": "b-amber",
-      "title": "Wall Street ouvre en petite hausse, Micron dans le viseur - Bourse Direct",
-      "excerpt": "Les principaux indices de Wall Street progressaient vendredi, soutenus par les gains des valeurs de consommation discrétionnaire et des titres financiers, tandis que l’avertissement de…",
-      "source": "Bourse Direct",
-      "pubDate": "Fri, 18 Dec 2026 15:27:00 GMT",
-      "pubTs": 1797607620,
-      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOOTh5Mk9mandCWVVqT3ZfbVc3TXZkYjJhRjdUZHBhbjhoSHJjeW53QjJUYkFnQWZqTlJhTXpLTU9vNFZNS296bVpSc0hIZGlhR05OTHJIMU5USXdPWjdqVWhDR1d0QVZBTU1hR2VCdjZTQ0RyWFVROHA1TE05ZDFCTXh3dXhJTVJCblRBQl9ITFpJVmc2VzFDZW1JUUswOUEzUTFXZ0Uwc0hrTjFKcTZWd0lOMjM4bG1TN21rR3ZaODJnWWFRMnRvNmY5c0VsbklQM0dLeEVNa3VDYUc4SGtZZkRoLWNra3NXeVRiOEIxVnVXcnU4?oc=5"
-    },
-    {
-      "id": "82100696fc0ac471",
-      "theme": "Macro & Wall Street",
-      "tagCls": "b-amber",
-      "title": "Bourse: Wall Street marque une pause et la tech perd son élan - Les Affaires",
-      "excerpt": "18 décembre (Reuters) - La Bourse de New York a ouvert en légère hausse vendredi, bien que les valeurs technologiques marquent une pause au lendemain d'un rebond impulsé par les…",
-      "source": "Les Affaires",
-      "pubDate": "Fri, 18 Dec 2026 15:09:13 GMT",
-      "pubTs": 1797606553,
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaXJSV2JZcGowblRWSGs5aG9qU1JOeGg1and4Vm5rUWxnVl9vaXF4RmpmV1NjX3RMaV85VXRoU3h3OUxXNXU5M3NNY3dySllkNG1idGFVelRkZGVINUw3WWczVU5TWjBQRG5ybWhMSzVYOFBiMVdzdWEyRUl4eGpibF9UZjUwU0R5R0dFQm1hLUZuVW16V3ZfUFk2TXhGUTQ?oc=5"
-    },
-    {
-      "id": "1d060943d4e9df37",
+      "id": "62ef0b011387bfc4",
       "theme": "IPO & IA Mondiale",
       "tagCls": "b-purple",
-      "title": "Anthropic entre au Nasdaq 100 ce lundi, « une étape importante dans l'histoire de l'investissement dans l'IA - Les Echos",
-      "excerpt": "Anthropic doit intégrer le Nasdaq 100 le 21 décembre, un mois après son introduction en Bourse le 19 novembre, selon une analyse publiée…",
-      "source": "Les Echos",
-      "pubDate": "Fri, 18 Dec 2026 14:55:15 GMT",
-      "pubTs": 1797605715,
-      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQX0xQc2p4SHdtbzdBcndJUVlHa1l1X1hrdm1ydHpEcUx5cmxjdVl5TVE3V2FPSFhaRjVySVJvaXVfNjlJRkE1UWZncWRuZjZoM1RBR1cxSTJENW4xdkdiclMtaEFHLWFLX3dIdDFPRHg2UkQtYmVzSHNkMTAxTVh0dldwakFzbnZ6dzlXcFAtYnpDTHlFVWlESEFCX1RNZFZKMFFfR0YtSC05dTdERTlnRTgtRGNVV09jY3V3RUQwWTRTdFNDcURJamVXVnJNd3hwQzI3Z1FJQXM5VFZicnJpRk9ka3pPU1o4WVk5bjhtaGdwSm10Z1ZxVGE4SU00c0VzSUpn?oc=5"
+      "title": "Anthropic bondit de 13 % à un niveau record, tandis que Wall Street prolonge son rallye de trois jours | Clôture - Zonebourse Suisse",
+      "excerpt": "Couverture complète de la clôture des marchés américains sur Bloomberg Television, Bloomberg Radio et YouTube, avec Romaine Bostick, Alexis Christoforous et Tim Stenovec.",
+      "source": "Zonebourse Suisse",
+      "pubDate": "Fri, 18 Dec 2026 22:37:03 GMT",
+      "pubTs": 1797633423,
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQS3BZU1NXSEhDcGUwVjdwekwzdTdlS2dxMTljNHMwd0lrMVp0cGIwUUhPa0VSODZjcDVMMm5LYVZ1ZnpaMmRFVzl6QWIzQTV4ckhEZFlNUkk2NGtldVJ5dnhiMjdtNDBEWUNNOFNHX0c1bU9zQy1vTGtKVTlDd1h0VGY0ZjdITEZlcnFmYUJuclh4aWZaeDZBZHJqYzdleXFhVjFmS0d3bG5GY2x0V0VpWUNfYnFMY1JLZEhPT1M2bkM2LWxwN01ucjFRenNoTnUtNkFWLXl2aEFlUGRxVUxTamJmQnZvb0ZkdWNVaXRn?oc=5"
     },
     {
-      "id": "79ab9afcbe242ddb",
-      "theme": "Apple",
-      "tagCls": "b-blue",
-      "title": "OpenAI réserve ChatGPT sur Apple Watch aux Dots - Brief IA",
-      "excerpt": "L'appli ChatGPT pour Apple Watch, lancée le 17 décembre, sert seulement à joindre votre dot. Elle est réservée aux majeurs abonnés à Plus, Pro ou Business.",
-      "source": "Brief IA",
-      "pubDate": "Fri, 18 Dec 2026 13:14:59 GMT",
-      "pubTs": 1797599699,
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZWJmQ2dxTEhpaWYzUGRrNUVkQkktVGgxQkp3WU1YYXVKYUJkaXZ3d1RRZ3hkc0tFMmFyZjRTcENoQXZBOUxINVZpeG54UG5sNldueVpObXFCUlBPQVpSQkVnbEk5QldnakdEak5mNGJlLXBPOHNpcXdubHF6a21LdVZ5TEE?oc=5"
+      "id": "90670aa82948dbec",
+      "theme": "IPO & IA Mondiale",
+      "tagCls": "b-purple",
+      "title": "Diagonal Therapeutics dépose une demande d'introduction en Bourse aux États-Unis, s'ajoutant à la vague d'intr - Boursorama",
+      "excerpt": "Diagonal Therapeutics, une société biopharmaceutique au stade clinique, a déposé vendredi une demande d’introduction en bourse aux États-Unis, rejoignant le flux régulier…",
+      "source": "Boursorama",
+      "pubDate": "Fri, 18 Dec 2026 22:29:06 GMT",
+      "pubTs": 1797632946,
+      "link": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxNcjZMYlhTX282ZHQ0dnNTN2lPLV9NaWZIeG9NN2dpQjFBdEt4SEtGN3NXNGlSSVI4Nk9QSXRqaXp6c2Vrdk41MkF3eXhWdWZib2pNU3ZleEVhOWxUcVZxNzlLN2hvcE04cnZFY1NUTEFEMEMxdTZDemNreVhQTzByUkNJZ3RhelFJUV9SY2hoMlI2RFZ4YWd5cHBKR3FEUy1pXzBwNDh4UjFfdjBUVDBXZnFLM2ZvUElJbVNyc0dPQzZnOGs1OEM2ZzIyMGFCaXM5UVZTNWpRSGNlZmpMd0pLTTZJNzFIRkJacTNwSTJOWTcyeUlzOFVTMEIyZl9heG42Tk1iQmVrM2JHWGJyZmQ1RGpqakl5d2RiaHpILTVoeFF5SlFic0Z0VTROY3dLQ0ExakVUd3VfbWx5T3F2Ylg4S0pBc3NUMnZSdFoxYklDSTROcDQ3dXVMS25yOWtoaXPSAeQCQVVfeXFMT1czc0VvYjI1U0ZNQ3ZTVXFBbGJOWmpZQ0RpOThWaDdTU0Q3T24wdWp3SUVZSVlndGpPT0daanpiVzBIbFFkczg0b09QZU9haW9yOTdqcGVBcDlHTVozcUtJVG1henVJMTlfUTMyQVZHSDBvUUNJRmVWSGR3dkY5c1VfRDkwc3hQY3FGUXNjQlZFaXFOaFk4Q1g1LXFPeTNIOE8yTV9kOVB2aUdXNmpkaTVMVDg2bUZEeW8xY0d6TUlqcXFvQnFzVmlBcHI0ZkZhRURlVzFMZzNMYTFPMnRpV2dyUmppOVhnYUFmM2t4Q1Npbk9IMV9heXB3am5zZVZhaUhyQ3dsM2pzSDRwOHdlaHUzU2pSVlZuR3ViLU5LOXliVjR2cGl4eGVxRTdlNXdJQ3FCc00wRGZiYk9ZaDlpeXQzLWFkRXp2eE1YYlBkWndCV2lwVWIwNWVBZnVjX0NvVnVDbC0?oc=5"
+    },
+    {
+      "id": "13bb6c6a5beb5c8a",
+      "theme": "Macro & Wall Street",
+      "tagCls": "b-amber",
+      "title": "Bourse: Wall Street clôture en hausse malgré le repli de Micron - Les Affaires",
+      "excerpt": "La Bourse de New York a clôturé en hausse vendredi, conservant sa dynamique haussière des derniers jours, et ce malgré les prévisions jugées décevantes du spécialiste des puces…",
+      "source": "Les Affaires",
+      "pubDate": "Fri, 18 Dec 2026 21:56:14 GMT",
+      "pubTs": 1797630974,
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaXJSV2JZcGowblRWSGs5aG9qU1JOeGg1and4Vm5rUWxnVl9vaXF4RmpmV1NjX3RMaV85VXRoU3h3OUxXNXU5M3NNY3dySllkNG1idGFVelRkZGVINUw3WWczVU5TWjBQRG5ybWhMSzVYOFBiMVdzdWEyRUl4eGpibF9UZjUwU0R5R0dFQm1hLUZuVW16V3ZfUFk2TXhGUTQ?oc=5"
     },
     {
       "id": "6210dbbf5e9a4325",
@@ -145,40 +134,45 @@
       "title": "Bing dépasse les 1 milliard d’utilisateurs par mois selon Microsoft, merci l’IA - PhonAndroid",
       "excerpt": "C'est l'heure du bilan de fin d'année pour Microsoft, qui se félicite d'avoir atteint le palier des 1 milliard d'utilisateurs mensuels pour Bing.",
       "source": "PhonAndroid",
-      "pubDate": "Fri, 18 Dec 2026 10:02:47 GMT",
-      "pubTs": 1797588167,
+      "pubDate": "Fri, 18 Dec 2026 10:58:00 GMT",
+      "pubTs": 1797591480,
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaEJpUmd5ZWRfd19DRlR6ejhkYUNrSGdtemZEc290alZPMVQwOFU0SUxVQ2VLMl9pM1BLY0NSc2tMU0RnaG1NOUM4dEc0YVljVS1sQ1ctQUlRQVdyOUFSVTBhTm01Y0M3UkszS0VPak5QeEg2eTV6ei16R1JMV1ozRHZRelZSTjhJZEwxOUJxTkdIMVJSRzdPVDFuRk1qMk9iSGdwalRNQm1xazE4RGc?oc=5"
     },
     {
-      "id": "05244586c37ee7b1",
-      "theme": "NVIDIA",
+      "id": "22d639989256270d",
+      "theme": "Macro & Wall Street",
       "tagCls": "b-amber",
-      "title": "Wall Street : le Nasdaq bondit de 4,14 %, Nvidia s'envole - Le Revenu",
-      "excerpt": "Les indices américains signent une forte hausse, tirés par Nvidia et les semi-conducteurs. Anthropic atteint un nouveau record avant les résultats de Micron.",
-      "source": "Le Revenu",
-      "pubDate": "Fri, 18 Dec 2026 09:14:00 GMT",
-      "pubTs": 1797585240,
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObmh4bGZqZk0zQUZnWTlxMlNlZzRSNGRDNVlmMEstcVk2VEl0YnFjWmZsNXpEY0luVkQ1Tk1lWHktMHR4ZU9hRWE0YUw3OWphY3VPdlM4bXRmeE5LVXg3R2JwcWloejhMd3liWTVpQ2JkcVNzQ1d5SzIyejE2SmxRRWQ1OG1haW9KdWJjb3ZoVFkwNFBXaGJOOFJvNjVzNmVlZFhTRklDVE80U2dO?oc=5"
+      "title": "En Europe, la crainte d'une inflation persistante malgré la baisse des cours du pétrole",
+      "excerpt": "La BCE a procédé jeudi à une nouvelle hausse de ses taux directeurs, à 2,75 %, la troisième consécutive en 2026, affirmant craindre un rebond d'inflation plus important que prévu…",
+      "source": "France 24",
+      "pubDate": "Fri, 18 Dec 2026 10:22:00 GMT",
+      "pubTs": 1797589320,
+      "link": "https://www.france24.com/fr/%C3%A9co-tech/20261218-en-europe-la-crainte-d-une-inflation-persistante-malgr%C3%A9-la-baisse-des-cours-du-p%C3%A9trole"
     },
     {
-      "id": "d3caa8a0b4707023",
+      "id": "3626e0af9a283b71",
       "theme": "IPO & IA Mondiale",
       "tagCls": "b-purple",
-      "title": "L’introduction en bourse de Svatantra Microfin, soutenue par Advent, entièrement souscrite lors de la dernière journée de souscription en Inde - Zonebourse Suisse",
-      "excerpt": "L’introduction en bourse de Svatantra Microfin, un prêteur non bancaire indien, d’un montant de 21,15 milliards de roupies , a été entièrement souscrite vendredi, lors de la…",
-      "source": "Zonebourse Suisse",
-      "pubDate": "Fri, 18 Dec 2026 07:55:17 GMT",
-      "pubTs": 1797580517,
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPN0F1SFh2WmRHa2lXek4yd1ZRRHdUeWx4aFNtdHBvcEQ3RS1pVEg4dGxHODdKMEhpQjJrT2l5NHdyQUdmdldNVGhFaHRkT3lUQlp1MDhMWDM2THBNdmkyNWZUQ21hSjNZbDVleUpmNTRKSHBUOHhQeHJ0b3FOeDdqTldCVzRoWGkwMENNb2RlSnota0VOcEYzZ0ZEQU44Vjd4QndnVG1RUmpoSU0xbjZKYURTQ08zV01pWThVOVNWRUhHcmYteHZkQVZ5NVdHR3dDTGFhbS00bGJZbVJJWWVwRUh2Z3QtUG1XWEQ1MUZB?oc=5"
+      "title": "OpenAI envisage une introduction en Bourse au printemps 2027 - Le Revenu",
+      "excerpt": "Certains dirigeants d'OpenAI ont discuté d'un dépôt public S-1 fin février pour une introduction en bourse au printemps 2027, après un dépôt confidentiel…",
+      "source": "Le Revenu",
+      "pubDate": "Fri, 18 Dec 2026 10:02:00 GMT",
+      "pubTs": 1797588120,
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWXgzaWk5aGNRUjhJUWFUaVN0S1EzOTVfWUQtZWJ4a2h0aUJQaVhRYmd2Wl9PenFyb2tSZlZDbks4c1FIaGMweWJtWVdldlN6NXNVSm5ORERVazFFZmZ0cUx0eFcwUXl3LVh6NXhvSTJFaF9EMVFWMGxtbFZacklldVVlYktieVhqMnFzcDlwVUtOWTQyR1gxSFZfRXB4WUwxZVFHMWJBbDhXb3haX3JIUF9XaXlua2VMOTZz?oc=5"
+    },
+    {
+      "id": "30e47ddf3117f330",
+      "theme": "NVIDIA",
+      "tagCls": "b-purple",
+      "title": "Nvidia joue gros ce mercredi, Trump presse la Fed de baisser ses taux, Nexans plonge après l'annonce d'un deal de plusieurs milliards - Les Echos",
+      "excerpt": "Le géant des puces derrière la révolution de l'intelligence artificielle doit déposer ce mercredi un rapport trimestriel, sous peine de compromettre son accès aux marchés de…",
+      "source": "Les Echos",
+      "pubDate": "Wed, 09 Dec 2026 08:00:00 GMT",
+      "pubTs": 1796803200,
+      "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOVWVSMjB0Y0t1S0NqcUt4bEhYODJqeFp2THZqWWk2dFRSUDJIMTRhWVpGU0NVMVBTSnBOaXRna3NUb3FNdlFvZDNCQlpqRDBQOTNMUjhCeTdRMTZFclNnaHRYRXMxODRhTkxDa2pRTV8yeGZrbGVjYTFZSXVfUEJManhwZl9BblpibFJIb2tHME1mcmMzRGI2dFlnSG8xYUFKcWE2RjZKc29QTENZYzZuVVRXVUcwbUF1ZGFvWEZhMllyMnhrcVk2QkQtVFcxWDZTLXN5cmIxb0NUdkM4NTBaZS1UNjA3LU5qYWl5cFVuRE1VMXllXzFvU1huWnViWEZ3dFVEcnM1dXdZWGpLRERkcW5xVmQzNFFPU1lrelFKd2wtdllzeEdn?oc=5"
     }
   ],
   "notifiedIds": [
-    "0b3442fc616a3231",
-    "99c1ebfbb8439d65",
-    "05a5ac04f3f6e1c0",
-    "bb40b9558f3bd7fc",
-    "a06234ae163883d3",
-    "ab090eb16d3f1e00",
     "c3cc3196c33b74ea",
     "a254b5d39aabbc67",
     "39c80ad28966a601",
@@ -322,6 +316,12 @@
     "1d060943d4e9df37",
     "79ab9afcbe242ddb",
     "6210dbbf5e9a4325",
-    "05244586c37ee7b1"
+    "05244586c37ee7b1",
+    "62ef0b011387bfc4",
+    "90670aa82948dbec",
+    "13bb6c6a5beb5c8a",
+    "22d639989256270d",
+    "3626e0af9a283b71",
+    "30e47ddf3117f330"
   ]
 }
