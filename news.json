@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T23:54:10Z",
+  "updatedAt": "2026-12-18T03:00:44Z",
   "upcomingEarnings": [
     {
       "id": "earn_NYSE:BLK_20270121",
@@ -94,7 +94,7 @@
   ],
   "majorMoves": [
     {
-      "id": "move_jump_NASDAQ:NVDA_20261217",
+      "id": "move_jump_NASDAQ:NVDA_20261218",
       "tv": "NASDAQ:NVDA",
       "name": "NVIDIA",
       "weight": "13,0 %",
@@ -104,7 +104,7 @@
       "kind": "jump"
     },
     {
-      "id": "move_jump_NASDAQ:AMD_20261217",
+      "id": "move_jump_NASDAQ:AMD_20261218",
       "tv": "NASDAQ:AMD",
       "name": "AMD",
       "weight": "18,4 %",
@@ -114,7 +114,7 @@
       "kind": "jump"
     },
     {
-      "id": "move_jump_NASDAQ:MSTR_20261217",
+      "id": "move_jump_NASDAQ:MSTR_20261218",
       "tv": "NASDAQ:MSTR",
       "name": "Strategy A",
       "weight": "2,0 %",
@@ -125,17 +125,6 @@
     }
   ],
   "items": [
-    {
-      "id": "122ddddf7bb18ca9",
-      "theme": "IPO & IA Mondiale",
-      "tagCls": "b-purple",
-      "title": "Le butin record de 8 milliards de dollars des hackers nord-coréens, les IPO de l’IA pourraient toucher la crypto : Asia Express - TradingView",
-      "excerpt": "Nous générons pour vous un résumé de l’article grâce à une IA et nous le vérifions afin de nous assurer qu’il n’y ait aucune erreur, pour garantir l’authenticité de l’info. Un…",
-      "source": "TradingView",
-      "pubDate": "Thu, 17 Dec 2026 22:02:28 GMT",
-      "pubTs": 1797544948,
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1sbjdSWmpwVndlcTIwaV9GdUZ1blk5REpaMW0xNkcyazhZRVRxM2I4RVZ6VTNkbmJMVFNlLVR2bnFHVVUzQVh1bmNxNDk0Mk0tM2JEMExzRDBvb1ZieWRBT1lBbWNqeXF0Zk9EdS05cw?oc=5"
-    },
     {
       "id": "194f9d1195deaec8",
       "theme": "AMD",
@@ -159,10 +148,10 @@
       "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNQlBNb1NTNW0tY2xRTDhsSWNUMWNHVExnb054bUktOG1VeC1fYlIxZ1NWV1paS1d2ZzlrNm9nbktOZVkySUVPZ2dfRXlBUjBGM3UtTHo2U3ZFd3dKNFRXS3RwOVh5RDNTak9HTldXMTdjdGdfalkzamRuNUlnMW55Rk1KQmxCS2tSdjdRYUF6aC1JM2JkaFB6SzdzelRoZ1BxLUVQU2FsLUFqRjR3X2VrRUpYbmxLSkM5S3Y0ZWdpU0pOdUh4cmZYYkktMmJyT09Gb2FVQzNuY0VLbDlSTC1tSl9kVjNFNWtkeDNSQWdtaktBb2QtblplN3dHNA?oc=5"
     },
     {
-      "id": "f7256528ca41be9e",
+      "id": "0fe20fcb97f59d5e",
       "theme": "Semi-conducteurs (TSMC / ASML)",
       "tagCls": "b-blue",
-      "title": "TSMC choisit le Texas pour une usine en 2 nm à 22,6 milliards de dollars d’investissement - Pause Hardware",
+      "title": "TSMC prévoit une usine en 2 nm au Texas, avec 22,6 milliards de dollars d’investissement - Pause Hardware",
       "excerpt": "Le fabricant taïwanais de semi-conducteurs Taiwan Semiconductor Manufacturing Company a confirmé jeudi qu’il investirait 22,6 milliards de dollars dans une nouvelle usine située…",
       "source": "Pause Hardware",
       "pubDate": "Thu, 17 Dec 2026 19:14:12 GMT",
@@ -192,6 +181,17 @@
       "link": "https://news.google.com/rss/articles/CBMioANBVV95cUxOWlJ0SlhoTjgyVlJIWTNZOTc4U1pGdjhQUkxzb0l2WXNRZ09QaXFGY3ZKQS1LTzN4WkFYTzhVeldCdlB0T2hBSmZDM1pDMm9UMTR4RXBzZGVneWo5ZVZ2cUs4TzZxR1VXSWhtSUxFOE1FeU1ucU9tTEo3cjNTRXItd3Q4aDJlM0dRaXZiRFl2Vkpza1J2ZEJpVGFtSEZPQzR4alVBQ3B5bXh3UzNyaVFhRGVyVTVzcFlCT3l2c0Jla1EwaUJBVTFWblhtNjNjOXdDMVIwdlQzWWF4NUJSWlE3bXlVOHhEQi1OXzduOGxlaC1ZcU9qY2s0bndENFhpZXBENlVwaVB1eHhoYk5HTU9neUNycGg1Ykd6MlpsNjFsNEdldDJqSkJvTW53QjFURk80aG5sakhWUXZLc0lDT2xIcjhQMjFnQ2RiSWgyYkp2SDZ6WFBPSlZzMnNtRTlnMnc0X0VHZmplYnpBLS1TdFFCU0dESkEyMV85VnFZdEtjenhxblROTjc4QWM3WGIyS0lXQ1ZrZHBfdzJKaGxCcWo0VA?oc=5"
     },
     {
+      "id": "dc1b6a5992ad1e47",
+      "theme": "Microsoft",
+      "tagCls": "b-blue",
+      "title": "Microsoft et Bosch étendent leur partenariat dans l’IA pour intégrer un assistant conversationnel aux fonctions des véhicules - Zonebourse Suisse",
+      "excerpt": "Microsoft et Bosch renforcent leur collaboration afin de développer un assistant embarqué dopé à l’intelligence artificielle , reliant les interactions vocales aux fonctions du…",
+      "source": "Zonebourse Suisse",
+      "pubDate": "Thu, 17 Dec 2026 13:44:57 GMT",
+      "pubTs": 1797515097,
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNQW5jVkNweEhIZ0VuMkdtUXpwS2VIbDhVam9sMEpDek9XYWhnbDcySmlheFJYYUxiTklmRnJKbnl0WVpDZWc3VWNiazVqbXlLcVFpT1JQbFZ4enZDMVQtcXdpamdOSTNJclNLb3RLRF94TjZ1dXZQTjVOdFkzemUwYjBnSEJzVkszVk5ZbUZyYkVzSzlTQW1ZYmcyajgxaUlhYVduQUJaRFhINmtSQkZza3JjMWdpc21ac1VoRnNmQi1vSThNc2xzWkhvdlJhcmFNVFNZX1RnU2xIYUVGNHlCZjBpbFUwODJEdUNJbFNVcw?oc=5"
+    },
+    {
       "id": "27a06c9ec5fd1bc8",
       "theme": "NVIDIA",
       "tagCls": "b-purple",
@@ -204,11 +204,6 @@
     }
   ],
   "notifiedIds": [
-    "move_drop_NASDAQ:NVDA_20261207",
-    "28f035b7330e5726",
-    "e4084f32d212eb5c",
-    "72210af7d2b67288",
-    "b9ee74de171cd710",
     "5addfb78bed38ffb",
     "8b573f264dc05c1e",
     "491da4c8e5360e14",
@@ -353,6 +348,11 @@
     "5b247d3b10640d7f",
     "122ddddf7bb18ca9",
     "194f9d1195deaec8",
-    "27a06c9ec5fd1bc8"
+    "27a06c9ec5fd1bc8",
+    "move_jump_NASDAQ:NVDA_20261218",
+    "move_jump_NASDAQ:AMD_20261218",
+    "move_jump_NASDAQ:MSTR_20261218",
+    "0fe20fcb97f59d5e",
+    "dc1b6a5992ad1e47"
   ]
 }
