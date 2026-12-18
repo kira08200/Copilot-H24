@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T09:21:16Z",
+  "updatedAt": "2026-12-18T15:51:37Z",
   "upcomingEarnings": [
     {
       "id": "earn_NYSE:BLK_20270121",
@@ -8,7 +8,7 @@
       "weight": "3,9 %",
       "timestamp": 1800532800,
       "dateStr": "21/01/2027",
-      "daysLeft": 34
+      "daysLeft": 33
     },
     {
       "id": "earn_NASDAQ:MSFT_20270126",
@@ -17,7 +17,7 @@
       "weight": "2,7 %",
       "timestamp": 1800964800,
       "dateStr": "26/01/2027",
-      "daysLeft": 39
+      "daysLeft": 38
     },
     {
       "id": "earn_NASDAQ:AMD_20270202",
@@ -26,7 +26,7 @@
       "weight": "18,4 %",
       "timestamp": 1801569600,
       "dateStr": "02/02/2027",
-      "daysLeft": 46
+      "daysLeft": 45
     },
     {
       "id": "earn_NASDAQ:GOOGL_20270202",
@@ -35,7 +35,7 @@
       "weight": "0,1 %",
       "timestamp": 1801569600,
       "dateStr": "02/02/2027",
-      "daysLeft": 46
+      "daysLeft": 45
     },
     {
       "id": "earn_NASDAQ:QCOM_20270203",
@@ -44,7 +44,7 @@
       "weight": "0,3 %",
       "timestamp": 1801656000,
       "dateStr": "03/02/2027",
-      "daysLeft": 47
+      "daysLeft": 46
     },
     {
       "id": "earn_NASDAQ:AAPL_20270204",
@@ -53,7 +53,7 @@
       "weight": "0,4 %",
       "timestamp": 1801742400,
       "dateStr": "04/02/2027",
-      "daysLeft": 48
+      "daysLeft": 47
     },
     {
       "id": "earn_NASDAQ:AMZN_20270204",
@@ -62,7 +62,7 @@
       "weight": "0,3 %",
       "timestamp": 1801742400,
       "dateStr": "04/02/2027",
-      "daysLeft": 48
+      "daysLeft": 47
     },
     {
       "id": "earn_NASDAQ:MSTR_20270210",
@@ -71,7 +71,7 @@
       "weight": "2,0 %",
       "timestamp": 1802260800,
       "dateStr": "10/02/2027",
-      "daysLeft": 54
+      "daysLeft": 53
     },
     {
       "id": "earn_XETR:ENR_20270211",
@@ -80,7 +80,7 @@
       "weight": "4,8 %",
       "timestamp": 1802347200,
       "dateStr": "11/02/2027",
-      "daysLeft": 55
+      "daysLeft": 54
     },
     {
       "id": "earn_NYSE:KO_20270216",
@@ -89,52 +89,76 @@
       "weight": "0,1 %",
       "timestamp": 1802779200,
       "dateStr": "16/02/2027",
-      "daysLeft": 60
+      "daysLeft": 59
     }
   ],
-  "majorMoves": [
-    {
-      "id": "move_jump_NASDAQ:NVDA_20261218",
-      "tv": "NASDAQ:NVDA",
-      "name": "NVIDIA",
-      "weight": "13,0 %",
-      "changePct": 11.75,
-      "price": 137.77,
-      "currency": "USD",
-      "kind": "jump"
-    },
-    {
-      "id": "move_jump_NASDAQ:AMD_20261218",
-      "tv": "NASDAQ:AMD",
-      "name": "AMD",
-      "weight": "18,4 %",
-      "changePct": 11.6,
-      "price": 507.18,
-      "currency": "USD",
-      "kind": "jump"
-    },
-    {
-      "id": "move_jump_NASDAQ:MSTR_20261218",
-      "tv": "NASDAQ:MSTR",
-      "name": "Strategy A",
-      "weight": "2,0 %",
-      "changePct": 9.64,
-      "price": 58.8,
-      "currency": "USD",
-      "kind": "jump"
-    }
-  ],
+  "majorMoves": [],
   "items": [
     {
-      "id": "9b405fefb2a3c378",
+      "id": "bf99d153221371e4",
       "theme": "Macro & Wall Street",
       "tagCls": "b-amber",
-      "title": "Les actions européennes stables après la décision de la BCE ; Novo Nordisk progresse - Zonebourse Suisse",
-      "excerpt": "Les actions européennes sont restées stables à l'ouverture vendredi, après le rebond de la séance précédente, les investisseurs digérant la décision de la Banque centrale européenne…",
-      "source": "Zonebourse Suisse",
-      "pubDate": "Fri, 18 Dec 2026 08:20:16 GMT",
-      "pubTs": 1797582016,
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNa2lfbml3Zng2TTBUZ0ZSNTUxRzRoZmMzTjFYdFlnYWw1N3ROVGd1RE1YY2F3TTQycGU1NDZYc28tTFRaSkExRmJXZnlvOW5YMHVuTngzOXVGR3F0OE9KU3B5US1iUHl1UXRtcC15dHBZN0hzd0xvbGFVWXNCd2pOeXhyV3R5UmlZaEJhLUVfY0szM2ZVanNfbVpSUXNEQjAzMWw5aGV3OWlsNER6R3hSRHd3U1U4dVM0Z3JuU0VWYlVmdUg2cmE4eTBNVEZjTU5CU3dub2JyYlI1dw?oc=5"
+      "title": "Wall Street ouvre en petite hausse, Micron dans le viseur - Bourse Direct",
+      "excerpt": "Les principaux indices de Wall Street progressaient vendredi, soutenus par les gains des valeurs de consommation discrétionnaire et des titres financiers, tandis que l’avertissement de…",
+      "source": "Bourse Direct",
+      "pubDate": "Fri, 18 Dec 2026 15:27:00 GMT",
+      "pubTs": 1797607620,
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOOTh5Mk9mandCWVVqT3ZfbVc3TXZkYjJhRjdUZHBhbjhoSHJjeW53QjJUYkFnQWZqTlJhTXpLTU9vNFZNS296bVpSc0hIZGlhR05OTHJIMU5USXdPWjdqVWhDR1d0QVZBTU1hR2VCdjZTQ0RyWFVROHA1TE05ZDFCTXh3dXhJTVJCblRBQl9ITFpJVmc2VzFDZW1JUUswOUEzUTFXZ0Uwc0hrTjFKcTZWd0lOMjM4bG1TN21rR3ZaODJnWWFRMnRvNmY5c0VsbklQM0dLeEVNa3VDYUc4SGtZZkRoLWNra3NXeVRiOEIxVnVXcnU4?oc=5"
+    },
+    {
+      "id": "82100696fc0ac471",
+      "theme": "Macro & Wall Street",
+      "tagCls": "b-amber",
+      "title": "Bourse: Wall Street marque une pause et la tech perd son élan - Les Affaires",
+      "excerpt": "18 décembre (Reuters) - La Bourse de New York a ouvert en légère hausse vendredi, bien que les valeurs technologiques marquent une pause au lendemain d'un rebond impulsé par les…",
+      "source": "Les Affaires",
+      "pubDate": "Fri, 18 Dec 2026 15:09:13 GMT",
+      "pubTs": 1797606553,
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaXJSV2JZcGowblRWSGs5aG9qU1JOeGg1and4Vm5rUWxnVl9vaXF4RmpmV1NjX3RMaV85VXRoU3h3OUxXNXU5M3NNY3dySllkNG1idGFVelRkZGVINUw3WWczVU5TWjBQRG5ybWhMSzVYOFBiMVdzdWEyRUl4eGpibF9UZjUwU0R5R0dFQm1hLUZuVW16V3ZfUFk2TXhGUTQ?oc=5"
+    },
+    {
+      "id": "1d060943d4e9df37",
+      "theme": "IPO & IA Mondiale",
+      "tagCls": "b-purple",
+      "title": "Anthropic entre au Nasdaq 100 ce lundi, « une étape importante dans l'histoire de l'investissement dans l'IA - Les Echos",
+      "excerpt": "Anthropic doit intégrer le Nasdaq 100 le 21 décembre, un mois après son introduction en Bourse le 19 novembre, selon une analyse publiée…",
+      "source": "Les Echos",
+      "pubDate": "Fri, 18 Dec 2026 14:55:15 GMT",
+      "pubTs": 1797605715,
+      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQX0xQc2p4SHdtbzdBcndJUVlHa1l1X1hrdm1ydHpEcUx5cmxjdVl5TVE3V2FPSFhaRjVySVJvaXVfNjlJRkE1UWZncWRuZjZoM1RBR1cxSTJENW4xdkdiclMtaEFHLWFLX3dIdDFPRHg2UkQtYmVzSHNkMTAxTVh0dldwakFzbnZ6dzlXcFAtYnpDTHlFVWlESEFCX1RNZFZKMFFfR0YtSC05dTdERTlnRTgtRGNVV09jY3V3RUQwWTRTdFNDcURJamVXVnJNd3hwQzI3Z1FJQXM5VFZicnJpRk9ka3pPU1o4WVk5bjhtaGdwSm10Z1ZxVGE4SU00c0VzSUpn?oc=5"
+    },
+    {
+      "id": "79ab9afcbe242ddb",
+      "theme": "Apple",
+      "tagCls": "b-blue",
+      "title": "OpenAI réserve ChatGPT sur Apple Watch aux Dots - Brief IA",
+      "excerpt": "L'appli ChatGPT pour Apple Watch, lancée le 17 décembre, sert seulement à joindre votre dot. Elle est réservée aux majeurs abonnés à Plus, Pro ou Business.",
+      "source": "Brief IA",
+      "pubDate": "Fri, 18 Dec 2026 13:14:59 GMT",
+      "pubTs": 1797599699,
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZWJmQ2dxTEhpaWYzUGRrNUVkQkktVGgxQkp3WU1YYXVKYUJkaXZ3d1RRZ3hkc0tFMmFyZjRTcENoQXZBOUxINVZpeG54UG5sNldueVpObXFCUlBPQVpSQkVnbEk5QldnakdEak5mNGJlLXBPOHNpcXdubHF6a21LdVZ5TEE?oc=5"
+    },
+    {
+      "id": "6210dbbf5e9a4325",
+      "theme": "Microsoft",
+      "tagCls": "b-blue",
+      "title": "Bing dépasse les 1 milliard d’utilisateurs par mois selon Microsoft, merci l’IA - PhonAndroid",
+      "excerpt": "C'est l'heure du bilan de fin d'année pour Microsoft, qui se félicite d'avoir atteint le palier des 1 milliard d'utilisateurs mensuels pour Bing.",
+      "source": "PhonAndroid",
+      "pubDate": "Fri, 18 Dec 2026 10:02:47 GMT",
+      "pubTs": 1797588167,
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaEJpUmd5ZWRfd19DRlR6ejhkYUNrSGdtemZEc290alZPMVQwOFU0SUxVQ2VLMl9pM1BLY0NSc2tMU0RnaG1NOUM4dEc0YVljVS1sQ1ctQUlRQVdyOUFSVTBhTm01Y0M3UkszS0VPak5QeEg2eTV6ei16R1JMV1ozRHZRelZSTjhJZEwxOUJxTkdIMVJSRzdPVDFuRk1qMk9iSGdwalRNQm1xazE4RGc?oc=5"
+    },
+    {
+      "id": "05244586c37ee7b1",
+      "theme": "NVIDIA",
+      "tagCls": "b-amber",
+      "title": "Wall Street : le Nasdaq bondit de 4,14 %, Nvidia s'envole - Le Revenu",
+      "excerpt": "Les indices américains signent une forte hausse, tirés par Nvidia et les semi-conducteurs. Anthropic atteint un nouveau record avant les résultats de Micron.",
+      "source": "Le Revenu",
+      "pubDate": "Fri, 18 Dec 2026 09:14:00 GMT",
+      "pubTs": 1797585240,
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObmh4bGZqZk0zQUZnWTlxMlNlZzRSNGRDNVlmMEstcVk2VEl0YnFjWmZsNXpEY0luVkQ1Tk1lWHktMHR4ZU9hRWE0YUw3OWphY3VPdlM4bXRmeE5LVXg3R2JwcWloejhMd3liWTVpQ2JkcVNzQ1d5SzIyejE2SmxRRWQ1OG1haW9KdWJjb3ZoVFkwNFBXaGJOOFJvNjVzNmVlZFhTRklDVE80U2dO?oc=5"
     },
     {
       "id": "d3caa8a0b4707023",
@@ -146,70 +170,9 @@
       "pubDate": "Fri, 18 Dec 2026 07:55:17 GMT",
       "pubTs": 1797580517,
       "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPN0F1SFh2WmRHa2lXek4yd1ZRRHdUeWx4aFNtdHBvcEQ3RS1pVEg4dGxHODdKMEhpQjJrT2l5NHdyQUdmdldNVGhFaHRkT3lUQlp1MDhMWDM2THBNdmkyNWZUQ21hSjNZbDVleUpmNTRKSHBUOHhQeHJ0b3FOeDdqTldCVzRoWGkwMENNb2RlSnota0VOcEYzZ0ZEQU44Vjd4QndnVG1RUmpoSU0xbjZKYURTQ08zV01pWThVOVNWRUhHcmYteHZkQVZ5NVdHR3dDTGFhbS00bGJZbVJJWWVwRUh2Z3QtUG1XWEQ1MUZB?oc=5"
-    },
-    {
-      "id": "9fee1d0bf7ce3d63",
-      "theme": "NVIDIA • IPO & IA",
-      "tagCls": "b-purple",
-      "title": "NVIDIA Cours Action NVDA, Cotation Bourse NASDAQ - Boursorama",
-      "excerpt": "Nvidia Corporation: Cours de bourse, graphiques, cotations, conseils boursiers, données financières, analyses et actualités en temps réel Action Nvidia Corporation | | |…",
-      "source": "Boursorama",
-      "pubDate": "Fri, 18 Dec 2026 06:21:54 GMT",
-      "pubTs": 1797574914,
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1FY3p6cDdaTUwxUFkxZjNJcjdVd1YtTnJocUg0eEJhYjBhTUNsemQtbWVaMFh3TVVKRFBuQ203c2ZyNzdDMVpoOXU2YXpTNjg?oc=5"
-    },
-    {
-      "id": "3abe43c4a75d45ee",
-      "theme": "Semi-conducteurs (TSMC / ASML)",
-      "tagCls": "b-blue",
-      "title": "Bourse : l’action ASML «redevient très attractive» selon Auris Gestion, le titan de la high-tech profite d’un monopole - Capital.fr",
-      "excerpt": "ASML, qui profite de positions concurrentielles enviables et notamment d’un monopole dans la lithographie EUV, profite d’une dynamique de forte croissance des profits. Et l’action…",
-      "source": "Capital.fr",
-      "pubDate": "Fri, 18 Dec 2026 06:00:00 GMT",
-      "pubTs": 1797573600,
-      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQbWszeXNEcnhZWjZVd3BxbDVJWGt3R2ZYVXA0RG1SRFh6U0hzeFVFUml2R1k5RnIxVkdpZ3g3dEpwMHZRQ1pEekhjMFpjakRWM2Y5SXlOR1F0OWxFQkdjbzhzSFlESXo5UTA0dm02Ml84bW41MXo0WEs4X3ZwUWUzelQ3dzhKVkprNjY5cEhVYmhNZzZ2bFR3MTNCRDFrVlUwbHBSeU1LdWh6SzlxSjctSWdyWC1YOG5Ib0h3RDl1RTBpd29ZaWV0bXRHMUU3V1ZiZEtOX3lmZkVkWm9xWEE1Ml92ZWhmUFFiUXdpd3NVS1hXdEZZ?oc=5"
-    },
-    {
-      "id": "5c4a8e4d78cfa2b4",
-      "theme": "Apple",
-      "tagCls": "b-blue",
-      "title": "OpenAI déploie ChatGPT sur Apple Watch avec les Dots - Brief IA",
-      "excerpt": "OpenAI déploie sa première application ChatGPT pour Apple Watch. Compatible avec watchOS 26 ou une version ultérieure, elle donne accès à votre…",
-      "source": "Brief IA",
-      "pubDate": "Fri, 18 Dec 2026 03:06:54 GMT",
-      "pubTs": 1797563214,
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTEh2Y0FSUDB0UFhVX0xSdVVNUnVyNE5IdGRyWG5IckM3a3lzU01rdS1rMWZuZ080anhJcWU5bk1NQTNKb0dkR0VpaUdmTlFtaVZZeTdYaHlIUl9WclJKT2Z0dWpmR1hOWU9MUG1HRlVLcm5OdG1PQXZhSXlEZjg4Si0zUFJEbXpTamZN?oc=5"
-    },
-    {
-      "id": "978cfbc86f52af7b",
-      "theme": "Macro & Wall Street",
-      "tagCls": "b-amber",
-      "title": "L'Europe attendue en légère hausse après le rally de la tech à Wall Street",
-      "excerpt": "Les marchés d'actions européens devraient ouvrir en hausse vendredi, soutenus par le rebond des indices à Wall Street . Les actions européennes…",
-      "source": "ABC Bourse",
-      "pubDate": "Fri, 18 Dec 2026 00:09:00 GMT",
-      "pubTs": 1797552540,
-      "link": "https://www.abcbourse.com/marches/l-europe-attendue-en-legere-hausse-apres-le-rally-de-la-tech-a-wall-street_707871"
-    },
-    {
-      "id": "194f9d1195deaec8",
-      "theme": "AMD",
-      "tagCls": "b-purple",
-      "title": "AMD Is the Quiet Winner as Oracle Says Its AI Build Is “Fully Funded” - TIKR.com",
-      "excerpt": "Key TakeawaysOracle’s CFO said Monday that its AI build is fully funded through fiscal 2030, after the company raised $20 billion in stock and debt in the quarter. That makes…",
-      "source": "TIKR.com",
-      "pubDate": "Thu, 17 Dec 2026 22:00:07 GMT",
-      "pubTs": 1797544807,
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVEtGV1NBZzBSTURfLTBlNi1DSDZZeGVLcEUtUl9YSmx0Ul9Ielh1VUF3M1FXcWR1OEVUOGNmVk5SRHNpaEpKdFhFZW5ubmY5VGlseWZqd2ZJY3ZrWmdDSTdsMTJXajdnNkdOcC1xck95cGdKVW1tT09jeTFhcDV3S1NUbUl2TTVWMGRqLWpBTnVGZ2VDTy1GZ0YwVFM?oc=5"
     }
   ],
   "notifiedIds": [
-    "move_drop_NASDAQ:NVDA_20261208",
-    "ca66a30748658706",
-    "0fc6623558469548",
-    "9cda465caf5b1f8c",
-    "041d2c123ed3a7f1",
-    "4f08ea9958348318",
     "0b3442fc616a3231",
     "99c1ebfbb8439d65",
     "05a5ac04f3f6e1c0",
@@ -353,6 +316,12 @@
     "d3caa8a0b4707023",
     "3abe43c4a75d45ee",
     "5c4a8e4d78cfa2b4",
-    "978cfbc86f52af7b"
+    "978cfbc86f52af7b",
+    "bf99d153221371e4",
+    "82100696fc0ac471",
+    "1d060943d4e9df37",
+    "79ab9afcbe242ddb",
+    "6210dbbf5e9a4325",
+    "05244586c37ee7b1"
   ]
 }
