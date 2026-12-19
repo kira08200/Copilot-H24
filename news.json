@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T14:33:11Z",
+  "updatedAt": "2026-12-19T18:44:10Z",
   "upcomingEarnings": [
     {
       "id": "earn_NYSE:BLK_20270121",
@@ -95,48 +95,48 @@
   "majorMoves": [],
   "items": [
     {
+      "id": "e8c39af37ed6090f",
+      "theme": "Xiaomi",
+      "tagCls": "b-green",
+      "title": "Quasi une vente à perte : le Xiaomi Redmi Note 17 voit son prix chuter sous les 220 € - Yahoo Actualités",
+      "excerpt": "Vous cherchez un bon smartphone à prix contenu ? Vous pouvez miser sur le Xiaomi Redmi Note 17, en tête des ventes et qui s’affiche à moins de 220 euros sur Amazon grâce à cette…",
+      "source": "Yahoo Actualités",
+      "pubDate": "Sat, 19 Dec 2026 17:47:36 GMT",
+      "pubTs": 1797702456,
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9HX2xjU1Z1T2lTNGVVay0zRHZCUUtHczFFTWl6SE9idWx4SEJ4R0FFajhTTWNvMG8zNENXWG5LU3RDaDZ3U3hqTHF0ck42Rkx6Slg3dWFQR2ctcldPQVpudFJlT2NjejJyU2pGdWJseXYtNHc5QW5SWnpDTXU?oc=5"
+    },
+    {
+      "id": "bfdb4e914645e6cd",
+      "theme": "Amazon",
+      "tagCls": "b-blue",
+      "title": "Amazon publie Chronos-3 Synth, des prévisions entraînées sur données synthétiques - Pasquale Pillitteri",
+      "excerpt": "Amazon a publié Chronos-3, troisième génération de ses modèles ouverts de prévision de séries temporelles, capable de tenir compte de notes écrites…",
+      "source": "Pasquale Pillitteri",
+      "pubDate": "Sat, 19 Dec 2026 17:03:50 GMT",
+      "pubTs": 1797699830,
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOci16TFVNUHFKRnYwUXQ1eDRiSExQTVUtdXBXOERyX3Rabms2Rllla1gtbFl4OUlnaHZGb2NILWw4YzV6dUp6TFNQckRLOGMtQUJoN1haNkZIb0VNODE3RkRpeHZ6RXA0Y3RxdjFYVmdRNFdLTG5aMk00aGZNZy11NHFwWjVSR2hsUi1HWi1zOHpFUm9VbUZBOTFHcWV6TmRaUEx5WjY3RVQ?oc=5"
+    },
+    {
       "id": "895ec543d02e171b",
       "theme": "IPO & IA Mondiale",
       "tagCls": "b-purple",
       "title": "Malgré les introductions en Bourse record de SpaceX et d'Anthropic, pourquoi l'année 2026 est moins exceptionnelle qu'elle n'y paraît et que faut-il attendre de 2027? - BFM Bourse",
-      "excerpt": "(BFM Bourse) - Les introductions en Bourse ont permis aux sociétés de lever 410 milliards de dollars dans le monde en 2026, mais le nombre d’opérations…",
+      "excerpt": "Anthropic signe une entrée en Bourse historique avec une opération de 81,34 milliards de dollars, dépassant ainsi le record précédemment établi par SpaceX. Malgré une forte…",
       "source": "BFM Bourse",
       "pubDate": "Sat, 19 Dec 2026 11:00:00 GMT",
       "pubTs": 1797678000,
       "link": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxQU1VXYjVGRl9scGJtU01GWXJXaGM0WTNpcmhUcV9XU1pzLUtpV18zbHRJRHpjVGw2M0ROMWtVYW84RFlZbVZxRFd1eUdlQ1VzVHRKSG5HaVpwOWh5WUtQTElzWmxDcW5veU00MVBCN1Y2TlFvUkUxYkFXczNOSmNVNVVBMHF0OFg4UWQ3Y0hrMFVma01ubGJpR0IzaVZKeDduNV9ETTFTR1lxWWRaa3FaRUliWkViRE1MQjJNQXRDT1NvLTFlZGl0cWZOTlRJZFZxRkZBTzZnd2FRX2V0SnJfVlhCSzE3cXNzVjVHTnBKb2Q4SlQyVXFBUGtyaU5IdU5SV3l4bHotdldMcF9wQ1d2blotc3BQLTM5M2tmdld6VVJmTmpZQkJXZXVWZlJHcThFa2JXTG1iZWJ2dlZuUDlIWTJwSlJiRWdqTXVUcGlrYktrdzZPcXhZag?oc=5"
     },
     {
-      "id": "7b132090d061c9ae",
+      "id": "fb348d7d50c1a736",
       "theme": "Macro & Wall Street",
       "tagCls": "b-amber",
-      "title": "Intelligence artificielle : même les records ne suffisent plus à Wall Street - Le Revenu",
-      "excerpt": "Malgré des résultats historiques et des perspectives solides, Micron recule en Bourse. Les attentes élevées rendent les valeurs de l'IA plus vulnérables.",
+      "title": "Wall Street : le retour en grâce, mais pas là où on l’attendait - Le Revenu",
+      "excerpt": "Le Dow Jones gagne 0,6%, le S&P 500 0,5% et le Nasdaq 0,8% NEW YORK, 8 décembre (Reuters) - La Bourse de New York a fini en hausse mardi grâce au retour en grâce des valeurs…",
       "source": "Le Revenu",
-      "pubDate": "Sat, 19 Dec 2026 09:07:00 GMT",
-      "pubTs": 1797671220,
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPclhpSFIzdFM3OGhUNlNSalNralprT2Voa3l5dE8zSldaZXpTR05PVVVuaU95cURnUEFScWtXVlItMm5DWS1Sek9lZVYxbllYWEZBcDJsdVJoSDIxeTJUV2xmQlhqcWROczdLYkwtM3lXcnFKeE91aUtCS29NWlZ0aGhVbTB6NmEtNEZsTl82Z1p0Rlp3U0ktZWVOOC1SS1ZJSnVOdmQ5cWxfUTdicldvamFuMUd6b2Z6N0pJdUhLWjE?oc=5"
-    },
-    {
-      "id": "5b0e4cbd9256430d",
-      "theme": "Xiaomi, Amazon",
-      "tagCls": "b-green",
-      "title": "Depuis 8h ce matin, Amazon brade le prix du nouveau smartphone Xiaomi conçu avec Leica et plébiscité par les fans de photo - Le Parisien",
-      "excerpt": "Il vient à peine de sortir cet automne et le nouveau smartphone Xiaomi est déjà en promotion sur Amazon. Avec ses 300 euros de réduction…",
-      "source": "Le Parisien",
-      "pubDate": "Sat, 19 Dec 2026 08:20:00 GMT",
-      "pubTs": 1797668400,
-      "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxOcXJjaHhjNGdvOWRKMDZvTjMwQ0tFcjh6Y1duNlFsSlAzejNsSUhVZVZoUlliMm1FelFZYmgwNHNSS2N3TWJaeG05THFaN3Y0Y2NUamVDY1p6Y1lVYnZjVFJOMk5Rbi14RzRqaUo5Tlc2NDI3SE1pcHJHdE80bksyeTVOdl9lR3pIQzRUU3VReEZXeHE5YjdWOEhYNUE4UUJuX2VFQUZaMkVwTlpScS1ZcFRYYkd1d3VZRTJWTVZ5ejFmdHdUdm93c2h4OEc0SU1BNHNpVXFkX0JXQnhCdHU3c09rQUc1UkctZE1zQWJWdjRfMHRXbjNLZUpvVEZBQzJnSWlQNEFCYTVHekN6eExUOTFJdmEzT3I5cWMwYTlhNjhDNkJRU0g2U2RUT1h0Vkh3NU1wOXNpUWN6eW8xeEpyOFQ4X2pISmRkRGc?oc=5"
-    },
-    {
-      "id": "90670aa82948dbec",
-      "theme": "IPO & IA Mondiale",
-      "tagCls": "b-purple",
-      "title": "Diagonal Therapeutics dépose une demande d'introduction en Bourse aux États-Unis, s'ajoutant à la vague d'intr - Boursorama",
-      "excerpt": "Diagonal Therapeutics, une société biopharmaceutique au stade clinique, a déposé vendredi une demande d'introduction en Bourse aux États-Unis, venant s'ajouter à un flux constant…",
-      "source": "Boursorama",
-      "pubDate": "Fri, 18 Dec 2026 22:29:06 GMT",
-      "pubTs": 1797632946,
-      "link": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxNcjZMYlhTX282ZHQ0dnNTN2lPLV9NaWZIeG9NN2dpQjFBdEt4SEtGN3NXNGlSSVI4Nk9QSXRqaXp6c2Vrdk41MkF3eXhWdWZib2pNU3ZleEVhOWxUcVZxNzlLN2hvcE04cnZFY1NUTEFEMEMxdTZDemNreVhQTzByUkNJZ3RhelFJUV9SY2hoMlI2RFZ4YWd5cHBKR3FEUy1pXzBwNDh4UjFfdjBUVDBXZnFLM2ZvUElJbVNyc0dPQzZnOGs1OEM2ZzIyMGFCaXM5UVZTNWpRSGNlZmpMd0pLTTZJNzFIRkJacTNwSTJOWTcyeUlzOFVTMEIyZl9heG42Tk1iQmVrM2JHWGJyZmQ1RGpqakl5d2RiaHpILTVoeFF5SlFic0Z0VTROY3dLQ0ExakVUd3VfbWx5T3F2Ylg4S0pBc3NUMnZSdFoxYklDSTROcDQ3dXVMS25yOWtoaXPSAeQCQVVfeXFMT1czc0VvYjI1U0ZNQ3ZTVXFBbGJOWmpZQ0RpOThWaDdTU0Q3T24wdWp3SUVZSVlndGpPT0daanpiVzBIbFFkczg0b09QZU9haW9yOTdqcGVBcDlHTVozcUtJVG1henVJMTlfUTMyQVZHSDBvUUNJRmVWSGR3dkY5c1VfRDkwc3hQY3FGUXNjQlZFaXFOaFk4Q1g1LXFPeTNIOE8yTV9kOVB2aUdXNmpkaTVMVDg2bUZEeW8xY0d6TUlqcXFvQnFzVmlBcHI0ZkZhRURlVzFMZzNMYTFPMnRpV2dyUmppOVhnYUFmM2t4Q1Npbk9IMV9heXB3am5zZVZhaUhyQ3dsM2pzSDRwOHdlaHUzU2pSVlZuR3ViLU5LOXliVjR2cGl4eGVxRTdlNXdJQ3FCc00wRGZiYk9ZaDlpeXQzLWFkRXp2eE1YYlBkWndCV2lwVWIwNWVBZnVjX0NvVnVDbC0?oc=5"
+      "pubDate": "Sat, 19 Dec 2026 07:15:00 GMT",
+      "pubTs": 1797664500,
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONGZEcEpEVTRjMkZvbXZ1ZlNwbWF4LUp2TVMtRXJ5THJIWU80M1gxTXRoVGlQeWVGdW0yZkRQNl9oWWlyLUpKcGZ2QUZlT3lJZzZLVlBubWNRR3BNQXQ5MVB1MGZ1ekJCQlhPZmNhNVJwVkpEWGxyTDYxalJYbzhJYXZTWktwNG9pa21OVXM5d2FtdDRiRFZUcUtER1JobFN1clp3?oc=5"
     },
     {
       "id": "5acedbf78b7aa842",
@@ -150,32 +150,29 @@
       "link": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxPN05aeUtjTm9iTVBWQ0NSRWYweXRrWjh5V2IxWnJidV9GNDJ6a1RJYW5YNTBsRHRPeDdSY2UwYW9teWY3UW9UbkNlS0pqa3pHblRKOURLWWo4Z1h4aDVobllTdmZFMk9YaTRDNDdsUm9TSHlhNFZEOEhlM2hMREpTSkpOV2tNTUVCR0VWamJESmkyRGxfMTRQRU9hQXZMTUlldXVfWFZ3NGExUlFzRmNqSTB1dDVjbmVROU1Udy1XSUhzYjh6UTBzR0E1V1lWTzNROVUwNGthUDFHTU83bml2WENXV3BrRDQ1RUM4YnJ4UWhpa1lKZzlIUlRDWVZwQUxUUFRmZ19aanZaMTUyMHY5dzZpYmk1YlljbU0yR05rRTQtR3hZVUVmYy04Q00tVkc0TFZIMkN4ckJLTm1QdmhaS1RWT1hJNUdtcWRlLUsyelFqcXU5bzRaQlZwemVQRGtWbDdFWdIB6gJBVV95cUxPbVc0VXVPOFJqNTVDQWNSOUFTMVpNUEVxQkR4NFpvQXpyMUowZEk5MVNGNXB0S0pxWnlBc1JYSDROcGw2YlhodC0xaTByeTFDTnAyaDYwV2ZNaUdsNXZCQjRvSlYzOEFvS1hZQlFndFVHVmE3dURibkxSYWt1NHZBWEJ5OXhzRElwU2lXWnlTZ2J1aVZyT1daU2VaSEdjSWZLb01RbFFxMGVxRmgtYWk5Z3dtMWs0QmhrSGxlY2lTSllmRUlFdTlfdVNVaHJWem5WRFNwalVmcjBmRDJrbW9Ya3Z4U1JQSkZFZmdBa2ptbXhKanN2Z3Q1QUloRDUyRjBGekVMNkVNaU93ZnExV3pkRFhRQnNvUnJEX3JRQXhIeEdUbnFjSTdCN3JoZUZqV1VDM0prdW5waDU0UEhSVzFjWGJ0TXpWVnBTdjJFcGpQRmJSS0JlVnl2eUhXcXdiTFFCVjdQbGtBVHhCZw?oc=5"
     },
     {
-      "id": "d1cc0683717952d7",
-      "theme": "IPO & IA Mondiale",
-      "tagCls": "b-purple",
-      "title": ": Vrai ou faux La nouvelle IA d'OpenAI peut-elle \"deviner\" le code de votre smartphone en analysant les mouvements de vos doigts ?",
-      "excerpt": "Des vidéos virales mettent en lumière les nouvelles capacités du modèle GPT-6.3 Astra d'OpenAI. Si ces démonstrations impressionnent, les experts en cybersécurité appellent à…",
-      "source": "France Info",
-      "pubDate": "Fri, 18 Dec 2026 16:42:00 GMT",
-      "pubTs": 1797612120,
-      "link": "https://www.franceinfo.fr/internet/intelligence-artificielle/vrai-ou-faux-la-nouvelle-ia-d-openai-peut-elle-deviner-le-code-de-votre-smartphone-en-analysant-les-mouvements-de-vos-doigts_8332197.html"
-    },
-    {
-      "id": "27a06c9ec5fd1bc8",
+      "id": "aed180839fb62159",
       "theme": "NVIDIA",
       "tagCls": "b-purple",
-      "title": "Prévisions pour l’action CoreWeave en 2027 : le néocloud soutenu par Nvidia rebondira-t-il ? - Invezz",
-      "excerpt": "CoreWeave CRWV.O a bondi de plus de 20 % mercredi, déclenchant une remontée des valeurs du cloud IA, malmenées ces derniers temps, alors que ses dépenses importantes ont généré une…",
-      "source": "Invezz",
-      "pubDate": "Thu, 17 Dec 2026 13:15:00 GMT",
-      "pubTs": 1797513300,
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbXNFMVl3eHRvU0Vrc19uak9qOW4tM3RlZVJqMDd6aU05czVvanZ5amhpYnRDamMtVzdaSGUzQWd2TnFVX3JBZHZuSTRfUjdtSzdnY3BvQ0M2VVN5SnF5TkwwLWF5U084TGhETXA4cXdsdWtqZFBZNVRiT0ticE54N25jTFREZkxhSHhOT3ZVNXNMeWMxWGVkQzVZUUZoc1NCS21hUFp3OVYwNWpVWlRpVkktcDFJeXg4MHpnaDZuTjVyNTV5TnUxYkNFdWM?oc=5"
+      "title": "[Chronique des marchés 2026] Édition de février | Nvidia plonge de près de 9 % malgré un chiffre d’affaires record… l’IA fait trembler Wall Street - www.theconnectmoney.com",
+      "excerpt": "",
+      "source": "www.theconnectmoney.com",
+      "pubDate": "Fri, 18 Dec 2026 05:37:00 GMT",
+      "pubTs": 1797572220,
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE01OUZUd19JY3BIRmRLaWd1dEo4WFk4Y2JONFA1SGd1b25MYWZqUV85dTR6ZWh1eU81Rk1UWDJmTE53ZDFHRlRNTTZrTGVnSHNWdHpqN1p3RmVjUnFFZXdMdA?oc=5"
+    },
+    {
+      "id": "401f6e77b09758c7",
+      "theme": "IPO & IA Mondiale",
+      "tagCls": "b-purple",
+      "title": "SMR : Otrera envisage une introduction en Bourse - GreenUnivers",
+      "excerpt": "Otrera pourrait toucher jusqu'à 20 M€ de la phase 2 de l'appel à projet nucléaire de France 2030. Elle réfléchit à une IPO.",
+      "source": "GreenUnivers",
+      "pubDate": "Thu, 17 Dec 2026 12:10:33 GMT",
+      "pubTs": 1797509433,
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObnlPSkxVNU45MVJxSXBmYWRQcms2WnpXYmFaVkVUcFBoSllUYlI5aXJPNm5Ld0o5QlhVN0t2eGZBc0VLV3BpNlV6dng2N3RGV2tQSW1XZDVxWWF0RHhHMUtfWkJRcGRfdXN1dDVxQWpIOG1VVzNjTzdHR21DeDhPVHZfYzlmZ1RpNFExZlJjRm1BLVFRSlhXVUc3RmdmV2FJcVAtc1B4cEdPTklDc2ZRRmNmZ2F4YlBBMWJ5TXBkczlKWk0?oc=5"
     }
   ],
   "notifiedIds": [
-    "baaf27e5f7198aef",
-    "65f5b0d37e72315a",
-    "080bd2e3a8af3046",
     "8ef2aaebeece7667",
     "50fc37d36509485a",
     "move_jump_NASDAQ:MSTR_20261210",
@@ -322,6 +319,9 @@
     "895ec543d02e171b",
     "7b132090d061c9ae",
     "5b0e4cbd9256430d",
-    "d1cc0683717952d7"
+    "d1cc0683717952d7",
+    "e8c39af37ed6090f",
+    "bfdb4e914645e6cd",
+    "aed180839fb62159"
   ]
 }
