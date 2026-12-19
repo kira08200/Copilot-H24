@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T08:32:58Z",
+  "updatedAt": "2026-12-19T14:33:11Z",
   "upcomingEarnings": [
     {
       "id": "earn_NYSE:BLK_20270121",
@@ -8,7 +8,7 @@
       "weight": "3,9 %",
       "timestamp": 1800532800,
       "dateStr": "21/01/2027",
-      "daysLeft": 33
+      "daysLeft": 32
     },
     {
       "id": "earn_NASDAQ:MSFT_20270126",
@@ -17,7 +17,7 @@
       "weight": "2,7 %",
       "timestamp": 1800964800,
       "dateStr": "26/01/2027",
-      "daysLeft": 38
+      "daysLeft": 37
     },
     {
       "id": "earn_NASDAQ:AMD_20270202",
@@ -26,7 +26,7 @@
       "weight": "18,4 %",
       "timestamp": 1801569600,
       "dateStr": "02/02/2027",
-      "daysLeft": 45
+      "daysLeft": 44
     },
     {
       "id": "earn_NASDAQ:GOOGL_20270202",
@@ -35,7 +35,7 @@
       "weight": "0,1 %",
       "timestamp": 1801569600,
       "dateStr": "02/02/2027",
-      "daysLeft": 45
+      "daysLeft": 44
     },
     {
       "id": "earn_NASDAQ:QCOM_20270203",
@@ -44,7 +44,7 @@
       "weight": "0,3 %",
       "timestamp": 1801656000,
       "dateStr": "03/02/2027",
-      "daysLeft": 46
+      "daysLeft": 45
     },
     {
       "id": "earn_NASDAQ:AAPL_20270204",
@@ -53,7 +53,7 @@
       "weight": "0,4 %",
       "timestamp": 1801742400,
       "dateStr": "04/02/2027",
-      "daysLeft": 47
+      "daysLeft": 46
     },
     {
       "id": "earn_NASDAQ:AMZN_20270204",
@@ -62,7 +62,7 @@
       "weight": "0,3 %",
       "timestamp": 1801742400,
       "dateStr": "04/02/2027",
-      "daysLeft": 47
+      "daysLeft": 46
     },
     {
       "id": "earn_NASDAQ:MSTR_20270210",
@@ -71,7 +71,7 @@
       "weight": "2,0 %",
       "timestamp": 1802260800,
       "dateStr": "10/02/2027",
-      "daysLeft": 53
+      "daysLeft": 52
     },
     {
       "id": "earn_XETR:ENR_20270211",
@@ -80,7 +80,7 @@
       "weight": "4,8 %",
       "timestamp": 1802347200,
       "dateStr": "11/02/2027",
-      "daysLeft": 54
+      "daysLeft": 53
     },
     {
       "id": "earn_NYSE:KO_20270216",
@@ -89,39 +89,50 @@
       "weight": "0,1 %",
       "timestamp": 1802779200,
       "dateStr": "16/02/2027",
-      "daysLeft": 59
+      "daysLeft": 58
     }
   ],
   "majorMoves": [],
   "items": [
     {
-      "id": "fb348d7d50c1a736",
-      "theme": "Macro & Wall Street",
-      "tagCls": "b-amber",
-      "title": "Wall Street : le retour en grâce, mais pas là où on l’attendait - Le Revenu",
-      "excerpt": "Le Dow Jones gagne 0,6%, le S&P 500 0,5% et le Nasdaq 0,8% NEW YORK, 8 décembre (Reuters) - La Bourse de New York a fini en hausse mardi grâce au retour en grâce des valeurs…",
-      "source": "Le Revenu",
-      "pubDate": "Sat, 19 Dec 2026 07:15:00 GMT",
-      "pubTs": 1797664500,
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONGZEcEpEVTRjMkZvbXZ1ZlNwbWF4LUp2TVMtRXJ5THJIWU80M1gxTXRoVGlQeWVGdW0yZkRQNl9oWWlyLUpKcGZ2QUZlT3lJZzZLVlBubWNRR3BNQXQ5MVB1MGZ1ekJCQlhPZmNhNVJwVkpEWGxyTDYxalJYbzhJYXZTWktwNG9pa21OVXM5d2FtdDRiRFZUcUtER1JobFN1clp3?oc=5"
+      "id": "895ec543d02e171b",
+      "theme": "IPO & IA Mondiale",
+      "tagCls": "b-purple",
+      "title": "Malgré les introductions en Bourse record de SpaceX et d'Anthropic, pourquoi l'année 2026 est moins exceptionnelle qu'elle n'y paraît et que faut-il attendre de 2027? - BFM Bourse",
+      "excerpt": "(BFM Bourse) - Les introductions en Bourse ont permis aux sociétés de lever 410 milliards de dollars dans le monde en 2026, mais le nombre d’opérations…",
+      "source": "BFM Bourse",
+      "pubDate": "Sat, 19 Dec 2026 11:00:00 GMT",
+      "pubTs": 1797678000,
+      "link": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxQU1VXYjVGRl9scGJtU01GWXJXaGM0WTNpcmhUcV9XU1pzLUtpV18zbHRJRHpjVGw2M0ROMWtVYW84RFlZbVZxRFd1eUdlQ1VzVHRKSG5HaVpwOWh5WUtQTElzWmxDcW5veU00MVBCN1Y2TlFvUkUxYkFXczNOSmNVNVVBMHF0OFg4UWQ3Y0hrMFVma01ubGJpR0IzaVZKeDduNV9ETTFTR1lxWWRaa3FaRUliWkViRE1MQjJNQXRDT1NvLTFlZGl0cWZOTlRJZFZxRkZBTzZnd2FRX2V0SnJfVlhCSzE3cXNzVjVHTnBKb2Q4SlQyVXFBUGtyaU5IdU5SV3l4bHotdldMcF9wQ1d2blotc3BQLTM5M2tmdld6VVJmTmpZQkJXZXVWZlJHcThFa2JXTG1iZWJ2dlZuUDlIWTJwSlJiRWdqTXVUcGlrYktrdzZPcXhZag?oc=5"
     },
     {
-      "id": "edd86942946d7913",
-      "theme": "Amazon",
-      "tagCls": "b-blue",
-      "title": "Amazon Ergo 1.0 : les résultats à ARC-AGI sont publiés - remio",
-      "excerpt": "",
-      "source": "remio",
-      "pubDate": "Sat, 19 Dec 2026 05:28:06 GMT",
-      "pubTs": 1797658086,
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE00ZkxMV2h4cVRaekQzOVpuYklqSVdmRnRubU9pMUg0R3JGVEN2aXc0NTFXQnk3bGZwanhINzFpa3Y2YXRxZUppR2FYdGxkYlk2NGxBZ2hHRmlSMmlVSDlDMG5UUjRiWUlEQVEyTkFEbXlDYnRCb29FUEpORHpQeUE?oc=5"
+      "id": "7b132090d061c9ae",
+      "theme": "Macro & Wall Street",
+      "tagCls": "b-amber",
+      "title": "Intelligence artificielle : même les records ne suffisent plus à Wall Street - Le Revenu",
+      "excerpt": "Malgré des résultats historiques et des perspectives solides, Micron recule en Bourse. Les attentes élevées rendent les valeurs de l'IA plus vulnérables.",
+      "source": "Le Revenu",
+      "pubDate": "Sat, 19 Dec 2026 09:07:00 GMT",
+      "pubTs": 1797671220,
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPclhpSFIzdFM3OGhUNlNSalNralprT2Voa3l5dE8zSldaZXpTR05PVVVuaU95cURnUEFScWtXVlItMm5DWS1Sek9lZVYxbllYWEZBcDJsdVJoSDIxeTJUV2xmQlhqcWROczdLYkwtM3lXcnFKeE91aUtCS29NWlZ0aGhVbTB6NmEtNEZsTl82Z1p0Rlp3U0ktZWVOOC1SS1ZJSnVOdmQ5cWxfUTdicldvamFuMUd6b2Z6N0pJdUhLWjE?oc=5"
+    },
+    {
+      "id": "5b0e4cbd9256430d",
+      "theme": "Xiaomi, Amazon",
+      "tagCls": "b-green",
+      "title": "Depuis 8h ce matin, Amazon brade le prix du nouveau smartphone Xiaomi conçu avec Leica et plébiscité par les fans de photo - Le Parisien",
+      "excerpt": "Il vient à peine de sortir cet automne et le nouveau smartphone Xiaomi est déjà en promotion sur Amazon. Avec ses 300 euros de réduction…",
+      "source": "Le Parisien",
+      "pubDate": "Sat, 19 Dec 2026 08:20:00 GMT",
+      "pubTs": 1797668400,
+      "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxOcXJjaHhjNGdvOWRKMDZvTjMwQ0tFcjh6Y1duNlFsSlAzejNsSUhVZVZoUlliMm1FelFZYmgwNHNSS2N3TWJaeG05THFaN3Y0Y2NUamVDY1p6Y1lVYnZjVFJOMk5Rbi14RzRqaUo5Tlc2NDI3SE1pcHJHdE80bksyeTVOdl9lR3pIQzRUU3VReEZXeHE5YjdWOEhYNUE4UUJuX2VFQUZaMkVwTlpScS1ZcFRYYkd1d3VZRTJWTVZ5ejFmdHdUdm93c2h4OEc0SU1BNHNpVXFkX0JXQnhCdHU3c09rQUc1UkctZE1zQWJWdjRfMHRXbjNLZUpvVEZBQzJnSWlQNEFCYTVHekN6eExUOTFJdmEzT3I5cWMwYTlhNjhDNkJRU0g2U2RUT1h0Vkh3NU1wOXNpUWN6eW8xeEpyOFQ4X2pISmRkRGc?oc=5"
     },
     {
       "id": "90670aa82948dbec",
       "theme": "IPO & IA Mondiale",
       "tagCls": "b-purple",
       "title": "Diagonal Therapeutics dépose une demande d'introduction en Bourse aux États-Unis, s'ajoutant à la vague d'intr - Boursorama",
-      "excerpt": "Diagonal Therapeutics, une société biopharmaceutique au stade clinique, a déposé vendredi une demande d’introduction en bourse aux États-Unis, rejoignant le flux régulier…",
+      "excerpt": "Diagonal Therapeutics, une société biopharmaceutique au stade clinique, a déposé vendredi une demande d'introduction en Bourse aux États-Unis, venant s'ajouter à un flux constant…",
       "source": "Boursorama",
       "pubDate": "Fri, 18 Dec 2026 22:29:06 GMT",
       "pubTs": 1797632946,
@@ -139,26 +150,15 @@
       "link": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxPN05aeUtjTm9iTVBWQ0NSRWYweXRrWjh5V2IxWnJidV9GNDJ6a1RJYW5YNTBsRHRPeDdSY2UwYW9teWY3UW9UbkNlS0pqa3pHblRKOURLWWo4Z1h4aDVobllTdmZFMk9YaTRDNDdsUm9TSHlhNFZEOEhlM2hMREpTSkpOV2tNTUVCR0VWamJESmkyRGxfMTRQRU9hQXZMTUlldXVfWFZ3NGExUlFzRmNqSTB1dDVjbmVROU1Udy1XSUhzYjh6UTBzR0E1V1lWTzNROVUwNGthUDFHTU83bml2WENXV3BrRDQ1RUM4YnJ4UWhpa1lKZzlIUlRDWVZwQUxUUFRmZ19aanZaMTUyMHY5dzZpYmk1YlljbU0yR05rRTQtR3hZVUVmYy04Q00tVkc0TFZIMkN4ckJLTm1QdmhaS1RWT1hJNUdtcWRlLUsyelFqcXU5bzRaQlZwemVQRGtWbDdFWdIB6gJBVV95cUxPbVc0VXVPOFJqNTVDQWNSOUFTMVpNUEVxQkR4NFpvQXpyMUowZEk5MVNGNXB0S0pxWnlBc1JYSDROcGw2YlhodC0xaTByeTFDTnAyaDYwV2ZNaUdsNXZCQjRvSlYzOEFvS1hZQlFndFVHVmE3dURibkxSYWt1NHZBWEJ5OXhzRElwU2lXWnlTZ2J1aVZyT1daU2VaSEdjSWZLb01RbFFxMGVxRmgtYWk5Z3dtMWs0QmhrSGxlY2lTSllmRUlFdTlfdVNVaHJWem5WRFNwalVmcjBmRDJrbW9Ya3Z4U1JQSkZFZmdBa2ptbXhKanN2Z3Q1QUloRDUyRjBGekVMNkVNaU93ZnExV3pkRFhRQnNvUnJEX3JRQXhIeEdUbnFjSTdCN3JoZUZqV1VDM0prdW5waDU0UEhSVzFjWGJ0TXpWVnBTdjJFcGpQRmJSS0JlVnl2eUhXcXdiTFFCVjdQbGtBVHhCZw?oc=5"
     },
     {
-      "id": "1784d7ab44381919",
+      "id": "d1cc0683717952d7",
       "theme": "IPO & IA Mondiale",
       "tagCls": "b-purple",
-      "title": "Anthropic franchit pour la première fois la barre des 2000 milliards de dollars de capitalisation boursière",
-      "excerpt": "Un mois après son entrée en Bourse historique, le créateur de l’intelligence artificielle Claude a vu son titre bondir de près de 13% vendredi, devenant ainsi la septième…",
-      "source": "Le Figaro",
-      "pubDate": "Fri, 18 Dec 2026 16:00:00 GMT",
-      "pubTs": 1797609600,
-      "link": "https://www.lefigaro.fr/secteur/high-tech/anthropic-franchit-pour-la-premiere-fois-la-barre-des-2000-milliards-de-dollars-de-capitalisation-boursiere-20261219"
-    },
-    {
-      "id": "6210dbbf5e9a4325",
-      "theme": "Microsoft",
-      "tagCls": "b-blue",
-      "title": "Bing dépasse les 1 milliard d’utilisateurs par mois selon Microsoft, merci l’IA - PhonAndroid",
-      "excerpt": "C'est l'heure du bilan de fin d'année pour Microsoft, qui se félicite d'avoir atteint le palier des 1 milliard d'utilisateurs mensuels pour Bing.",
-      "source": "PhonAndroid",
-      "pubDate": "Fri, 18 Dec 2026 10:58:00 GMT",
-      "pubTs": 1797591480,
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaEJpUmd5ZWRfd19DRlR6ejhkYUNrSGdtemZEc290alZPMVQwOFU0SUxVQ2VLMl9pM1BLY0NSc2tMU0RnaG1NOUM4dEc0YVljVS1sQ1ctQUlRQVdyOUFSVTBhTm01Y0M3UkszS0VPak5QeEg2eTV6ei16R1JMV1ozRHZRelZSTjhJZEwxOUJxTkdIMVJSRzdPVDFuRk1qMk9iSGdwalRNQm1xazE4RGc?oc=5"
+      "title": ": Vrai ou faux La nouvelle IA d'OpenAI peut-elle \"deviner\" le code de votre smartphone en analysant les mouvements de vos doigts ?",
+      "excerpt": "Des vidéos virales mettent en lumière les nouvelles capacités du modèle GPT-6.3 Astra d'OpenAI. Si ces démonstrations impressionnent, les experts en cybersécurité appellent à…",
+      "source": "France Info",
+      "pubDate": "Fri, 18 Dec 2026 16:42:00 GMT",
+      "pubTs": 1797612120,
+      "link": "https://www.franceinfo.fr/internet/intelligence-artificielle/vrai-ou-faux-la-nouvelle-ia-d-openai-peut-elle-deviner-le-code-de-votre-smartphone-en-analysant-les-mouvements-de-vos-doigts_8332197.html"
     },
     {
       "id": "27a06c9ec5fd1bc8",
@@ -173,10 +173,6 @@
     }
   ],
   "notifiedIds": [
-    "caeab32eaa23abe1",
-    "49b0dd875a953700",
-    "move_jump_NASDAQ:MSTR_20261209",
-    "359e358241dfcd81",
     "baaf27e5f7198aef",
     "65f5b0d37e72315a",
     "080bd2e3a8af3046",
@@ -322,6 +318,10 @@
     "5acedbf78b7aa842",
     "b9bf8a2aa91c2281",
     "fb348d7d50c1a736",
-    "edd86942946d7913"
+    "edd86942946d7913",
+    "895ec543d02e171b",
+    "7b132090d061c9ae",
+    "5b0e4cbd9256430d",
+    "d1cc0683717952d7"
   ]
 }
