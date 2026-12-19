@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T23:39:31Z",
+  "updatedAt": "2026-12-19T02:39:00Z",
   "upcomingEarnings": [
     {
       "id": "earn_NYSE:BLK_20270121",
@@ -95,37 +95,48 @@
   "majorMoves": [],
   "items": [
     {
-      "id": "62ef0b011387bfc4",
+      "id": "1784d7ab44381919",
       "theme": "IPO & IA Mondiale",
       "tagCls": "b-purple",
-      "title": "Anthropic bondit de 13 % à un niveau record, tandis que Wall Street prolonge son rallye de trois jours | Clôture - Zonebourse Suisse",
-      "excerpt": "Couverture complète de la clôture des marchés américains sur Bloomberg Television, Bloomberg Radio et YouTube, avec Romaine Bostick, Alexis Christoforous et Tim Stenovec.",
-      "source": "Zonebourse Suisse",
-      "pubDate": "Fri, 18 Dec 2026 22:37:03 GMT",
-      "pubTs": 1797633423,
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQS3BZU1NXSEhDcGUwVjdwekwzdTdlS2dxMTljNHMwd0lrMVp0cGIwUUhPa0VSODZjcDVMMm5LYVZ1ZnpaMmRFVzl6QWIzQTV4ckhEZFlNUkk2NGtldVJ5dnhiMjdtNDBEWUNNOFNHX0c1bU9zQy1vTGtKVTlDd1h0VGY0ZjdITEZlcnFmYUJuclh4aWZaeDZBZHJqYzdleXFhVjFmS0d3bG5GY2x0V0VpWUNfYnFMY1JLZEhPT1M2bkM2LWxwN01ucjFRenNoTnUtNkFWLXl2aEFlUGRxVUxTamJmQnZvb0ZkdWNVaXRn?oc=5"
+      "title": "Anthropic franchit pour la première fois la barre des 2000 milliards de dollars de capitalisation boursière - Le Figaro",
+      "excerpt": "Un mois après son entrée en Bourse historique, le créateur de l’intelligence artificielle Claude a vu son titre bondir de près de 13% vendredi, devenant ainsi la septième…",
+      "source": "Le Figaro",
+      "pubDate": "Sat, 19 Dec 2026 00:48:00 GMT",
+      "pubTs": 1797641280,
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQdlJjZEpselllMHNmTlN2QUVoM0V4Tmc1TjZoM1ZVQXZWeEp4NlNnZDdEMGlQY1pkYnE4aTJiRkQtclgxTERoc3B1ei1TSUhoUDQxMW5JZUpUMHY2TFJPSjhOZlhnODdsRHdTQWUyQmdXUGlqVzUxMGQ4eFFnZHJLbDRHeS1SVC1aSDRMRjJxRGNZc09oWUhGYzlqV1lYMWd0a2RZTUV4bGJaNFUyclNNWktXb3F5R0hkandJYVFST1ZVdUVFNFBfUkVOdU9kVTBnaGRiVzhlT1hBeDdoRjZvbEdfS1ZDQ0cyZlF2SkVZUQ?oc=5"
     },
     {
       "id": "90670aa82948dbec",
       "theme": "IPO & IA Mondiale",
       "tagCls": "b-purple",
       "title": "Diagonal Therapeutics dépose une demande d'introduction en Bourse aux États-Unis, s'ajoutant à la vague d'intr - Boursorama",
-      "excerpt": "Diagonal Therapeutics, une société biopharmaceutique au stade clinique, a déposé vendredi une demande d’introduction en bourse aux États-Unis, rejoignant le flux régulier…",
+      "excerpt": "Diagonal Therapeutics, une société biopharmaceutique au stade clinique, a déposé vendredi une demande d'introduction en Bourse aux États-Unis, venant s'ajouter à un flux constant…",
       "source": "Boursorama",
       "pubDate": "Fri, 18 Dec 2026 22:29:06 GMT",
       "pubTs": 1797632946,
       "link": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxNcjZMYlhTX282ZHQ0dnNTN2lPLV9NaWZIeG9NN2dpQjFBdEt4SEtGN3NXNGlSSVI4Nk9QSXRqaXp6c2Vrdk41MkF3eXhWdWZib2pNU3ZleEVhOWxUcVZxNzlLN2hvcE04cnZFY1NUTEFEMEMxdTZDemNreVhQTzByUkNJZ3RhelFJUV9SY2hoMlI2RFZ4YWd5cHBKR3FEUy1pXzBwNDh4UjFfdjBUVDBXZnFLM2ZvUElJbVNyc0dPQzZnOGs1OEM2ZzIyMGFCaXM5UVZTNWpRSGNlZmpMd0pLTTZJNzFIRkJacTNwSTJOWTcyeUlzOFVTMEIyZl9heG42Tk1iQmVrM2JHWGJyZmQ1RGpqakl5d2RiaHpILTVoeFF5SlFic0Z0VTROY3dLQ0ExakVUd3VfbWx5T3F2Ylg4S0pBc3NUMnZSdFoxYklDSTROcDQ3dXVMS25yOWtoaXPSAeQCQVVfeXFMT1czc0VvYjI1U0ZNQ3ZTVXFBbGJOWmpZQ0RpOThWaDdTU0Q3T24wdWp3SUVZSVlndGpPT0daanpiVzBIbFFkczg0b09QZU9haW9yOTdqcGVBcDlHTVozcUtJVG1henVJMTlfUTMyQVZHSDBvUUNJRmVWSGR3dkY5c1VfRDkwc3hQY3FGUXNjQlZFaXFOaFk4Q1g1LXFPeTNIOE8yTV9kOVB2aUdXNmpkaTVMVDg2bUZEeW8xY0d6TUlqcXFvQnFzVmlBcHI0ZkZhRURlVzFMZzNMYTFPMnRpV2dyUmppOVhnYUFmM2t4Q1Npbk9IMV9heXB3am5zZVZhaUhyQ3dsM2pzSDRwOHdlaHUzU2pSVlZuR3ViLU5LOXliVjR2cGl4eGVxRTdlNXdJQ3FCc00wRGZiYk9ZaDlpeXQzLWFkRXp2eE1YYlBkWndCV2lwVWIwNWVBZnVjX0NvVnVDbC0?oc=5"
     },
     {
-      "id": "13bb6c6a5beb5c8a",
+      "id": "5acedbf78b7aa842",
       "theme": "Macro & Wall Street",
       "tagCls": "b-amber",
-      "title": "Bourse: Wall Street clôture en hausse malgré le repli de Micron - Les Affaires",
-      "excerpt": "La Bourse de New York a clôturé en hausse vendredi, conservant sa dynamique haussière des derniers jours, et ce malgré les prévisions jugées décevantes du spécialiste des puces…",
-      "source": "Les Affaires",
-      "pubDate": "Fri, 18 Dec 2026 21:56:14 GMT",
-      "pubTs": 1797630974,
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaXJSV2JZcGowblRWSGs5aG9qU1JOeGg1and4Vm5rUWxnVl9vaXF4RmpmV1NjX3RMaV85VXRoU3h3OUxXNXU5M3NNY3dySllkNG1idGFVelRkZGVINUw3WWczVU5TWjBQRG5ybWhMSzVYOFBiMVdzdWEyRUl4eGpibF9UZjUwU0R5R0dFQm1hLUZuVW16V3ZfUFk2TXhGUTQ?oc=5"
+      "title": "La semaine à venir à Wall Street-Les chiffres de l'inflation font la une de cette semaine écourtée par les fêt - Boursorama",
+      "excerpt": "par Lewis Krauskopf Les investisseurs analyseront les données clés sur l’inflation la semaine prochaine, alors qu’ils cherchent un peu de réconfort de fin d’année pour les actions…",
+      "source": "Boursorama",
+      "pubDate": "Fri, 18 Dec 2026 21:43:40 GMT",
+      "pubTs": 1797630220,
+      "link": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxPN05aeUtjTm9iTVBWQ0NSRWYweXRrWjh5V2IxWnJidV9GNDJ6a1RJYW5YNTBsRHRPeDdSY2UwYW9teWY3UW9UbkNlS0pqa3pHblRKOURLWWo4Z1h4aDVobllTdmZFMk9YaTRDNDdsUm9TSHlhNFZEOEhlM2hMREpTSkpOV2tNTUVCR0VWamJESmkyRGxfMTRQRU9hQXZMTUlldXVfWFZ3NGExUlFzRmNqSTB1dDVjbmVROU1Udy1XSUhzYjh6UTBzR0E1V1lWTzNROVUwNGthUDFHTU83bml2WENXV3BrRDQ1RUM4YnJ4UWhpa1lKZzlIUlRDWVZwQUxUUFRmZ19aanZaMTUyMHY5dzZpYmk1YlljbU0yR05rRTQtR3hZVUVmYy04Q00tVkc0TFZIMkN4ckJLTm1QdmhaS1RWT1hJNUdtcWRlLUsyelFqcXU5bzRaQlZwemVQRGtWbDdFWdIB6gJBVV95cUxPbVc0VXVPOFJqNTVDQWNSOUFTMVpNUEVxQkR4NFpvQXpyMUowZEk5MVNGNXB0S0pxWnlBc1JYSDROcGw2YlhodC0xaTByeTFDTnAyaDYwV2ZNaUdsNXZCQjRvSlYzOEFvS1hZQlFndFVHVmE3dURibkxSYWt1NHZBWEJ5OXhzRElwU2lXWnlTZ2J1aVZyT1daU2VaSEdjSWZLb01RbFFxMGVxRmgtYWk5Z3dtMWs0QmhrSGxlY2lTSllmRUlFdTlfdVNVaHJWem5WRFNwalVmcjBmRDJrbW9Ya3Z4U1JQSkZFZmdBa2ptbXhKanN2Z3Q1QUloRDUyRjBGekVMNkVNaU93ZnExV3pkRFhRQnNvUnJEX3JRQXhIeEdUbnFjSTdCN3JoZUZqV1VDM0prdW5waDU0UEhSVzFjWGJ0TXpWVnBTdjJFcGpQRmJSS0JlVnl2eUhXcXdiTFFCVjdQbGtBVHhCZw?oc=5"
+    },
+    {
+      "id": "b9bf8a2aa91c2281",
+      "theme": "Macro & Wall Street",
+      "tagCls": "b-amber",
+      "title": "Les actions européennes progressent, les investisseurs digérant la décision de la BCE sur les taux - Zonebourse Suisse",
+      "excerpt": "Les actions européennes ont progressé de plus de 1 % vendredi, prolongeant le rebond de la séance précédente, alors que les valeurs financières et des télécommunications ont soutenu…",
+      "source": "Zonebourse Suisse",
+      "pubDate": "Fri, 18 Dec 2026 17:51:16 GMT",
+      "pubTs": 1797616276,
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPeS1BT3NmejgtZ0VITUZDV2Mxc0U4LTJxWlZsVUNIUzJFME5wcC1JX09IMjd1TnFzbm41d3Zydko1bERkVzI5cjNnOTVMOVRoa2FZVW8yUF9RWTVLNUJTWWRnNDRhWVdVci1aUUk1b081YldCWXdBclRXeWdJaFFkS2M0WlItZ3N0M1YtZ2pta2VqX0hseTNZSFpZWDU4SXp1cXE3V3BLZW5hMjJmS2hpVDN0Z2pzeWlaU0M1THBxc0xFeGVrU19XLVNmOFNCQlJ4OFpGQ2dBQlhGRlNqY2RYOTA1UXVhWlNmU0tyUm93?oc=5"
     },
     {
       "id": "6210dbbf5e9a4325",
@@ -137,17 +148,6 @@
       "pubDate": "Fri, 18 Dec 2026 10:58:00 GMT",
       "pubTs": 1797591480,
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaEJpUmd5ZWRfd19DRlR6ejhkYUNrSGdtemZEc290alZPMVQwOFU0SUxVQ2VLMl9pM1BLY0NSc2tMU0RnaG1NOUM4dEc0YVljVS1sQ1ctQUlRQVdyOUFSVTBhTm01Y0M3UkszS0VPak5QeEg2eTV6ei16R1JMV1ozRHZRelZSTjhJZEwxOUJxTkdIMVJSRzdPVDFuRk1qMk9iSGdwalRNQm1xazE4RGc?oc=5"
-    },
-    {
-      "id": "22d639989256270d",
-      "theme": "Macro & Wall Street",
-      "tagCls": "b-amber",
-      "title": "En Europe, la crainte d'une inflation persistante malgré la baisse des cours du pétrole",
-      "excerpt": "La BCE a procédé jeudi à une nouvelle hausse de ses taux directeurs, à 2,75 %, la troisième consécutive en 2026, affirmant craindre un rebond d'inflation plus important que prévu…",
-      "source": "France 24",
-      "pubDate": "Fri, 18 Dec 2026 10:22:00 GMT",
-      "pubTs": 1797589320,
-      "link": "https://www.france24.com/fr/%C3%A9co-tech/20261218-en-europe-la-crainte-d-une-inflation-persistante-malgr%C3%A9-la-baisse-des-cours-du-p%C3%A9trole"
     },
     {
       "id": "3626e0af9a283b71",
@@ -173,9 +173,6 @@
     }
   ],
   "notifiedIds": [
-    "c3cc3196c33b74ea",
-    "a254b5d39aabbc67",
-    "39c80ad28966a601",
     "4c96ec8082abfb72",
     "05a605f2eacae32b",
     "caeab32eaa23abe1",
@@ -322,6 +319,9 @@
     "13bb6c6a5beb5c8a",
     "22d639989256270d",
     "3626e0af9a283b71",
-    "30e47ddf3117f330"
+    "30e47ddf3117f330",
+    "1784d7ab44381919",
+    "5acedbf78b7aa842",
+    "b9bf8a2aa91c2281"
   ]
 }
