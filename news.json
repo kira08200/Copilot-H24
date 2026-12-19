@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T02:39:00Z",
+  "updatedAt": "2026-12-19T08:32:58Z",
   "upcomingEarnings": [
     {
       "id": "earn_NYSE:BLK_20270121",
@@ -95,22 +95,33 @@
   "majorMoves": [],
   "items": [
     {
-      "id": "1784d7ab44381919",
-      "theme": "IPO & IA Mondiale",
-      "tagCls": "b-purple",
-      "title": "Anthropic franchit pour la première fois la barre des 2000 milliards de dollars de capitalisation boursière - Le Figaro",
-      "excerpt": "Un mois après son entrée en Bourse historique, le créateur de l’intelligence artificielle Claude a vu son titre bondir de près de 13% vendredi, devenant ainsi la septième…",
-      "source": "Le Figaro",
-      "pubDate": "Sat, 19 Dec 2026 00:48:00 GMT",
-      "pubTs": 1797641280,
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQdlJjZEpselllMHNmTlN2QUVoM0V4Tmc1TjZoM1ZVQXZWeEp4NlNnZDdEMGlQY1pkYnE4aTJiRkQtclgxTERoc3B1ei1TSUhoUDQxMW5JZUpUMHY2TFJPSjhOZlhnODdsRHdTQWUyQmdXUGlqVzUxMGQ4eFFnZHJLbDRHeS1SVC1aSDRMRjJxRGNZc09oWUhGYzlqV1lYMWd0a2RZTUV4bGJaNFUyclNNWktXb3F5R0hkandJYVFST1ZVdUVFNFBfUkVOdU9kVTBnaGRiVzhlT1hBeDdoRjZvbEdfS1ZDQ0cyZlF2SkVZUQ?oc=5"
+      "id": "fb348d7d50c1a736",
+      "theme": "Macro & Wall Street",
+      "tagCls": "b-amber",
+      "title": "Wall Street : le retour en grâce, mais pas là où on l’attendait - Le Revenu",
+      "excerpt": "Le Dow Jones gagne 0,6%, le S&P 500 0,5% et le Nasdaq 0,8% NEW YORK, 8 décembre (Reuters) - La Bourse de New York a fini en hausse mardi grâce au retour en grâce des valeurs…",
+      "source": "Le Revenu",
+      "pubDate": "Sat, 19 Dec 2026 07:15:00 GMT",
+      "pubTs": 1797664500,
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONGZEcEpEVTRjMkZvbXZ1ZlNwbWF4LUp2TVMtRXJ5THJIWU80M1gxTXRoVGlQeWVGdW0yZkRQNl9oWWlyLUpKcGZ2QUZlT3lJZzZLVlBubWNRR3BNQXQ5MVB1MGZ1ekJCQlhPZmNhNVJwVkpEWGxyTDYxalJYbzhJYXZTWktwNG9pa21OVXM5d2FtdDRiRFZUcUtER1JobFN1clp3?oc=5"
+    },
+    {
+      "id": "edd86942946d7913",
+      "theme": "Amazon",
+      "tagCls": "b-blue",
+      "title": "Amazon Ergo 1.0 : les résultats à ARC-AGI sont publiés - remio",
+      "excerpt": "",
+      "source": "remio",
+      "pubDate": "Sat, 19 Dec 2026 05:28:06 GMT",
+      "pubTs": 1797658086,
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE00ZkxMV2h4cVRaekQzOVpuYklqSVdmRnRubU9pMUg0R3JGVEN2aXc0NTFXQnk3bGZwanhINzFpa3Y2YXRxZUppR2FYdGxkYlk2NGxBZ2hHRmlSMmlVSDlDMG5UUjRiWUlEQVEyTkFEbXlDYnRCb29FUEpORHpQeUE?oc=5"
     },
     {
       "id": "90670aa82948dbec",
       "theme": "IPO & IA Mondiale",
       "tagCls": "b-purple",
       "title": "Diagonal Therapeutics dépose une demande d'introduction en Bourse aux États-Unis, s'ajoutant à la vague d'intr - Boursorama",
-      "excerpt": "Diagonal Therapeutics, une société biopharmaceutique au stade clinique, a déposé vendredi une demande d'introduction en Bourse aux États-Unis, venant s'ajouter à un flux constant…",
+      "excerpt": "Diagonal Therapeutics, une société biopharmaceutique au stade clinique, a déposé vendredi une demande d’introduction en bourse aux États-Unis, rejoignant le flux régulier…",
       "source": "Boursorama",
       "pubDate": "Fri, 18 Dec 2026 22:29:06 GMT",
       "pubTs": 1797632946,
@@ -128,15 +139,15 @@
       "link": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxPN05aeUtjTm9iTVBWQ0NSRWYweXRrWjh5V2IxWnJidV9GNDJ6a1RJYW5YNTBsRHRPeDdSY2UwYW9teWY3UW9UbkNlS0pqa3pHblRKOURLWWo4Z1h4aDVobllTdmZFMk9YaTRDNDdsUm9TSHlhNFZEOEhlM2hMREpTSkpOV2tNTUVCR0VWamJESmkyRGxfMTRQRU9hQXZMTUlldXVfWFZ3NGExUlFzRmNqSTB1dDVjbmVROU1Udy1XSUhzYjh6UTBzR0E1V1lWTzNROVUwNGthUDFHTU83bml2WENXV3BrRDQ1RUM4YnJ4UWhpa1lKZzlIUlRDWVZwQUxUUFRmZ19aanZaMTUyMHY5dzZpYmk1YlljbU0yR05rRTQtR3hZVUVmYy04Q00tVkc0TFZIMkN4ckJLTm1QdmhaS1RWT1hJNUdtcWRlLUsyelFqcXU5bzRaQlZwemVQRGtWbDdFWdIB6gJBVV95cUxPbVc0VXVPOFJqNTVDQWNSOUFTMVpNUEVxQkR4NFpvQXpyMUowZEk5MVNGNXB0S0pxWnlBc1JYSDROcGw2YlhodC0xaTByeTFDTnAyaDYwV2ZNaUdsNXZCQjRvSlYzOEFvS1hZQlFndFVHVmE3dURibkxSYWt1NHZBWEJ5OXhzRElwU2lXWnlTZ2J1aVZyT1daU2VaSEdjSWZLb01RbFFxMGVxRmgtYWk5Z3dtMWs0QmhrSGxlY2lTSllmRUlFdTlfdVNVaHJWem5WRFNwalVmcjBmRDJrbW9Ya3Z4U1JQSkZFZmdBa2ptbXhKanN2Z3Q1QUloRDUyRjBGekVMNkVNaU93ZnExV3pkRFhRQnNvUnJEX3JRQXhIeEdUbnFjSTdCN3JoZUZqV1VDM0prdW5waDU0UEhSVzFjWGJ0TXpWVnBTdjJFcGpQRmJSS0JlVnl2eUhXcXdiTFFCVjdQbGtBVHhCZw?oc=5"
     },
     {
-      "id": "b9bf8a2aa91c2281",
-      "theme": "Macro & Wall Street",
-      "tagCls": "b-amber",
-      "title": "Les actions européennes progressent, les investisseurs digérant la décision de la BCE sur les taux - Zonebourse Suisse",
-      "excerpt": "Les actions européennes ont progressé de plus de 1 % vendredi, prolongeant le rebond de la séance précédente, alors que les valeurs financières et des télécommunications ont soutenu…",
-      "source": "Zonebourse Suisse",
-      "pubDate": "Fri, 18 Dec 2026 17:51:16 GMT",
-      "pubTs": 1797616276,
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPeS1BT3NmejgtZ0VITUZDV2Mxc0U4LTJxWlZsVUNIUzJFME5wcC1JX09IMjd1TnFzbm41d3Zydko1bERkVzI5cjNnOTVMOVRoa2FZVW8yUF9RWTVLNUJTWWRnNDRhWVdVci1aUUk1b081YldCWXdBclRXeWdJaFFkS2M0WlItZ3N0M1YtZ2pta2VqX0hseTNZSFpZWDU4SXp1cXE3V3BLZW5hMjJmS2hpVDN0Z2pzeWlaU0M1THBxc0xFeGVrU19XLVNmOFNCQlJ4OFpGQ2dBQlhGRlNqY2RYOTA1UXVhWlNmU0tyUm93?oc=5"
+      "id": "1784d7ab44381919",
+      "theme": "IPO & IA Mondiale",
+      "tagCls": "b-purple",
+      "title": "Anthropic franchit pour la première fois la barre des 2000 milliards de dollars de capitalisation boursière",
+      "excerpt": "Un mois après son entrée en Bourse historique, le créateur de l’intelligence artificielle Claude a vu son titre bondir de près de 13% vendredi, devenant ainsi la septième…",
+      "source": "Le Figaro",
+      "pubDate": "Fri, 18 Dec 2026 16:00:00 GMT",
+      "pubTs": 1797609600,
+      "link": "https://www.lefigaro.fr/secteur/high-tech/anthropic-franchit-pour-la-premiere-fois-la-barre-des-2000-milliards-de-dollars-de-capitalisation-boursiere-20261219"
     },
     {
       "id": "6210dbbf5e9a4325",
@@ -150,31 +161,18 @@
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaEJpUmd5ZWRfd19DRlR6ejhkYUNrSGdtemZEc290alZPMVQwOFU0SUxVQ2VLMl9pM1BLY0NSc2tMU0RnaG1NOUM4dEc0YVljVS1sQ1ctQUlRQVdyOUFSVTBhTm01Y0M3UkszS0VPak5QeEg2eTV6ei16R1JMV1ozRHZRelZSTjhJZEwxOUJxTkdIMVJSRzdPVDFuRk1qMk9iSGdwalRNQm1xazE4RGc?oc=5"
     },
     {
-      "id": "3626e0af9a283b71",
-      "theme": "IPO & IA Mondiale",
-      "tagCls": "b-purple",
-      "title": "OpenAI envisage une introduction en Bourse au printemps 2027 - Le Revenu",
-      "excerpt": "Certains dirigeants d'OpenAI ont discuté d'un dépôt public S-1 fin février pour une introduction en bourse au printemps 2027, après un dépôt confidentiel…",
-      "source": "Le Revenu",
-      "pubDate": "Fri, 18 Dec 2026 10:02:00 GMT",
-      "pubTs": 1797588120,
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWXgzaWk5aGNRUjhJUWFUaVN0S1EzOTVfWUQtZWJ4a2h0aUJQaVhRYmd2Wl9PenFyb2tSZlZDbks4c1FIaGMweWJtWVdldlN6NXNVSm5ORERVazFFZmZ0cUx0eFcwUXl3LVh6NXhvSTJFaF9EMVFWMGxtbFZacklldVVlYktieVhqMnFzcDlwVUtOWTQyR1gxSFZfRXB4WUwxZVFHMWJBbDhXb3haX3JIUF9XaXlua2VMOTZz?oc=5"
-    },
-    {
-      "id": "30e47ddf3117f330",
+      "id": "27a06c9ec5fd1bc8",
       "theme": "NVIDIA",
       "tagCls": "b-purple",
-      "title": "Nvidia joue gros ce mercredi, Trump presse la Fed de baisser ses taux, Nexans plonge après l'annonce d'un deal de plusieurs milliards - Les Echos",
-      "excerpt": "Le géant des puces derrière la révolution de l'intelligence artificielle doit déposer ce mercredi un rapport trimestriel, sous peine de compromettre son accès aux marchés de…",
-      "source": "Les Echos",
-      "pubDate": "Wed, 09 Dec 2026 08:00:00 GMT",
-      "pubTs": 1796803200,
-      "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOVWVSMjB0Y0t1S0NqcUt4bEhYODJqeFp2THZqWWk2dFRSUDJIMTRhWVpGU0NVMVBTSnBOaXRna3NUb3FNdlFvZDNCQlpqRDBQOTNMUjhCeTdRMTZFclNnaHRYRXMxODRhTkxDa2pRTV8yeGZrbGVjYTFZSXVfUEJManhwZl9BblpibFJIb2tHME1mcmMzRGI2dFlnSG8xYUFKcWE2RjZKc29QTENZYzZuVVRXVUcwbUF1ZGFvWEZhMllyMnhrcVk2QkQtVFcxWDZTLXN5cmIxb0NUdkM4NTBaZS1UNjA3LU5qYWl5cFVuRE1VMXllXzFvU1huWnViWEZ3dFVEcnM1dXdZWGpLRERkcW5xVmQzNFFPU1lrelFKd2wtdllzeEdn?oc=5"
+      "title": "Prévisions pour l’action CoreWeave en 2027 : le néocloud soutenu par Nvidia rebondira-t-il ? - Invezz",
+      "excerpt": "CoreWeave CRWV.O a bondi de plus de 20 % mercredi, déclenchant une remontée des valeurs du cloud IA, malmenées ces derniers temps, alors que ses dépenses importantes ont généré une…",
+      "source": "Invezz",
+      "pubDate": "Thu, 17 Dec 2026 13:15:00 GMT",
+      "pubTs": 1797513300,
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbXNFMVl3eHRvU0Vrc19uak9qOW4tM3RlZVJqMDd6aU05czVvanZ5amhpYnRDamMtVzdaSGUzQWd2TnFVX3JBZHZuSTRfUjdtSzdnY3BvQ0M2VVN5SnF5TkwwLWF5U084TGhETXA4cXdsdWtqZFBZNVRiT0ticE54N25jTFREZkxhSHhOT3ZVNXNMeWMxWGVkQzVZUUZoc1NCS21hUFp3OVYwNWpVWlRpVkktcDFJeXg4MHpnaDZuTjVyNTV5TnUxYkNFdWM?oc=5"
     }
   ],
   "notifiedIds": [
-    "4c96ec8082abfb72",
-    "05a605f2eacae32b",
     "caeab32eaa23abe1",
     "49b0dd875a953700",
     "move_jump_NASDAQ:MSTR_20261209",
@@ -322,6 +320,8 @@
     "30e47ddf3117f330",
     "1784d7ab44381919",
     "5acedbf78b7aa842",
-    "b9bf8a2aa91c2281"
+    "b9bf8a2aa91c2281",
+    "fb348d7d50c1a736",
+    "edd86942946d7913"
   ]
 }
