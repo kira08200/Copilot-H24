@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T10:26:19Z",
+  "updatedAt": "2026-12-20T15:44:46Z",
   "upcomingEarnings": [
     {
       "id": "earn_NYSE:BLK_20270121",
@@ -8,7 +8,7 @@
       "weight": "3,9 %",
       "timestamp": 1800532800,
       "dateStr": "21/01/2027",
-      "daysLeft": 32
+      "daysLeft": 31
     },
     {
       "id": "earn_NASDAQ:MSFT_20270126",
@@ -17,7 +17,7 @@
       "weight": "2,7 %",
       "timestamp": 1800964800,
       "dateStr": "26/01/2027",
-      "daysLeft": 37
+      "daysLeft": 36
     },
     {
       "id": "earn_NASDAQ:AMD_20270202",
@@ -26,7 +26,7 @@
       "weight": "18,4 %",
       "timestamp": 1801569600,
       "dateStr": "02/02/2027",
-      "daysLeft": 44
+      "daysLeft": 43
     },
     {
       "id": "earn_NASDAQ:GOOGL_20270202",
@@ -35,7 +35,7 @@
       "weight": "0,1 %",
       "timestamp": 1801569600,
       "dateStr": "02/02/2027",
-      "daysLeft": 44
+      "daysLeft": 43
     },
     {
       "id": "earn_NASDAQ:QCOM_20270203",
@@ -44,7 +44,7 @@
       "weight": "0,3 %",
       "timestamp": 1801656000,
       "dateStr": "03/02/2027",
-      "daysLeft": 45
+      "daysLeft": 44
     },
     {
       "id": "earn_NASDAQ:AAPL_20270204",
@@ -53,7 +53,7 @@
       "weight": "0,4 %",
       "timestamp": 1801742400,
       "dateStr": "04/02/2027",
-      "daysLeft": 46
+      "daysLeft": 45
     },
     {
       "id": "earn_NASDAQ:AMZN_20270204",
@@ -62,7 +62,7 @@
       "weight": "0,3 %",
       "timestamp": 1801742400,
       "dateStr": "04/02/2027",
-      "daysLeft": 46
+      "daysLeft": 45
     },
     {
       "id": "earn_NASDAQ:MSTR_20270210",
@@ -71,7 +71,7 @@
       "weight": "2,0 %",
       "timestamp": 1802260800,
       "dateStr": "10/02/2027",
-      "daysLeft": 52
+      "daysLeft": 51
     },
     {
       "id": "earn_XETR:ENR_20270211",
@@ -80,7 +80,7 @@
       "weight": "4,8 %",
       "timestamp": 1802347200,
       "dateStr": "11/02/2027",
-      "daysLeft": 53
+      "daysLeft": 52
     },
     {
       "id": "earn_NYSE:KO_20270216",
@@ -89,11 +89,44 @@
       "weight": "0,1 %",
       "timestamp": 1802779200,
       "dateStr": "16/02/2027",
-      "daysLeft": 58
+      "daysLeft": 57
     }
   ],
   "majorMoves": [],
   "items": [
+    {
+      "id": "7f54af7d4b9777f4",
+      "theme": "NVIDIA",
+      "tagCls": "b-purple",
+      "title": "Nvidia Is Trading “Closer to Meme Stocks” Than a Megacap. Its Earnings Estimates Aren’t - TIKR.com",
+      "excerpt": "Nvidia stock jumped 11.75% on Dec. 17 as chip stocks rallied and Commerce Secretary Howard Lutnick testified before the Senate. That came after it lost more than half its value in…",
+      "source": "TIKR.com",
+      "pubDate": "Sun, 20 Dec 2026 12:33:45 GMT",
+      "pubTs": 1797770025,
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNallRWTM4am9KU295M3V6OUMwSXZ4QnZkRS1ZTF9aOExkUzQ0MjFPdlpIOUtYa2VlV0liZVlxc1dIV1hTeFdmTm9nOURjcG5CMXNnbEdfa3RyUVAwYmNxdG1lYVlRNHVUUXhPRkxIeEVtRFZoNmtraTJwaUlEdjEyY2dyVUFDN2ZXNVk2ZW5yVEgzdXB0eWJBZjlzR0NVcTdhZ2xQRmllR1FKbmVsdXNVaW1n?oc=5"
+    },
+    {
+      "id": "e669e9d19208f817",
+      "theme": "IPO & IA Mondiale",
+      "tagCls": "b-purple",
+      "title": "OpenAI : la fuite en avant d’un colosse non rentable - L'Essentiel de l'Éco",
+      "excerpt": "Entre concurrence frontale avec Anthropic et Google, revers du navigateur Atlas et virage publicitaire, OpenAI joue sa crédibilité avant une possible entrée en Bourse.",
+      "source": "L'Essentiel de l'Éco",
+      "pubDate": "Sun, 20 Dec 2026 12:16:00 GMT",
+      "pubTs": 1797768960,
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVG11WGpTVnRTSC1QWHh6aGxSVTJDTVRhdmRkQ3pOX3lfTThaVTkzQy1PYTNlNjdsOGtzS284azc4dmhxVTlHWWV0Ujdmd0E2T2s3TFpjQTB2c3pZanAzNXcyeXlKcU84NEVDN1h0bE5VYU14bGJRNDAxM09mTE1pMVUyaDBIVGFWYlZR?oc=5"
+    },
+    {
+      "id": "2bfce8ecff237eaa",
+      "theme": "IPO & IA Mondiale",
+      "tagCls": "b-purple",
+      "title": "Elon Musk promet de nouvelles actions SpaceX aux enfants américains - Le Revenu",
+      "excerpt": "Elon Musk annonce que SpaceX et lui donneront des actions chaque mois aux nouveaux Trump Accounts, avec une première distribution « quelques jours avant Noël ».",
+      "source": "Le Revenu",
+      "pubDate": "Sun, 20 Dec 2026 10:00:00 GMT",
+      "pubTs": 1797760800,
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNzBCSU1DVzBBQWU1RW41NFd3R3dCTTJoV2x4VlVCam1vS0dzUnhUUUNTTExNZjV1T2FlSThqanYwNjJhLW5CYzh4MXNaRWRTQlNNaVQ5UXBhY3A3NG9PV2c0Q3c4c2tFMTk0UFEtVjktMHJsRVIzVmRGbS05TnhIMWxPOXFZaDdhclNMZW1hSUJId0FIWmdTRThnd21VWVk0dGFnZDY1QXZGMC11Tzhzb2E4Q1lYdnVHZzFOaA?oc=5"
+    },
     {
       "id": "b41710fcd9cc8612",
       "theme": "Microsoft",
@@ -104,17 +137,6 @@
       "pubDate": "Sun, 20 Dec 2026 09:00:00 GMT",
       "pubTs": 1797757200,
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNV1VFbk5kSGJ3MTdRZEJsQW0ydHhwb0lkaFpIYjJTV3MzbFgtOWJXaklhcVRLbHR0aldIYUhnMmo0RlFiclFScEhVN3h3ZURmTWRJVFJaWWNlRTlTOTVncVdNRU41ZXJkT0FfalpBYTUtMS1lQ2lGT3hqeVBfSi1WZlB3Ukl1UmZSTS1BcC14OHY0TDVrcGduWkFfbWNkTlQ1VXdBRl9Rd3F0Z2pOcHJralJwd1BRVWdTZVFnSFc4QXQtV1NkSVdfNUNjdFg?oc=5"
-    },
-    {
-      "id": "298a7b4400f2f405",
-      "theme": "Apple • IPO & IA",
-      "tagCls": "b-purple",
-      "title": "Bras de fer avec Apple et Google, introduction en Bourse… le destin mouvementé de Criteo, ancienne icône de la French Tech - Les Echos",
-      "excerpt": "Longtemps considéré comme une référence pour l'écosystème tricolore des start-up, Criteo vient d'être racheté par l'américain AppLovin pour 1,5 milliard de dollars. Retour sur son…",
-      "source": "Les Echos",
-      "pubDate": "Sun, 20 Dec 2026 07:30:09 GMT",
-      "pubTs": 1797751809,
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNM0FSQ19NOTk0alBUR0VmcER6MkJLWFdQb3BTcHFEOXZFUzBDaXBCY0FyNHJjenZ0dVZqeTRNdU1hNWZoQzZVTzF4RjRkc2ItMFpEekg4Y2FiVmMwbkcwcjBuNmhpQWNfMmJyU3FWQ1ZTbGhRX1IzeWkyaUd1WUV3MWZEY3c1S2ZrdTQtTm1PQW1xZXlfU3pKLThQV2dvdHo3Yml3NVplNURjTU1YelJ6THlzNHcwX1ZkODVoYkF5bGRLankwWGxWSUNGYzY3VUlwVkJpREE3eDVfaGNpWGtielVXT2lrY3J5V2ZYcnppQmlCTkVLdnlNWjJwbFc1dGNYelE?oc=5"
     },
     {
       "id": "e8c39af37ed6090f",
@@ -128,17 +150,6 @@
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9HX2xjU1Z1T2lTNGVVay0zRHZCUUtHczFFTWl6SE9idWx4SEJ4R0FFajhTTWNvMG8zNENXWG5LU3RDaDZ3U3hqTHF0ck42Rkx6Slg3dWFQR2ctcldPQVpudFJlT2NjejJyU2pGdWJseXYtNHc5QW5SWnpDTXU?oc=5"
     },
     {
-      "id": "b4f91ff2d8418117",
-      "theme": "Macro & Wall Street",
-      "tagCls": "b-amber",
-      "title": "Décision de la Fed et inflation US : Comment préparer son portefeuille cette semaine ? - Bourse Direct",
-      "excerpt": "par Michael S. Derby Michelle Bowman, vice-présidente de la supervision à la Réserve fédérale, a déclaré mercredi que les données à venir façonneront son point de vue sur les…",
-      "source": "Bourse Direct",
-      "pubDate": "Sat, 19 Dec 2026 16:21:00 GMT",
-      "pubTs": 1797697260,
-      "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQOGh0Z1RfVzFFelpCTnRPU3NSWHhKcDNib1g3bzhCSEVObzF6OFo2aS0zVkJkT3RncVc5dU9qS3o4d2doaUJ4Snp1NzBrUmZkYWhOY1NWcVJsTkRqaTAxekFjOVVKNUk3emtzSmwzV0JweVIwc19JZ0FrQmwwNlhoZEo3RnhPLXhReFJjME0ydE9oWVdONlVDeEQ5N05XNWhyUVJ1T3pKOGdURWEtREJFTjZWVXBJRzZwNWtSNE9JZGszbEQzWVhrbFhNOVFJSlN5SWppbEU2Q09jSGk2Vm4tWGNKNFA3VEhGUDFKemlTNjU4aC1OQnY1VW1meVdCbVpWY1BuMTVWNXZxRTVqQzdyN1dTanlZZGtlbXdFcFQyUGZpN2NX?oc=5"
-    },
-    {
       "id": "5acedbf78b7aa842",
       "theme": "Macro & Wall Street",
       "tagCls": "b-amber",
@@ -150,32 +161,18 @@
       "link": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxPN05aeUtjTm9iTVBWQ0NSRWYweXRrWjh5V2IxWnJidV9GNDJ6a1RJYW5YNTBsRHRPeDdSY2UwYW9teWY3UW9UbkNlS0pqa3pHblRKOURLWWo4Z1h4aDVobllTdmZFMk9YaTRDNDdsUm9TSHlhNFZEOEhlM2hMREpTSkpOV2tNTUVCR0VWamJESmkyRGxfMTRQRU9hQXZMTUlldXVfWFZ3NGExUlFzRmNqSTB1dDVjbmVROU1Udy1XSUhzYjh6UTBzR0E1V1lWTzNROVUwNGthUDFHTU83bml2WENXV3BrRDQ1RUM4YnJ4UWhpa1lKZzlIUlRDWVZwQUxUUFRmZ19aanZaMTUyMHY5dzZpYmk1YlljbU0yR05rRTQtR3hZVUVmYy04Q00tVkc0TFZIMkN4ckJLTm1QdmhaS1RWT1hJNUdtcWRlLUsyelFqcXU5bzRaQlZwemVQRGtWbDdFWdIB6gJBVV95cUxPbVc0VXVPOFJqNTVDQWNSOUFTMVpNUEVxQkR4NFpvQXpyMUowZEk5MVNGNXB0S0pxWnlBc1JYSDROcGw2YlhodC0xaTByeTFDTnAyaDYwV2ZNaUdsNXZCQjRvSlYzOEFvS1hZQlFndFVHVmE3dURibkxSYWt1NHZBWEJ5OXhzRElwU2lXWnlTZ2J1aVZyT1daU2VaSEdjSWZLb01RbFFxMGVxRmgtYWk5Z3dtMWs0QmhrSGxlY2lTSllmRUlFdTlfdVNVaHJWem5WRFNwalVmcjBmRDJrbW9Ya3Z4U1JQSkZFZmdBa2ptbXhKanN2Z3Q1QUloRDUyRjBGekVMNkVNaU93ZnExV3pkRFhRQnNvUnJEX3JRQXhIeEdUbnFjSTdCN3JoZUZqV1VDM0prdW5waDU0UEhSVzFjWGJ0TXpWVnBTdjJFcGpQRmJSS0JlVnl2eUhXcXdiTFFCVjdQbGtBVHhCZw?oc=5"
     },
     {
-      "id": "aed180839fb62159",
-      "theme": "NVIDIA",
-      "tagCls": "b-purple",
-      "title": "[Chronique des marchés 2026] Édition de février | Nvidia plonge de près de 9 % malgré un chiffre d’affaires record… l’IA fait trembler Wall Street - www.theconnectmoney.com",
-      "excerpt": "",
-      "source": "www.theconnectmoney.com",
-      "pubDate": "Fri, 18 Dec 2026 05:37:00 GMT",
-      "pubTs": 1797572220,
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE01OUZUd19JY3BIRmRLaWd1dEo4WFk4Y2JONFA1SGd1b25MYWZqUV85dTR6ZWh1eU81Rk1UWDJmTE53ZDFHRlRNTTZrTGVnSHNWdHpqN1p3RmVjUnFFZXdMdA?oc=5"
-    },
-    {
-      "id": "9c75271b9fd07e61",
-      "theme": "IPO & IA Mondiale",
-      "tagCls": "b-purple",
-      "title": "Introduction en Bourse (IPO) : comment acheter des actions quand on est particulier - Capital.fr",
-      "excerpt": "À eux deux, SpaceX et Anthropic ont levé 145 milliards d'euros auprès des investisseurs lors de leur introduction en Bourse. Parmi eux, des banques et des acteurs financiers, mais…",
-      "source": "Capital.fr",
-      "pubDate": "Thu, 17 Dec 2026 05:45:00 GMT",
-      "pubTs": 1797486300,
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTGs2X0hEaDFkWU1UOUtwNU41M0xjUG8yT3U3aUMzNVgyOVdNcUR2Rkg1RTlQeTVYT3FlSDg2aHEtLXNxLU5MU2MxTEtVU2xYTE5nMlRxd2YxeUdFR3ZUVktMMkZpMGk1N1dkR1FwU21kaDRhS0lRcDNiZzFaSVNNenNkdzBOelIwNzlQSjhhaUdaWWhHbzIyeTVRUlhyN056Tk5YZ25Renp6WDlFaUowRElvQ0ZuYWVpbENybXhyeE4?oc=5"
+      "id": "f31d0cb9bcc5b195",
+      "theme": "Macro & Wall Street",
+      "tagCls": "b-amber",
+      "title": "La BCE prévoit une inflation de 3,1% cette année et en 2027 et de 2,3% en 2028: certains gouverneurs estiment que ces projections sont exagérées et doutent notamment des chiffres allemands - BFM",
+      "excerpt": "Certains membres ont notamment fait part de leur scepticisme et, en particulier, quant aux chiffres de la Bundesbank pour l'Allemagne, qui pèsent considérablement sur la moyenne de…",
+      "source": "BFM",
+      "pubDate": "Fri, 18 Dec 2026 11:34:57 GMT",
+      "pubTs": 1797593697,
+      "link": "https://news.google.com/rss/articles/CBMihANBVV95cUxQY0V2eEI4dDIxWVRONXpHYXdlQmhva0ZDbU1sU2RvUjd0ZnRZeTFqbF9YcGstbVpid2NIU3FLeURtR09aMmZaa2Y1aWJZRVFZSkljeUFobmZtS2s0a0tmR3ZlamItSnh6WExTNWQyM2Z6ekR3MHNVdnNvdEludUtKODI4YWROblFYZ2Q2UjFrd0o0T3QyQVFzNjUxR3ZwZHgwZUxWeVRtblFGOEZHNjNHM1FPcGtLMFlHVkthMkJWcE1HZGd6RVZVd2ZaS0xXQ2I4R09EV21BRmh4MUF3cm1pNnU2R0w2RG1nTmpqU1ZmblBPSUJTZi16bzUyX25md1FxSmFHcmFXaWZWckN0RFExOFlxMGpXWXdUR01ZM3hEdXZLMEhTaVpSd1ZMY2ljVHl3V0tPSHRmVmVQcUVWdS1fZDdVRlltZ1JaeDR4bUw5djlsMjJVclJ3Yjl1LTJUeGI4Sk1XallJb2kyS2dndEZRZ1IyOEJGenc0dlctV0FSZGdXeXc4?oc=5"
     }
   ],
   "notifiedIds": [
-    "move_drop_NASDAQ:AMD_20261211",
-    "move_drop_ASX:DRO_20261211",
-    "move_drop_NASDAQ:QCOM_20261211",
     "move_drop_NASDAQ:NVDA_20261211",
     "b8fa6c98815e5f35",
     "a4c3d8fa3c9ac039",
@@ -322,6 +319,9 @@
     "8e31112796abab81",
     "b41710fcd9cc8612",
     "298a7b4400f2f405",
-    "b4f91ff2d8418117"
+    "b4f91ff2d8418117",
+    "7f54af7d4b9777f4",
+    "e669e9d19208f817",
+    "2bfce8ecff237eaa"
   ]
 }
