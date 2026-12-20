@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T04:43:39Z",
+  "updatedAt": "2026-12-20T10:26:19Z",
   "upcomingEarnings": [
     {
       "id": "earn_NYSE:BLK_20270121",
@@ -95,15 +95,26 @@
   "majorMoves": [],
   "items": [
     {
-      "id": "b34a26f0e455bcf3",
-      "theme": "Apple",
+      "id": "b41710fcd9cc8612",
+      "theme": "Microsoft",
       "tagCls": "b-blue",
-      "title": "OpenAI rend ses Dots accessibles sur Apple Watch - Brief IA",
-      "excerpt": "OpenAI déploie sa toute première application ChatGPT pour Apple Watch. Il ne s'agit pas de discuter librement avec ChatGPT, mais d'interagir avec les dots qui sont accessibles avec…",
-      "source": "Brief IA",
-      "pubDate": "Sun, 20 Dec 2026 04:04:56 GMT",
-      "pubTs": 1797739496,
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQd1FXZXdCWWNGZVdWdHFIVVlHUi1FREtfZ2hpRVdBMUkzckJjWWdGVkRCNGMwTUQ2Y0o0Wl9TOXZ5Rm1GZXFVbDBQRzlwREk2VXhubjcwNmZCQ2dCQjU3c2dwcExPSkdSZ3Byd1hxcUpxQjRlSlhRUl85VUlXZU9iRUVpbk1zZw?oc=5"
+      "title": "5 grands mouvements d’analystes sur l’IA : Anthropic en tête, Microsoft à l’achat - Investing.com France",
+      "excerpt": "26 octobre (Reuters) - Anthropic a dévoilé lundi son dossier d'introduction en Bourse (IPO) aux États-Unis, affichant son ambition de développer des systèmes d'IA capables de…",
+      "source": "Investing.com France",
+      "pubDate": "Sun, 20 Dec 2026 09:00:00 GMT",
+      "pubTs": 1797757200,
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNV1VFbk5kSGJ3MTdRZEJsQW0ydHhwb0lkaFpIYjJTV3MzbFgtOWJXaklhcVRLbHR0aldIYUhnMmo0RlFiclFScEhVN3h3ZURmTWRJVFJaWWNlRTlTOTVncVdNRU41ZXJkT0FfalpBYTUtMS1lQ2lGT3hqeVBfSi1WZlB3Ukl1UmZSTS1BcC14OHY0TDVrcGduWkFfbWNkTlQ1VXdBRl9Rd3F0Z2pOcHJralJwd1BRVWdTZVFnSFc4QXQtV1NkSVdfNUNjdFg?oc=5"
+    },
+    {
+      "id": "298a7b4400f2f405",
+      "theme": "Apple • IPO & IA",
+      "tagCls": "b-purple",
+      "title": "Bras de fer avec Apple et Google, introduction en Bourse… le destin mouvementé de Criteo, ancienne icône de la French Tech - Les Echos",
+      "excerpt": "Longtemps considéré comme une référence pour l'écosystème tricolore des start-up, Criteo vient d'être racheté par l'américain AppLovin pour 1,5 milliard de dollars. Retour sur son…",
+      "source": "Les Echos",
+      "pubDate": "Sun, 20 Dec 2026 07:30:09 GMT",
+      "pubTs": 1797751809,
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNM0FSQ19NOTk0alBUR0VmcER6MkJLWFdQb3BTcHFEOXZFUzBDaXBCY0FyNHJjenZ0dVZqeTRNdU1hNWZoQzZVTzF4RjRkc2ItMFpEekg4Y2FiVmMwbkcwcjBuNmhpQWNfMmJyU3FWQ1ZTbGhRX1IzeWkyaUd1WUV3MWZEY3c1S2ZrdTQtTm1PQW1xZXlfU3pKLThQV2dvdHo3Yml3NVplNURjTU1YelJ6THlzNHcwX1ZkODVoYkF5bGRLankwWGxWSUNGYzY3VUlwVkJpREE3eDVfaGNpWGtielVXT2lrY3J5V2ZYcnppQmlCTkVLdnlNWjJwbFc1dGNYelE?oc=5"
     },
     {
       "id": "e8c39af37ed6090f",
@@ -117,15 +128,15 @@
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9HX2xjU1Z1T2lTNGVVay0zRHZCUUtHczFFTWl6SE9idWx4SEJ4R0FFajhTTWNvMG8zNENXWG5LU3RDaDZ3U3hqTHF0ck42Rkx6Slg3dWFQR2ctcldPQVpudFJlT2NjejJyU2pGdWJseXYtNHc5QW5SWnpDTXU?oc=5"
     },
     {
-      "id": "895ec543d02e171b",
-      "theme": "IPO & IA Mondiale",
-      "tagCls": "b-purple",
-      "title": "Malgré les introductions en Bourse record de SpaceX et d'Anthropic, pourquoi l'année 2026 est moins exceptionnelle qu'elle n'y paraît et que faut-il attendre de 2027? - BFM Bourse",
-      "excerpt": "(BFM Bourse) - Les introductions en Bourse ont permis aux sociétés de lever 410 milliards de dollars dans le monde en 2026, mais le nombre d’opérations…",
-      "source": "BFM Bourse",
-      "pubDate": "Sat, 19 Dec 2026 11:00:00 GMT",
-      "pubTs": 1797678000,
-      "link": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxQU1VXYjVGRl9scGJtU01GWXJXaGM0WTNpcmhUcV9XU1pzLUtpV18zbHRJRHpjVGw2M0ROMWtVYW84RFlZbVZxRFd1eUdlQ1VzVHRKSG5HaVpwOWh5WUtQTElzWmxDcW5veU00MVBCN1Y2TlFvUkUxYkFXczNOSmNVNVVBMHF0OFg4UWQ3Y0hrMFVma01ubGJpR0IzaVZKeDduNV9ETTFTR1lxWWRaa3FaRUliWkViRE1MQjJNQXRDT1NvLTFlZGl0cWZOTlRJZFZxRkZBTzZnd2FRX2V0SnJfVlhCSzE3cXNzVjVHTnBKb2Q4SlQyVXFBUGtyaU5IdU5SV3l4bHotdldMcF9wQ1d2blotc3BQLTM5M2tmdld6VVJmTmpZQkJXZXVWZlJHcThFa2JXTG1iZWJ2dlZuUDlIWTJwSlJiRWdqTXVUcGlrYktrdzZPcXhZag?oc=5"
+      "id": "b4f91ff2d8418117",
+      "theme": "Macro & Wall Street",
+      "tagCls": "b-amber",
+      "title": "Décision de la Fed et inflation US : Comment préparer son portefeuille cette semaine ? - Bourse Direct",
+      "excerpt": "par Michael S. Derby Michelle Bowman, vice-présidente de la supervision à la Réserve fédérale, a déclaré mercredi que les données à venir façonneront son point de vue sur les…",
+      "source": "Bourse Direct",
+      "pubDate": "Sat, 19 Dec 2026 16:21:00 GMT",
+      "pubTs": 1797697260,
+      "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQOGh0Z1RfVzFFelpCTnRPU3NSWHhKcDNib1g3bzhCSEVObzF6OFo2aS0zVkJkT3RncVc5dU9qS3o4d2doaUJ4Snp1NzBrUmZkYWhOY1NWcVJsTkRqaTAxekFjOVVKNUk3emtzSmwzV0JweVIwc19JZ0FrQmwwNlhoZEo3RnhPLXhReFJjME0ydE9oWVdONlVDeEQ5N05XNWhyUVJ1T3pKOGdURWEtREJFTjZWVXBJRzZwNWtSNE9JZGszbEQzWVhrbFhNOVFJSlN5SWppbEU2Q09jSGk2Vm4tWGNKNFA3VEhGUDFKemlTNjU4aC1OQnY1VW1meVdCbVpWY1BuMTVWNXZxRTVqQzdyN1dTanlZZGtlbXdFcFQyUGZpN2NX?oc=5"
     },
     {
       "id": "5acedbf78b7aa842",
@@ -150,32 +161,18 @@
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE01OUZUd19JY3BIRmRLaWd1dEo4WFk4Y2JONFA1SGd1b25MYWZqUV85dTR6ZWh1eU81Rk1UWDJmTE53ZDFHRlRNTTZrTGVnSHNWdHpqN1p3RmVjUnFFZXdMdA?oc=5"
     },
     {
-      "id": "401f6e77b09758c7",
+      "id": "9c75271b9fd07e61",
       "theme": "IPO & IA Mondiale",
       "tagCls": "b-purple",
-      "title": "SMR : Otrera envisage une introduction en Bourse - GreenUnivers",
-      "excerpt": "Seule start-up française du nucléaire a avoir opté pour la technologie de réacteur à neutrons rapides refroidi au sodium, la deeptech poursuit la finalisation de son avant-projet…",
-      "source": "GreenUnivers",
-      "pubDate": "Thu, 17 Dec 2026 12:10:33 GMT",
-      "pubTs": 1797509433,
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObnlPSkxVNU45MVJxSXBmYWRQcms2WnpXYmFaVkVUcFBoSllUYlI5aXJPNm5Ld0o5QlhVN0t2eGZBc0VLV3BpNlV6dng2N3RGV2tQSW1XZDVxWWF0RHhHMUtfWkJRcGRfdXN1dDVxQWpIOG1VVzNjTzdHR21DeDhPVHZfYzlmZ1RpNFExZlJjRm1BLVFRSlhXVUc3RmdmV2FJcVAtc1B4cEdPTklDc2ZRRmNmZ2F4YlBBMWJ5TXBkczlKWk0?oc=5"
-    },
-    {
-      "id": "8e31112796abab81",
-      "theme": "Macro & Wall Street",
-      "tagCls": "b-amber",
-      "title": "La BCE relève son principal taux directeur d'un quart de point, à 2,75 %",
-      "excerpt": "L’institution cherche à maîtriser une inflation principalement alimentée par la flambée des prix de l’énergie depuis le déclenchement de la guerre au Moyen-Orient.",
-      "source": "Le Figaro",
-      "pubDate": "Thu, 17 Dec 2026 05:35:00 GMT",
-      "pubTs": 1797485700,
-      "link": "https://www.lefigaro.fr/conjoncture/la-bce-releve-son-principal-taux-directeur-d-un-quart-de-point-a-2-75-20261217"
+      "title": "Introduction en Bourse (IPO) : comment acheter des actions quand on est particulier - Capital.fr",
+      "excerpt": "À eux deux, SpaceX et Anthropic ont levé 145 milliards d'euros auprès des investisseurs lors de leur introduction en Bourse. Parmi eux, des banques et des acteurs financiers, mais…",
+      "source": "Capital.fr",
+      "pubDate": "Thu, 17 Dec 2026 05:45:00 GMT",
+      "pubTs": 1797486300,
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTGs2X0hEaDFkWU1UOUtwNU41M0xjUG8yT3U3aUMzNVgyOVdNcUR2Rkg1RTlQeTVYT3FlSDg2aHEtLXNxLU5MU2MxTEtVU2xYTE5nMlRxd2YxeUdFR3ZUVktMMkZpMGk1N1dkR1FwU21kaDRhS0lRcDNiZzFaSVNNenNkdzBOelIwNzlQSjhhaUdaWWhHbzIyeTVRUlhyN056Tk5YZ25Renp6WDlFaUowRElvQ0ZuYWVpbENybXhyeE4?oc=5"
     }
   ],
   "notifiedIds": [
-    "d16e8b4d49bf82f5",
-    "d88ef5f7c1c9d494",
-    "move_drop_NASDAQ:MSTR_20261211",
     "move_drop_NASDAQ:AMD_20261211",
     "move_drop_ASX:DRO_20261211",
     "move_drop_NASDAQ:QCOM_20261211",
@@ -322,6 +319,9 @@
     "f31d0cb9bcc5b195",
     "6050e1bec00b7cea",
     "b34a26f0e455bcf3",
-    "8e31112796abab81"
+    "8e31112796abab81",
+    "b41710fcd9cc8612",
+    "298a7b4400f2f405",
+    "b4f91ff2d8418117"
   ]
 }
