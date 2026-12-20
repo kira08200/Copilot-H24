@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T15:44:46Z",
+  "updatedAt": "2026-12-20T19:36:45Z",
   "upcomingEarnings": [
     {
       "id": "earn_NYSE:BLK_20270121",
@@ -95,14 +95,25 @@
   "majorMoves": [],
   "items": [
     {
+      "id": "806d743be35d2ef4",
+      "theme": "Macro & Wall Street",
+      "tagCls": "b-amber",
+      "title": "Bourse de Noël. Quand Paris et Wall Street ferment-ils les 24 et 31 décembre 2026 ? - https://www.leconseilpatrimoine.fr/",
+      "excerpt": "Deux séances raccourcies à Paris, une à New York. Les horaires français à retenir pour vos ordres sur actions et ETF du 24 au 31 décembre 2026.",
+      "source": "https://www.leconseilpatrimoine.fr/",
+      "pubDate": "Sun, 20 Dec 2026 19:02:41 GMT",
+      "pubTs": 1797793361,
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaG9FOEhNeXBJaHQ4QlBnQlhxeEd1VUVrLXdCenc4WGRXWGdQdTNGVlY2ZWFWT0VnRV9faDJLeUxqcWYzQ3prTzd5d3NiNWNXbW8ydlh6VHU5TG1jb2gyTU9PZkZyTEUyWEF2N2hScTZsWVpqVXlJNmEzcEEwbklTb0paWFJqMVBmQ3JVYWJDVGJENHNFTFJ1OTR1c0RBR0QyRXhoS2x3?oc=5"
+    },
+    {
       "id": "7f54af7d4b9777f4",
       "theme": "NVIDIA",
       "tagCls": "b-purple",
       "title": "Nvidia Is Trading “Closer to Meme Stocks” Than a Megacap. Its Earnings Estimates Aren’t - TIKR.com",
       "excerpt": "Nvidia stock jumped 11.75% on Dec. 17 as chip stocks rallied and Commerce Secretary Howard Lutnick testified before the Senate. That came after it lost more than half its value in…",
       "source": "TIKR.com",
-      "pubDate": "Sun, 20 Dec 2026 12:33:45 GMT",
-      "pubTs": 1797770025,
+      "pubDate": "Sun, 20 Dec 2026 12:39:48 GMT",
+      "pubTs": 1797770388,
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNallRWTM4am9KU295M3V6OUMwSXZ4QnZkRS1ZTF9aOExkUzQ0MjFPdlpIOUtYa2VlV0liZVlxc1dIV1hTeFdmTm9nOURjcG5CMXNnbEdfa3RyUVAwYmNxdG1lYVlRNHVUUXhPRkxIeEVtRFZoNmtraTJwaUlEdjEyY2dyVUFDN2ZXNVk2ZW5yVEgzdXB0eWJBZjlzR0NVcTdhZ2xQRmllR1FKbmVsdXNVaW1n?oc=5"
     },
     {
@@ -132,7 +143,7 @@
       "theme": "Microsoft",
       "tagCls": "b-blue",
       "title": "5 grands mouvements d’analystes sur l’IA : Anthropic en tête, Microsoft à l’achat - Investing.com France",
-      "excerpt": "26 octobre (Reuters) - Anthropic a dévoilé lundi son dossier d'introduction en Bourse (IPO) aux États-Unis, affichant son ambition de développer des systèmes d'IA capables de…",
+      "excerpt": "",
       "source": "Investing.com France",
       "pubDate": "Sun, 20 Dec 2026 09:00:00 GMT",
       "pubTs": 1797757200,
@@ -150,30 +161,18 @@
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9HX2xjU1Z1T2lTNGVVay0zRHZCUUtHczFFTWl6SE9idWx4SEJ4R0FFajhTTWNvMG8zNENXWG5LU3RDaDZ3U3hqTHF0ck42Rkx6Slg3dWFQR2ctcldPQVpudFJlT2NjejJyU2pGdWJseXYtNHc5QW5SWnpDTXU?oc=5"
     },
     {
-      "id": "5acedbf78b7aa842",
+      "id": "b4f91ff2d8418117",
       "theme": "Macro & Wall Street",
       "tagCls": "b-amber",
-      "title": "La semaine à venir à Wall Street-Les chiffres de l'inflation font la une de cette semaine écourtée par les fêt - Boursorama",
-      "excerpt": "par Lewis Krauskopf Les investisseurs analyseront les données clés sur l’inflation la semaine prochaine, alors qu’ils cherchent un peu de réconfort de fin d’année pour les actions…",
-      "source": "Boursorama",
-      "pubDate": "Fri, 18 Dec 2026 21:43:40 GMT",
-      "pubTs": 1797630220,
-      "link": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxPN05aeUtjTm9iTVBWQ0NSRWYweXRrWjh5V2IxWnJidV9GNDJ6a1RJYW5YNTBsRHRPeDdSY2UwYW9teWY3UW9UbkNlS0pqa3pHblRKOURLWWo4Z1h4aDVobllTdmZFMk9YaTRDNDdsUm9TSHlhNFZEOEhlM2hMREpTSkpOV2tNTUVCR0VWamJESmkyRGxfMTRQRU9hQXZMTUlldXVfWFZ3NGExUlFzRmNqSTB1dDVjbmVROU1Udy1XSUhzYjh6UTBzR0E1V1lWTzNROVUwNGthUDFHTU83bml2WENXV3BrRDQ1RUM4YnJ4UWhpa1lKZzlIUlRDWVZwQUxUUFRmZ19aanZaMTUyMHY5dzZpYmk1YlljbU0yR05rRTQtR3hZVUVmYy04Q00tVkc0TFZIMkN4ckJLTm1QdmhaS1RWT1hJNUdtcWRlLUsyelFqcXU5bzRaQlZwemVQRGtWbDdFWdIB6gJBVV95cUxPbVc0VXVPOFJqNTVDQWNSOUFTMVpNUEVxQkR4NFpvQXpyMUowZEk5MVNGNXB0S0pxWnlBc1JYSDROcGw2YlhodC0xaTByeTFDTnAyaDYwV2ZNaUdsNXZCQjRvSlYzOEFvS1hZQlFndFVHVmE3dURibkxSYWt1NHZBWEJ5OXhzRElwU2lXWnlTZ2J1aVZyT1daU2VaSEdjSWZLb01RbFFxMGVxRmgtYWk5Z3dtMWs0QmhrSGxlY2lTSllmRUlFdTlfdVNVaHJWem5WRFNwalVmcjBmRDJrbW9Ya3Z4U1JQSkZFZmdBa2ptbXhKanN2Z3Q1QUloRDUyRjBGekVMNkVNaU93ZnExV3pkRFhRQnNvUnJEX3JRQXhIeEdUbnFjSTdCN3JoZUZqV1VDM0prdW5waDU0UEhSVzFjWGJ0TXpWVnBTdjJFcGpQRmJSS0JlVnl2eUhXcXdiTFFCVjdQbGtBVHhCZw?oc=5"
-    },
-    {
-      "id": "f31d0cb9bcc5b195",
-      "theme": "Macro & Wall Street",
-      "tagCls": "b-amber",
-      "title": "La BCE prévoit une inflation de 3,1% cette année et en 2027 et de 2,3% en 2028: certains gouverneurs estiment que ces projections sont exagérées et doutent notamment des chiffres allemands - BFM",
-      "excerpt": "Certains membres ont notamment fait part de leur scepticisme et, en particulier, quant aux chiffres de la Bundesbank pour l'Allemagne, qui pèsent considérablement sur la moyenne de…",
-      "source": "BFM",
-      "pubDate": "Fri, 18 Dec 2026 11:34:57 GMT",
-      "pubTs": 1797593697,
-      "link": "https://news.google.com/rss/articles/CBMihANBVV95cUxQY0V2eEI4dDIxWVRONXpHYXdlQmhva0ZDbU1sU2RvUjd0ZnRZeTFqbF9YcGstbVpid2NIU3FLeURtR09aMmZaa2Y1aWJZRVFZSkljeUFobmZtS2s0a0tmR3ZlamItSnh6WExTNWQyM2Z6ekR3MHNVdnNvdEludUtKODI4YWROblFYZ2Q2UjFrd0o0T3QyQVFzNjUxR3ZwZHgwZUxWeVRtblFGOEZHNjNHM1FPcGtLMFlHVkthMkJWcE1HZGd6RVZVd2ZaS0xXQ2I4R09EV21BRmh4MUF3cm1pNnU2R0w2RG1nTmpqU1ZmblBPSUJTZi16bzUyX25md1FxSmFHcmFXaWZWckN0RFExOFlxMGpXWXdUR01ZM3hEdXZLMEhTaVpSd1ZMY2ljVHl3V0tPSHRmVmVQcUVWdS1fZDdVRlltZ1JaeDR4bUw5djlsMjJVclJ3Yjl1LTJUeGI4Sk1XallJb2kyS2dndEZRZ1IyOEJGenc0dlctV0FSZGdXeXc4?oc=5"
+      "title": "Décision de la Fed et inflation US : Comment préparer son portefeuille cette semaine ? - Bourse Direct",
+      "excerpt": "par Michael S. Derby Michelle Bowman, vice-présidente de la supervision à la Réserve fédérale, a déclaré mercredi que les données à venir façonneront son point de vue sur les…",
+      "source": "Bourse Direct",
+      "pubDate": "Sat, 19 Dec 2026 16:21:00 GMT",
+      "pubTs": 1797697260,
+      "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQOGh0Z1RfVzFFelpCTnRPU3NSWHhKcDNib1g3bzhCSEVObzF6OFo2aS0zVkJkT3RncVc5dU9qS3o4d2doaUJ4Snp1NzBrUmZkYWhOY1NWcVJsTkRqaTAxekFjOVVKNUk3emtzSmwzV0JweVIwc19JZ0FrQmwwNlhoZEo3RnhPLXhReFJjME0ydE9oWVdONlVDeEQ5N05XNWhyUVJ1T3pKOGdURWEtREJFTjZWVXBJRzZwNWtSNE9JZGszbEQzWVhrbFhNOVFJSlN5SWppbEU2Q09jSGk2Vm4tWGNKNFA3VEhGUDFKemlTNjU4aC1OQnY1VW1meVdCbVpWY1BuMTVWNXZxRTVqQzdyN1dTanlZZGtlbXdFcFQyUGZpN2NX?oc=5"
     }
   ],
   "notifiedIds": [
-    "move_drop_NASDAQ:NVDA_20261211",
     "b8fa6c98815e5f35",
     "a4c3d8fa3c9ac039",
     "a91bfd2b9a7e42ee",
@@ -322,6 +321,7 @@
     "b4f91ff2d8418117",
     "7f54af7d4b9777f4",
     "e669e9d19208f817",
-    "2bfce8ecff237eaa"
+    "2bfce8ecff237eaa",
+    "806d743be35d2ef4"
   ]
 }
