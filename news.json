@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T19:36:45Z",
+  "updatedAt": "2026-12-20T22:46:19Z",
   "upcomingEarnings": [
     {
       "id": "earn_NYSE:BLK_20270121",
@@ -139,11 +139,22 @@
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNzBCSU1DVzBBQWU1RW41NFd3R3dCTTJoV2x4VlVCam1vS0dzUnhUUUNTTExNZjV1T2FlSThqanYwNjJhLW5CYzh4MXNaRWRTQlNNaVQ5UXBhY3A3NG9PV2c0Q3c4c2tFMTk0UFEtVjktMHJsRVIzVmRGbS05TnhIMWxPOXFZaDdhclNMZW1hSUJId0FIWmdTRThnd21VWVk0dGFnZDY1QXZGMC11Tzhzb2E4Q1lYdnVHZzFOaA?oc=5"
     },
     {
+      "id": "0d1caabb4d22210d",
+      "theme": "Macro & Wall Street",
+      "tagCls": "b-amber",
+      "title": "La BCE serre la vis, l'IA relance les marchés",
+      "excerpt": "",
+      "source": "Le Revenu",
+      "pubDate": "Sun, 20 Dec 2026 09:11:00 GMT",
+      "pubTs": 1797757860,
+      "link": "https://www.lerevenu.com/reussir-bourse/points-marches/la-bce-serre-la-vis-l-ia-relance-les-marches/"
+    },
+    {
       "id": "b41710fcd9cc8612",
       "theme": "Microsoft",
       "tagCls": "b-blue",
       "title": "5 grands mouvements d’analystes sur l’IA : Anthropic en tête, Microsoft à l’achat - Investing.com France",
-      "excerpt": "",
+      "excerpt": "26 octobre (Reuters) - Anthropic a dévoilé lundi son dossier d'introduction en Bourse (IPO) aux États-Unis, affichant son ambition de développer des systèmes d'IA capables de…",
       "source": "Investing.com France",
       "pubDate": "Sun, 20 Dec 2026 09:00:00 GMT",
       "pubTs": 1797757200,
@@ -159,21 +170,9 @@
       "pubDate": "Sat, 19 Dec 2026 17:47:36 GMT",
       "pubTs": 1797702456,
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9HX2xjU1Z1T2lTNGVVay0zRHZCUUtHczFFTWl6SE9idWx4SEJ4R0FFajhTTWNvMG8zNENXWG5LU3RDaDZ3U3hqTHF0ck42Rkx6Slg3dWFQR2ctcldPQVpudFJlT2NjejJyU2pGdWJseXYtNHc5QW5SWnpDTXU?oc=5"
-    },
-    {
-      "id": "b4f91ff2d8418117",
-      "theme": "Macro & Wall Street",
-      "tagCls": "b-amber",
-      "title": "Décision de la Fed et inflation US : Comment préparer son portefeuille cette semaine ? - Bourse Direct",
-      "excerpt": "par Michael S. Derby Michelle Bowman, vice-présidente de la supervision à la Réserve fédérale, a déclaré mercredi que les données à venir façonneront son point de vue sur les…",
-      "source": "Bourse Direct",
-      "pubDate": "Sat, 19 Dec 2026 16:21:00 GMT",
-      "pubTs": 1797697260,
-      "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQOGh0Z1RfVzFFelpCTnRPU3NSWHhKcDNib1g3bzhCSEVObzF6OFo2aS0zVkJkT3RncVc5dU9qS3o4d2doaUJ4Snp1NzBrUmZkYWhOY1NWcVJsTkRqaTAxekFjOVVKNUk3emtzSmwzV0JweVIwc19JZ0FrQmwwNlhoZEo3RnhPLXhReFJjME0ydE9oWVdONlVDeEQ5N05XNWhyUVJ1T3pKOGdURWEtREJFTjZWVXBJRzZwNWtSNE9JZGszbEQzWVhrbFhNOVFJSlN5SWppbEU2Q09jSGk2Vm4tWGNKNFA3VEhGUDFKemlTNjU4aC1OQnY1VW1meVdCbVpWY1BuMTVWNXZxRTVqQzdyN1dTanlZZGtlbXdFcFQyUGZpN2NX?oc=5"
     }
   ],
   "notifiedIds": [
-    "b8fa6c98815e5f35",
     "a4c3d8fa3c9ac039",
     "a91bfd2b9a7e42ee",
     "6565365049d12598",
@@ -322,6 +321,7 @@
     "7f54af7d4b9777f4",
     "e669e9d19208f817",
     "2bfce8ecff237eaa",
-    "806d743be35d2ef4"
+    "806d743be35d2ef4",
+    "0d1caabb4d22210d"
   ]
 }
