@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T00:01:52Z",
+  "updatedAt": "2026-12-20T04:43:39Z",
   "upcomingEarnings": [
     {
       "id": "earn_NYSE:BLK_20270121",
@@ -95,26 +95,26 @@
   "majorMoves": [],
   "items": [
     {
+      "id": "b34a26f0e455bcf3",
+      "theme": "Apple",
+      "tagCls": "b-blue",
+      "title": "OpenAI rend ses Dots accessibles sur Apple Watch - Brief IA",
+      "excerpt": "OpenAI déploie sa toute première application ChatGPT pour Apple Watch. Il ne s'agit pas de discuter librement avec ChatGPT, mais d'interagir avec les dots qui sont accessibles avec…",
+      "source": "Brief IA",
+      "pubDate": "Sun, 20 Dec 2026 04:04:56 GMT",
+      "pubTs": 1797739496,
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQd1FXZXdCWWNGZVdWdHFIVVlHUi1FREtfZ2hpRVdBMUkzckJjWWdGVkRCNGMwTUQ2Y0o0Wl9TOXZ5Rm1GZXFVbDBQRzlwREk2VXhubjcwNmZCQ2dCQjU3c2dwcExPSkdSZ3Byd1hxcUpxQjRlSlhRUl85VUlXZU9iRUVpbk1zZw?oc=5"
+    },
+    {
       "id": "e8c39af37ed6090f",
       "theme": "Xiaomi",
       "tagCls": "b-green",
       "title": "Quasi une vente à perte : le Xiaomi Redmi Note 17 voit son prix chuter sous les 220 € - Yahoo Actualités",
-      "excerpt": "bon Plan - Vous cherchez un bon smartphone à prix contenu ? Vous pouvez miser sur le Xiaomi Redmi Note 17, en tête des ventes et qui s’affiche à moins de 220 euros sur Amazon grâce…",
+      "excerpt": "Vous cherchez un bon smartphone à prix contenu ? Vous pouvez miser sur le Xiaomi Redmi Note 17, en tête des ventes et qui s’affiche à moins de 220 euros sur Amazon grâce à cette…",
       "source": "Yahoo Actualités",
       "pubDate": "Sat, 19 Dec 2026 17:47:36 GMT",
       "pubTs": 1797702456,
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9HX2xjU1Z1T2lTNGVVay0zRHZCUUtHczFFTWl6SE9idWx4SEJ4R0FFajhTTWNvMG8zNENXWG5LU3RDaDZ3U3hqTHF0ck42Rkx6Slg3dWFQR2ctcldPQVpudFJlT2NjejJyU2pGdWJseXYtNHc5QW5SWnpDTXU?oc=5"
-    },
-    {
-      "id": "bfdb4e914645e6cd",
-      "theme": "Amazon",
-      "tagCls": "b-blue",
-      "title": "Amazon publie Chronos-3 Synth, des prévisions entraînées sur données synthétiques - Pasquale Pillitteri",
-      "excerpt": "Amazon a publié Chronos-3, troisième génération de ses modèles ouverts de prévision de séries temporelles, capable de tenir compte de notes écrites…",
-      "source": "Pasquale Pillitteri",
-      "pubDate": "Sat, 19 Dec 2026 17:03:50 GMT",
-      "pubTs": 1797699830,
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOci16TFVNUHFKRnYwUXQ1eDRiSExQTVUtdXBXOERyX3Rabms2Rllla1gtbFl4OUlnaHZGb2NILWw4YzV6dUp6TFNQckRLOGMtQUJoN1haNkZIb0VNODE3RkRpeHZ6RXA0Y3RxdjFYVmdRNFdLTG5aMk00aGZNZy11NHFwWjVSR2hsUi1HWi1zOHpFUm9VbUZBOTFHcWV6TmRaUEx5WjY3RVQ?oc=5"
     },
     {
       "id": "895ec543d02e171b",
@@ -128,26 +128,26 @@
       "link": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxQU1VXYjVGRl9scGJtU01GWXJXaGM0WTNpcmhUcV9XU1pzLUtpV18zbHRJRHpjVGw2M0ROMWtVYW84RFlZbVZxRFd1eUdlQ1VzVHRKSG5HaVpwOWh5WUtQTElzWmxDcW5veU00MVBCN1Y2TlFvUkUxYkFXczNOSmNVNVVBMHF0OFg4UWQ3Y0hrMFVma01ubGJpR0IzaVZKeDduNV9ETTFTR1lxWWRaa3FaRUliWkViRE1MQjJNQXRDT1NvLTFlZGl0cWZOTlRJZFZxRkZBTzZnd2FRX2V0SnJfVlhCSzE3cXNzVjVHTnBKb2Q4SlQyVXFBUGtyaU5IdU5SV3l4bHotdldMcF9wQ1d2blotc3BQLTM5M2tmdld6VVJmTmpZQkJXZXVWZlJHcThFa2JXTG1iZWJ2dlZuUDlIWTJwSlJiRWdqTXVUcGlrYktrdzZPcXhZag?oc=5"
     },
     {
-      "id": "1d9053798c5392af",
-      "theme": "NVIDIA",
+      "id": "5acedbf78b7aa842",
+      "theme": "Macro & Wall Street",
       "tagCls": "b-amber",
-      "title": "Cette semaine à Wall Street : le Nasdaq bondit de 5,5%, Nvidia et les valeurs de l'IA rebondissent - Le Revenu",
-      "excerpt": "Les indices américains signent leur meilleure semaine depuis fin novembre. Le Nasdaq gagne 5,5 %, porté par Nvidia, Anthropic, Oracle et AMD.",
-      "source": "Le Revenu",
-      "pubDate": "Sat, 19 Dec 2026 08:36:00 GMT",
-      "pubTs": 1797669360,
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMHhWZUFMNjczVU1UMHZEX3dadXVLM1ZGMmowNlV1ZWd2T2p5SlltZ3ItVE5mQy0yblpUSE5OLTVjZTNBYm5LQTk4UEJPM0MyMkRzYjRrWElhMkxJY3hiaHBYcjdFdHEwcE03cDU0dkJ5b3lLdU9vX2haWVdfYWFlc3VtU0NwbUhkUjB0S0hYaWkzSDk1ZU5lc3J0dHMtVkIweWt3d3dCYlExNVJNTU84?oc=5"
+      "title": "La semaine à venir à Wall Street-Les chiffres de l'inflation font la une de cette semaine écourtée par les fêt - Boursorama",
+      "excerpt": "par Lewis Krauskopf Les investisseurs analyseront les données clés sur l’inflation la semaine prochaine, alors qu’ils cherchent un peu de réconfort de fin d’année pour les actions…",
+      "source": "Boursorama",
+      "pubDate": "Fri, 18 Dec 2026 21:43:40 GMT",
+      "pubTs": 1797630220,
+      "link": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxPN05aeUtjTm9iTVBWQ0NSRWYweXRrWjh5V2IxWnJidV9GNDJ6a1RJYW5YNTBsRHRPeDdSY2UwYW9teWY3UW9UbkNlS0pqa3pHblRKOURLWWo4Z1h4aDVobllTdmZFMk9YaTRDNDdsUm9TSHlhNFZEOEhlM2hMREpTSkpOV2tNTUVCR0VWamJESmkyRGxfMTRQRU9hQXZMTUlldXVfWFZ3NGExUlFzRmNqSTB1dDVjbmVROU1Udy1XSUhzYjh6UTBzR0E1V1lWTzNROVUwNGthUDFHTU83bml2WENXV3BrRDQ1RUM4YnJ4UWhpa1lKZzlIUlRDWVZwQUxUUFRmZ19aanZaMTUyMHY5dzZpYmk1YlljbU0yR05rRTQtR3hZVUVmYy04Q00tVkc0TFZIMkN4ckJLTm1QdmhaS1RWT1hJNUdtcWRlLUsyelFqcXU5bzRaQlZwemVQRGtWbDdFWdIB6gJBVV95cUxPbVc0VXVPOFJqNTVDQWNSOUFTMVpNUEVxQkR4NFpvQXpyMUowZEk5MVNGNXB0S0pxWnlBc1JYSDROcGw2YlhodC0xaTByeTFDTnAyaDYwV2ZNaUdsNXZCQjRvSlYzOEFvS1hZQlFndFVHVmE3dURibkxSYWt1NHZBWEJ5OXhzRElwU2lXWnlTZ2J1aVZyT1daU2VaSEdjSWZLb01RbFFxMGVxRmgtYWk5Z3dtMWs0QmhrSGxlY2lTSllmRUlFdTlfdVNVaHJWem5WRFNwalVmcjBmRDJrbW9Ya3Z4U1JQSkZFZmdBa2ptbXhKanN2Z3Q1QUloRDUyRjBGekVMNkVNaU93ZnExV3pkRFhRQnNvUnJEX3JRQXhIeEdUbnFjSTdCN3JoZUZqV1VDM0prdW5waDU0UEhSVzFjWGJ0TXpWVnBTdjJFcGpQRmJSS0JlVnl2eUhXcXdiTFFCVjdQbGtBVHhCZw?oc=5"
     },
     {
-      "id": "6050e1bec00b7cea",
-      "theme": "Microsoft",
-      "tagCls": "b-blue",
-      "title": "“Un moment de bascule pour notre espèce” : le patron de l'IA chez Microsoft prédit qu'elle nous égalera d'ici fin 2027 - Les Numériques",
-      "excerpt": "Quand l'homme qui construit les intelligences artificielles de Microsoft avoue lui-même être dépassé par leur vitesse, l'aveu mérite qu'on s'y arrête. Le cofondateur de DeepMind…",
-      "source": "Les Numériques",
-      "pubDate": "Fri, 18 Dec 2026 16:16:00 GMT",
-      "pubTs": 1797610560,
-      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPVUtKejJNdER4VXpYdXpWbDFoSU9jNXVNNkNvRVpIVVpWWUtDQ25qeUxRMlVUQndncjktQVlsOW5SaXowVDJXeFhGcDNFUGlkZVJMRmFMaVU1VXU4Tk1qamQxUlNodFZGMWxYbUdqa0JGN2xlRUswSjZpLXBRNE9WNnRUZjdJZTRrdmx1RkQtZ0xsWnJpeTREbVdCLWQ1NW1YVXpSbW5waUxXZUJBcHRGY3ZIVXBEVVJDRXNqYXlybmIyQUxTZFQtTU9yamZSRFVuQVNXd2t6TGVpbG94aVRweU9WSlRvMUtxWVlJdmItQk43MDdUcE9WYVEybURwYm1Sa010ekpnUGt1Q29OZG8zeA?oc=5"
+      "id": "aed180839fb62159",
+      "theme": "NVIDIA",
+      "tagCls": "b-purple",
+      "title": "[Chronique des marchés 2026] Édition de février | Nvidia plonge de près de 9 % malgré un chiffre d’affaires record… l’IA fait trembler Wall Street - www.theconnectmoney.com",
+      "excerpt": "",
+      "source": "www.theconnectmoney.com",
+      "pubDate": "Fri, 18 Dec 2026 05:37:00 GMT",
+      "pubTs": 1797572220,
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE01OUZUd19JY3BIRmRLaWd1dEo4WFk4Y2JONFA1SGd1b25MYWZqUV85dTR6ZWh1eU81Rk1UWDJmTE53ZDFHRlRNTTZrTGVnSHNWdHpqN1p3RmVjUnFFZXdMdA?oc=5"
     },
     {
       "id": "401f6e77b09758c7",
@@ -161,20 +161,18 @@
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObnlPSkxVNU45MVJxSXBmYWRQcms2WnpXYmFaVkVUcFBoSllUYlI5aXJPNm5Ld0o5QlhVN0t2eGZBc0VLV3BpNlV6dng2N3RGV2tQSW1XZDVxWWF0RHhHMUtfWkJRcGRfdXN1dDVxQWpIOG1VVzNjTzdHR21DeDhPVHZfYzlmZ1RpNFExZlJjRm1BLVFRSlhXVUc3RmdmV2FJcVAtc1B4cEdPTklDc2ZRRmNmZ2F4YlBBMWJ5TXBkczlKWk0?oc=5"
     },
     {
-      "id": "9c75271b9fd07e61",
-      "theme": "IPO & IA Mondiale",
-      "tagCls": "b-purple",
-      "title": "Introduction en Bourse (IPO) : comment acheter des actions quand on est particulier - Capital.fr",
-      "excerpt": "À eux deux, SpaceX et Anthropic ont levé 145 milliards d'euros auprès des investisseurs lors de leur introduction en Bourse. Parmi eux, des banques et des acteurs financiers, mais…",
-      "source": "Capital.fr",
-      "pubDate": "Thu, 17 Dec 2026 05:45:00 GMT",
-      "pubTs": 1797486300,
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTGs2X0hEaDFkWU1UOUtwNU41M0xjUG8yT3U3aUMzNVgyOVdNcUR2Rkg1RTlQeTVYT3FlSDg2aHEtLXNxLU5MU2MxTEtVU2xYTE5nMlRxd2YxeUdFR3ZUVktMMkZpMGk1N1dkR1FwU21kaDRhS0lRcDNiZzFaSVNNenNkdzBOelIwNzlQSjhhaUdaWWhHbzIyeTVRUlhyN056Tk5YZ25Renp6WDlFaUowRElvQ0ZuYWVpbENybXhyeE4?oc=5"
+      "id": "8e31112796abab81",
+      "theme": "Macro & Wall Street",
+      "tagCls": "b-amber",
+      "title": "La BCE relève son principal taux directeur d'un quart de point, à 2,75 %",
+      "excerpt": "L’institution cherche à maîtriser une inflation principalement alimentée par la flambée des prix de l’énergie depuis le déclenchement de la guerre au Moyen-Orient.",
+      "source": "Le Figaro",
+      "pubDate": "Thu, 17 Dec 2026 05:35:00 GMT",
+      "pubTs": 1797485700,
+      "link": "https://www.lefigaro.fr/conjoncture/la-bce-releve-son-principal-taux-directeur-d-un-quart-de-point-a-2-75-20261217"
     }
   ],
   "notifiedIds": [
-    "f5fc0505996eedd1",
-    "d0052110c5aa805f",
     "d16e8b4d49bf82f5",
     "d88ef5f7c1c9d494",
     "move_drop_NASDAQ:MSTR_20261211",
@@ -322,6 +320,8 @@
     "aed180839fb62159",
     "1d9053798c5392af",
     "f31d0cb9bcc5b195",
-    "6050e1bec00b7cea"
+    "6050e1bec00b7cea",
+    "b34a26f0e455bcf3",
+    "8e31112796abab81"
   ]
 }
