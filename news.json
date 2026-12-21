@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T22:46:19Z",
+  "updatedAt": "2026-12-21T01:35:45Z",
   "upcomingEarnings": [
     {
       "id": "earn_NYSE:BLK_20270121",
@@ -92,8 +92,41 @@
       "daysLeft": 57
     }
   ],
-  "majorMoves": [],
+  "majorMoves": [
+    {
+      "id": "move_jump_ASX:DRO_20261221",
+      "tv": "ASX:DRO",
+      "name": "DroneShield",
+      "weight": "0,8 %",
+      "changePct": 9.96,
+      "price": 1.545,
+      "currency": "AUD",
+      "kind": "jump"
+    }
+  ],
   "items": [
+    {
+      "id": "afd423a8345e98e2",
+      "theme": "Macro & Wall Street",
+      "tagCls": "b-amber",
+      "title": "L’or progresse dans l’attente des chiffres de l’inflation américaine, qui pourraient éclairer les décisions de la Fed sur les taux - Zonebourse Suisse",
+      "excerpt": "Les cours de l’or ont progressé lundi dans les premiers échanges asiatiques, se redressant après un repli de 1 % lors de la séance précédente, tandis que les investisseurs attendaient…",
+      "source": "Zonebourse Suisse",
+      "pubDate": "Mon, 21 Dec 2026 00:39:38 GMT",
+      "pubTs": 1797813578,
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOZlFOTmhGMDVFTmt6X3RDd1lRU0pxVWU4dHZuMHlBNDlobnBRNXdNcnZUR0c5aWpFM2pMU0pIQzk3cDFkc1JRT1IwV1A1QnZYOVRWVGFkTmJCdUF6RjBWSFVNbl9PVUtBVG5KNktoLVFEaXpTWjRhSjVqNk1wRWNuYzh2MXRhZTVna0ZHTGZETVR5MWtESndrVmQ4NXR6cnFpSHh4aWR4dnRPTENoOThDUUIxN3JHa3JDR0NMM2NxUXVqZ2FnUmpuMEZSZWY3TVJYQjU5THpVU1NPWTIzT2oyUmI3RGtPaGZRaktV?oc=5"
+    },
+    {
+      "id": "dde4b5a5212c6f96",
+      "theme": "IPO & IA Mondiale",
+      "tagCls": "b-purple",
+      "title": "Pernod Ricard India dépose confidentiellement son dossier en vue d’une introduction en bourse (IPO) - Zonebourse Suisse",
+      "excerpt": "La filiale indienne du groupe français de spiritueux Pernod Ricard a déposé confidentiellement un projet de documents auprès du régulateur des marchés en vue d’une introduction en…",
+      "source": "Zonebourse Suisse",
+      "pubDate": "Sun, 20 Dec 2026 23:17:27 GMT",
+      "pubTs": 1797808647,
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNenFDZEJZTW41cjItOWd2SzZUWVZ5SzhfUEVPMUVjZEhoVUN6eDJ1RVlaVkZfeTFlZWNhUnMyYmUtcVdoZXQ0TTJNOWZOS1NrMVIzN3EzZktGRldzdUI1Y01EQzNmU21EVnQ4VmpoUDRnMkx5Y0NTS2p4X3hjMTJCb3dodVdpSG0yUzZibENyYVl2WjdacTJ5QTY2TEVRY3gwVktyYTZ3M3NoVlc4X0ViMHk1NTNmVW1yR1QwSTNiak05SkpweTMxN3BkYXJpRmZuNHhkczNtNGdkV25kRC1JZmw3X3pTbjNPQzBhWHhLWQ?oc=5"
+    },
     {
       "id": "806d743be35d2ef4",
       "theme": "Macro & Wall Street",
@@ -117,39 +150,6 @@
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNallRWTM4am9KU295M3V6OUMwSXZ4QnZkRS1ZTF9aOExkUzQ0MjFPdlpIOUtYa2VlV0liZVlxc1dIV1hTeFdmTm9nOURjcG5CMXNnbEdfa3RyUVAwYmNxdG1lYVlRNHVUUXhPRkxIeEVtRFZoNmtraTJwaUlEdjEyY2dyVUFDN2ZXNVk2ZW5yVEgzdXB0eWJBZjlzR0NVcTdhZ2xQRmllR1FKbmVsdXNVaW1n?oc=5"
     },
     {
-      "id": "e669e9d19208f817",
-      "theme": "IPO & IA Mondiale",
-      "tagCls": "b-purple",
-      "title": "OpenAI : la fuite en avant d’un colosse non rentable - L'Essentiel de l'Éco",
-      "excerpt": "Entre concurrence frontale avec Anthropic et Google, revers du navigateur Atlas et virage publicitaire, OpenAI joue sa crédibilité avant une possible entrée en Bourse.",
-      "source": "L'Essentiel de l'Éco",
-      "pubDate": "Sun, 20 Dec 2026 12:16:00 GMT",
-      "pubTs": 1797768960,
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVG11WGpTVnRTSC1QWHh6aGxSVTJDTVRhdmRkQ3pOX3lfTThaVTkzQy1PYTNlNjdsOGtzS284azc4dmhxVTlHWWV0Ujdmd0E2T2s3TFpjQTB2c3pZanAzNXcyeXlKcU84NEVDN1h0bE5VYU14bGJRNDAxM09mTE1pMVUyaDBIVGFWYlZR?oc=5"
-    },
-    {
-      "id": "2bfce8ecff237eaa",
-      "theme": "IPO & IA Mondiale",
-      "tagCls": "b-purple",
-      "title": "Elon Musk promet de nouvelles actions SpaceX aux enfants américains - Le Revenu",
-      "excerpt": "Elon Musk annonce que SpaceX et lui donneront des actions chaque mois aux nouveaux Trump Accounts, avec une première distribution « quelques jours avant Noël ».",
-      "source": "Le Revenu",
-      "pubDate": "Sun, 20 Dec 2026 10:00:00 GMT",
-      "pubTs": 1797760800,
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNzBCSU1DVzBBQWU1RW41NFd3R3dCTTJoV2x4VlVCam1vS0dzUnhUUUNTTExNZjV1T2FlSThqanYwNjJhLW5CYzh4MXNaRWRTQlNNaVQ5UXBhY3A3NG9PV2c0Q3c4c2tFMTk0UFEtVjktMHJsRVIzVmRGbS05TnhIMWxPOXFZaDdhclNMZW1hSUJId0FIWmdTRThnd21VWVk0dGFnZDY1QXZGMC11Tzhzb2E4Q1lYdnVHZzFOaA?oc=5"
-    },
-    {
-      "id": "0d1caabb4d22210d",
-      "theme": "Macro & Wall Street",
-      "tagCls": "b-amber",
-      "title": "La BCE serre la vis, l'IA relance les marchés",
-      "excerpt": "",
-      "source": "Le Revenu",
-      "pubDate": "Sun, 20 Dec 2026 09:11:00 GMT",
-      "pubTs": 1797757860,
-      "link": "https://www.lerevenu.com/reussir-bourse/points-marches/la-bce-serre-la-vis-l-ia-relance-les-marches/"
-    },
-    {
       "id": "b41710fcd9cc8612",
       "theme": "Microsoft",
       "tagCls": "b-blue",
@@ -170,12 +170,20 @@
       "pubDate": "Sat, 19 Dec 2026 17:47:36 GMT",
       "pubTs": 1797702456,
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9HX2xjU1Z1T2lTNGVVay0zRHZCUUtHczFFTWl6SE9idWx4SEJ4R0FFajhTTWNvMG8zNENXWG5LU3RDaDZ3U3hqTHF0ck42Rkx6Slg3dWFQR2ctcldPQVpudFJlT2NjejJyU2pGdWJseXYtNHc5QW5SWnpDTXU?oc=5"
+    },
+    {
+      "id": "3abe43c4a75d45ee",
+      "theme": "Semi-conducteurs (TSMC / ASML)",
+      "tagCls": "b-blue",
+      "title": "Bourse : l’action ASML «redevient très attractive» selon Auris Gestion, le titan de la high-tech profite d’un monopole - Capital.fr",
+      "excerpt": "ASML, qui profite de positions concurrentielles enviables et notamment d’un monopole dans la lithographie EUV, profite d’une dynamique de forte croissance des profits. Et l’action…",
+      "source": "Capital.fr",
+      "pubDate": "Fri, 18 Dec 2026 06:00:00 GMT",
+      "pubTs": 1797573600,
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQbWszeXNEcnhZWjZVd3BxbDVJWGt3R2ZYVXA0RG1SRFh6U0hzeFVFUml2R1k5RnIxVkdpZ3g3dEpwMHZRQ1pEekhjMFpjakRWM2Y5SXlOR1F0OWxFQkdjbzhzSFlESXo5UTA0dm02Ml84bW41MXo0WEs4X3ZwUWUzelQ3dzhKVkprNjY5cEhVYmhNZzZ2bFR3MTNCRDFrVlUwbHBSeU1LdWh6SzlxSjctSWdyWC1YOG5Ib0h3RDl1RTBpd29ZaWV0bXRHMUU3V1ZiZEtOX3lmZkVkWm9xWEE1Ml92ZWhmUFFiUXdpd3NVS1hXdEZZ?oc=5"
     }
   ],
   "notifiedIds": [
-    "a4c3d8fa3c9ac039",
-    "a91bfd2b9a7e42ee",
-    "6565365049d12598",
     "180142e489a3ae51",
     "5c385913e7fb56dc",
     "c1fdb0128a3995bc",
@@ -322,6 +330,9 @@
     "e669e9d19208f817",
     "2bfce8ecff237eaa",
     "806d743be35d2ef4",
-    "0d1caabb4d22210d"
+    "0d1caabb4d22210d",
+    "move_jump_ASX:DRO_20261221",
+    "afd423a8345e98e2",
+    "dde4b5a5212c6f96"
   ]
 }
