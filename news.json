@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T07:49:48Z",
+  "updatedAt": "2026-12-21T17:17:27Z",
   "upcomingEarnings": [
     {
       "id": "earn_NYSE:BLK_20270121",
@@ -8,7 +8,7 @@
       "weight": "3,9 %",
       "timestamp": 1800532800,
       "dateStr": "21/01/2027",
-      "daysLeft": 31
+      "daysLeft": 30
     },
     {
       "id": "earn_NASDAQ:MSFT_20270126",
@@ -17,7 +17,7 @@
       "weight": "2,7 %",
       "timestamp": 1800964800,
       "dateStr": "26/01/2027",
-      "daysLeft": 36
+      "daysLeft": 35
     },
     {
       "id": "earn_NASDAQ:AMD_20270202",
@@ -26,7 +26,7 @@
       "weight": "18,4 %",
       "timestamp": 1801569600,
       "dateStr": "02/02/2027",
-      "daysLeft": 43
+      "daysLeft": 42
     },
     {
       "id": "earn_NASDAQ:GOOGL_20270202",
@@ -35,7 +35,7 @@
       "weight": "0,1 %",
       "timestamp": 1801569600,
       "dateStr": "02/02/2027",
-      "daysLeft": 43
+      "daysLeft": 42
     },
     {
       "id": "earn_NASDAQ:QCOM_20270203",
@@ -44,7 +44,7 @@
       "weight": "0,3 %",
       "timestamp": 1801656000,
       "dateStr": "03/02/2027",
-      "daysLeft": 44
+      "daysLeft": 43
     },
     {
       "id": "earn_NASDAQ:AAPL_20270204",
@@ -53,7 +53,7 @@
       "weight": "0,4 %",
       "timestamp": 1801742400,
       "dateStr": "04/02/2027",
-      "daysLeft": 45
+      "daysLeft": 44
     },
     {
       "id": "earn_NASDAQ:AMZN_20270204",
@@ -62,7 +62,7 @@
       "weight": "0,3 %",
       "timestamp": 1801742400,
       "dateStr": "04/02/2027",
-      "daysLeft": 45
+      "daysLeft": 44
     },
     {
       "id": "earn_NASDAQ:MSTR_20270210",
@@ -71,7 +71,7 @@
       "weight": "2,0 %",
       "timestamp": 1802260800,
       "dateStr": "10/02/2027",
-      "daysLeft": 51
+      "daysLeft": 50
     },
     {
       "id": "earn_XETR:ENR_20270211",
@@ -80,7 +80,7 @@
       "weight": "4,8 %",
       "timestamp": 1802347200,
       "dateStr": "11/02/2027",
-      "daysLeft": 52
+      "daysLeft": 51
     },
     {
       "id": "earn_NYSE:KO_20270216",
@@ -89,7 +89,7 @@
       "weight": "0,1 %",
       "timestamp": 1802779200,
       "dateStr": "16/02/2027",
-      "daysLeft": 57
+      "daysLeft": 56
     }
   ],
   "majorMoves": [
@@ -106,70 +106,70 @@
   ],
   "items": [
     {
-      "id": "f5fc0505996eedd1",
-      "theme": "Macro & Wall Street",
-      "tagCls": "b-amber",
-      "title": "Hier à Wall Street - Bourse Direct",
-      "excerpt": "Les principaux indices à la Bourse de New York ont clôturé en berne mardi, dans un contexte marqué à la fois par des inquiétudes accrues concernant les valeurs technologiques dans…",
-      "source": "Bourse Direct",
-      "pubDate": "Mon, 21 Dec 2026 07:33:04 GMT",
-      "pubTs": 1797838384,
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPejdZQnlhc2pBTWJocktSSWVlQnZsMTgtU2VSdU96MzFtZUtqWng4NEpRcUdfMW5qaWFSbk9pdzh5NDROVlo1R3JKOVdNeVFjQ01mLXhXUFYyWjNTN0toZHlEb1Rkd0ZRZGM4bjhYWXlSNE9pZnkxd1pXUDJUWUpJakFZdXVBVFZhLW0xRzR3ZkpsMnJ0Zy15S2Z6dF9ZVGNhVFJMSmVkeURhX0M0d3Y0UjdCbUkwbHQwdktySXF0eVN2QjRab0hONWFQQnVzMFY3aXVB?oc=5"
+      "id": "a68482c7f68c1778",
+      "theme": "IPO & IA Mondiale",
+      "tagCls": "b-purple",
+      "title": "Anthropic plonge de 11 % pour son entrée dans le Nasdaq 100 - ABC Bourse",
+      "excerpt": "",
+      "source": "ABC Bourse",
+      "pubDate": "Mon, 21 Dec 2026 16:23:15 GMT",
+      "pubTs": 1797870195,
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUHdkY05id29faVNVYklpVkZzUWlnVHQtQ0tzbXA2MTM5b0c4MHVINlNYYjFrc0x2TzFmV3F6dFYyS2xURTlRME1sMXRKZzFBcFRtN1lyR0lya1g4bFhVMGh3WVQ3RHp6ZnkzX2djRTRBTjE4eGQ1anV1VVIyQW1GYUhzb29KNkpLSzg2TWd5WUJWd3IwVk15ZXFGUVhTcjA?oc=5"
     },
     {
-      "id": "0852eef9523b459b",
-      "theme": "Microsoft",
+      "id": "690226a640a7d23e",
+      "theme": "IPO & IA Mondiale",
+      "tagCls": "b-purple",
+      "title": "Inde : Pernod Ricard fait un pas de plus vers une introduction en Bourse de sa filiale - Les Echos",
+      "excerpt": "Le groupe français des spiritueux a déposé, ce lundi, un projet de prospectus auprès du régulateur indien, une étape administrative vers une potentielle IPO. L'opération reste…",
+      "source": "Les Echos",
+      "pubDate": "Mon, 21 Dec 2026 16:06:50 GMT",
+      "pubTs": 1797869210,
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNOXNZaUtPd3JSX2Jab2E0TjZNSVctRjJIeDlJUzI2NXE5SkxnNEJOOWRVVWR6NEEtT29XUi1CTERRd1Q2T0ZxeklITzdEa3EzNTVpYXB2RWJZMHlIWEtOTktoaWl4WjlIUWx0SUhvTWVZZ0psTUViWVNhVUVhZktqcUdmb3Vjd1U4WjE0dEt0YUVSUXZUOVEwYXBHUVpqZXFyMWI4UkczSHN1YklOUTRwZTFIUW81OXpVaEdvbVpsT1F5VkQyeVRTWWdVdkdjamVVcFI2OGtDY0ZzdElvMFB3bDk2ZjZfVGpoWkE?oc=5"
+    },
+    {
+      "id": "60ee73c58ab4fa57",
+      "theme": "Macro & Wall Street",
+      "tagCls": "b-amber",
+      "title": "Bourse: Wall Street progresse, emmenée par la tech - Les Affaires",
+      "excerpt": "",
+      "source": "Les Affaires",
+      "pubDate": "Mon, 21 Dec 2026 14:40:52 GMT",
+      "pubTs": 1797864052,
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQU1lMMVNDejFQeGkyRDZ1b0NMMmR4VGdJdmtPVXZJQmpqN1dpb3Jwcm1RQnkyTmZ3LUF4MERNcjQ0YVJNQVFKbWY3VXcwSmdMY1drZ3YySnd3NWdSZXNZYU8wSWE0UDlWUDFWMEhnbDQ4YVBlVlhHMld0MUZTZ3R5QkpUb2s5RHBscU1uUkprRlV0dV94T0s1dHc5ZFNOeVk?oc=5"
+    },
+    {
+      "id": "43c812c0265d4c28",
+      "theme": "Apple",
       "tagCls": "b-blue",
-      "title": "IA : Microsoft accélère sa révolution du chiffrement post-quantique après l’alerte de la NSA - Clubic.com",
-      "excerpt": "L'explosion de l'IA fait craindre pour la robustesse des moyens de chiffrement classiques. Alors Microsoft décide d'aller beaucoup plus vite pour déployer des solutions post-quantiques.",
-      "source": "Clubic.com",
-      "pubDate": "Mon, 21 Dec 2026 05:43:00 GMT",
-      "pubTs": 1797831780,
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZ21SZ0ZocmQyYktydjJTR0F6R3g4YUdEb3EwUWJrNlpLTlZzTm1iV3U5eDh3b1ZHd2I5NEdldzlVRmg2UjFBeDB4OWdrNGNaZXFGeFZqY1hFTUVQOEZtbDZCanpWWW5xUUxwbUhSbUpwSEtKUC02bUpIWWl6RXhJLUVHQ2JsdFE1U2RhY2hqMjAxN1haZDNZeF95SHNWNjc5QXVVM3M1QzhOaFNtelIyVEFiMWtpcU5JTEZia2hIbzJNcW02Uk1QaUthQVVfeFdY?oc=5"
+      "title": "Apple veut enfin des agents IA pour Siri, mais Meta et OpenAI ont déjà une longueur d’avance - 01net.com",
+      "excerpt": "Apple recrute pour la modélisation des agents Siri, alors que son chatbot Siri AI reste indisponible en Europe.",
+      "source": "01net.com",
+      "pubDate": "Mon, 21 Dec 2026 12:31:55 GMT",
+      "pubTs": 1797856315,
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQOU54aGoydXpBTUlvOUIzZTYzd09HRzQzQ2VoTjJaNnZPWjltRVJBeVg4RU5JbXlhQ3d3OW5NMTRoRWhadTY2dnlKOE42d3pQWC1GX3J5NzhoeVlkU2pkTlhUekpFLWNtODhPVm9pZlpVVjFxN0dickRYV1E0dHVtZTBGRUJkUk9sOElwYjRoaDZNRXVOZjVuOG11TFI3b1d6elFFcU9ib0lMZ1lBMjRmZkJ1NUhqX0dSUjA4SnAydzYwOEtTckRj?oc=5"
     },
     {
-      "id": "afd423a8345e98e2",
+      "id": "6e69e6758d0424c1",
       "theme": "Macro & Wall Street",
       "tagCls": "b-amber",
-      "title": "L’or progresse dans l’attente des chiffres de l’inflation américaine, qui pourraient éclairer les décisions de la Fed sur les taux - Zonebourse Suisse",
-      "excerpt": "Les cours de l’or ont progressé lundi dans les premiers échanges asiatiques, se redressant après un repli de 1 % lors de la séance précédente, tandis que les investisseurs attendaient…",
-      "source": "Zonebourse Suisse",
-      "pubDate": "Mon, 21 Dec 2026 00:39:38 GMT",
-      "pubTs": 1797813578,
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOZlFOTmhGMDVFTmt6X3RDd1lRU0pxVWU4dHZuMHlBNDlobnBRNXdNcnZUR0c5aWpFM2pMU0pIQzk3cDFkc1JRT1IwV1A1QnZYOVRWVGFkTmJCdUF6RjBWSFVNbl9PVUtBVG5KNktoLVFEaXpTWjRhSjVqNk1wRWNuYzh2MXRhZTVna0ZHTGZETVR5MWtESndrVmQ4NXR6cnFpSHh4aWR4dnRPTENoOThDUUIxN3JHa3JDR0NMM2NxUXVqZ2FnUmpuMEZSZWY3TVJYQjU5THpVU1NPWTIzT2oyUmI3RGtPaGZRaktV?oc=5"
+      "title": "Dow Jones, Nasdaq, S&P 500 : les données PCE pourraient orienter le rallye de fin d’année - Investing.com France",
+      "excerpt": "Bienvenue sur la page dédiée à la couverture en temps réel des marchés, proposée par les journalistes de Reuters. Vous pouvez nous faire part de vos commentaires à l'adresse…",
+      "source": "Investing.com France",
+      "pubDate": "Mon, 21 Dec 2026 12:12:00 GMT",
+      "pubTs": 1797855120,
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTjFkN19ReXlsTUJwa1g1ZXlDSnFyVFV3LVpPT0Vpb012R3JmYnQ2U1Nkd0YxUWpHNndJbzF5c3Y3bE1wSFJvVU9PRGJOOGNqbzZmZEZDNlJWV0lkNk1rT3hvcWtIRHVzS3l0WmprVmI2ZjdwY2NmZ3UtOWNZSmlUcnBPNHc3cElhMGN4WnpkbnRGRkR1TndORG1sVE1Fb2RJd3prQVNCeHpFUU5vUGtObVV5ZGtzTXBXSTFEb3RmVHNMRUt2SkF1TVFaS1BkeEdoNWVMRXhvdw?oc=5"
     },
     {
-      "id": "dde4b5a5212c6f96",
-      "theme": "IPO & IA Mondiale",
+      "id": "82d60775a46dfd3c",
+      "theme": "NVIDIA, Microsoft",
       "tagCls": "b-purple",
-      "title": "Pernod Ricard India dépose confidentiellement son dossier en vue d’une introduction en bourse (IPO) - Zonebourse Suisse",
-      "excerpt": "La filiale indienne du groupe français de spiritueux Pernod Ricard a déposé confidentiellement un projet de documents auprès du régulateur des marchés en vue d’une introduction en…",
-      "source": "Zonebourse Suisse",
-      "pubDate": "Sun, 20 Dec 2026 23:17:27 GMT",
-      "pubTs": 1797808647,
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNenFDZEJZTW41cjItOWd2SzZUWVZ5SzhfUEVPMUVjZEhoVUN6eDJ1RVlaVkZfeTFlZWNhUnMyYmUtcVdoZXQ0TTJNOWZOS1NrMVIzN3EzZktGRldzdUI1Y01EQzNmU21EVnQ4VmpoUDRnMkx5Y0NTS2p4X3hjMTJCb3dodVdpSG0yUzZibENyYVl2WjdacTJ5QTY2TEVRY3gwVktyYTZ3M3NoVlc4X0ViMHk1NTNmVW1yR1QwSTNiak05SkpweTMxN3BkYXJpRmZuNHhkczNtNGdkV25kRC1JZmw3X3pTbjNPQzBhWHhLWQ?oc=5"
-    },
-    {
-      "id": "48f10845d547e0cb",
-      "theme": "IPO & IA Mondiale",
-      "tagCls": "b-purple",
-      "title": "Anthropic franchit 2 000 milliards de dollars en Bourse - Brief IA",
-      "excerpt": "Le titre du groupe s’est envolé de plus de 12,78 % à 155,07 dollars à la Bourse de New York, soit un gain d’environ 200 milliards de dollars en une seule…",
-      "source": "Brief IA",
-      "pubDate": "Sun, 20 Dec 2026 19:04:59 GMT",
-      "pubTs": 1797793499,
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdHpHOHZlYjFneU1tUjJoRnZPR2M1ZEdIUmprSHZzdnpJZmZCYVl2Z3FROHdzU2ZKdl8wQk5nQTIzRnN2c29CT3JUak94bjd5UDJlVktGYmsyZEdhRlNBMEhNNlhjYlNvalpITFVfYkJ4c1otOGxfczI2NGdhczJENzVadUpkcWZydzVSMEpPRQ?oc=5"
-    },
-    {
-      "id": "7f54af7d4b9777f4",
-      "theme": "NVIDIA",
-      "tagCls": "b-purple",
-      "title": "Nvidia Is Trading “Closer to Meme Stocks” Than a Megacap. Its Earnings Estimates Aren’t - TIKR.com",
-      "excerpt": "Nvidia stock jumped 11.75% on Dec. 17 as chip stocks rallied and Commerce Secretary Howard Lutnick testified before the Senate. That came after it lost more than half its value in…",
+      "title": "Nvidia, Broadcom, Microsoft and Micron Will Deliver “Half of the Expected 16% Growth” in S&P Earnings, Talkington Says - TIKR.com",
+      "excerpt": "",
       "source": "TIKR.com",
-      "pubDate": "Sun, 20 Dec 2026 12:39:48 GMT",
-      "pubTs": 1797770388,
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNallRWTM4am9KU295M3V6OUMwSXZ4QnZkRS1ZTF9aOExkUzQ0MjFPdlpIOUtYa2VlV0liZVlxc1dIV1hTeFdmTm9nOURjcG5CMXNnbEdfa3RyUVAwYmNxdG1lYVlRNHVUUXhPRkxIeEVtRFZoNmtraTJwaUlEdjEyY2dyVUFDN2ZXNVk2ZW5yVEgzdXB0eWJBZjlzR0NVcTdhZ2xQRmllR1FKbmVsdXNVaW1n?oc=5"
+      "pubDate": "Mon, 21 Dec 2026 11:01:42 GMT",
+      "pubTs": 1797850902,
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQ0RUZzd6dEs2YTd5bGk5eXVLbEN3Szhxem9ZZTFSc3pqYVVQQlhnX2VHRl9uLTYwLWhBTXc5RmlYOURLVUZCLTI4QlRnSUx2VVA4WDIzRzB1X0JvQXFBdXZsQjlscG9rQ3lncUxjS3pIazdmbF8zYVlGZG5RX29qc3ZmT0U4dUVVSkM4Y25PU0ROZTZwYlFUVGNwOHp0ZlBIN1RCekRMRmFlRWltbERmYUhmbWtwQUs4VEtUQXpVa1ZtU1BhSlE0MVlwVDRiclExRGxFVXBTUmk?oc=5"
     },
     {
       "id": "e8c39af37ed6090f",
@@ -184,12 +184,6 @@
     }
   ],
   "notifiedIds": [
-    "move_drop_XETR:F3C_20261211",
-    "13bbd8a6e1d36d94",
-    "9bdc35bcb4972a31",
-    "b9d9b65706be0de7",
-    "630fe62daeb7892b",
-    "385a79eb76d9d720",
     "ef9243749f3dbc76",
     "6fbe338107eaf766",
     "move_drop_ASX:DRO_20261212",
@@ -333,6 +327,12 @@
     "dde4b5a5212c6f96",
     "f5fc0505996eedd1",
     "0852eef9523b459b",
-    "48f10845d547e0cb"
+    "48f10845d547e0cb",
+    "a68482c7f68c1778",
+    "690226a640a7d23e",
+    "60ee73c58ab4fa57",
+    "43c812c0265d4c28",
+    "6e69e6758d0424c1",
+    "82d60775a46dfd3c"
   ]
 }
