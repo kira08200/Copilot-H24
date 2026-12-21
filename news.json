@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T01:35:45Z",
+  "updatedAt": "2026-12-21T07:49:48Z",
   "upcomingEarnings": [
     {
       "id": "earn_NYSE:BLK_20270121",
@@ -106,6 +106,28 @@
   ],
   "items": [
     {
+      "id": "f5fc0505996eedd1",
+      "theme": "Macro & Wall Street",
+      "tagCls": "b-amber",
+      "title": "Hier à Wall Street - Bourse Direct",
+      "excerpt": "Les principaux indices à la Bourse de New York ont clôturé en berne mardi, dans un contexte marqué à la fois par des inquiétudes accrues concernant les valeurs technologiques dans…",
+      "source": "Bourse Direct",
+      "pubDate": "Mon, 21 Dec 2026 07:33:04 GMT",
+      "pubTs": 1797838384,
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPejdZQnlhc2pBTWJocktSSWVlQnZsMTgtU2VSdU96MzFtZUtqWng4NEpRcUdfMW5qaWFSbk9pdzh5NDROVlo1R3JKOVdNeVFjQ01mLXhXUFYyWjNTN0toZHlEb1Rkd0ZRZGM4bjhYWXlSNE9pZnkxd1pXUDJUWUpJakFZdXVBVFZhLW0xRzR3ZkpsMnJ0Zy15S2Z6dF9ZVGNhVFJMSmVkeURhX0M0d3Y0UjdCbUkwbHQwdktySXF0eVN2QjRab0hONWFQQnVzMFY3aXVB?oc=5"
+    },
+    {
+      "id": "0852eef9523b459b",
+      "theme": "Microsoft",
+      "tagCls": "b-blue",
+      "title": "IA : Microsoft accélère sa révolution du chiffrement post-quantique après l’alerte de la NSA - Clubic.com",
+      "excerpt": "L'explosion de l'IA fait craindre pour la robustesse des moyens de chiffrement classiques. Alors Microsoft décide d'aller beaucoup plus vite pour déployer des solutions post-quantiques.",
+      "source": "Clubic.com",
+      "pubDate": "Mon, 21 Dec 2026 05:43:00 GMT",
+      "pubTs": 1797831780,
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZ21SZ0ZocmQyYktydjJTR0F6R3g4YUdEb3EwUWJrNlpLTlZzTm1iV3U5eDh3b1ZHd2I5NEdldzlVRmg2UjFBeDB4OWdrNGNaZXFGeFZqY1hFTUVQOEZtbDZCanpWWW5xUUxwbUhSbUpwSEtKUC02bUpIWWl6RXhJLUVHQ2JsdFE1U2RhY2hqMjAxN1haZDNZeF95SHNWNjc5QXVVM3M1QzhOaFNtelIyVEFiMWtpcU5JTEZia2hIbzJNcW02Uk1QaUthQVVfeFdY?oc=5"
+    },
+    {
       "id": "afd423a8345e98e2",
       "theme": "Macro & Wall Street",
       "tagCls": "b-amber",
@@ -128,15 +150,15 @@
       "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNenFDZEJZTW41cjItOWd2SzZUWVZ5SzhfUEVPMUVjZEhoVUN6eDJ1RVlaVkZfeTFlZWNhUnMyYmUtcVdoZXQ0TTJNOWZOS1NrMVIzN3EzZktGRldzdUI1Y01EQzNmU21EVnQ4VmpoUDRnMkx5Y0NTS2p4X3hjMTJCb3dodVdpSG0yUzZibENyYVl2WjdacTJ5QTY2TEVRY3gwVktyYTZ3M3NoVlc4X0ViMHk1NTNmVW1yR1QwSTNiak05SkpweTMxN3BkYXJpRmZuNHhkczNtNGdkV25kRC1JZmw3X3pTbjNPQzBhWHhLWQ?oc=5"
     },
     {
-      "id": "806d743be35d2ef4",
-      "theme": "Macro & Wall Street",
-      "tagCls": "b-amber",
-      "title": "Bourse de Noël. Quand Paris et Wall Street ferment-ils les 24 et 31 décembre 2026 ? - https://www.leconseilpatrimoine.fr/",
-      "excerpt": "Deux séances raccourcies à Paris, une à New York. Les horaires français à retenir pour vos ordres sur actions et ETF du 24 au 31 décembre 2026.",
-      "source": "https://www.leconseilpatrimoine.fr/",
-      "pubDate": "Sun, 20 Dec 2026 19:02:41 GMT",
-      "pubTs": 1797793361,
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaG9FOEhNeXBJaHQ4QlBnQlhxeEd1VUVrLXdCenc4WGRXWGdQdTNGVlY2ZWFWT0VnRV9faDJLeUxqcWYzQ3prTzd5d3NiNWNXbW8ydlh6VHU5TG1jb2gyTU9PZkZyTEUyWEF2N2hScTZsWVpqVXlJNmEzcEEwbklTb0paWFJqMVBmQ3JVYWJDVGJENHNFTFJ1OTR1c0RBR0QyRXhoS2x3?oc=5"
+      "id": "48f10845d547e0cb",
+      "theme": "IPO & IA Mondiale",
+      "tagCls": "b-purple",
+      "title": "Anthropic franchit 2 000 milliards de dollars en Bourse - Brief IA",
+      "excerpt": "Le titre du groupe s’est envolé de plus de 12,78 % à 155,07 dollars à la Bourse de New York, soit un gain d’environ 200 milliards de dollars en une seule…",
+      "source": "Brief IA",
+      "pubDate": "Sun, 20 Dec 2026 19:04:59 GMT",
+      "pubTs": 1797793499,
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdHpHOHZlYjFneU1tUjJoRnZPR2M1ZEdIUmprSHZzdnpJZmZCYVl2Z3FROHdzU2ZKdl8wQk5nQTIzRnN2c29CT3JUak94bjd5UDJlVktGYmsyZEdhRlNBMEhNNlhjYlNvalpITFVfYkJ4c1otOGxfczI2NGdhczJENzVadUpkcWZydzVSMEpPRQ?oc=5"
     },
     {
       "id": "7f54af7d4b9777f4",
@@ -150,17 +172,6 @@
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNallRWTM4am9KU295M3V6OUMwSXZ4QnZkRS1ZTF9aOExkUzQ0MjFPdlpIOUtYa2VlV0liZVlxc1dIV1hTeFdmTm9nOURjcG5CMXNnbEdfa3RyUVAwYmNxdG1lYVlRNHVUUXhPRkxIeEVtRFZoNmtraTJwaUlEdjEyY2dyVUFDN2ZXNVk2ZW5yVEgzdXB0eWJBZjlzR0NVcTdhZ2xQRmllR1FKbmVsdXNVaW1n?oc=5"
     },
     {
-      "id": "b41710fcd9cc8612",
-      "theme": "Microsoft",
-      "tagCls": "b-blue",
-      "title": "5 grands mouvements d’analystes sur l’IA : Anthropic en tête, Microsoft à l’achat - Investing.com France",
-      "excerpt": "26 octobre (Reuters) - Anthropic a dévoilé lundi son dossier d'introduction en Bourse (IPO) aux États-Unis, affichant son ambition de développer des systèmes d'IA capables de…",
-      "source": "Investing.com France",
-      "pubDate": "Sun, 20 Dec 2026 09:00:00 GMT",
-      "pubTs": 1797757200,
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNV1VFbk5kSGJ3MTdRZEJsQW0ydHhwb0lkaFpIYjJTV3MzbFgtOWJXaklhcVRLbHR0aldIYUhnMmo0RlFiclFScEhVN3h3ZURmTWRJVFJaWWNlRTlTOTVncVdNRU41ZXJkT0FfalpBYTUtMS1lQ2lGT3hqeVBfSi1WZlB3Ukl1UmZSTS1BcC14OHY0TDVrcGduWkFfbWNkTlQ1VXdBRl9Rd3F0Z2pOcHJralJwd1BRVWdTZVFnSFc4QXQtV1NkSVdfNUNjdFg?oc=5"
-    },
-    {
       "id": "e8c39af37ed6090f",
       "theme": "Xiaomi",
       "tagCls": "b-green",
@@ -170,23 +181,9 @@
       "pubDate": "Sat, 19 Dec 2026 17:47:36 GMT",
       "pubTs": 1797702456,
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9HX2xjU1Z1T2lTNGVVay0zRHZCUUtHczFFTWl6SE9idWx4SEJ4R0FFajhTTWNvMG8zNENXWG5LU3RDaDZ3U3hqTHF0ck42Rkx6Slg3dWFQR2ctcldPQVpudFJlT2NjejJyU2pGdWJseXYtNHc5QW5SWnpDTXU?oc=5"
-    },
-    {
-      "id": "3abe43c4a75d45ee",
-      "theme": "Semi-conducteurs (TSMC / ASML)",
-      "tagCls": "b-blue",
-      "title": "Bourse : l’action ASML «redevient très attractive» selon Auris Gestion, le titan de la high-tech profite d’un monopole - Capital.fr",
-      "excerpt": "ASML, qui profite de positions concurrentielles enviables et notamment d’un monopole dans la lithographie EUV, profite d’une dynamique de forte croissance des profits. Et l’action…",
-      "source": "Capital.fr",
-      "pubDate": "Fri, 18 Dec 2026 06:00:00 GMT",
-      "pubTs": 1797573600,
-      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQbWszeXNEcnhZWjZVd3BxbDVJWGt3R2ZYVXA0RG1SRFh6U0hzeFVFUml2R1k5RnIxVkdpZ3g3dEpwMHZRQ1pEekhjMFpjakRWM2Y5SXlOR1F0OWxFQkdjbzhzSFlESXo5UTA0dm02Ml84bW41MXo0WEs4X3ZwUWUzelQ3dzhKVkprNjY5cEhVYmhNZzZ2bFR3MTNCRDFrVlUwbHBSeU1LdWh6SzlxSjctSWdyWC1YOG5Ib0h3RDl1RTBpd29ZaWV0bXRHMUU3V1ZiZEtOX3lmZkVkWm9xWEE1Ml92ZWhmUFFiUXdpd3NVS1hXdEZZ?oc=5"
     }
   ],
   "notifiedIds": [
-    "180142e489a3ae51",
-    "5c385913e7fb56dc",
-    "c1fdb0128a3995bc",
     "move_drop_XETR:F3C_20261211",
     "13bbd8a6e1d36d94",
     "9bdc35bcb4972a31",
@@ -333,6 +330,9 @@
     "0d1caabb4d22210d",
     "move_jump_ASX:DRO_20261221",
     "afd423a8345e98e2",
-    "dde4b5a5212c6f96"
+    "dde4b5a5212c6f96",
+    "f5fc0505996eedd1",
+    "0852eef9523b459b",
+    "48f10845d547e0cb"
   ]
 }
