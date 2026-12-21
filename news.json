@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T17:17:27Z",
+  "updatedAt": "2026-12-21T23:38:19Z",
   "upcomingEarnings": [
     {
       "id": "earn_NYSE:BLK_20270121",
@@ -92,29 +92,51 @@
       "daysLeft": 56
     }
   ],
-  "majorMoves": [
-    {
-      "id": "move_jump_ASX:DRO_20261221",
-      "tv": "ASX:DRO",
-      "name": "DroneShield",
-      "weight": "0,8 %",
-      "changePct": 9.96,
-      "price": 1.545,
-      "currency": "AUD",
-      "kind": "jump"
-    }
-  ],
+  "majorMoves": [],
   "items": [
     {
-      "id": "a68482c7f68c1778",
+      "id": "607926386c1fd6ed",
       "theme": "IPO & IA Mondiale",
       "tagCls": "b-purple",
-      "title": "Anthropic plonge de 11 % pour son entrée dans le Nasdaq 100 - ABC Bourse",
+      "title": "Elon Musk et SpaceX dotent les \"comptes Trump\" pour les enfants américains de 20 milliards d'euros en actions - franceinfo",
+      "excerpt": "Donald Trump a annoncé lundi que chaque \"compte Trump\", un portefeuille d'investissement destiné aux mineurs des Etats-Unis, se voit doté de deux actions de l'entreprise spatiale…",
+      "source": "franceinfo",
+      "pubDate": "Mon, 21 Dec 2026 22:53:07 GMT",
+      "pubTs": 1797893587,
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQUktKUlBLT0QzRUY4bzFkbzNBMC1UQ2JsODYwdTJFVFZuLS1BLVNTWVhTU193TmNzYTVreElMRW5yQ0Q1YmZ6dnk5WGhVdGU3RFUzMkh5blRVcXl0N25HbTU3T2JSSEtFalpiajFoS2h6MWFHOXV2THY3YzliaXcyMVQwaDdsOEVrWklKcWc4TTdVb0w5TkxITnhiWndSbjkxOGhvNU1oVkxXNTlnYVVaWW9qZGFnNV9DZUdGc3ZJZThvMFZuZW9FcDdfZlpJZWE0cEIwNXltbktOQlAzQXRCU1lGVFBWZ2dtZ0MyXw?oc=5"
+    },
+    {
+      "id": "28578c7675af6fee",
+      "theme": "Macro & Wall Street",
+      "tagCls": "b-amber",
+      "title": "Bourse: Wall Street termine en hausse, séance mitigée pour les puces électroniques - Les Affaires",
+      "excerpt": "La Bourse de New York a clôturé dans le vert lundi, toujours portée par la dynamique positive des derniers jours malgré quelques accrocs du côté des puces électroniques, les…",
+      "source": "Les Affaires",
+      "pubDate": "Mon, 21 Dec 2026 22:07:30 GMT",
+      "pubTs": 1797890850,
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQU1lMMVNDejFQeGkyRDZ1b0NMMmR4VGdJdmtPVXZJQmpqN1dpb3Jwcm1RQnkyTmZ3LUF4MERNcjQ0YVJNQVFKbWY3VXcwSmdMY1drZ3YySnd3NWdSZXNZYU8wSWE0UDlWUDFWMEhnbDQ4YVBlVlhHMld0MUZTZ3R5QkpUb2s5RHBscU1uUkprRlV0dV94T0s1dHc5ZFNOeVk?oc=5"
+    },
+    {
+      "id": "c9652981ec29d26c",
+      "theme": "NVIDIA",
+      "tagCls": "b-purple",
+      "title": "Nvidia Is Driving “About a Quarter of S&P Earnings Growth,” per Goldman. Index Funds Can’t Escape Its Slump - TIKR.com",
       "excerpt": "",
-      "source": "ABC Bourse",
-      "pubDate": "Mon, 21 Dec 2026 16:23:15 GMT",
-      "pubTs": 1797870195,
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUHdkY05id29faVNVYklpVkZzUWlnVHQtQ0tzbXA2MTM5b0c4MHVINlNYYjFrc0x2TzFmV3F6dFYyS2xURTlRME1sMXRKZzFBcFRtN1lyR0lya1g4bFhVMGh3WVQ3RHp6ZnkzX2djRTRBTjE4eGQ1anV1VVIyQW1GYUhzb29KNkpLSzg2TWd5WUJWd3IwVk15ZXFGUVhTcjA?oc=5"
+      "source": "TIKR.com",
+      "pubDate": "Mon, 21 Dec 2026 18:39:44 GMT",
+      "pubTs": 1797878384,
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTUk2V3ZubmJ3VXpmSEg2aUlzQmkxdkMyRmlkMjExV0NPeGVuc29vcHB3VlBSa2FDV29USjNPSWw0RFV6RTFIclBXUWZYY25CVU1TcmJFZzZkY04tRnJUTThWQ25GTExZVHVsbUk2YUZwY1hnTU5PcWJwUHlOVXA4VncwazNBX2hmdl9QV295dTBmQ2N0dVJ0OHRUMVBwZzhkX2F3cjV0bkI1Njg2SnV4NTJ3V0ZUbF9IU0ZyMXdYRmxwNHVqYWZ2bGc0QQ?oc=5"
+    },
+    {
+      "id": "d8652145e026ab7f",
+      "theme": "IPO & IA Mondiale",
+      "tagCls": "b-purple",
+      "title": "Anthropic entre dans le Nasdaq-100 : quel poids pour le créateur de Claude dans vos ETF ? - FranceTransactions.com",
+      "excerpt": "Le fabricant du chatbot Claude connaît une entrée mouvementée dans le Nasdaq 100. Malgré des milliards de dollars d'achats attendus de la part…",
+      "source": "FranceTransactions.com",
+      "pubDate": "Mon, 21 Dec 2026 18:12:54 GMT",
+      "pubTs": 1797876774,
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVUI0Q0NSWWg0NUdWVEplV1p6a1RHLXBlczdPNDNiYkdQVVpaYTJpNWttODZKbkt2Snhmd0pFVFdLcThEVzBXUWZPcWQySThIN0ZPaTAxOWZ0Q2RURzNOWXd0ZHNzNkl3LXJvQmpDV2NtWC1HTHdGdDRMSzVzNE01ZVRMVGNFSVIxSmwtRHVCaw?oc=5"
     },
     {
       "id": "690226a640a7d23e",
@@ -128,28 +150,6 @@
       "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNOXNZaUtPd3JSX2Jab2E0TjZNSVctRjJIeDlJUzI2NXE5SkxnNEJOOWRVVWR6NEEtT29XUi1CTERRd1Q2T0ZxeklITzdEa3EzNTVpYXB2RWJZMHlIWEtOTktoaWl4WjlIUWx0SUhvTWVZZ0psTUViWVNhVUVhZktqcUdmb3Vjd1U4WjE0dEt0YUVSUXZUOVEwYXBHUVpqZXFyMWI4UkczSHN1YklOUTRwZTFIUW81OXpVaEdvbVpsT1F5VkQyeVRTWWdVdkdjamVVcFI2OGtDY0ZzdElvMFB3bDk2ZjZfVGpoWkE?oc=5"
     },
     {
-      "id": "60ee73c58ab4fa57",
-      "theme": "Macro & Wall Street",
-      "tagCls": "b-amber",
-      "title": "Bourse: Wall Street progresse, emmenée par la tech - Les Affaires",
-      "excerpt": "",
-      "source": "Les Affaires",
-      "pubDate": "Mon, 21 Dec 2026 14:40:52 GMT",
-      "pubTs": 1797864052,
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQU1lMMVNDejFQeGkyRDZ1b0NMMmR4VGdJdmtPVXZJQmpqN1dpb3Jwcm1RQnkyTmZ3LUF4MERNcjQ0YVJNQVFKbWY3VXcwSmdMY1drZ3YySnd3NWdSZXNZYU8wSWE0UDlWUDFWMEhnbDQ4YVBlVlhHMld0MUZTZ3R5QkpUb2s5RHBscU1uUkprRlV0dV94T0s1dHc5ZFNOeVk?oc=5"
-    },
-    {
-      "id": "43c812c0265d4c28",
-      "theme": "Apple",
-      "tagCls": "b-blue",
-      "title": "Apple veut enfin des agents IA pour Siri, mais Meta et OpenAI ont déjà une longueur d’avance - 01net.com",
-      "excerpt": "Apple recrute pour la modélisation des agents Siri, alors que son chatbot Siri AI reste indisponible en Europe.",
-      "source": "01net.com",
-      "pubDate": "Mon, 21 Dec 2026 12:31:55 GMT",
-      "pubTs": 1797856315,
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQOU54aGoydXpBTUlvOUIzZTYzd09HRzQzQ2VoTjJaNnZPWjltRVJBeVg4RU5JbXlhQ3d3OW5NMTRoRWhadTY2dnlKOE42d3pQWC1GX3J5NzhoeVlkU2pkTlhUekpFLWNtODhPVm9pZlpVVjFxN0dickRYV1E0dHVtZTBGRUJkUk9sOElwYjRoaDZNRXVOZjVuOG11TFI3b1d6elFFcU9ib0lMZ1lBMjRmZkJ1NUhqX0dSUjA4SnAydzYwOEtTckRj?oc=5"
-    },
-    {
       "id": "6e69e6758d0424c1",
       "theme": "Macro & Wall Street",
       "tagCls": "b-amber",
@@ -159,17 +159,6 @@
       "pubDate": "Mon, 21 Dec 2026 12:12:00 GMT",
       "pubTs": 1797855120,
       "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTjFkN19ReXlsTUJwa1g1ZXlDSnFyVFV3LVpPT0Vpb012R3JmYnQ2U1Nkd0YxUWpHNndJbzF5c3Y3bE1wSFJvVU9PRGJOOGNqbzZmZEZDNlJWV0lkNk1rT3hvcWtIRHVzS3l0WmprVmI2ZjdwY2NmZ3UtOWNZSmlUcnBPNHc3cElhMGN4WnpkbnRGRkR1TndORG1sVE1Fb2RJd3prQVNCeHpFUU5vUGtObVV5ZGtzTXBXSTFEb3RmVHNMRUt2SkF1TVFaS1BkeEdoNWVMRXhvdw?oc=5"
-    },
-    {
-      "id": "82d60775a46dfd3c",
-      "theme": "NVIDIA, Microsoft",
-      "tagCls": "b-purple",
-      "title": "Nvidia, Broadcom, Microsoft and Micron Will Deliver “Half of the Expected 16% Growth” in S&P Earnings, Talkington Says - TIKR.com",
-      "excerpt": "",
-      "source": "TIKR.com",
-      "pubDate": "Mon, 21 Dec 2026 11:01:42 GMT",
-      "pubTs": 1797850902,
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQ0RUZzd6dEs2YTd5bGk5eXVLbEN3Szhxem9ZZTFSc3pqYVVQQlhnX2VHRl9uLTYwLWhBTXc5RmlYOURLVUZCLTI4QlRnSUx2VVA4WDIzRzB1X0JvQXFBdXZsQjlscG9rQ3lncUxjS3pIazdmbF8zYVlGZG5RX29qc3ZmT0U4dUVVSkM4Y25PU0ROZTZwYlFUVGNwOHp0ZlBIN1RCekRMRmFlRWltbERmYUhmbWtwQUs4VEtUQXpVa1ZtU1BhSlE0MVlwVDRiclExRGxFVXBTUmk?oc=5"
     },
     {
       "id": "e8c39af37ed6090f",
@@ -184,10 +173,6 @@
     }
   ],
   "notifiedIds": [
-    "ef9243749f3dbc76",
-    "6fbe338107eaf766",
-    "move_drop_ASX:DRO_20261212",
-    "move_drop_NASDAQ:MSTR_20261212",
     "f691ac076393d57f",
     "39cbb342334e75cd",
     "f630c446bad47d2f",
@@ -333,6 +318,10 @@
     "60ee73c58ab4fa57",
     "43c812c0265d4c28",
     "6e69e6758d0424c1",
-    "82d60775a46dfd3c"
+    "82d60775a46dfd3c",
+    "607926386c1fd6ed",
+    "28578c7675af6fee",
+    "c9652981ec29d26c",
+    "d8652145e026ab7f"
   ]
 }
