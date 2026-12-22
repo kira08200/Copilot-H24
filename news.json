@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T04:10:59Z",
+  "updatedAt": "2026-12-22T11:29:57Z",
   "upcomingEarnings": [
     {
       "id": "earn_NYSE:BLK_20270121",
@@ -95,26 +95,70 @@
   "majorMoves": [],
   "items": [
     {
-      "id": "fd0f4b3036c80701",
+      "id": "e696d4712f1381de",
       "theme": "IPO & IA Mondiale",
       "tagCls": "b-purple",
-      "title": "Elon Musk et SpaceX ont commencé à distribuer des actions aux enfants américains titulaires d’un «compte Trump» - Le Figaro",
-      "excerpt": "SpaceX avait annoncé en novembre qu’elle donnerait une action pour chaque compte, et que son patron Elon Musk en donnerait également une.",
-      "source": "Le Figaro",
-      "pubDate": "Mon, 21 Dec 2026 22:59:59 GMT",
-      "pubTs": 1797893999,
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNNXd5UTJxM2M1RmI3dHRtSVRrUmZJUDNIYk1jaVVKenFkelhMYTl2eU8xRE01cnhaellFS1FLLW5YUUhkc2lzUG45em9Ld2k5Y0h3dENHU0NDbEpTd2FHMEFlQ3dSZjctS3R0Qm16cW1hS2t6R0FuVk5sZ05sYjgxRldMdnpPYUNsblJFeGwzbXRUWC15bVpmT2dYTUdLTzNBQ2ZGY3J0N1phaVU4WjJldXJZdEY3TmtDYmtocWRyRl9ZbnBhSU5YQzY5aUc0ZzBzZ2FiMFJWSlNMRFM5ekU0QmJUR1ZtWms?oc=5"
+      "title": "NPIC Limited a réalisé une introduction en Bourse d’un montant de 350,00933 millions de TWD. - Zonebourse Suisse",
+      "excerpt": "",
+      "source": "Zonebourse Suisse",
+      "pubDate": "Tue, 22 Dec 2026 09:35:27 GMT",
+      "pubTs": 1797932127,
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNNTdzck5nRTlMMFBQRWR3WWVFNVQ0T24tV3R5eWYwc21DNXN6OWtzMnFsTjBQSDVvRkxRazBZem15dzV5QXNRcXpsY2I5cFA4amw2Vkw0NlZWSWJfdFdvdU5Zd3JNeXFwTW9pQkV3blZlSUx0RmVsaXVYOEpKemFRajNRN1RDcEcxUGloNG43ay1TOGFlcUMxOV8zbE11am5ta2xPY1FmS240Rnk1YXdBWVB3b2EyemVhZzRXckN6RU03enc2LUU2Tkl3dHkxcnYtaDZJNFZLeG5nM1U4OHZmQmI3c1JtYzQ?oc=5"
     },
     {
-      "id": "28578c7675af6fee",
+      "id": "d47b81ed3ca62871",
       "theme": "Macro & Wall Street",
       "tagCls": "b-amber",
-      "title": "Bourse: Wall Street termine en hausse, séance mitigée pour les puces électroniques - Les Affaires",
-      "excerpt": "La Bourse de New York a clôturé dans le vert lundi, toujours portée par la dynamique positive des derniers jours malgré quelques accrocs…",
-      "source": "Les Affaires",
-      "pubDate": "Mon, 21 Dec 2026 22:12:50 GMT",
-      "pubTs": 1797891170,
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQU1lMMVNDejFQeGkyRDZ1b0NMMmR4VGdJdmtPVXZJQmpqN1dpb3Jwcm1RQnkyTmZ3LUF4MERNcjQ0YVJNQVFKbWY3VXcwSmdMY1drZ3YySnd3NWdSZXNZYU8wSWE0UDlWUDFWMEhnbDQ4YVBlVlhHMld0MUZTZ3R5QkpUb2s5RHBscU1uUkprRlV0dV94T0s1dHc5ZFNOeVk?oc=5"
+      "title": "Clôture Wall Street : le Santa Rally se poursuit, le S&P 500 enchaîne une quatrième hausse - Le Revenu",
+      "excerpt": "Les indices américains prolongent leur rebond avant Noël. Le S&P 500 gagne 0,66 %, tandis que les tensions commerciales avec la Chine restent surveillées.",
+      "source": "Le Revenu",
+      "pubDate": "Tue, 22 Dec 2026 09:02:00 GMT",
+      "pubTs": 1797930120,
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRnpZN084SzYtSERhVVdtUm1JRTAzZ05ERkRNaGFMYlV5cnphV18tSXFjVWhyOGFsU1hNN0ZMbjVtTTZQOTdDRDVFejFIcUtqbkwxTmNWanBtYUFJN2NzcXkyVmdiNlJzeUR3b3ByZHlxYnJBVUdBUURoVWNLeU9OX0JKOG1sQ0hldDBRX3RRbXVMMkE1TVhxZXZ5bDA0ZTNQbU13aUZfbHk5b2lsc09PMG1mVUMzR3BmUFFESnNn?oc=5"
+    },
+    {
+      "id": "7a75843fe0ab0813",
+      "theme": "Macro & Wall Street",
+      "tagCls": "b-amber",
+      "title": "Inflation PCE du 23 décembre : le bitcoin sous tension - CryptoTicker.io",
+      "excerpt": "Chiffres du PCE le 23 décembre à 14 h 30 : ce qu’attendent les analystes et comment régler levier, stops et plan d’épargne bitcoin avant.",
+      "source": "CryptoTicker.io",
+      "pubDate": "Tue, 22 Dec 2026 08:17:45 GMT",
+      "pubTs": 1797927465,
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMWxxdU5rZ25DM1FCTEN2YTFqWWF2czJiUUdXMXVWdmk2LXpVR2N0VVNZZXRtZ2dqTmtGaEJfR2FqdkpfWGpwejhvS2IweW9iUmpNTVlwNlp5VDdyVXhBcnFpNkJyYjkwb0xPSWNuV0MtRVNhSlJCOHNOUVFYTTFQMENyWQ?oc=5"
+    },
+    {
+      "id": "4ecd5b9beeb61c3a",
+      "theme": "IPO & IA Mondiale",
+      "tagCls": "b-purple",
+      "title": "SpaceX récupère Super Heavy et se rapproche d’un record historique : réponse ce soir ! - Mac4Ever",
+      "excerpt": "Après un rendez-vous manqué dimanche soir, SpaceX a finalement réussi à faire décoller sa mégafusée Starship ce lundi 21 décembre.",
+      "source": "Mac4Ever",
+      "pubDate": "Tue, 22 Dec 2026 08:01:00 GMT",
+      "pubTs": 1797926460,
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOLUk1a2t1TG5EX2JpUkVhUnBrZ285X25zVC15UVdwRXhZOThQdjc3VzkwRnRpTUZLeUg2bVF2NlJWTWJha3N4ck9MbXlGZ3lSU0p0aVkydWs3ZkV1bnNUZlV6RmpVdU42S0xoN2J0c2hxUmdmeWFZR2dKV2xuUmpFMk1nZ3o5UzhhWmg0Y1JWb05CMHRhd2cyMW9iaFdTNklmRm9zaThnSkktb1hQS0dFRnRBWmxOSWlUVHEtc053?oc=5"
+    },
+    {
+      "id": "8e318db9ea83d5c7",
+      "theme": "Microsoft",
+      "tagCls": "b-blue",
+      "title": "Face à l’IA, Microsoft avance le chiffrement post-quantique à 2027 - 01net.com",
+      "excerpt": "Prévue initialement pour la prochaine décennie, la sécurisation des infrastructures numériques change subitement de braquet. Les récentes découvertes liant modèles génératifs et…",
+      "source": "01net.com",
+      "pubDate": "Tue, 22 Dec 2026 06:12:16 GMT",
+      "pubTs": 1797919936,
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYnFaY0Zmbkg5RDhBbEd1NVh2YUU3UVd3eV9YZ0JpWXRUVHMyUFVtdjRqVGR4dzAwbzE3TEVXcFdhbEJfbVVjcHZLaE1kakZRYi1DX2VDWmoxU0g1a3FpVnhBcmUzOEM4U3NKM0hETVZYbHFoZlNDT2dQUEplMmwxX1dOZmhtXzMyVUd1b3pNdXVaX0ctbU9xazVucF9VeHZESlFQLQ?oc=5"
+    },
+    {
+      "id": "6911cd9c40b4a395",
+      "theme": "Semi-conducteurs (TSMC / ASML)",
+      "tagCls": "b-blue",
+      "title": "« Une ligne rouge » : pourquoi le texte américain sur les semi-conducteurs provoque la colère de Bruxelles",
+      "excerpt": "Face à Pékin, le Congrès défie la Maison Blanche en votant le contrôle des semi-conducteurs et embrase Bruxelles…",
+      "source": "l'Opinion",
+      "pubDate": "Tue, 22 Dec 2026 01:31:00 GMT",
+      "pubTs": 1797903060,
+      "link": "https://www.lopinion.fr/economie/une-ligne-rouge-pourquoi-le-texte-americain-sur-les-semi-conducteurs-provoque-la-colere-de-bruxelles"
     },
     {
       "id": "c9652981ec29d26c",
@@ -126,59 +170,9 @@
       "pubDate": "Mon, 21 Dec 2026 18:39:44 GMT",
       "pubTs": 1797878384,
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTUk2V3ZubmJ3VXpmSEg2aUlzQmkxdkMyRmlkMjExV0NPeGVuc29vcHB3VlBSa2FDV29USjNPSWw0RFV6RTFIclBXUWZYY25CVU1TcmJFZzZkY04tRnJUTThWQ25GTExZVHVsbUk2YUZwY1hnTU5PcWJwUHlOVXA4VncwazNBX2hmdl9QV295dTBmQ2N0dVJ0OHRUMVBwZzhkX2F3cjV0bkI1Njg2SnV4NTJ3V0ZUbF9IU0ZyMXdYRmxwNHVqYWZ2bGc0QQ?oc=5"
-    },
-    {
-      "id": "d8652145e026ab7f",
-      "theme": "IPO & IA Mondiale",
-      "tagCls": "b-purple",
-      "title": "Anthropic entre dans le Nasdaq-100 : quel poids pour le créateur de Claude dans vos ETF ? - FranceTransactions.com",
-      "excerpt": "Le fabricant du chatbot Claude connaît une entrée mouvementée dans le Nasdaq 100. Malgré des milliards de dollars d'achats attendus de la part…",
-      "source": "FranceTransactions.com",
-      "pubDate": "Mon, 21 Dec 2026 18:12:54 GMT",
-      "pubTs": 1797876774,
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVUI0Q0NSWWg0NUdWVEplV1p6a1RHLXBlczdPNDNiYkdQVVpaYTJpNWttODZKbkt2Snhmd0pFVFdLcThEVzBXUWZPcWQySThIN0ZPaTAxOWZ0Q2RURzNOWXd0ZHNzNkl3LXJvQmpDV2NtWC1HTHdGdDRMSzVzNE01ZVRMVGNFSVIxSmwtRHVCaw?oc=5"
-    },
-    {
-      "id": "690226a640a7d23e",
-      "theme": "IPO & IA Mondiale",
-      "tagCls": "b-purple",
-      "title": "Inde : Pernod Ricard fait un pas de plus vers une introduction en Bourse de sa filiale - Les Echos",
-      "excerpt": "Le groupe français des spiritueux a déposé, ce lundi, un projet de prospectus auprès du régulateur indien, une étape administrative vers une potentielle IPO. L'opération reste…",
-      "source": "Les Echos",
-      "pubDate": "Mon, 21 Dec 2026 16:06:50 GMT",
-      "pubTs": 1797869210,
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNOXNZaUtPd3JSX2Jab2E0TjZNSVctRjJIeDlJUzI2NXE5SkxnNEJOOWRVVWR6NEEtT29XUi1CTERRd1Q2T0ZxeklITzdEa3EzNTVpYXB2RWJZMHlIWEtOTktoaWl4WjlIUWx0SUhvTWVZZ0psTUViWVNhVUVhZktqcUdmb3Vjd1U4WjE0dEt0YUVSUXZUOVEwYXBHUVpqZXFyMWI4UkczSHN1YklOUTRwZTFIUW81OXpVaEdvbVpsT1F5VkQyeVRTWWdVdkdjamVVcFI2OGtDY0ZzdElvMFB3bDk2ZjZfVGpoWkE?oc=5"
-    },
-    {
-      "id": "196e7ce632932489",
-      "theme": "Microsoft",
-      "tagCls": "b-blue",
-      "title": "Le PDG de Microsoft alerte sur le coût croissant de la cybersécurité face à l'IA - Le Monde Informatique",
-      "excerpt": "Le développement de l'IA facilite la découverte et l'exploitation des vulnérabilités informatiques, accélérant le rythme des cyberattaques. Le patron de Microsoft appelle les…",
-      "source": "Le Monde Informatique",
-      "pubDate": "Mon, 21 Dec 2026 16:00:57 GMT",
-      "pubTs": 1797868857,
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNb2FRV2E2NlIwcEZtUGo4R3F5N0h1QVBMUXVzWGJFbmJJanNmV0NtOTZTUWYtTTk4R0ZKdzNKM0tDd3pUNWNIV3NoMkM0YXh1Nld0TldzajlsZ2d1LUpvVnM2T3BNalJNQWI3NzFVNEpLRFpwZDlvTS15NGlYWldfM0djd3Q1X09oaTV2bl9DQjREeWwwd2oxSXM1NE9KdGE5Q05GaFlOb0M1c2RLX3ZDcWN6OS1rbkp6T0s2NHA2SEdXcURCcng0TUptUnBZQjZudjZnd2Npaw?oc=5"
-    },
-    {
-      "id": "43c812c0265d4c28",
-      "theme": "Apple",
-      "tagCls": "b-blue",
-      "title": "Apple veut enfin des agents IA pour Siri, mais Meta et OpenAI ont déjà une longueur d’avance - 01net.com",
-      "excerpt": "Apple recrute pour la modélisation des agents Siri, alors que son chatbot Siri AI reste indisponible en Europe.",
-      "source": "01net.com",
-      "pubDate": "Mon, 21 Dec 2026 12:31:55 GMT",
-      "pubTs": 1797856315,
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQOU54aGoydXpBTUlvOUIzZTYzd09HRzQzQ2VoTjJaNnZPWjltRVJBeVg4RU5JbXlhQ3d3OW5NMTRoRWhadTY2dnlKOE42d3pQWC1GX3J5NzhoeVlkU2pkTlhUekpFLWNtODhPVm9pZlpVVjFxN0dickRYV1E0dHVtZTBGRUJkUk9sOElwYjRoaDZNRXVOZjVuOG11TFI3b1d6elFFcU9ib0lMZ1lBMjRmZkJ1NUhqX0dSUjA4SnAydzYwOEtTckRj?oc=5"
     }
   ],
   "notifiedIds": [
-    "f630c446bad47d2f",
-    "96ae80430431088c",
-    "b968dc5fa5aa890a",
-    "19397c9f2b31114f",
-    "cb4cb141b773110e",
-    "e45d8cc5b2302958",
     "ab0cb3f64af989be",
     "bd369957282b8c3a",
     "d02d665c1f138823",
@@ -322,6 +316,12 @@
     "c9652981ec29d26c",
     "d8652145e026ab7f",
     "fd0f4b3036c80701",
-    "196e7ce632932489"
+    "196e7ce632932489",
+    "e696d4712f1381de",
+    "d47b81ed3ca62871",
+    "7a75843fe0ab0813",
+    "4ecd5b9beeb61c3a",
+    "8e318db9ea83d5c7",
+    "6911cd9c40b4a395"
   ]
 }
