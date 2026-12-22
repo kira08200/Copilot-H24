@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T11:29:57Z",
+  "updatedAt": "2026-12-22T18:09:46Z",
   "upcomingEarnings": [
     {
       "id": "earn_NYSE:BLK_20270121",
@@ -8,7 +8,7 @@
       "weight": "3,9 %",
       "timestamp": 1800532800,
       "dateStr": "21/01/2027",
-      "daysLeft": 30
+      "daysLeft": 29
     },
     {
       "id": "earn_NASDAQ:MSFT_20270126",
@@ -17,7 +17,7 @@
       "weight": "2,7 %",
       "timestamp": 1800964800,
       "dateStr": "26/01/2027",
-      "daysLeft": 35
+      "daysLeft": 34
     },
     {
       "id": "earn_NASDAQ:AMD_20270202",
@@ -26,7 +26,7 @@
       "weight": "18,4 %",
       "timestamp": 1801569600,
       "dateStr": "02/02/2027",
-      "daysLeft": 42
+      "daysLeft": 41
     },
     {
       "id": "earn_NASDAQ:GOOGL_20270202",
@@ -35,7 +35,7 @@
       "weight": "0,1 %",
       "timestamp": 1801569600,
       "dateStr": "02/02/2027",
-      "daysLeft": 42
+      "daysLeft": 41
     },
     {
       "id": "earn_NASDAQ:QCOM_20270203",
@@ -44,7 +44,7 @@
       "weight": "0,3 %",
       "timestamp": 1801656000,
       "dateStr": "03/02/2027",
-      "daysLeft": 43
+      "daysLeft": 42
     },
     {
       "id": "earn_NASDAQ:AAPL_20270204",
@@ -53,7 +53,7 @@
       "weight": "0,4 %",
       "timestamp": 1801742400,
       "dateStr": "04/02/2027",
-      "daysLeft": 44
+      "daysLeft": 43
     },
     {
       "id": "earn_NASDAQ:AMZN_20270204",
@@ -62,7 +62,7 @@
       "weight": "0,3 %",
       "timestamp": 1801742400,
       "dateStr": "04/02/2027",
-      "daysLeft": 44
+      "daysLeft": 43
     },
     {
       "id": "earn_NASDAQ:MSTR_20270210",
@@ -71,7 +71,7 @@
       "weight": "2,0 %",
       "timestamp": 1802260800,
       "dateStr": "10/02/2027",
-      "daysLeft": 50
+      "daysLeft": 49
     },
     {
       "id": "earn_XETR:ENR_20270211",
@@ -80,7 +80,7 @@
       "weight": "4,8 %",
       "timestamp": 1802347200,
       "dateStr": "11/02/2027",
-      "daysLeft": 51
+      "daysLeft": 50
     },
     {
       "id": "earn_NYSE:KO_20270216",
@@ -89,98 +89,101 @@
       "weight": "0,1 %",
       "timestamp": 1802779200,
       "dateStr": "16/02/2027",
-      "daysLeft": 56
+      "daysLeft": 55
     }
   ],
-  "majorMoves": [],
+  "majorMoves": [
+    {
+      "id": "move_drop_NASDAQ:AMD_20261222",
+      "tv": "NASDAQ:AMD",
+      "name": "AMD",
+      "weight": "18,4 %",
+      "changePct": -7.49,
+      "price": 467.1,
+      "currency": "USD",
+      "kind": "drop"
+    }
+  ],
   "items": [
     {
-      "id": "e696d4712f1381de",
-      "theme": "IPO & IA Mondiale",
-      "tagCls": "b-purple",
-      "title": "NPIC Limited a réalisé une introduction en Bourse d’un montant de 350,00933 millions de TWD. - Zonebourse Suisse",
-      "excerpt": "",
-      "source": "Zonebourse Suisse",
-      "pubDate": "Tue, 22 Dec 2026 09:35:27 GMT",
-      "pubTs": 1797932127,
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNNTdzck5nRTlMMFBQRWR3WWVFNVQ0T24tV3R5eWYwc21DNXN6OWtzMnFsTjBQSDVvRkxRazBZem15dzV5QXNRcXpsY2I5cFA4amw2Vkw0NlZWSWJfdFdvdU5Zd3JNeXFwTW9pQkV3blZlSUx0RmVsaXVYOEpKemFRajNRN1RDcEcxUGloNG43ay1TOGFlcUMxOV8zbE11am5ta2xPY1FmS240Rnk1YXdBWVB3b2EyemVhZzRXckN6RU03enc2LUU2Tkl3dHkxcnYtaDZJNFZLeG5nM1U4OHZmQmI3c1JtYzQ?oc=5"
-    },
-    {
-      "id": "d47b81ed3ca62871",
+      "id": "98e3a4a85156b7ca",
       "theme": "Macro & Wall Street",
       "tagCls": "b-amber",
-      "title": "Clôture Wall Street : le Santa Rally se poursuit, le S&P 500 enchaîne une quatrième hausse - Le Revenu",
-      "excerpt": "Les indices américains prolongent leur rebond avant Noël. Le S&P 500 gagne 0,66 %, tandis que les tensions commerciales avec la Chine restent surveillées.",
-      "source": "Le Revenu",
-      "pubDate": "Tue, 22 Dec 2026 09:02:00 GMT",
-      "pubTs": 1797930120,
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRnpZN084SzYtSERhVVdtUm1JRTAzZ05ERkRNaGFMYlV5cnphV18tSXFjVWhyOGFsU1hNN0ZMbjVtTTZQOTdDRDVFejFIcUtqbkwxTmNWanBtYUFJN2NzcXkyVmdiNlJzeUR3b3ByZHlxYnJBVUdBUURoVWNLeU9OX0JKOG1sQ0hldDBRX3RRbXVMMkE1TVhxZXZ5bDA0ZTNQbU13aUZfbHk5b2lsc09PMG1mVUMzR3BmUFFESnNn?oc=5"
+      "title": "USA: Wall Street ouvre en baisse, le rally des technologiques s'essouffle - ABC Bourse",
+      "excerpt": "La Bourse de New York a ouvert en baisse mardi. Après quatre séances dans le vert, le compartiment technologique pâtit de l'adoption par…",
+      "source": "ABC Bourse",
+      "pubDate": "Tue, 22 Dec 2026 15:13:05 GMT",
+      "pubTs": 1797952385,
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNXpVdHJhanFSVEgwa1o0bnJVZXNhNmVYWXgzclhudTM2RF9EX1FvdzByRlVjSWMxbjFpeERVaHFQZWgtdzNKUUdWZklPTzhSa0lvWjVfQXFUdzRwdXFNVjlfOUpzQkFLLTdSdWg3d3FkS1NxYVpBNE00Y2ZDMXM2REVsY1plMVhNd1dBQnY5SHJBNDVjWkNJVVlFdHVyaWlyZE84MVFGLVFSa3QtY2gzWHlB?oc=5"
     },
     {
-      "id": "7a75843fe0ab0813",
+      "id": "4fb663f982a0020b",
       "theme": "Macro & Wall Street",
       "tagCls": "b-amber",
-      "title": "Inflation PCE du 23 décembre : le bitcoin sous tension - CryptoTicker.io",
-      "excerpt": "Chiffres du PCE le 23 décembre à 14 h 30 : ce qu’attendent les analystes et comment régler levier, stops et plan d’épargne bitcoin avant.",
-      "source": "CryptoTicker.io",
-      "pubDate": "Tue, 22 Dec 2026 08:17:45 GMT",
-      "pubTs": 1797927465,
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMWxxdU5rZ25DM1FCTEN2YTFqWWF2czJiUUdXMXVWdmk2LXpVR2N0VVNZZXRtZ2dqTmtGaEJfR2FqdkpfWGpwejhvS2IweW9iUmpNTVlwNlp5VDdyVXhBcnFpNkJyYjkwb0xPSWNuV0MtRVNhSlJCOHNOUVFYTTFQMENyWQ?oc=5"
+      "title": "Wall Street ouvre dans le désordre, la loi américaine sur les puces pèse - Investir Les Echos",
+      "excerpt": "PARIS, 22 décembre (Reuters) - La Bourse de New York a ouvert en ordre dispersé mardi, deux des trois principaux indices étant affectés par l'adoption à la Chambre des représentants…",
+      "source": "Investir Les Echos",
+      "pubDate": "Tue, 22 Dec 2026 15:03:00 GMT",
+      "pubTs": 1797951780,
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQcENoQ1M5Z3pqcTRPLW5BSWo0QTU3Vm5XajRrc2VJRU5qME9yY3VUTk5sNUROSnhyY2txdWx4cUFacjRHODlTN19tMVl4V0JKcVFhMFVSd1ZsUjM5b0h0c2RLRXdTNVhpSVJNNnVhWXR2SUJCRVBXc3RBSTNrWGJvTjBDZWxCNk0yRUJRS25wTHJIM3BFTWI4cE4xWmtGaDZMZ0VzbjVxMGhRRjBxaE9OSzhuX2loYUpQcnVNNWdkTU96cW5hTHFCdm4wOFdMd2dUWW5qbFh0a3JzQQ?oc=5"
     },
     {
-      "id": "4ecd5b9beeb61c3a",
-      "theme": "IPO & IA Mondiale",
-      "tagCls": "b-purple",
-      "title": "SpaceX récupère Super Heavy et se rapproche d’un record historique : réponse ce soir ! - Mac4Ever",
-      "excerpt": "Après un rendez-vous manqué dimanche soir, SpaceX a finalement réussi à faire décoller sa mégafusée Starship ce lundi 21 décembre.",
-      "source": "Mac4Ever",
-      "pubDate": "Tue, 22 Dec 2026 08:01:00 GMT",
-      "pubTs": 1797926460,
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOLUk1a2t1TG5EX2JpUkVhUnBrZ285X25zVC15UVdwRXhZOThQdjc3VzkwRnRpTUZLeUg2bVF2NlJWTWJha3N4ck9MbXlGZ3lSU0p0aVkydWs3ZkV1bnNUZlV6RmpVdU42S0xoN2J0c2hxUmdmeWFZR2dKV2xuUmpFMk1nZ3o5UzhhWmg0Y1JWb05CMHRhd2cyMW9iaFdTNklmRm9zaThnSkktb1hQS0dFRnRBWmxOSWlUVHEtc053?oc=5"
-    },
-    {
-      "id": "8e318db9ea83d5c7",
+      "id": "02bd2e5da236f5b0",
       "theme": "Microsoft",
       "tagCls": "b-blue",
-      "title": "Face à l’IA, Microsoft avance le chiffrement post-quantique à 2027 - 01net.com",
-      "excerpt": "Prévue initialement pour la prochaine décennie, la sécurisation des infrastructures numériques change subitement de braquet. Les récentes découvertes liant modèles génératifs et…",
-      "source": "01net.com",
-      "pubDate": "Tue, 22 Dec 2026 06:12:16 GMT",
-      "pubTs": 1797919936,
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYnFaY0Zmbkg5RDhBbEd1NVh2YUU3UVd3eV9YZ0JpWXRUVHMyUFVtdjRqVGR4dzAwbzE3TEVXcFdhbEJfbVVjcHZLaE1kakZRYi1DX2VDWmoxU0g1a3FpVnhBcmUzOEM4U3NKM0hETVZYbHFoZlNDT2dQUEplMmwxX1dOZmhtXzMyVUd1b3pNdXVaX0ctbU9xazVucF9VeHZESlFQLQ?oc=5"
+      "title": "« Nous vivons en sursis » : le président de Microsoft alerte sur les risques liés aux agents IA - Science et vie",
+      "excerpt": "Pourquoi le président de Microsoft juge-t-il un accident imminent ? Il pointe des agents IA qui échappent déjà à leurs propres garde-fous.",
+      "source": "Science et vie",
+      "pubDate": "Tue, 22 Dec 2026 14:20:23 GMT",
+      "pubTs": 1797949223,
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPZVhSblVnMUJ2WUVlSnRudmRnRENWQTNvMS1aR3VVaS1EZ0IwdzlOQkpWVEhCYXhNYTVVQ0pjb2tONzNMVHdaVXBCTjRCa2NVTkJDaVZnTjVvMmxTYmN1WlBQdi0xdUtDQzVWVlVkQllTU0NVVW5lZFQ4U3RMR1RwMjF4MlZCZDBfbHZlOGJYUTc0TUdmWTlOcUFtdFdDX0lyS1pSckozU0tGbmcwZkFlVk4yWGpwOWIwNTFmMFI2TXlqRFZ6NEdEaFpnQ3VvbWtzVmM4QmlMNjVfUldTclYtSURQZw?oc=5"
     },
     {
-      "id": "6911cd9c40b4a395",
+      "id": "08e23cf1e92e3e1e",
+      "theme": "IPO & IA Mondiale",
+      "tagCls": "b-purple",
+      "title": "Compte épargne bourse Trump : SpaceX et Elon Musk offrent deux actions (304 $) à 9,2 millions d’enfants américains - FranceTransactions.com",
+      "excerpt": "Quelque neuf millions d’enfants américains ont reçu, lundi 21 décembre, deux actions SpaceX sur leur « compte Trump ». Un dispositif qui, en érigeant…",
+      "source": "FranceTransactions.com",
+      "pubDate": "Tue, 22 Dec 2026 14:10:25 GMT",
+      "pubTs": 1797948625,
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYXFydFR4ME1LYWlzUkxjcjlSQ0RaUnd4ZGZPZDZWODVlc0Fhd1dCSXVEU2VMRndzLVQ3OS1qc3JvQ1JyVGNoa0Y5ZTh6My1zTVBheVBqLUZsU2duQ1dqcFVqMmEtV0VpLUZYRFF6OXNUYmZzUVdkbmI4NVBUZEZKYjhqNjd0ZE1xVjZ6TjdFSmlVRmN4WlU4cW1jZE82cm4xYVQ4eGtUY1g?oc=5"
+    },
+    {
+      "id": "da24492bb86e4621",
       "theme": "Semi-conducteurs (TSMC / ASML)",
       "tagCls": "b-blue",
-      "title": "« Une ligne rouge » : pourquoi le texte américain sur les semi-conducteurs provoque la colère de Bruxelles",
-      "excerpt": "Face à Pékin, le Congrès défie la Maison Blanche en votant le contrôle des semi-conducteurs et embrase Bruxelles…",
-      "source": "l'Opinion",
-      "pubDate": "Tue, 22 Dec 2026 01:31:00 GMT",
-      "pubTs": 1797903060,
-      "link": "https://www.lopinion.fr/economie/une-ligne-rouge-pourquoi-le-texte-americain-sur-les-semi-conducteurs-provoque-la-colere-de-bruxelles"
+      "title": "Soitec : Le MATCH Act américain met le feu aux poudres et secoue le secteur européen des semi-conducteurs... ASML et Soitec chutent en Bourse - BFM Bourse",
+      "excerpt": "(BFM Bourse) - Washington durcit les conditions d’exportation des semi-conducteurs et des équipements nécessaires à leur fabrication…",
+      "source": "BFM Bourse",
+      "pubDate": "Tue, 22 Dec 2026 11:36:16 GMT",
+      "pubTs": 1797939376,
+      "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxORjdqUDRKNjZOLUgyQzBWT0VqRmNCek5VTDBzZGN4SVVhMVctNFExaDZPaXdOSVVqeE56SVFWcmFrSG80dGpfYXdkMTFCcGRGb2dlV0NvQWpHMjBpbFlxSzM2NkVSbHNoTnd3N01zYVdqOVc5TEx3X1d1ZU5nWnp6Tk1zalpoZEV4YzhBN0VLLUxsQXJEV25VS25hUy00SlFsQ1dmd3RheG1ZZWRraUFvVXBUejJNWE13ZXpCNjVMem1MdFhYRkxoSm4tYmRSbG5PZFdMLXQyc0dFTmhybm1sUnpuSzlLSkI2NXZTTTZ5dEVGUDFKNmNrcWtoZ2pxbnlybmlkYXlOU05FU2pwVkEyaVNjd2l3SXVHVVdNeVJLUUdhajhXNU5sRXA3anB4RExH?oc=5"
     },
     {
-      "id": "c9652981ec29d26c",
-      "theme": "NVIDIA",
+      "id": "00ab36373301bb5b",
+      "theme": "AMD, NVIDIA",
       "tagCls": "b-purple",
-      "title": "Nvidia Is Driving “About a Quarter of S&P Earnings Growth,” per Goldman. Index Funds Can’t Escape Its Slump - TIKR.com",
+      "title": "Les processeurs graphiques d'AMD cantonnés au deuxième rang, face à l'avance technologique de Nvidia - Investir Les Echos",
+      "excerpt": "Avec des processeurs graphiques vendus en moyenne 30 % moins cher que ceux de Nvidia, le concepteur américain parvient à attirer les hyperscalers. Cette stratégie a dopé ses…",
+      "source": "Investir Les Echos",
+      "pubDate": "Tue, 22 Dec 2026 09:05:08 GMT",
+      "pubTs": 1797930308,
+      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQaFd4dExVRXBtckJHZENpWXI3bXo0V3czOXUtUjZzSXEtcUFsY21aNmlhLTJmbWNMQ25majRWeHJhdHlpVVpKRkpFOUhwMkpuUGxhZ0dlc1RQM1M2dEFPVmVGN0R2VWtDQ0lzYnlXSlpXb2RGODc0VDBoMVFiNlRrZlZMZ00zUUNZS01fZWJFR3VxVGhLeWxVd19NR0lDZmtfYVZGc09od2VsRWJTSHRoN0pfOEJmUFdvZUhwNzNWSXNSRVJnQmpKWW43UU9SRlZwODN6NjFST3BYWmpkdm8wZmVTMGtCOWc4UUwtYnR3Z2xmdnJSYTdkRnR6cU5DWHM?oc=5"
+    },
+    {
+      "id": "40e0421a0aaf6e9c",
+      "theme": "IPO & IA Mondiale",
+      "tagCls": "b-purple",
+      "title": "Key facts: Anthropic IPO filing cites losses; agrees Nscale deal; faces AI safety suit - TradingView",
       "excerpt": "",
-      "source": "TIKR.com",
-      "pubDate": "Mon, 21 Dec 2026 18:39:44 GMT",
-      "pubTs": 1797878384,
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTUk2V3ZubmJ3VXpmSEg2aUlzQmkxdkMyRmlkMjExV0NPeGVuc29vcHB3VlBSa2FDV29USjNPSWw0RFV6RTFIclBXUWZYY25CVU1TcmJFZzZkY04tRnJUTThWQ25GTExZVHVsbUk2YUZwY1hnTU5PcWJwUHlOVXA4VncwazNBX2hmdl9QV295dTBmQ2N0dVJ0OHRUMVBwZzhkX2F3cjV0bkI1Njg2SnV4NTJ3V0ZUbF9IU0ZyMXdYRmxwNHVqYWZ2bGc0QQ?oc=5"
+      "source": "TradingView",
+      "pubDate": "Tue, 22 Dec 2026 08:00:00 GMT",
+      "pubTs": 1797926400,
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNlBUTW5TMlNhS2JHNVN4OHFKcTd4endfVGdzRzVNOW1VMUNLSk1SNVBNMnhXLUdQZXBmdWtEOW5wU09vdmxuOTQ2UXh2cnR0S3pGbXFFcUlwNWM0UmIyYWc4SEFNdVk3alNoZ0tZWndvR1l5LWItYTdsMTJ6am5jWi1PUUlvOVF4YjJkQzdWbTFRZS1QVkVvenlmaHJPOXVyR0JSQ1hrQXNQMGRINEdkcTA1cEZ6cjllRGdUSWFTQXVteURYN3B1M0I4UVJrcWRBWnFWVW9TTHpNUDE1?oc=5"
     }
   ],
   "notifiedIds": [
-    "ab0cb3f64af989be",
-    "bd369957282b8c3a",
-    "d02d665c1f138823",
-    "0c6d8e4b7fd337b8",
-    "move_drop_ASX:DRO_20261213",
-    "move_drop_NASDAQ:MSTR_20261213",
-    "ce3f5313e30d3d5b",
-    "3466ac9fa1914092",
     "aac06cfb63c50132",
     "c1dc785fb2e38e1a",
     "505cd397930365e4",
@@ -322,6 +325,14 @@
     "7a75843fe0ab0813",
     "4ecd5b9beeb61c3a",
     "8e318db9ea83d5c7",
-    "6911cd9c40b4a395"
+    "6911cd9c40b4a395",
+    "move_drop_NASDAQ:AMD_20261222",
+    "98e3a4a85156b7ca",
+    "4fb663f982a0020b",
+    "02bd2e5da236f5b0",
+    "08e23cf1e92e3e1e",
+    "da24492bb86e4621",
+    "00ab36373301bb5b",
+    "40e0421a0aaf6e9c"
   ]
 }
