@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T18:09:46Z",
+  "updatedAt": "2026-12-22T22:59:00Z",
   "upcomingEarnings": [
     {
       "id": "earn_NYSE:BLK_20270121",
@@ -98,34 +98,45 @@
       "tv": "NASDAQ:AMD",
       "name": "AMD",
       "weight": "18,4 %",
-      "changePct": -7.49,
-      "price": 467.1,
+      "changePct": -5.8,
+      "price": 475.64,
       "currency": "USD",
       "kind": "drop"
     }
   ],
   "items": [
     {
-      "id": "98e3a4a85156b7ca",
-      "theme": "Macro & Wall Street",
-      "tagCls": "b-amber",
-      "title": "USA: Wall Street ouvre en baisse, le rally des technologiques s'essouffle - ABC Bourse",
-      "excerpt": "La Bourse de New York a ouvert en baisse mardi. Après quatre séances dans le vert, le compartiment technologique pâtit de l'adoption par…",
-      "source": "ABC Bourse",
-      "pubDate": "Tue, 22 Dec 2026 15:13:05 GMT",
-      "pubTs": 1797952385,
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNXpVdHJhanFSVEgwa1o0bnJVZXNhNmVYWXgzclhudTM2RF9EX1FvdzByRlVjSWMxbjFpeERVaHFQZWgtdzNKUUdWZklPTzhSa0lvWjVfQXFUdzRwdXFNVjlfOUpzQkFLLTdSdWg3d3FkS1NxYVpBNE00Y2ZDMXM2REVsY1plMVhNd1dBQnY5SHJBNDVjWkNJVVlFdHVyaWlyZE84MVFGLVFSa3QtY2gzWHlB?oc=5"
+      "id": "30fc8f05304c61cd",
+      "theme": "IPO & IA Mondiale",
+      "tagCls": "b-purple",
+      "title": "OpenAI se prépare à son introduction en bourse au deuxième trimestre 2027 - Netpublic.fr",
+      "excerpt": "Cette année, SpaceX et Anthropic ont réalisé les deux plus grandes introductions en bourse de tous les temps, contredisant ainsi les sceptiques qui se demandaient s’il y aurait une…",
+      "source": "Netpublic.fr",
+      "pubDate": "Tue, 22 Dec 2026 15:30:00 GMT",
+      "pubTs": 1797953400,
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVXp5SGl3dVFEYkZjdXRmYjFTeUVGbWRURkVGbTJ5TlRwbkZhbmVYZFNIVTNRbnhYWDB4UVNDeDZvRlBjVmhQcUxWLWpVOTRBclI1YzZHRDRqbE9fN0RkNVMxUHFuMzdrWWREQmZwQUVra2xyMzlqaVBPelVDeXJCdmYxaWhRTXF3bzdILUYxUFZObkw2ZHZMVUJjdkowaTJ2U1RsamNGRWN6eFlCYXBKMTVNNzVuZzNR?oc=5"
     },
     {
-      "id": "4fb663f982a0020b",
+      "id": "01be053b616f410c",
       "theme": "Macro & Wall Street",
       "tagCls": "b-amber",
-      "title": "Wall Street ouvre dans le désordre, la loi américaine sur les puces pèse - Investir Les Echos",
-      "excerpt": "PARIS, 22 décembre (Reuters) - La Bourse de New York a ouvert en ordre dispersé mardi, deux des trois principaux indices étant affectés par l'adoption à la Chambre des représentants…",
-      "source": "Investir Les Echos",
-      "pubDate": "Tue, 22 Dec 2026 15:03:00 GMT",
-      "pubTs": 1797951780,
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQcENoQ1M5Z3pqcTRPLW5BSWo0QTU3Vm5XajRrc2VJRU5qME9yY3VUTk5sNUROSnhyY2txdWx4cUFacjRHODlTN19tMVl4V0JKcVFhMFVSd1ZsUjM5b0h0c2RLRXdTNVhpSVJNNnVhWXR2SUJCRVBXc3RBSTNrWGJvTjBDZWxCNk0yRUJRS25wTHJIM3BFTWI4cE4xWmtGaDZMZ0VzbjVxMGhRRjBxaE9OSzhuX2loYUpQcnVNNWdkTU96cW5hTHFCdm4wOFdMd2dUWW5qbFh0a3JzQQ?oc=5"
+      "title": "Le dollar recule avant la publication des données sur l’inflation PCE - Zonebourse Suisse",
+      "excerpt": "Le dollar a légèrement reculé mardi, dans un marché moins animé à l’approche des fêtes de Noël, avant la publication mercredi du rapport sur l’inflation aux États-Unis en novembre…",
+      "source": "Zonebourse Suisse",
+      "pubDate": "Tue, 22 Dec 2026 15:19:58 GMT",
+      "pubTs": 1797952798,
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSFAxbHBiQ3o3TkQyNFZ3eGUtaVNrN2txRmNUcGpQdUkwMG9wWFhjYmVtYk9TZFFheWZaN05yT05SY1Y4SlN5NUJEUnJCOEttRHpPT0I1a2R6MDdBNElkNjBlT21QV3VjLUFId251TTJyNVBldld6WEZkMEZXbXowbW8wLUNPNXMxbVE1Z0NQdm55di0zZHNkRFlNTklVR0paU2l5Yk1aVVprR0RaNnRlWHdTejFlQnJlaHZaMmNQZFF0VzBH?oc=5"
+    },
+    {
+      "id": "3ec2fac1e6e913c5",
+      "theme": "Macro & Wall Street",
+      "tagCls": "b-amber",
+      "title": "Wall Street finit en baisse, inquiétude sur l'IA",
+      "excerpt": "Nvidia, poids lourd du secteur des semiconducteurs, a été plombé par le vote au Capitole et la décision de l'agence S&P de dégrader à \"AA-\" sa notation pour le groupe. S'il a effacé…",
+      "source": "Investir - Les Échos Bourse",
+      "pubDate": "Tue, 22 Dec 2026 14:31:00 GMT",
+      "pubTs": 1797949860,
+      "link": "https://investir.lesechos.fr/actu-des-valeurs/la-vie-des-actions/wall-street-finit-en-baisse-inquietude-sur-lia-2269211"
     },
     {
       "id": "02bd2e5da236f5b0",
@@ -148,17 +159,6 @@
       "pubDate": "Tue, 22 Dec 2026 14:10:25 GMT",
       "pubTs": 1797948625,
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYXFydFR4ME1LYWlzUkxjcjlSQ0RaUnd4ZGZPZDZWODVlc0Fhd1dCSXVEU2VMRndzLVQ3OS1qc3JvQ1JyVGNoa0Y5ZTh6My1zTVBheVBqLUZsU2duQ1dqcFVqMmEtV0VpLUZYRFF6OXNUYmZzUVdkbmI4NVBUZEZKYjhqNjd0ZE1xVjZ6TjdFSmlVRmN4WlU4cW1jZE82cm4xYVQ4eGtUY1g?oc=5"
-    },
-    {
-      "id": "da24492bb86e4621",
-      "theme": "Semi-conducteurs (TSMC / ASML)",
-      "tagCls": "b-blue",
-      "title": "Soitec : Le MATCH Act américain met le feu aux poudres et secoue le secteur européen des semi-conducteurs... ASML et Soitec chutent en Bourse - BFM Bourse",
-      "excerpt": "(BFM Bourse) - Washington durcit les conditions d’exportation des semi-conducteurs et des équipements nécessaires à leur fabrication…",
-      "source": "BFM Bourse",
-      "pubDate": "Tue, 22 Dec 2026 11:36:16 GMT",
-      "pubTs": 1797939376,
-      "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxORjdqUDRKNjZOLUgyQzBWT0VqRmNCek5VTDBzZGN4SVVhMVctNFExaDZPaXdOSVVqeE56SVFWcmFrSG80dGpfYXdkMTFCcGRGb2dlV0NvQWpHMjBpbFlxSzM2NkVSbHNoTnd3N01zYVdqOVc5TEx3X1d1ZU5nWnp6Tk1zalpoZEV4YzhBN0VLLUxsQXJEV25VS25hUy00SlFsQ1dmd3RheG1ZZWRraUFvVXBUejJNWE13ZXpCNjVMem1MdFhYRkxoSm4tYmRSbG5PZFdMLXQyc0dFTmhybm1sUnpuSzlLSkI2NXZTTTZ5dEVGUDFKNmNrcWtoZ2pxbnlybmlkYXlOU05FU2pwVkEyaVNjd2l3SXVHVVdNeVJLUUdhajhXNU5sRXA3anB4RExH?oc=5"
     },
     {
       "id": "00ab36373301bb5b",
@@ -184,9 +184,6 @@
     }
   ],
   "notifiedIds": [
-    "aac06cfb63c50132",
-    "c1dc785fb2e38e1a",
-    "505cd397930365e4",
     "move_drop_NASDAQ:MSTR_20261214",
     "9cc3fdd087ff4533",
     "bceef6a09947ede2",
@@ -333,6 +330,9 @@
     "08e23cf1e92e3e1e",
     "da24492bb86e4621",
     "00ab36373301bb5b",
-    "40e0421a0aaf6e9c"
+    "40e0421a0aaf6e9c",
+    "30fc8f05304c61cd",
+    "01be053b616f410c",
+    "3ec2fac1e6e913c5"
   ]
 }
