@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T22:59:00Z",
+  "updatedAt": "2026-12-23T03:08:58Z",
   "upcomingEarnings": [
     {
       "id": "earn_NYSE:BLK_20270121",
@@ -94,7 +94,7 @@
   ],
   "majorMoves": [
     {
-      "id": "move_drop_NASDAQ:AMD_20261222",
+      "id": "move_drop_NASDAQ:AMD_20261223",
       "tv": "NASDAQ:AMD",
       "name": "AMD",
       "weight": "18,4 %",
@@ -106,6 +106,39 @@
   ],
   "items": [
     {
+      "id": "35c16362bfecd883",
+      "theme": "Macro & Wall Street",
+      "tagCls": "b-amber",
+      "title": "Bourse: Wall Street souffre des difficultés des puces électroniques - Les Affaires",
+      "excerpt": "Washington - La Bourse de New York a clôturé en baisse mardi, plombée par un nouveau recul des valeurs liées à l'intelligence artificielle , en particulier les puces électroniques…",
+      "source": "Les Affaires",
+      "pubDate": "Tue, 22 Dec 2026 22:12:05 GMT",
+      "pubTs": 1797977525,
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTG9yTkgyLTRldlZjZmtHLXNPQk1rOVcwRnV1YlAwX21ueDJFZkYydUJrV2U1NUJxVk9IaWJ4dXc3anhBN2xENHV0NnRDR0g5RlZyUHd5bGo4WFJTclpWNGI1cExrYkhXY21yd3hjUG5pZEtOT29TU01vdjFmeExBWkVDMTBEWFBnZUVMU1htYWh3SjlrZW1zN1MxNA?oc=5"
+    },
+    {
+      "id": "a5ef6668f032097d",
+      "theme": "IPO & IA Mondiale",
+      "tagCls": "b-purple",
+      "title": "Le RAC britannique renonce à ses projets d'introduction en Bourse à court terme alors que les investisseurs se désengagent, selon Sky News - TradingView",
+      "excerpt": "La société britannique de services automobiles RAC renonce à ses projets d'introduction en Bourse à court terme à Londres, alors que deux actionnaires majeurs cèdent leurs…",
+      "source": "TradingView",
+      "pubDate": "Tue, 22 Dec 2026 22:10:36 GMT",
+      "pubTs": 1797977436,
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBubDNMYTBiUkotWUk1aHcyemJlNlhtTktZa1d4M2lUb0JDdXQ5MklVRlN3NFJGZGQwNDM1MGhHaWloeHhKNGszSUtwZFd4Q2VBdGxDdGlFaEVaYjFMM0lJUW9hVklwekExXzlVdEZYX3ZNcFZ2SkJn?oc=5"
+    },
+    {
+      "id": "826a62c162dbe716",
+      "theme": "Macro & Wall Street",
+      "tagCls": "b-amber",
+      "title": "USA: Wall Street finit dans le rouge, la reprise des technologiques se grippe - ABC Bourse",
+      "excerpt": "",
+      "source": "ABC Bourse",
+      "pubDate": "Tue, 22 Dec 2026 21:30:07 GMT",
+      "pubTs": 1797975007,
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWDRoWTRvWm9ZMkdKbWV1d1R6am55TU1Vc1hJUXhoS2tGT3p3T0tzdkptWkFPRmhaWWVWREFBVzFYbWtEVEdRSW9RQzAzVU1VZDBqWU5uTnUxa2p6Qm5qbEpabGRFU2MzeEJ3QlJmQnNOeXc5bk1HR1NnMWxiYnpocmZyNDJjQzhGVHhoRy1PNC1NMzM5bnZjSGo5WjZfZElqV2NRcUhlazRoTlJ5MU5hVER3cnEzWXc?oc=5"
+    },
+    {
       "id": "30fc8f05304c61cd",
       "theme": "IPO & IA Mondiale",
       "tagCls": "b-purple",
@@ -115,28 +148,6 @@
       "pubDate": "Tue, 22 Dec 2026 15:30:00 GMT",
       "pubTs": 1797953400,
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVXp5SGl3dVFEYkZjdXRmYjFTeUVGbWRURkVGbTJ5TlRwbkZhbmVYZFNIVTNRbnhYWDB4UVNDeDZvRlBjVmhQcUxWLWpVOTRBclI1YzZHRDRqbE9fN0RkNVMxUHFuMzdrWWREQmZwQUVra2xyMzlqaVBPelVDeXJCdmYxaWhRTXF3bzdILUYxUFZObkw2ZHZMVUJjdkowaTJ2U1RsamNGRWN6eFlCYXBKMTVNNzVuZzNR?oc=5"
-    },
-    {
-      "id": "01be053b616f410c",
-      "theme": "Macro & Wall Street",
-      "tagCls": "b-amber",
-      "title": "Le dollar recule avant la publication des données sur l’inflation PCE - Zonebourse Suisse",
-      "excerpt": "Le dollar a légèrement reculé mardi, dans un marché moins animé à l’approche des fêtes de Noël, avant la publication mercredi du rapport sur l’inflation aux États-Unis en novembre…",
-      "source": "Zonebourse Suisse",
-      "pubDate": "Tue, 22 Dec 2026 15:19:58 GMT",
-      "pubTs": 1797952798,
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSFAxbHBiQ3o3TkQyNFZ3eGUtaVNrN2txRmNUcGpQdUkwMG9wWFhjYmVtYk9TZFFheWZaN05yT05SY1Y4SlN5NUJEUnJCOEttRHpPT0I1a2R6MDdBNElkNjBlT21QV3VjLUFId251TTJyNVBldld6WEZkMEZXbXowbW8wLUNPNXMxbVE1Z0NQdm55di0zZHNkRFlNTklVR0paU2l5Yk1aVVprR0RaNnRlWHdTejFlQnJlaHZaMmNQZFF0VzBH?oc=5"
-    },
-    {
-      "id": "3ec2fac1e6e913c5",
-      "theme": "Macro & Wall Street",
-      "tagCls": "b-amber",
-      "title": "Wall Street finit en baisse, inquiétude sur l'IA",
-      "excerpt": "Nvidia, poids lourd du secteur des semiconducteurs, a été plombé par le vote au Capitole et la décision de l'agence S&P de dégrader à \"AA-\" sa notation pour le groupe. S'il a effacé…",
-      "source": "Investir - Les Échos Bourse",
-      "pubDate": "Tue, 22 Dec 2026 14:31:00 GMT",
-      "pubTs": 1797949860,
-      "link": "https://investir.lesechos.fr/actu-des-valeurs/la-vie-des-actions/wall-street-finit-en-baisse-inquietude-sur-lia-2269211"
     },
     {
       "id": "02bd2e5da236f5b0",
@@ -170,24 +181,9 @@
       "pubDate": "Tue, 22 Dec 2026 09:05:08 GMT",
       "pubTs": 1797930308,
       "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQaFd4dExVRXBtckJHZENpWXI3bXo0V3czOXUtUjZzSXEtcUFsY21aNmlhLTJmbWNMQ25majRWeHJhdHlpVVpKRkpFOUhwMkpuUGxhZ0dlc1RQM1M2dEFPVmVGN0R2VWtDQ0lzYnlXSlpXb2RGODc0VDBoMVFiNlRrZlZMZ00zUUNZS01fZWJFR3VxVGhLeWxVd19NR0lDZmtfYVZGc09od2VsRWJTSHRoN0pfOEJmUFdvZUhwNzNWSXNSRVJnQmpKWW43UU9SRlZwODN6NjFST3BYWmpkdm8wZmVTMGtCOWc4UUwtYnR3Z2xmdnJSYTdkRnR6cU5DWHM?oc=5"
-    },
-    {
-      "id": "40e0421a0aaf6e9c",
-      "theme": "IPO & IA Mondiale",
-      "tagCls": "b-purple",
-      "title": "Key facts: Anthropic IPO filing cites losses; agrees Nscale deal; faces AI safety suit - TradingView",
-      "excerpt": "",
-      "source": "TradingView",
-      "pubDate": "Tue, 22 Dec 2026 08:00:00 GMT",
-      "pubTs": 1797926400,
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNlBUTW5TMlNhS2JHNVN4OHFKcTd4endfVGdzRzVNOW1VMUNLSk1SNVBNMnhXLUdQZXBmdWtEOW5wU09vdmxuOTQ2UXh2cnR0S3pGbXFFcUlwNWM0UmIyYWc4SEFNdVk3alNoZ0tZWndvR1l5LWItYTdsMTJ6am5jWi1PUUlvOVF4YjJkQzdWbTFRZS1QVkVvenlmaHJPOXVyR0JSQ1hrQXNQMGRINEdkcTA1cEZ6cjllRGdUSWFTQXVteURYN3B1M0I4UVJrcWRBWnFWVW9TTHpNUDE1?oc=5"
     }
   ],
   "notifiedIds": [
-    "move_drop_NASDAQ:MSTR_20261214",
-    "9cc3fdd087ff4533",
-    "bceef6a09947ede2",
-    "d88a6e51b5b9ab7a",
     "e9c3cb1894ab3f15",
     "ab09f0ed5bb24eb9",
     "5026fe0e85e84e21",
@@ -333,6 +329,10 @@
     "40e0421a0aaf6e9c",
     "30fc8f05304c61cd",
     "01be053b616f410c",
-    "3ec2fac1e6e913c5"
+    "3ec2fac1e6e913c5",
+    "move_drop_NASDAQ:AMD_20261223",
+    "35c16362bfecd883",
+    "a5ef6668f032097d",
+    "826a62c162dbe716"
   ]
 }
