@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T09:51:39Z",
+  "updatedAt": "2026-12-23T16:54:49Z",
   "upcomingEarnings": [
     {
       "id": "earn_NYSE:BLK_20270121",
@@ -8,7 +8,7 @@
       "weight": "3,9 %",
       "timestamp": 1800532800,
       "dateStr": "21/01/2027",
-      "daysLeft": 29
+      "daysLeft": 28
     },
     {
       "id": "earn_NASDAQ:MSFT_20270126",
@@ -17,7 +17,7 @@
       "weight": "2,7 %",
       "timestamp": 1800964800,
       "dateStr": "26/01/2027",
-      "daysLeft": 34
+      "daysLeft": 33
     },
     {
       "id": "earn_NASDAQ:AMD_20270202",
@@ -26,7 +26,7 @@
       "weight": "18,4 %",
       "timestamp": 1801569600,
       "dateStr": "02/02/2027",
-      "daysLeft": 41
+      "daysLeft": 40
     },
     {
       "id": "earn_NASDAQ:GOOGL_20270202",
@@ -35,7 +35,7 @@
       "weight": "0,1 %",
       "timestamp": 1801569600,
       "dateStr": "02/02/2027",
-      "daysLeft": 41
+      "daysLeft": 40
     },
     {
       "id": "earn_NASDAQ:QCOM_20270203",
@@ -44,7 +44,7 @@
       "weight": "0,3 %",
       "timestamp": 1801656000,
       "dateStr": "03/02/2027",
-      "daysLeft": 42
+      "daysLeft": 41
     },
     {
       "id": "earn_NASDAQ:AAPL_20270204",
@@ -53,7 +53,7 @@
       "weight": "0,4 %",
       "timestamp": 1801742400,
       "dateStr": "04/02/2027",
-      "daysLeft": 43
+      "daysLeft": 42
     },
     {
       "id": "earn_NASDAQ:AMZN_20270204",
@@ -62,7 +62,7 @@
       "weight": "0,3 %",
       "timestamp": 1801742400,
       "dateStr": "04/02/2027",
-      "daysLeft": 43
+      "daysLeft": 42
     },
     {
       "id": "earn_NASDAQ:MSTR_20270210",
@@ -71,7 +71,7 @@
       "weight": "2,0 %",
       "timestamp": 1802260800,
       "dateStr": "10/02/2027",
-      "daysLeft": 49
+      "daysLeft": 48
     },
     {
       "id": "earn_XETR:ENR_20270211",
@@ -80,7 +80,7 @@
       "weight": "4,8 %",
       "timestamp": 1802347200,
       "dateStr": "11/02/2027",
-      "daysLeft": 50
+      "daysLeft": 49
     },
     {
       "id": "earn_NYSE:KO_20270216",
@@ -89,108 +89,90 @@
       "weight": "0,1 %",
       "timestamp": 1802779200,
       "dateStr": "16/02/2027",
-      "daysLeft": 55
+      "daysLeft": 54
     }
   ],
-  "majorMoves": [
-    {
-      "id": "move_drop_NASDAQ:AMD_20261223",
-      "tv": "NASDAQ:AMD",
-      "name": "AMD",
-      "weight": "18,4 %",
-      "changePct": -5.8,
-      "price": 475.64,
-      "currency": "USD",
-      "kind": "drop"
-    }
-  ],
+  "majorMoves": [],
   "items": [
     {
-      "id": "9b265fe0e0d9b7b6",
-      "theme": "IPO & IA Mondiale",
-      "tagCls": "b-purple",
-      "title": "Effondrement sur un chantier à 45 milliards : le futur centre d'Anthropic à l'arrêt - Génération NT",
-      "excerpt": "En Virginie-Occidentale, une partie de la charpente d'un centre de données destiné à Anthropic a cédé sous de forts vents, avant l'arrêt du chantier faute de fonds. Ce double revers…",
-      "source": "Génération NT",
-      "pubDate": "Wed, 23 Dec 2026 09:30:01 GMT",
-      "pubTs": 1798018201,
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPb2lhQldVZmxMNE42SFd0ZVNUQTZQeU9YMmtyV3RiQThUTU9BM2RTSE5seE9rRlFkMnotT1NFNWRxd0JhbEwxNW5vbHhQa2pSc0VJaXJiNmcwM0puT1FXN3oyeEdIcUk2aVFDN2t5d1NaZUpzbXFBZ1A1WS1zNGZpS2dTZXVVR1VDN2VzVjZiTE9GbklfY09padIBngFBVV95cUxNNXNob2d4cXlFQmhSTWphTDRTY0NOYVN6Q2xtcXVwV2RjMDNzZ3VGN2lOZGVGRG54aHUyOUVUMG9SaU5tYzJMQzJZcXlwelhyVXRCQXNXM0xlcnljSlYtQkdtLUhTOTFOZlhzZXpPS08ydFl2VWoxRnVyM1RyMHpYeGVhU1R1Uk4zYU5XS3hLcGVMNF9uRlJHVFZVR1VFUQ?oc=5"
-    },
-    {
-      "id": "7fb9df52c3aafefe",
+      "id": "89e12567ad3294a5",
       "theme": "Macro & Wall Street",
       "tagCls": "b-amber",
-      "title": "Calendrier économique : inflation PCE attendue à 3,7 %, PIB US final - XTB.com",
-      "excerpt": "",
-      "source": "XTB.com",
-      "pubDate": "Wed, 23 Dec 2026 08:12:00 GMT",
-      "pubTs": 1798013520,
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSkdvdmpGTWhIS2VPRFIzTFVvaHhEb0ZTSnBVQkpUakJfWkV3Rkt6V2tsWnktVG1WemxNcXlvcklWcVZvT2Y4RzhxbDQxbC00ZURqekgtMHdVS0I5dUdfUnBlbmdOYzF6LWJuaHhBdWY4bGp6V2pScjBNTkFUX25IZFZtZmc1T2FQUFNpbHpURDRTbWx0eFlQTzZNd3lPX25ySmc?oc=5"
+      "title": "Wall Street sans élan après une volée de publications économiques - Bourse Direct",
+      "excerpt": "La Bourse de New York a ouvert sans grand mouvement mercredi, les investisseurs optant pour la prudence à l'approche de la pause de Noël, malgré la publication de plusieurs données…",
+      "source": "Bourse Direct",
+      "pubDate": "Wed, 23 Dec 2026 15:30:00 GMT",
+      "pubTs": 1798039800,
+      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQbWFSaHBYYkF6b3ZlemEyS0tsNDJOODUyczJ4N082NmcxOTNXOE85U3ZyNzgtbGlLSjV0X2JITTY2U0NVWUliQjQ0YVJObmFYUGFDcGJTa0VtNmdkaWdLSGgzZE1nZDZua0thZW12MjBNTWZiWkJTQloweUh1OW56VS1IRWJFajdMWWtRNktZcURZdThDRk50RUZRdDdGMS1LU0U1cFljbloyTzhXamRUVGNGMU1ESXdMWVpGREgteWl2bUo0WlVPTU5BWlJGRENTQ2NOU1FrV0hnUXZwUEczbXdHMVhvT2VpQm11WjA5WWtfUDhCYWhNaHdObnlndzBf?oc=5"
     },
     {
-      "id": "196fb8aaeb4d851e",
+      "id": "191acfbeaba24655",
       "theme": "Macro & Wall Street",
       "tagCls": "b-amber",
-      "title": "L'Europe attendue dans le vert avant les chiffres de l'inflation PCE aux Etats-Unis - ABC Bourse",
-      "excerpt": "PARIS --Les Bourses européennes devraient ouvrir dans le vert mercredi, avant la publication de l'inflation PCE aux Etats-Unis et malgré des incertitudes persistantes autour des…",
-      "source": "ABC Bourse",
-      "pubDate": "Wed, 23 Dec 2026 06:39:47 GMT",
-      "pubTs": 1798007987,
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdjZmZzBVazI0c3E5LTBaa3hVXzYwbld5WlJCQmNOZEliZEJzVk1aNk5tTDkzMHNXNjhVQTM0VjlNdVRkVi1tTWVlbkRiRnFDbERYc0lQUXlFdjZuU2VyZWRJVFV1cjM5WjktUl9vUFctM0FtNEJORGM4cjdNTjBHdXFQMUM2QmtqZGVvTDZjX1pmalI4bVlMY2FVcVliSDVzZGVYcVE3WTg0eEhFQWEtZnZBekZyWVZEN3dQMllR?oc=5"
+      "title": "L'inflation américaine conforte les anticipations de hausses des taux de la Fed, le Cac 40 n'en a cure - Investir Les Echos",
+      "excerpt": "La hausse de l'indice des prix PCE dépasse les attentes en rythme annuel et la consommation reste solide, offrant peu de raisons à la Réserve fédérale de changer de cap dans sa…",
+      "source": "Investir Les Echos",
+      "pubDate": "Wed, 23 Dec 2026 15:18:23 GMT",
+      "pubTs": 1798039103,
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPcTNHNmJCRlFsUVY0WHdJVElFRFpYaWpEMjRqOGF1YTQtemZPMXZpdHhOa2lCZzZSTjA0RDJTWktWbmpFVERSUzBOdWZtYm5WaGk1RnFFdE1OM2xrTEZQTWNxY2VYcl9yY3F6aElfT01la2stZHpBZXZ3bVZhTS1rY3RfS2FRTlhfTW5uQk9zZTlUMm4tcEx1SE5tOExRVGJ1VHV2bF90cTM4a3F3LW9PZ3dFdVdQOWVhdDVIb1BDclJyS3Z4M1gtTzhTc1B1NFFzenM1S0MwejhyN1RTRjlDbjlaZw?oc=5"
     },
     {
-      "id": "a5ef6668f032097d",
-      "theme": "IPO & IA Mondiale",
-      "tagCls": "b-purple",
-      "title": "Le RAC britannique renonce à ses projets d'introduction en Bourse à court terme alors que les investisseurs se désengagent, selon Sky News - TradingView",
-      "excerpt": "La société britannique de services automobiles RAC renonce à ses projets d'introduction en Bourse à court terme à Londres, alors que deux actionnaires majeurs cèdent leurs…",
-      "source": "TradingView",
-      "pubDate": "Tue, 22 Dec 2026 22:10:36 GMT",
-      "pubTs": 1797977436,
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBubDNMYTBiUkotWUk1aHcyemJlNlhtTktZa1d4M2lUb0JDdXQ5MklVRlN3NFJGZGQwNDM1MGhHaWloeHhKNGszSUtwZFd4Q2VBdGxDdGlFaEVaYjFMM0lJUW9hVklwekExXzlVdEZYX3ZNcFZ2SkJn?oc=5"
-    },
-    {
-      "id": "aaf818eed33d0166",
-      "theme": "NVIDIA",
-      "tagCls": "b-purple",
-      "title": "Tech Earnings Are “Projected to Be Up About 58%,” Versus 34% for the S&P 500. Nvidia Has to Carry It - TIKR.com",
-      "excerpt": "",
-      "source": "TIKR.com",
-      "pubDate": "Tue, 22 Dec 2026 17:37:30 GMT",
-      "pubTs": 1797961050,
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPb1lsLVN0ME9odGMyNklEdTVOUzd3ZnhMNHpOcDhPcTNkc0wwdXprS3ZaR2hYN0IwbGV5YWZBaWFCYWlHX1JodjREd0xmczFJM1lJaExxdHYwT2duTEd4anZZcW5ZOHNQWk45YTdRUm1rd3Z6eWljM3YtR1VZY1VYdWJlblJydkQzTEUxTkVOd2cxeUhDeUdRV21OR3l6V040dXkwTF9iWW5uTlpYaHFiREQzdWRvZXd4azhfbVB6OA?oc=5"
-    },
-    {
-      "id": "30fc8f05304c61cd",
-      "theme": "IPO & IA Mondiale",
-      "tagCls": "b-purple",
-      "title": "OpenAI se prépare à son introduction en bourse au deuxième trimestre 2027 - Netpublic.fr",
-      "excerpt": "Cette année, SpaceX et Anthropic ont réalisé les deux plus grandes introductions en bourse de tous les temps, contredisant ainsi les sceptiques qui se demandaient s’il y aurait une…",
-      "source": "Netpublic.fr",
-      "pubDate": "Tue, 22 Dec 2026 15:30:00 GMT",
-      "pubTs": 1797953400,
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVXp5SGl3dVFEYkZjdXRmYjFTeUVGbWRURkVGbTJ5TlRwbkZhbmVYZFNIVTNRbnhYWDB4UVNDeDZvRlBjVmhQcUxWLWpVOTRBclI1YzZHRDRqbE9fN0RkNVMxUHFuMzdrWWREQmZwQUVra2xyMzlqaVBPelVDeXJCdmYxaWhRTXF3bzdILUYxUFZObkw2ZHZMVUJjdkowaTJ2U1RsamNGRWN6eFlCYXBKMTVNNzVuZzNR?oc=5"
-    },
-    {
-      "id": "02bd2e5da236f5b0",
+      "id": "2d0d3912a9aa3c05",
       "theme": "Microsoft",
       "tagCls": "b-blue",
-      "title": "« Nous vivons en sursis » : le président de Microsoft alerte sur les risques liés aux agents IA - Science et vie",
-      "excerpt": "Pourquoi le président de Microsoft juge-t-il un accident imminent ? Il pointe des agents IA qui échappent déjà à leurs propres garde-fous.",
-      "source": "Science et vie",
-      "pubDate": "Tue, 22 Dec 2026 14:20:23 GMT",
-      "pubTs": 1797949223,
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPZVhSblVnMUJ2WUVlSnRudmRnRENWQTNvMS1aR3VVaS1EZ0IwdzlOQkpWVEhCYXhNYTVVQ0pjb2tONzNMVHdaVXBCTjRCa2NVTkJDaVZnTjVvMmxTYmN1WlBQdi0xdUtDQzVWVlVkQllTU0NVVW5lZFQ4U3RMR1RwMjF4MlZCZDBfbHZlOGJYUTc0TUdmWTlOcUFtdFdDX0lyS1pSckozU0tGbmcwZkFlVk4yWGpwOWIwNTFmMFI2TXlqRFZ6NEdEaFpnQ3VvbWtzVmM4QmlMNjVfUldTclYtSURQZw?oc=5"
+      "title": "Le CEO de Microsoft veut une cyberdéfense à prix coûtant des labos d’IA - ITdaily.",
+      "excerpt": "Satya Nadella avertit que chaque nouveau modèle d'IA renchérit la cyberdéfense et demande aux labos priorité et prix plus bas pour les défenseurs.",
+      "source": "ITdaily.",
+      "pubDate": "Wed, 23 Dec 2026 14:18:28 GMT",
+      "pubTs": 1798035508,
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbHlkblBxa0tLdWZRYlVZbTZwZEdYVEg4OTJldy10ZmJnMTVsb19UdndLdW1ES29RRFYzcmN1MXhTaTNKaGVFZVpraFpXSXQxakVpSVYxbVExeXVMcFFvZGNfMW91M1RUXzBhZnZXeHQ5Tkd3QmktVUNsS293RnlDdDRZcmhGbnlwWWE0?oc=5"
+    },
+    {
+      "id": "4f929cbb9db3aeec",
+      "theme": "IPO & IA Mondiale",
+      "tagCls": "b-purple",
+      "title": "OpenAI lance une nouvelle IA qui traque les failles de sécurité : voici ce que GPT-6.2 Cyber a déjà découvert",
+      "excerpt": "OpenAI a dévoilé GPT-6.2 Cyber, son nouvel outil d’IA dédié à la cybersécurité. Presque autonome, il a déjà débusqué des failles critiques sur de nombreux appareils.",
+      "source": "Les Numériques",
+      "pubDate": "Wed, 23 Dec 2026 07:53:00 GMT",
+      "pubTs": 1798012380,
+      "link": "https://www.lesnumeriques.com/intelligence-artificielle/openai-lance-une-nouvelle-ia-qui-traque-les-failles-de-securite-voici-ce-que-gpt-6-2-cyber-a-deja-decouvert-n269974.html"
+    },
+    {
+      "id": "25cb064654282727",
+      "theme": "NVIDIA",
+      "tagCls": "b-amber",
+      "title": "S&P 500 - Les actions à suivre mercredi: Anthropic, Nvidia, KB Home",
+      "excerpt": "Voici un tour d'horizon des valeurs à suivre à Wall Street mercredi. Les variations correspondent aux cours de préouverture. -ANTHROPIC…",
+      "source": "ABC Bourse",
+      "pubDate": "Wed, 23 Dec 2026 06:57:00 GMT",
+      "pubTs": 1798009020,
+      "link": "https://www.abcbourse.com/marches/sp-500--les-actions-a-suivre-mercredi-anthropic-nvidia-kb-home_708073"
+    },
+    {
+      "id": "82867188364d5c36",
+      "theme": "DroneShield",
+      "tagCls": "b-green",
+      "title": "Action DroneShield : +276 % de ventes 2025, perte S1 2026 - Admirals",
+      "excerpt": "",
+      "source": "Admirals",
+      "pubDate": "Tue, 22 Dec 2026 20:00:41 GMT",
+      "pubTs": 1797969641,
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcVlMNEJRLS1nd2ZwcU50Z1Y4YUxMcUFzY2ZyZndZR3M1Q0lTVVI2VmJNM0w3VzBRQnBGOTdOV21TZEZmS0tybXIyU0FOb0R3WndoSEVRam5qYUJqZHlqVnRDZlNDTXFKWUhTSWV4RFFLbm02WHVLNWxCd2xzS3lPLU1SZUVjeFRmUVp1VTdvQkRIMnJJWHV6VnVlMFI2aF9OR0dRejBqam4?oc=5"
+    },
+    {
+      "id": "f8c9268d5a9ed0d5",
+      "theme": "AMD",
+      "tagCls": "b-purple",
+      "title": "action AMD 513 $: semaine à venir après un rallye de 23 % en trois jours - FinanceFeeds",
+      "excerpt": "",
+      "source": "FinanceFeeds",
+      "pubDate": "Fri, 18 Dec 2026 14:26:26 GMT",
+      "pubTs": 1797603986,
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNR19VYnJ6RWo1WjRNRHJ0dUxnZ3R6OGhfb0NoVGJaR04tYkdCVUR3N3dLTmtCQ19DZjRaVlZRU3NYaXRrbjVISDlJX0ZoeWw5OGJ3Uks3MGZOVE9rS2ZFaEN4VVFVZXVWSGVuOTJodmZ5Qk1zeENmYUQ4MURmV2tacGRObk5rdW5YbEZDQlE5bXpWQQ?oc=5"
     }
   ],
   "notifiedIds": [
-    "345832335c6b4337",
-    "3d523e8a6934f581",
-    "360659301cb22fc2",
-    "878d928f774fe659",
-    "8d6b6c70e27bdf47",
-    "2808382e5a421725",
-    "2c1e4643591b8c59",
     "012909b7bd326ab0",
     "9346188df708da34",
     "fb91e14ab3bc9630",
@@ -333,6 +315,13 @@
     "9b265fe0e0d9b7b6",
     "7fb9df52c3aafefe",
     "196fb8aaeb4d851e",
-    "aaf818eed33d0166"
+    "aaf818eed33d0166",
+    "89e12567ad3294a5",
+    "191acfbeaba24655",
+    "2d0d3912a9aa3c05",
+    "4f929cbb9db3aeec",
+    "25cb064654282727",
+    "82867188364d5c36",
+    "f8c9268d5a9ed0d5"
   ]
 }
