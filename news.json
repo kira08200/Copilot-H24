@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T21:43:13Z",
+  "updatedAt": "2026-12-24T01:55:54Z",
   "upcomingEarnings": [
     {
       "id": "earn_NYSE:BLK_20270121",
@@ -95,15 +95,15 @@
   "majorMoves": [],
   "items": [
     {
-      "id": "83b16b14f53c207b",
-      "theme": "Microsoft",
-      "tagCls": "b-blue",
-      "title": "Windows 11 : les outils d'IA de Paint et du Bloc-notes réclament un abonnement Microsoft 365 payant - Frandroid",
-      "excerpt": "En novembre dernier, Microsoft avait déjà commencé à rendre les réponses générées par l’IA plus réactives dans le Bloc-notes, avec un affichage du texte au fil de la génération…",
-      "source": "Frandroid",
-      "pubDate": "Wed, 23 Dec 2026 10:33:52 GMT",
-      "pubTs": 1798022032,
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNSUhRbXNDVG5SUF9LMGN1bGFobk9UM0psWVdUVExWUFRlUHJrZENCN09vemlkaUxaRHFaRWRXMVI0VmxjZ0FaSnRLSEdMc3hiUU9OWGRWdEwwdkFzX29LSmtIZGliT29qWTJRU0JNTWZ2TDV4S19aNU9oVXBTM1p1YWVycUdnNWlGU21XV1doZkFCVy1qWGpQVnptcnhVdTllWHE0TEVsUzNKR2FvTUtlZ3ZCczZlSmM1b1JSZG9kclZZTWwxcGd5QnVIWE1fVVkyWG54RG5IejlNTDJITDRqRDhR?oc=5"
+      "id": "bddc19cbccaf52bd",
+      "theme": "NVIDIA",
+      "tagCls": "b-purple",
+      "title": "Wall Street en hausse avec le rebond de Nvidia, mais les taux préoccupent",
+      "excerpt": "Au lendemain de son net repli, le secteur technologique du S&P-500 a pris 1,35%, porté par le rebond de Nvidia , en hausse de 4,4%. Broadcom a progressé de 2,8%, venant contribuer à…",
+      "source": "Investir - Les Échos Bourse",
+      "pubDate": "Wed, 23 Dec 2026 14:32:00 GMT",
+      "pubTs": 1798036320,
+      "link": "https://investir.lesechos.fr/actu-des-valeurs/la-vie-des-actions/wall-street-en-hausse-avec-le-rebond-de-nvidia-mais-les-taux-preoccupent-2269359"
     },
     {
       "id": "9b265fe0e0d9b7b6",
@@ -128,6 +128,17 @@
       "link": "https://www.france24.com/fr/info-en-continu/20261223-wall-street-sans-%C3%A9lan-apr%C3%A8s-une-vol%C3%A9e-de-publications-%C3%A9conomiques-1"
     },
     {
+      "id": "62d72917c42a8a5e",
+      "theme": "Microsoft",
+      "tagCls": "b-blue",
+      "title": "Na-Young Choi (Microsoft France): « L'enjeu maintenant, c'est de faire rentrer l'IA dans les processus métiers » - Le Monde Informatique",
+      "excerpt": "L'IA générative a beau avoir fait son entrée dans les entreprises, son intégration dans les opérations quotidiennes reste encore limitée. Le passage de l'expérimentation à des…",
+      "source": "Le Monde Informatique",
+      "pubDate": "Wed, 23 Dec 2026 08:00:00 GMT",
+      "pubTs": 1798012800,
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOejRoQll5bzJYRDZnbjA2MC1qb21ucDhacUNKcDNLVXpyNktKY1gxa2p1WXIxX2lheFUtaXJENnN6WXdDekZEZk9JOE5sczN5Mng1UEp1WmIzdmdIaXc1YTZPMmQ2b2JiWFR1RE45VFA0aDFrM2p3Mm9zRktRaWczdEtaLXNiZDVnTlU1cU9YZjlXSk5UdlVUSG1GOHpiOXF0TGVmQzhDQ1I4NmREaUNBVDJuam54cm5zVVBiSUVRZi1VenpodktYQUZrM2ZNZw?oc=5"
+    },
+    {
       "id": "6518f81b1a77d8f2",
       "theme": "Macro & Wall Street",
       "tagCls": "b-amber",
@@ -137,17 +148,6 @@
       "pubDate": "Wed, 23 Dec 2026 07:39:00 GMT",
       "pubTs": 1798011540,
       "link": "https://investir.lesechos.fr/marches-indices/les-points-bourse/wall-street-ouvre-sur-de-faibles-variations-apres-linflation-pce-2269308"
-    },
-    {
-      "id": "bddc19cbccaf52bd",
-      "theme": "NVIDIA",
-      "tagCls": "b-purple",
-      "title": "Wall Street en hausse avec le rebond de Nvidia, mais les taux préoccupent",
-      "excerpt": "Au lendemain de son net repli, le secteur technologique du S&P-500 a pris 1,35%, porté par le rebond de Nvidia , en hausse de 4,4%. Broadcom a progressé de 2,8%, venant contribuer à…",
-      "source": "Investir - Les Échos Bourse",
-      "pubDate": "Wed, 23 Dec 2026 00:32:00 GMT",
-      "pubTs": 1797985920,
-      "link": "https://investir.lesechos.fr/actu-des-valeurs/la-vie-des-actions/wall-street-en-hausse-avec-le-rebond-de-nvidia-mais-les-taux-preoccupent-2269359"
     },
     {
       "id": "30fc8f05304c61cd",
@@ -173,7 +173,6 @@
     }
   ],
   "notifiedIds": [
-    "5b0e54ba95307948",
     "37aec6717267cdc3",
     "9cdc9e5dc841dbc3",
     "6225aea004892a78",
@@ -322,6 +321,7 @@
     "f8c9268d5a9ed0d5",
     "83b16b14f53c207b",
     "6518f81b1a77d8f2",
-    "bddc19cbccaf52bd"
+    "bddc19cbccaf52bd",
+    "62d72917c42a8a5e"
   ]
 }
