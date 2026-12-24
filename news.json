@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T15:39:03Z",
+  "updatedAt": "2026-12-24T20:50:47Z",
   "upcomingEarnings": [
     {
       "id": "earn_NYSE:BLK_20270121",
@@ -92,51 +92,73 @@
       "daysLeft": 53
     }
   ],
-  "majorMoves": [],
+  "majorMoves": [
+    {
+      "id": "move_jump_NASDAQ:MSTR_20261224",
+      "tv": "NASDAQ:MSTR",
+      "name": "Strategy A",
+      "weight": "2,0 %",
+      "changePct": 7.31,
+      "price": 65.9,
+      "currency": "USD",
+      "kind": "jump"
+    }
+  ],
   "items": [
     {
-      "id": "eba73b74f81e9952",
-      "theme": "IPO & IA Mondiale",
-      "tagCls": "b-purple",
-      "title": "Anthropic : bientôt 3.000 milliards de dollars ? - Boursier.com",
-      "excerpt": "(Boursier.com) — Anthropic grimpe encore de 4,2% ce jeudi sur les 159$ à Wall Street pour une capitalisation boursière de 2.900 milliards de dollars environ sur une base totalement…",
-      "source": "Boursier.com",
-      "pubDate": "Thu, 24 Dec 2026 15:09:00 GMT",
-      "pubTs": 1798124940,
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPU2RvT2VKLWlsX0NoakRwX3YtMGlvOTh5SDF0VnpESjlnUFFSdUhGNGl1cWg0ZV9ueTh6TE9xWms3d3BpcVB6UmJVN3pfSkVhZk5qNHlsZXZmbWNIcVAwT1ZTRXM2Q3hCd0d0R052UTJmSTNQUnJNdFFHbWFZY3Jvd1R4Qk0zTlRSeHI0RGM2enAyeDNob3V6bzNUd1RkT2FfVlhSLTFDTF80QQ?oc=5"
-    },
-    {
-      "id": "3b811c1fc05fefb0",
-      "theme": "IPO & IA Mondiale",
-      "tagCls": "b-purple",
-      "title": "OpenAI pourrait dépenser 90 milliards en calcul en 2027 - Brief IA",
-      "excerpt": "Selon une analyse, la montée en flèche des coûts de calcul nécessaires à l'extension des services d'intelligence artificielle d'OpenAI et l'échéance…",
-      "source": "Brief IA",
-      "pubDate": "Thu, 24 Dec 2026 15:05:17 GMT",
-      "pubTs": 1798124717,
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPanA4U2k1QzNjSnZQSGx4YXRodG9PcTRlWDN0Tml3eGVWa3dmV0JpSDMzc0kxSE1yOGVSV3kyUHFMZzdsaFNoaUtlUmJXY2xjRzVwR1NLcm1MOXZxLUFoNkxyTlZtUEFJWGQzYXZSNmg0dHNaTm5odjNDbGRQQ2lyUjk0eFd2RXk1N0gxdUJldw?oc=5"
-    },
-    {
-      "id": "f8f62cce99a73826",
-      "theme": "IPO & IA Mondiale",
-      "tagCls": "b-purple",
-      "title": "Nigeria : trois semaines après son introduction en Bourse, la raffinerie Dangote doit élargir son flottant - AGENCE ECOFIN",
-      "excerpt": "La plus importante introduction en Bourse de l’histoire du continent africain n’aura pas suffi à satisfaire les nouvelles exigences de la Bourse…",
-      "source": "AGENCE ECOFIN",
-      "pubDate": "Thu, 24 Dec 2026 10:47:00 GMT",
-      "pubTs": 1798109220,
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNNnNKOGxuRlBUZVFDV0RfaWJrV1FUcDdtY0hHTDI2RnFjVlhMcXk0Y21lQXkzdmRjck1pcHdRNXRNTWtmY1d4QnU4dE1rTnRpc1RONlVWLXNkSnQ1dUxTRHNJVUNGYXhWbm82WXZPd3BoU0Z6M3BmNHFZbmptQUlzTVJkRXlRQXk3QzVVOW51R21CQWJrSmxaNXFVRzU2VF9QX3RPTVJ5ZGJMMENQYm14OVJ3MGxIUnhjNEVNQ2hiMzZvbUQwcGtJRHZ0MVRCLW1IcmlYa1Vyc1RYSlVMMmlWRHNmcUliZkdFTlNn?oc=5"
-    },
-    {
-      "id": "888194de1d563df0",
+      "id": "9a8914490bf87d7a",
       "theme": "Macro & Wall Street",
       "tagCls": "b-amber",
-      "title": "États-Unis : l’inflation sous-jacente PCE accélère à 3,4 % en novembre - L'Économiste Maghrébin",
-      "excerpt": "Hors alimentation et énergie, dont les prix sont particulièrement volatils, l’indice sous-jacent a augmenté de 0,2 % sur un mois et de 3,4 %.",
-      "source": "L'Économiste Maghrébin",
-      "pubDate": "Thu, 24 Dec 2026 09:45:38 GMT",
-      "pubTs": 1798105538,
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPanpGbmdfdHBHdWYzWmhnV2szX1FvZ0Z5OXQwaUhFbENzbHRyQ1JHRVdmTm1mTEdtQXliWEdSUEtuN1dTOHBueGNuVkFadkFFcGVUR2pyS0QyUkVYVzhEZGhwdG43N3lJb2xvN285LXh0Q25RWXlNSmE1SHhteHBZTE1XOGprRjRubTNSUUl5WmpYeEdwMzlJd1RHTFE2blJOeEExLURqTE5kM2FIeGlrbVNiYw?oc=5"
+      "title": "USA: Wall Street poursuit son rebond à l'issue d'une séance écourtée - ABC Bourse",
+      "excerpt": ". PARIS --La Bourse de New York a terminé en hausse jeudi à l'issue d'une séance écourtée, restant sur une dynamique positive après la prolongation de l'accord commercial entre les…",
+      "source": "ABC Bourse",
+      "pubDate": "Thu, 24 Dec 2026 18:05:20 GMT",
+      "pubTs": 1798135520,
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTUpIYmlNTDkxTXRQZEtRWVZuVi1EcEhYVnlTNEtxTXRreE9ONjQwUE9ETGF3ekpRclE1dUNpenNySlBWUnI3djRyYWVpR29qRUFlN2ZLVF9iTE51dEpXWHQwaFdWbFBkZjBRVHNHVFhnaVNmM3FhSG1UM0FHeWY2NEdpQUZUbVBKNWFNUVVHS01TQ2p1X1VQekk3cmYyYXJ5TmhWdlhaVHFnT1cz?oc=5"
+    },
+    {
+      "id": "4876c77d78efa162",
+      "theme": "IPO & IA Mondiale",
+      "tagCls": "b-purple",
+      "title": "L’action Anthropic dépasse les 2.000 milliards $ portée par ses agents IA - Investing.com France",
+      "excerpt": "Le titre du groupe s’est envolé de plus de 12,78 % à 155,07 dollars à la Bourse de New York, soit un gain d’environ 200 milliards de dollars en une seule…",
+      "source": "Investing.com France",
+      "pubDate": "Thu, 24 Dec 2026 16:32:00 GMT",
+      "pubTs": 1798129920,
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPV3VacXpRZVl1a18xN1hPMWg0TWw5cEU3bWxqN3RDWk5SaHBVWFVxUVJIYmhmUkZPd21aWF9qT1NjQ0xsNGhHZXNrOWlDNnItdmVkS0VpemVKeV8zdHlhMGpZaV80c1VJX3hYX0xwM0pydXIyM0kyMWFEY1ZiTDNxTnVRSFlFSVhtWDZ2aFZ4VlNsZy0yb2tCelhfSDJWcjNJUHc5Z2N3Mmw5OEpuY3JpbEpoVFI4dTlva3hqUDYtdUhzSGdB?oc=5"
+    },
+    {
+      "id": "b415a9b8edd781cc",
+      "theme": "Macro & Wall Street",
+      "tagCls": "b-amber",
+      "title": "L'indice des prix PCE conforte la perspective d'une hausse de taux - Bourse Direct",
+      "excerpt": "Traditionnellement surveillé de près par la Réserve fédérale pour l'élaboration de sa politique monétaire, l'indice des prix PCE tend à conforter la perspective d'une nouvelle…",
+      "source": "Bourse Direct",
+      "pubDate": "Thu, 24 Dec 2026 16:17:00 GMT",
+      "pubTs": 1798129020,
+      "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQRmlpOGdtOVdUR3MyaEs4YkRBX0tFckkwcGtfNDJYWVE5MGdsX2c4QW9XbHNXUXF1MEQwbmdqa3NCYkhOOGZkR1ZjQUFjLWRFYk9vTjFLTVhkZnpma3FZS2RKaDM5VDJiZGhibGE3Sk51cjdOclgyWkVQS2JCOHBKd05mM3c4ZGVKaDR2T1NWbElLQktKNkxPelZVeW9pX1FkVF9Nd1hKTEc3dU5RZTZmbFd1alE5TV8wb0VhbDh0MG4ySTljY3VuMmxmNGVnSXFfNXk2YWhNeklSTENObklsZFQtVko0LU9LOWkzay16TDh6SjEzZFYtM004R01ZT0VtWnFnOTloeUVTSW1jTEI5aHlqR2d6TlB3S0ZTZGkzMXIxRGpmbXc?oc=5"
+    },
+    {
+      "id": "7a6a9d4138c0591d",
+      "theme": "IPO & IA Mondiale",
+      "tagCls": "b-purple",
+      "title": "OpenAI : la course à la rentabilité précipite l’échéance boursière - Le Revenu",
+      "excerpt": "OpenAI prépare son entrée à Wall Street en 2027. Ses besoins de financement et les exigences de rentabilité renforcent la pression autour de son IPO.",
+      "source": "Le Revenu",
+      "pubDate": "Thu, 24 Dec 2026 15:05:00 GMT",
+      "pubTs": 1798124700,
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOakNGbG5TQ3BhcXpFME0zYlgxTHg2czVBOGR2bTloNk5hMkpPM3ZyekJoUmgzYzQ4QjNScXNPQUVJdHNnSnEwUlRaZ2lMVnFYVkNzZFV0VzBSQjFoVlFkMHdQUmsyQnpaTE53OXlDSW95bkZKaG9ZdjRfSDJualROMktDcHV4RjJJZE9sX3RWcGpaNV9waUZFLVNpckI0eU5tTm9QUEZnVTZUX0hzOFVxcjdReFpoLVJTNkZONDVraWE?oc=5"
+    },
+    {
+      "id": "e3be9583c91ca6a5",
+      "theme": "IPO & IA Mondiale",
+      "tagCls": "b-purple",
+      "title": "Quest Global dépose une demande d’introduction en Bourse en Inde pouvant atteindre 1,2 milliard de dollars (XX,XX milliard d'euros) - TradingView",
+      "excerpt": "par Prerna Bedi et Sai Ishwarbharath B La société de services d’ingénierie Quest Global, soutenue par Carlyle, a déposé une demande d’introduction en Bourse pouvant atteindre 107,66…",
+      "source": "TradingView",
+      "pubDate": "Thu, 24 Dec 2026 14:57:14 GMT",
+      "pubTs": 1798124234,
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE54SGd5NS1SWmZsRUlSZFBvUXByaWs1RVlBUTdoNjQycHlUeC0td0c3cG0yVVN2SjB6aG1wUDRKWEFzU2NkcVMwRjU5MkY2YXVoNEttcFVrd1BsbGdCczJTT3JWUzJWbS0wa1FVLXJBQzNFSjcxRFNF?oc=5"
     },
     {
       "id": "bfc59bc44b7b7fed",
@@ -148,17 +170,6 @@
       "pubDate": "Thu, 24 Dec 2026 07:39:25 GMT",
       "pubTs": 1798097965,
       "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPVXJSckhLWDA0YV91OWRhZTNWbFF6ZnZsMERqclVNcUd4NVVMQld5d3loUU1jbUNMS3JPT3BzY3FObWFWMzlxel9Bb25fdGZWVV9SX3V1R3hubHVXSTdIcE1kdllaN2E3UkxvblQxX2RzQkN6TmxFMTFLXzVmdTFXeEU4YUZWZ1JBNmQwb0N6ZnVqUUhYSnh3LVJSUVpjQ04xMEdGcHZZYnZtUFJEUmFBVHdWZEhTbzdsaHZMZXQwU19QVU12REdIa1A0NTJvVWxFOEhXbllmZktQU1ZXbGlwZDR0ZmJONXlnRHZhREx3?oc=5"
-    },
-    {
-      "id": "234de39187ad5c00",
-      "theme": "Macro & Wall Street",
-      "tagCls": "b-amber",
-      "title": "Les actions indiennes en demi-teinte, les chiffres de l’inflation américaine renforçant les anticipations de hausse des taux - Zonebourse Suisse",
-      "excerpt": "Les actions indiennes ont reculé en début de séance jeudi, les derniers chiffres de l’inflation américaine ayant renforcé les anticipations de hausse des taux de la Réserve…",
-      "source": "Zonebourse Suisse",
-      "pubDate": "Thu, 24 Dec 2026 04:54:18 GMT",
-      "pubTs": 1798088058,
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNbTZDTXZMbVBPLWlTU0JjMHhfRDZBLURfM3JteWQ3OV93enNZZVFFeVlYdDYyQ2xuMTJUM3dpY3dqa2R6Z0x1QXllRmlXaTB1QW9ka3I0ODc3QVh5R0xZZDNYbFJZWnREcGFoaUo4M0dkY3pILWU0eFgwWTVVbW9GeTYzbzFVRlptWVdqZGdKYWNIeFBrbmZmQWNDRGdDN1NBZzVubV9jd0phVXBpdWZXWFE3QS1oZG1fVWMwVUllS3puc3ZXM2I5ZXdyQjZLbmZpd24xcmN5TzNDV0M3LVRsTTM5aWFDXzJaN2F1YW1ZYw?oc=5"
     },
     {
       "id": "29b9675ae267b90c",
@@ -173,12 +184,6 @@
     }
   ],
   "notifiedIds": [
-    "fe3d42e5365c002c",
-    "56e207690979a66f",
-    "e0bf4df0a2aaf724",
-    "c8e104dc06dbde0f",
-    "bc54c9dc2aaa3490",
-    "d5c36a671bcd5216",
     "move_jump_NASDAQ:AMD_20261216",
     "move_jump_NASDAQ:QCOM_20261216",
     "35e547108f5ae39a",
@@ -322,6 +327,12 @@
     "3b811c1fc05fefb0",
     "f8f62cce99a73826",
     "888194de1d563df0",
-    "29b9675ae267b90c"
+    "29b9675ae267b90c",
+    "move_jump_NASDAQ:MSTR_20261224",
+    "9a8914490bf87d7a",
+    "4876c77d78efa162",
+    "b415a9b8edd781cc",
+    "7a6a9d4138c0591d",
+    "e3be9583c91ca6a5"
   ]
 }
