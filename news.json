@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T01:55:54Z",
+  "updatedAt": "2026-12-24T08:08:04Z",
   "upcomingEarnings": [
     {
       "id": "earn_NYSE:BLK_20270121",
@@ -95,59 +95,48 @@
   "majorMoves": [],
   "items": [
     {
-      "id": "bddc19cbccaf52bd",
-      "theme": "NVIDIA",
-      "tagCls": "b-purple",
-      "title": "Wall Street en hausse avec le rebond de Nvidia, mais les taux préoccupent",
-      "excerpt": "Au lendemain de son net repli, le secteur technologique du S&P-500 a pris 1,35%, porté par le rebond de Nvidia , en hausse de 4,4%. Broadcom a progressé de 2,8%, venant contribuer à…",
-      "source": "Investir - Les Échos Bourse",
-      "pubDate": "Wed, 23 Dec 2026 14:32:00 GMT",
-      "pubTs": 1798036320,
-      "link": "https://investir.lesechos.fr/actu-des-valeurs/la-vie-des-actions/wall-street-en-hausse-avec-le-rebond-de-nvidia-mais-les-taux-preoccupent-2269359"
-    },
-    {
-      "id": "9b265fe0e0d9b7b6",
+      "id": "bfc59bc44b7b7fed",
       "theme": "IPO & IA Mondiale",
       "tagCls": "b-purple",
-      "title": "Effondrement sur un chantier à 45 milliards : le futur centre d'Anthropic à l'arrêt - Génération NT",
-      "excerpt": "En Virginie-Occidentale, une partie de la charpente d'un centre de données destiné à Anthropic a cédé sous de forts vents, avant l'arrêt du chantier faute de fonds. Ce double revers…",
-      "source": "Génération NT",
-      "pubDate": "Wed, 23 Dec 2026 09:30:01 GMT",
-      "pubTs": 1798018201,
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPb2lhQldVZmxMNE42SFd0ZVNUQTZQeU9YMmtyV3RiQThUTU9BM2RTSE5seE9rRlFkMnotT1NFNWRxd0JhbEwxNW5vbHhQa2pSc0VJaXJiNmcwM0puT1FXN3oyeEdIcUk2aVFDN2t5d1NaZUpzbXFBZ1A1WS1zNGZpS2dTZXVVR1VDN2VzVjZiTE9GbklfY09padIBngFBVV95cUxNNXNob2d4cXlFQmhSTWphTDRTY0NOYVN6Q2xtcXVwV2RjMDNzZ3VGN2lOZGVGRG54aHUyOUVUMG9SaU5tYzJMQzJZcXlwelhyVXRCQXNXM0xlcnljSlYtQkdtLUhTOTFOZlhzZXpPS08ydFl2VWoxRnVyM1RyMHpYeGVhU1R1Uk4zYU5XS3hLcGVMNF9uRlJHVFZVR1VFUQ?oc=5"
+      "title": "L’introduction en bourse (IPO) de Sagar Defence Engineering en Inde entièrement souscrite au dernier jour des souscriptions - Zonebourse Suisse",
+      "excerpt": "Les données des marchés ont montré jeudi que l’introduction en bourse de Sagar Defence Engineering, fabricant indien d’équipements de défense, d’un montant de 34,1 milliards de roupies…",
+      "source": "Zonebourse Suisse",
+      "pubDate": "Thu, 24 Dec 2026 07:39:25 GMT",
+      "pubTs": 1798097965,
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPVXJSckhLWDA0YV91OWRhZTNWbFF6ZnZsMERqclVNcUd4NVVMQld5d3loUU1jbUNMS3JPT3BzY3FObWFWMzlxel9Bb25fdGZWVV9SX3V1R3hubHVXSTdIcE1kdllaN2E3UkxvblQxX2RzQkN6TmxFMTFLXzVmdTFXeEU4YUZWZ1JBNmQwb0N6ZnVqUUhYSnh3LVJSUVpjQ04xMEdGcHZZYnZtUFJEUmFBVHdWZEhTbzdsaHZMZXQwU19QVU12REdIa1A0NTJvVWxFOEhXbllmZktQU1ZXbGlwZDR0ZmJONXlnRHZhREx3?oc=5"
     },
     {
-      "id": "89e12567ad3294a5",
+      "id": "f03accd224605214",
       "theme": "Macro & Wall Street",
       "tagCls": "b-amber",
-      "title": "Wall Street sans élan après une volée de publications économiques",
-      "excerpt": "La Bourse de New York a ouvert sans grand mouvement mercredi, les investisseurs optant pour la prudence à l'approche de la pause de Noël, malgré la publication de plusieurs données…",
-      "source": "France 24",
-      "pubDate": "Wed, 23 Dec 2026 08:33:00 GMT",
-      "pubTs": 1798014780,
-      "link": "https://www.france24.com/fr/info-en-continu/20261223-wall-street-sans-%C3%A9lan-apr%C3%A8s-une-vol%C3%A9e-de-publications-%C3%A9conomiques-1"
+      "title": "Inflation PCE : 3,8 % sur un an en novembre, +0,1 % sur un mois - business-times.fr",
+      "excerpt": "L'inflation aux États-Unis est restée stable au mois de novembre, atteignant 3,8 % sur un an, selon l'indice PCE publié mercredi 23 décembre…",
+      "source": "business-times.fr",
+      "pubDate": "Thu, 24 Dec 2026 05:33:00 GMT",
+      "pubTs": 1798090380,
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAwdFhraDV2VnFfZmdTbWRVQk1xcTJNS09HNTZBU1ZmLXY3ZzlpLUhXUE1Ycjk1SWFoUTYzZW9NQWxsNWY3NGwxR2l2WEZidGFXSWNHcXRQSWk3WjJ5Um5qTGhxcVMwOEM5cWUycHR5ZjJIYk0?oc=5"
     },
     {
-      "id": "62d72917c42a8a5e",
-      "theme": "Microsoft",
-      "tagCls": "b-blue",
-      "title": "Na-Young Choi (Microsoft France): « L'enjeu maintenant, c'est de faire rentrer l'IA dans les processus métiers » - Le Monde Informatique",
-      "excerpt": "L'IA générative a beau avoir fait son entrée dans les entreprises, son intégration dans les opérations quotidiennes reste encore limitée. Le passage de l'expérimentation à des…",
-      "source": "Le Monde Informatique",
-      "pubDate": "Wed, 23 Dec 2026 08:00:00 GMT",
-      "pubTs": 1798012800,
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOejRoQll5bzJYRDZnbjA2MC1qb21ucDhacUNKcDNLVXpyNktKY1gxa2p1WXIxX2lheFUtaXJENnN6WXdDekZEZk9JOE5sczN5Mng1UEp1WmIzdmdIaXc1YTZPMmQ2b2JiWFR1RE45VFA0aDFrM2p3Mm9zRktRaWczdEtaLXNiZDVnTlU1cU9YZjlXSk5UdlVUSG1GOHpiOXF0TGVmQzhDQ1I4NmREaUNBVDJuam54cm5zVVBiSUVRZi1VenpodktYQUZrM2ZNZw?oc=5"
-    },
-    {
-      "id": "6518f81b1a77d8f2",
+      "id": "234de39187ad5c00",
       "theme": "Macro & Wall Street",
       "tagCls": "b-amber",
-      "title": "Wall Street ouvre sur de faibles variations après l'inflation PCE",
-      "excerpt": "23 décembre (Reuters) - La Bourse de New York a ouvert sur une note hésitante mercredi, les investisseurs assimilant les données indiquant une inflation toujours élevée, tandis que…",
-      "source": "Investir - Les Échos Bourse",
-      "pubDate": "Wed, 23 Dec 2026 07:39:00 GMT",
-      "pubTs": 1798011540,
-      "link": "https://investir.lesechos.fr/marches-indices/les-points-bourse/wall-street-ouvre-sur-de-faibles-variations-apres-linflation-pce-2269308"
+      "title": "Les actions indiennes en demi-teinte, les chiffres de l’inflation américaine renforçant les anticipations de hausse des taux - Zonebourse Suisse",
+      "excerpt": "Les actions indiennes ont ouvert en baisse jeudi, les derniers chiffres de l’inflation américaine renforçant les anticipations de hausse des taux de la Réserve fédérale américaine…",
+      "source": "Zonebourse Suisse",
+      "pubDate": "Thu, 24 Dec 2026 04:54:18 GMT",
+      "pubTs": 1798088058,
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNbTZDTXZMbVBPLWlTU0JjMHhfRDZBLURfM3JteWQ3OV93enNZZVFFeVlYdDYyQ2xuMTJUM3dpY3dqa2R6Z0x1QXllRmlXaTB1QW9ka3I0ODc3QVh5R0xZZDNYbFJZWnREcGFoaUo4M0dkY3pILWU0eFgwWTVVbW9GeTYzbzFVRlptWVdqZGdKYWNIeFBrbmZmQWNDRGdDN1NBZzVubV9jd0phVXBpdWZXWFE3QS1oZG1fVWMwVUllS3puc3ZXM2I5ZXdyQjZLbmZpd24xcmN5TzNDV0M3LVRsTTM5aWFDXzJaN2F1YW1ZYw?oc=5"
+    },
+    {
+      "id": "57afb4aae5c1d1cd",
+      "theme": "NVIDIA, Microsoft",
+      "tagCls": "b-purple",
+      "title": "Opinion: A 20 Multiple on $500 of Earnings Means “a 10,000 S&P.” Nvidia and Microsoft Would Have to Lead - TIKR.com",
+      "excerpt": "",
+      "source": "TIKR.com",
+      "pubDate": "Wed, 23 Dec 2026 18:26:46 GMT",
+      "pubTs": 1798050406,
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMnRpa2RKeUhpUThlNlA3UmlySmxzMDhBcHRJampBbXNhZGYtOEpDWklPNmxMUVl5OGR1RlpETGNWMHRJM19uSm9TaU5mTW5MQUFpMEJiVVg0ZGtuRHFQRmxaRUtHZmtSaFdnbUhkakRnUTl1cjNmWUdKUzN4X091SEdGWGp2WEM3a1RUNk5GbDZfN0MxS3BtV21XRWlzZng5NmtqQldyelNmbkljMVUwQXR4V29NZTBTRlIxMjFhVDFUbGFRNHc?oc=5"
     },
     {
       "id": "30fc8f05304c61cd",
@@ -170,14 +159,20 @@
       "pubDate": "Tue, 22 Dec 2026 14:10:25 GMT",
       "pubTs": 1797948625,
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYXFydFR4ME1LYWlzUkxjcjlSQ0RaUnd4ZGZPZDZWODVlc0Fhd1dCSXVEU2VMRndzLVQ3OS1qc3JvQ1JyVGNoa0Y5ZTh6My1zTVBheVBqLUZsU2duQ1dqcFVqMmEtV0VpLUZYRFF6OXNUYmZzUVdkbmI4NVBUZEZKYjhqNjd0ZE1xVjZ6TjdFSmlVRmN4WlU4cW1jZE82cm4xYVQ4eGtUY1g?oc=5"
+    },
+    {
+      "id": "96d21c2a2393c5b9",
+      "theme": "IPO & IA Mondiale",
+      "tagCls": "b-purple",
+      "title": "Anthropic entre au Nasdaq-100 un mois après son introduction en Bourse - Idéal Investisseur",
+      "excerpt": "Le développeur de Claude rejoint le Nasdaq-100 ce lundi 21 décembre, à peine plus d'un mois après son introduction en Bourse de 93,5 milliards de dollars. Le groupe bénéficie d'une…",
+      "source": "Idéal Investisseur",
+      "pubDate": "Mon, 21 Dec 2026 14:30:00 GMT",
+      "pubTs": 1797863400,
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSS1tWUlmb2NDZkdxVmVRMDVjdXRWVlVxWndNOFBoQU1XOVVCOHB6QVRVeWQzUnpfLWNJRF94dFMzZmY1WXpzeGNnbk42SlNsbXVTUGJvTXd6a3UxdXJtZmwwbWxLcm5EUDd6MUlZcmFyOWNaOVl6SmdFNkhBeEhlRVJiX2Nyam82enpFaEJCUkhLYmExUmI5cm1TMloxRlZBREdlcVp4eWEtNFFBcFBORzZ1U1ZTZkU5Zlo2ZXo1VmRFeERfVTBOV1JB?oc=5"
     }
   ],
   "notifiedIds": [
-    "37aec6717267cdc3",
-    "9cdc9e5dc841dbc3",
-    "6225aea004892a78",
-    "9fee1d0bf7ce3d63",
-    "38a9b647da14d91f",
     "6a539c74d01f4b50",
     "8428437916c1017f",
     "4247b91d7a6c8150",
@@ -322,6 +317,11 @@
     "83b16b14f53c207b",
     "6518f81b1a77d8f2",
     "bddc19cbccaf52bd",
-    "62d72917c42a8a5e"
+    "62d72917c42a8a5e",
+    "bfc59bc44b7b7fed",
+    "f03accd224605214",
+    "234de39187ad5c00",
+    "57afb4aae5c1d1cd",
+    "96d21c2a2393c5b9"
   ]
 }
