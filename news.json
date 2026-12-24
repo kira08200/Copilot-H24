@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T08:08:04Z",
+  "updatedAt": "2026-12-24T15:39:03Z",
   "upcomingEarnings": [
     {
       "id": "earn_NYSE:BLK_20270121",
@@ -8,7 +8,7 @@
       "weight": "3,9 %",
       "timestamp": 1800532800,
       "dateStr": "21/01/2027",
-      "daysLeft": 28
+      "daysLeft": 27
     },
     {
       "id": "earn_NASDAQ:MSFT_20270126",
@@ -17,7 +17,7 @@
       "weight": "2,7 %",
       "timestamp": 1800964800,
       "dateStr": "26/01/2027",
-      "daysLeft": 33
+      "daysLeft": 32
     },
     {
       "id": "earn_NASDAQ:AMD_20270202",
@@ -26,7 +26,7 @@
       "weight": "18,4 %",
       "timestamp": 1801569600,
       "dateStr": "02/02/2027",
-      "daysLeft": 40
+      "daysLeft": 39
     },
     {
       "id": "earn_NASDAQ:GOOGL_20270202",
@@ -35,7 +35,7 @@
       "weight": "0,1 %",
       "timestamp": 1801569600,
       "dateStr": "02/02/2027",
-      "daysLeft": 40
+      "daysLeft": 39
     },
     {
       "id": "earn_NASDAQ:QCOM_20270203",
@@ -44,7 +44,7 @@
       "weight": "0,3 %",
       "timestamp": 1801656000,
       "dateStr": "03/02/2027",
-      "daysLeft": 41
+      "daysLeft": 40
     },
     {
       "id": "earn_NASDAQ:AAPL_20270204",
@@ -53,7 +53,7 @@
       "weight": "0,4 %",
       "timestamp": 1801742400,
       "dateStr": "04/02/2027",
-      "daysLeft": 42
+      "daysLeft": 41
     },
     {
       "id": "earn_NASDAQ:AMZN_20270204",
@@ -62,7 +62,7 @@
       "weight": "0,3 %",
       "timestamp": 1801742400,
       "dateStr": "04/02/2027",
-      "daysLeft": 42
+      "daysLeft": 41
     },
     {
       "id": "earn_NASDAQ:MSTR_20270210",
@@ -71,7 +71,7 @@
       "weight": "2,0 %",
       "timestamp": 1802260800,
       "dateStr": "10/02/2027",
-      "daysLeft": 48
+      "daysLeft": 47
     },
     {
       "id": "earn_XETR:ENR_20270211",
@@ -80,7 +80,7 @@
       "weight": "4,8 %",
       "timestamp": 1802347200,
       "dateStr": "11/02/2027",
-      "daysLeft": 49
+      "daysLeft": 48
     },
     {
       "id": "earn_NYSE:KO_20270216",
@@ -89,11 +89,55 @@
       "weight": "0,1 %",
       "timestamp": 1802779200,
       "dateStr": "16/02/2027",
-      "daysLeft": 54
+      "daysLeft": 53
     }
   ],
   "majorMoves": [],
   "items": [
+    {
+      "id": "eba73b74f81e9952",
+      "theme": "IPO & IA Mondiale",
+      "tagCls": "b-purple",
+      "title": "Anthropic : bientôt 3.000 milliards de dollars ? - Boursier.com",
+      "excerpt": "(Boursier.com) — Anthropic grimpe encore de 4,2% ce jeudi sur les 159$ à Wall Street pour une capitalisation boursière de 2.900 milliards de dollars environ sur une base totalement…",
+      "source": "Boursier.com",
+      "pubDate": "Thu, 24 Dec 2026 15:09:00 GMT",
+      "pubTs": 1798124940,
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPU2RvT2VKLWlsX0NoakRwX3YtMGlvOTh5SDF0VnpESjlnUFFSdUhGNGl1cWg0ZV9ueTh6TE9xWms3d3BpcVB6UmJVN3pfSkVhZk5qNHlsZXZmbWNIcVAwT1ZTRXM2Q3hCd0d0R052UTJmSTNQUnJNdFFHbWFZY3Jvd1R4Qk0zTlRSeHI0RGM2enAyeDNob3V6bzNUd1RkT2FfVlhSLTFDTF80QQ?oc=5"
+    },
+    {
+      "id": "3b811c1fc05fefb0",
+      "theme": "IPO & IA Mondiale",
+      "tagCls": "b-purple",
+      "title": "OpenAI pourrait dépenser 90 milliards en calcul en 2027 - Brief IA",
+      "excerpt": "Selon une analyse, la montée en flèche des coûts de calcul nécessaires à l'extension des services d'intelligence artificielle d'OpenAI et l'échéance…",
+      "source": "Brief IA",
+      "pubDate": "Thu, 24 Dec 2026 15:05:17 GMT",
+      "pubTs": 1798124717,
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPanA4U2k1QzNjSnZQSGx4YXRodG9PcTRlWDN0Tml3eGVWa3dmV0JpSDMzc0kxSE1yOGVSV3kyUHFMZzdsaFNoaUtlUmJXY2xjRzVwR1NLcm1MOXZxLUFoNkxyTlZtUEFJWGQzYXZSNmg0dHNaTm5odjNDbGRQQ2lyUjk0eFd2RXk1N0gxdUJldw?oc=5"
+    },
+    {
+      "id": "f8f62cce99a73826",
+      "theme": "IPO & IA Mondiale",
+      "tagCls": "b-purple",
+      "title": "Nigeria : trois semaines après son introduction en Bourse, la raffinerie Dangote doit élargir son flottant - AGENCE ECOFIN",
+      "excerpt": "La plus importante introduction en Bourse de l’histoire du continent africain n’aura pas suffi à satisfaire les nouvelles exigences de la Bourse…",
+      "source": "AGENCE ECOFIN",
+      "pubDate": "Thu, 24 Dec 2026 10:47:00 GMT",
+      "pubTs": 1798109220,
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNNnNKOGxuRlBUZVFDV0RfaWJrV1FUcDdtY0hHTDI2RnFjVlhMcXk0Y21lQXkzdmRjck1pcHdRNXRNTWtmY1d4QnU4dE1rTnRpc1RONlVWLXNkSnQ1dUxTRHNJVUNGYXhWbm82WXZPd3BoU0Z6M3BmNHFZbmptQUlzTVJkRXlRQXk3QzVVOW51R21CQWJrSmxaNXFVRzU2VF9QX3RPTVJ5ZGJMMENQYm14OVJ3MGxIUnhjNEVNQ2hiMzZvbUQwcGtJRHZ0MVRCLW1IcmlYa1Vyc1RYSlVMMmlWRHNmcUliZkdFTlNn?oc=5"
+    },
+    {
+      "id": "888194de1d563df0",
+      "theme": "Macro & Wall Street",
+      "tagCls": "b-amber",
+      "title": "États-Unis : l’inflation sous-jacente PCE accélère à 3,4 % en novembre - L'Économiste Maghrébin",
+      "excerpt": "Hors alimentation et énergie, dont les prix sont particulièrement volatils, l’indice sous-jacent a augmenté de 0,2 % sur un mois et de 3,4 %.",
+      "source": "L'Économiste Maghrébin",
+      "pubDate": "Thu, 24 Dec 2026 09:45:38 GMT",
+      "pubTs": 1798105538,
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPanpGbmdfdHBHdWYzWmhnV2szX1FvZ0Z5OXQwaUhFbENzbHRyQ1JHRVdmTm1mTEdtQXliWEdSUEtuN1dTOHBueGNuVkFadkFFcGVUR2pyS0QyUkVYVzhEZGhwdG43N3lJb2xvN285LXh0Q25RWXlNSmE1SHhteHBZTE1XOGprRjRubTNSUUl5WmpYeEdwMzlJd1RHTFE2blJOeEExLURqTE5kM2FIeGlrbVNiYw?oc=5"
+    },
     {
       "id": "bfc59bc44b7b7fed",
       "theme": "IPO & IA Mondiale",
@@ -106,78 +150,29 @@
       "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPVXJSckhLWDA0YV91OWRhZTNWbFF6ZnZsMERqclVNcUd4NVVMQld5d3loUU1jbUNMS3JPT3BzY3FObWFWMzlxel9Bb25fdGZWVV9SX3V1R3hubHVXSTdIcE1kdllaN2E3UkxvblQxX2RzQkN6TmxFMTFLXzVmdTFXeEU4YUZWZ1JBNmQwb0N6ZnVqUUhYSnh3LVJSUVpjQ04xMEdGcHZZYnZtUFJEUmFBVHdWZEhTbzdsaHZMZXQwU19QVU12REdIa1A0NTJvVWxFOEhXbllmZktQU1ZXbGlwZDR0ZmJONXlnRHZhREx3?oc=5"
     },
     {
-      "id": "f03accd224605214",
-      "theme": "Macro & Wall Street",
-      "tagCls": "b-amber",
-      "title": "Inflation PCE : 3,8 % sur un an en novembre, +0,1 % sur un mois - business-times.fr",
-      "excerpt": "L'inflation aux États-Unis est restée stable au mois de novembre, atteignant 3,8 % sur un an, selon l'indice PCE publié mercredi 23 décembre…",
-      "source": "business-times.fr",
-      "pubDate": "Thu, 24 Dec 2026 05:33:00 GMT",
-      "pubTs": 1798090380,
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAwdFhraDV2VnFfZmdTbWRVQk1xcTJNS09HNTZBU1ZmLXY3ZzlpLUhXUE1Ycjk1SWFoUTYzZW9NQWxsNWY3NGwxR2l2WEZidGFXSWNHcXRQSWk3WjJ5Um5qTGhxcVMwOEM5cWUycHR5ZjJIYk0?oc=5"
-    },
-    {
       "id": "234de39187ad5c00",
       "theme": "Macro & Wall Street",
       "tagCls": "b-amber",
       "title": "Les actions indiennes en demi-teinte, les chiffres de l’inflation américaine renforçant les anticipations de hausse des taux - Zonebourse Suisse",
-      "excerpt": "Les actions indiennes ont ouvert en baisse jeudi, les derniers chiffres de l’inflation américaine renforçant les anticipations de hausse des taux de la Réserve fédérale américaine…",
+      "excerpt": "Les actions indiennes ont reculé en début de séance jeudi, les derniers chiffres de l’inflation américaine ayant renforcé les anticipations de hausse des taux de la Réserve…",
       "source": "Zonebourse Suisse",
       "pubDate": "Thu, 24 Dec 2026 04:54:18 GMT",
       "pubTs": 1798088058,
       "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNbTZDTXZMbVBPLWlTU0JjMHhfRDZBLURfM3JteWQ3OV93enNZZVFFeVlYdDYyQ2xuMTJUM3dpY3dqa2R6Z0x1QXllRmlXaTB1QW9ka3I0ODc3QVh5R0xZZDNYbFJZWnREcGFoaUo4M0dkY3pILWU0eFgwWTVVbW9GeTYzbzFVRlptWVdqZGdKYWNIeFBrbmZmQWNDRGdDN1NBZzVubV9jd0phVXBpdWZXWFE3QS1oZG1fVWMwVUllS3puc3ZXM2I5ZXdyQjZLbmZpd24xcmN5TzNDV0M3LVRsTTM5aWFDXzJaN2F1YW1ZYw?oc=5"
     },
     {
-      "id": "57afb4aae5c1d1cd",
-      "theme": "NVIDIA, Microsoft",
+      "id": "29b9675ae267b90c",
+      "theme": "NVIDIA",
       "tagCls": "b-purple",
-      "title": "Opinion: A 20 Multiple on $500 of Earnings Means “a 10,000 S&P.” Nvidia and Microsoft Would Have to Lead - TIKR.com",
-      "excerpt": "",
-      "source": "TIKR.com",
-      "pubDate": "Wed, 23 Dec 2026 18:26:46 GMT",
-      "pubTs": 1798050406,
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMnRpa2RKeUhpUThlNlA3UmlySmxzMDhBcHRJampBbXNhZGYtOEpDWklPNmxMUVl5OGR1RlpETGNWMHRJM19uSm9TaU5mTW5MQUFpMEJiVVg0ZGtuRHFQRmxaRUtHZmtSaFdnbUhkakRnUTl1cjNmWUdKUzN4X091SEdGWGp2WEM3a1RUNk5GbDZfN0MxS3BtV21XRWlzZng5NmtqQldyelNmbkljMVUwQXR4V29NZTBTRlIxMjFhVDFUbGFRNHc?oc=5"
-    },
-    {
-      "id": "30fc8f05304c61cd",
-      "theme": "IPO & IA Mondiale",
-      "tagCls": "b-purple",
-      "title": "OpenAI se prépare à son introduction en bourse au deuxième trimestre 2027 - Netpublic.fr",
-      "excerpt": "Cette année, SpaceX et Anthropic ont réalisé les deux plus grandes introductions en bourse de tous les temps, contredisant ainsi les sceptiques qui se demandaient s’il y aurait une…",
-      "source": "Netpublic.fr",
-      "pubDate": "Tue, 22 Dec 2026 15:30:00 GMT",
-      "pubTs": 1797953400,
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVXp5SGl3dVFEYkZjdXRmYjFTeUVGbWRURkVGbTJ5TlRwbkZhbmVYZFNIVTNRbnhYWDB4UVNDeDZvRlBjVmhQcUxWLWpVOTRBclI1YzZHRDRqbE9fN0RkNVMxUHFuMzdrWWREQmZwQUVra2xyMzlqaVBPelVDeXJCdmYxaWhRTXF3bzdILUYxUFZObkw2ZHZMVUJjdkowaTJ2U1RsamNGRWN6eFlCYXBKMTVNNzVuZzNR?oc=5"
-    },
-    {
-      "id": "08e23cf1e92e3e1e",
-      "theme": "IPO & IA Mondiale",
-      "tagCls": "b-purple",
-      "title": "Compte épargne bourse Trump : SpaceX et Elon Musk offrent deux actions (304 $) à 9,2 millions d’enfants américains - FranceTransactions.com",
-      "excerpt": "SpaceX avait annoncé en novembre qu’elle donnerait une action pour chaque compte, et que son patron Elon Musk en donnerait également une.",
-      "source": "FranceTransactions.com",
-      "pubDate": "Tue, 22 Dec 2026 14:10:25 GMT",
-      "pubTs": 1797948625,
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYXFydFR4ME1LYWlzUkxjcjlSQ0RaUnd4ZGZPZDZWODVlc0Fhd1dCSXVEU2VMRndzLVQ3OS1qc3JvQ1JyVGNoa0Y5ZTh6My1zTVBheVBqLUZsU2duQ1dqcFVqMmEtV0VpLUZYRFF6OXNUYmZzUVdkbmI4NVBUZEZKYjhqNjd0ZE1xVjZ6TjdFSmlVRmN4WlU4cW1jZE82cm4xYVQ4eGtUY1g?oc=5"
-    },
-    {
-      "id": "96d21c2a2393c5b9",
-      "theme": "IPO & IA Mondiale",
-      "tagCls": "b-purple",
-      "title": "Anthropic entre au Nasdaq-100 un mois après son introduction en Bourse - Idéal Investisseur",
-      "excerpt": "Le développeur de Claude rejoint le Nasdaq-100 ce lundi 21 décembre, à peine plus d'un mois après son introduction en Bourse de 93,5 milliards de dollars. Le groupe bénéficie d'une…",
-      "source": "Idéal Investisseur",
-      "pubDate": "Mon, 21 Dec 2026 14:30:00 GMT",
-      "pubTs": 1797863400,
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSS1tWUlmb2NDZkdxVmVRMDVjdXRWVlVxWndNOFBoQU1XOVVCOHB6QVRVeWQzUnpfLWNJRF94dFMzZmY1WXpzeGNnbk42SlNsbXVTUGJvTXd6a3UxdXJtZmwwbWxLcm5EUDd6MUlZcmFyOWNaOVl6SmdFNkhBeEhlRVJiX2Nyam82enpFaEJCUkhLYmExUmI5cm1TMloxRlZBREdlcVp4eWEtNFFBcFBORzZ1U1ZTZkU5Zlo2ZXo1VmRFeERfVTBOV1JB?oc=5"
+      "title": "Wall Street termine en hausse grâce à Nvidia, mais les échanges restent instables, les chiffres de l'inflation incitant à la prudence - TradingView",
+      "excerpt": "par Saeed Azhar, Purvi Agarwal et Anjana Jayakrishnan Nair Les principaux indices de Wall Street ont terminé en hausse mercredi, portés par les gains des fabricants de puces…",
+      "source": "TradingView",
+      "pubDate": "Wed, 23 Dec 2026 21:30:40 GMT",
+      "pubTs": 1798061440,
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0wbUk0bF9WRDBKX0dpMzlHTFBFNzV2T0Q1QWRWRVhtSlpvcVcyWWtnVUV2OHlmVnlVTENNQ3hYZ1ZQNzRXZkVUb1owYUhnVzlsOFhlM3ZfcEg3OGUxVDRVMmRrMmk2ZjhGWGtiZlZMYmN1U2lhMUQw?oc=5"
     }
   ],
   "notifiedIds": [
-    "6a539c74d01f4b50",
-    "8428437916c1017f",
-    "4247b91d7a6c8150",
-    "move_drop_NASDAQ:MSTR_20261216",
-    "ed03768c05a0bf7e",
     "fe3d42e5365c002c",
     "56e207690979a66f",
     "e0bf4df0a2aaf724",
@@ -322,6 +317,11 @@
     "f03accd224605214",
     "234de39187ad5c00",
     "57afb4aae5c1d1cd",
-    "96d21c2a2393c5b9"
+    "96d21c2a2393c5b9",
+    "eba73b74f81e9952",
+    "3b811c1fc05fefb0",
+    "f8f62cce99a73826",
+    "888194de1d563df0",
+    "29b9675ae267b90c"
   ]
 }
