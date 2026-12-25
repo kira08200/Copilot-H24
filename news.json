@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T20:50:47Z",
+  "updatedAt": "2026-12-25T00:54:42Z",
   "upcomingEarnings": [
     {
       "id": "earn_NYSE:BLK_20270121",
@@ -94,7 +94,7 @@
   ],
   "majorMoves": [
     {
-      "id": "move_jump_NASDAQ:MSTR_20261224",
+      "id": "move_jump_NASDAQ:MSTR_20261225",
       "tv": "NASDAQ:MSTR",
       "name": "Strategy A",
       "weight": "2,0 %",
@@ -106,15 +106,37 @@
   ],
   "items": [
     {
-      "id": "9a8914490bf87d7a",
+      "id": "599b2823fb3286d8",
       "theme": "Macro & Wall Street",
       "tagCls": "b-amber",
-      "title": "USA: Wall Street poursuit son rebond à l'issue d'une séance écourtée - ABC Bourse",
-      "excerpt": ". PARIS --La Bourse de New York a terminé en hausse jeudi à l'issue d'une séance écourtée, restant sur une dynamique positive après la prolongation de l'accord commercial entre les…",
-      "source": "ABC Bourse",
-      "pubDate": "Thu, 24 Dec 2026 18:05:20 GMT",
-      "pubTs": 1798135520,
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTUpIYmlNTDkxTXRQZEtRWVZuVi1EcEhYVnlTNEtxTXRreE9ONjQwUE9ETGF3ekpRclE1dUNpenNySlBWUnI3djRyYWVpR29qRUFlN2ZLVF9iTE51dEpXWHQwaFdWbFBkZjBRVHNHVFhnaVNmM3FhSG1UM0FHeWY2NEdpQUZUbVBKNWFNUVVHS01TQ2p1X1VQekk3cmYyYXJ5TmhWdlhaVHFnT1cz?oc=5"
+      "title": "Wall Street ouvre en hausse avant Noël - Bourse Direct",
+      "excerpt": "La Bourse de New York a ouvert en petite hausse jeudi, à l'entame d'une séance écourtée à la veille de Noël, les investisseurs saluant la prolongation de la trêve commerciale entre…",
+      "source": "Bourse Direct",
+      "pubDate": "Thu, 24 Dec 2026 21:39:00 GMT",
+      "pubTs": 1798148340,
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUmdxSkVMeGRTRHk5OTdzOTVjcURTd0Q4MDlOcVpQaEtRWUVDTlRaZkFuZEdPOEx1Nng2TlRUOVBYdFcwb3QtU3BtNTVldEZfSU9jSHpDbGV0c1pudjc5empEXzFnSjU1bjdpRVlmT21EMndMSmJLNWhtc0NWUlBGQmV5R3puRGFSbzNOM2kzdTJzNVJ2M1BfRERmd0ZJZVZfOWFuTlhTUDYyUnZlaVdHS0FfNU1kcGRjV2JSemVRZmd1dlZFVm5BRV9VN0ZmdGpwa3FvWWUtSnZvSUhH?oc=5"
+    },
+    {
+      "id": "98f072f1218d9f53",
+      "theme": "NVIDIA",
+      "tagCls": "b-purple",
+      "title": "Nvidia Can “Do 20 Bucks a Share in Earnings in 2028” Without China, per Brad Gerstner. Time to Buy? - TIKR.com",
+      "excerpt": "Key TakeawaysAltimeter Capital CEO Brad Gerstner says Nvidia can earn $20 a share in 2028 with every China chip sale taken out of the numbers. Nvidia already guides without China…",
+      "source": "TIKR.com",
+      "pubDate": "Thu, 24 Dec 2026 18:31:11 GMT",
+      "pubTs": 1798137071,
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaWpuWlhFa1Z4alhXaVJ1UWUtZ1dxWmQ0QlF3SzVJTnVNVl9RSHRJTVMtbG1Qa2swZEIzRmxmVlVRM1h5cHVONXZqdTNLZTM1M2xINlJtMENRRnVVQVZqdE1tamQ1Sm5WQkh3NGdUdFFtRXB2MEZ5cXRSZHZJRjNfRXBRMEN3UTBTcHBXYjBlN2FaWlo0a2dGQjdTRWZTZ1dNQU1KdjdTNW94MnhyM1RnM0lVSzlfcExrNE5WSnZudTVKZw?oc=5"
+    },
+    {
+      "id": "3e459d192c84077f",
+      "theme": "AMD",
+      "tagCls": "b-purple",
+      "title": "AMD FX : quinze ans après Bulldozer, des optimisations boostent les performances jusqu’à 6,5 fois - GinjFo",
+      "excerpt": "AMD Bulldozer, Piledriver et Excavator profitent de nouvelles optimisations GCC. Sur le FX-8370E, un test affiche un gain de 6,5 fois.",
+      "source": "GinjFo",
+      "pubDate": "Thu, 24 Dec 2026 17:05:11 GMT",
+      "pubTs": 1798131911,
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPelRsR2g2d1otcGU4UU9MdWhUMTczSVlqYTR3M3ZGX29DZXZQQ0RsSHN5UWJaRzdja2xSdEJZOVVtVVNNTlZFUGl2cFpyMW8xU0ZKMlNxRS0yV1pCcUJnUWdqQ0gzOXFHZHJHVkhESXRTbjF2QUE1Rl80UFp5WFZONGJmS21sUm9BM0ZLRDU3emlPVDEyZUQ5eF9uRmt5Z0VvZ1dhUzhTbmxCMDBLZG9ELXdoemptenFZa2c?oc=5"
     },
     {
       "id": "4876c77d78efa162",
@@ -128,15 +150,15 @@
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPV3VacXpRZVl1a18xN1hPMWg0TWw5cEU3bWxqN3RDWk5SaHBVWFVxUVJIYmhmUkZPd21aWF9qT1NjQ0xsNGhHZXNrOWlDNnItdmVkS0VpemVKeV8zdHlhMGpZaV80c1VJX3hYX0xwM0pydXIyM0kyMWFEY1ZiTDNxTnVRSFlFSVhtWDZ2aFZ4VlNsZy0yb2tCelhfSDJWcjNJUHc5Z2N3Mmw5OEpuY3JpbEpoVFI4dTlva3hqUDYtdUhzSGdB?oc=5"
     },
     {
-      "id": "b415a9b8edd781cc",
-      "theme": "Macro & Wall Street",
-      "tagCls": "b-amber",
-      "title": "L'indice des prix PCE conforte la perspective d'une hausse de taux - Bourse Direct",
-      "excerpt": "Traditionnellement surveillé de près par la Réserve fédérale pour l'élaboration de sa politique monétaire, l'indice des prix PCE tend à conforter la perspective d'une nouvelle…",
-      "source": "Bourse Direct",
-      "pubDate": "Thu, 24 Dec 2026 16:17:00 GMT",
-      "pubTs": 1798129020,
-      "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQRmlpOGdtOVdUR3MyaEs4YkRBX0tFckkwcGtfNDJYWVE5MGdsX2c4QW9XbHNXUXF1MEQwbmdqa3NCYkhOOGZkR1ZjQUFjLWRFYk9vTjFLTVhkZnpma3FZS2RKaDM5VDJiZGhibGE3Sk51cjdOclgyWkVQS2JCOHBKd05mM3c4ZGVKaDR2T1NWbElLQktKNkxPelZVeW9pX1FkVF9Nd1hKTEc3dU5RZTZmbFd1alE5TV8wb0VhbDh0MG4ySTljY3VuMmxmNGVnSXFfNXk2YWhNeklSTENObklsZFQtVko0LU9LOWkzay16TDh6SjEzZFYtM004R01ZT0VtWnFnOTloeUVTSW1jTEI5aHlqR2d6TlB3S0ZTZGkzMXIxRGpmbXc?oc=5"
+      "id": "2ce5d1f991eb2df4",
+      "theme": "IPO & IA Mondiale",
+      "tagCls": "b-purple",
+      "title": "L'action Shein en baisse de 27 % depuis son introduction en Bourse en septembre - FashionUnited",
+      "excerpt": "",
+      "source": "FashionUnited",
+      "pubDate": "Thu, 24 Dec 2026 15:06:21 GMT",
+      "pubTs": 1798124781,
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOS3YzbVNmaVhwUG9hZVVvTGV3TldhRmUybTdKNFYwSmdzYktHbFR2YVktRlQzcktrMUdZSVVRb0x6UVpYYV9saXVyTFRuaGhlR1JVWEc4TTlwRVZOd1lnRDNsaXhOVDJocWVlZTRUUDNPdERPY085NHBILW1sNm4xWExBdFpSVDBocjY2V1lGbWdOalVIVDZWbUdsaUp1QmgzSEF2MzFjZmNHSUQ0Q3VxY1dJTTF4ODlZdlViMUxmVElCVnZEVl9ZWi1wejg0dFU?oc=5"
     },
     {
       "id": "7a6a9d4138c0591d",
@@ -150,17 +172,6 @@
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOakNGbG5TQ3BhcXpFME0zYlgxTHg2czVBOGR2bTloNk5hMkpPM3ZyekJoUmgzYzQ4QjNScXNPQUVJdHNnSnEwUlRaZ2lMVnFYVkNzZFV0VzBSQjFoVlFkMHdQUmsyQnpaTE53OXlDSW95bkZKaG9ZdjRfSDJualROMktDcHV4RjJJZE9sX3RWcGpaNV9waUZFLVNpckI0eU5tTm9QUEZnVTZUX0hzOFVxcjdReFpoLVJTNkZONDVraWE?oc=5"
     },
     {
-      "id": "e3be9583c91ca6a5",
-      "theme": "IPO & IA Mondiale",
-      "tagCls": "b-purple",
-      "title": "Quest Global dépose une demande d’introduction en Bourse en Inde pouvant atteindre 1,2 milliard de dollars (XX,XX milliard d'euros) - TradingView",
-      "excerpt": "par Prerna Bedi et Sai Ishwarbharath B La société de services d’ingénierie Quest Global, soutenue par Carlyle, a déposé une demande d’introduction en Bourse pouvant atteindre 107,66…",
-      "source": "TradingView",
-      "pubDate": "Thu, 24 Dec 2026 14:57:14 GMT",
-      "pubTs": 1798124234,
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE54SGd5NS1SWmZsRUlSZFBvUXByaWs1RVlBUTdoNjQycHlUeC0td0c3cG0yVVN2SjB6aG1wUDRKWEFzU2NkcVMwRjU5MkY2YXVoNEttcFVrd1BsbGdCczJTT3JWUzJWbS0wa1FVLXJBQzNFSjcxRFNF?oc=5"
-    },
-    {
       "id": "bfc59bc44b7b7fed",
       "theme": "IPO & IA Mondiale",
       "tagCls": "b-purple",
@@ -170,25 +181,9 @@
       "pubDate": "Thu, 24 Dec 2026 07:39:25 GMT",
       "pubTs": 1798097965,
       "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPVXJSckhLWDA0YV91OWRhZTNWbFF6ZnZsMERqclVNcUd4NVVMQld5d3loUU1jbUNMS3JPT3BzY3FObWFWMzlxel9Bb25fdGZWVV9SX3V1R3hubHVXSTdIcE1kdllaN2E3UkxvblQxX2RzQkN6TmxFMTFLXzVmdTFXeEU4YUZWZ1JBNmQwb0N6ZnVqUUhYSnh3LVJSUVpjQ04xMEdGcHZZYnZtUFJEUmFBVHdWZEhTbzdsaHZMZXQwU19QVU12REdIa1A0NTJvVWxFOEhXbllmZktQU1ZXbGlwZDR0ZmJONXlnRHZhREx3?oc=5"
-    },
-    {
-      "id": "29b9675ae267b90c",
-      "theme": "NVIDIA",
-      "tagCls": "b-purple",
-      "title": "Wall Street termine en hausse grâce à Nvidia, mais les échanges restent instables, les chiffres de l'inflation incitant à la prudence - TradingView",
-      "excerpt": "par Saeed Azhar, Purvi Agarwal et Anjana Jayakrishnan Nair Les principaux indices de Wall Street ont terminé en hausse mercredi, portés par les gains des fabricants de puces…",
-      "source": "TradingView",
-      "pubDate": "Wed, 23 Dec 2026 21:30:40 GMT",
-      "pubTs": 1798061440,
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0wbUk0bF9WRDBKX0dpMzlHTFBFNzV2T0Q1QWRWRVhtSlpvcVcyWWtnVUV2OHlmVnlVTENNQ3hYZ1ZQNzRXZkVUb1owYUhnVzlsOFhlM3ZfcEg3OGUxVDRVMmRrMmk2ZjhGWGtiZlZMYmN1U2lhMUQw?oc=5"
     }
   ],
   "notifiedIds": [
-    "move_jump_NASDAQ:AMD_20261216",
-    "move_jump_NASDAQ:QCOM_20261216",
-    "35e547108f5ae39a",
-    "c3a336e3632d8d56",
-    "349b5f6249853258",
     "4e9058d2eae1581c",
     "23ef334cc4b1fcc7",
     "007c8dee8b185879",
@@ -333,6 +328,11 @@
     "4876c77d78efa162",
     "b415a9b8edd781cc",
     "7a6a9d4138c0591d",
-    "e3be9583c91ca6a5"
+    "e3be9583c91ca6a5",
+    "move_jump_NASDAQ:MSTR_20261225",
+    "599b2823fb3286d8",
+    "98f072f1218d9f53",
+    "3e459d192c84077f",
+    "2ce5d1f991eb2df4"
   ]
 }
