@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T05:39:18Z",
+  "updatedAt": "2026-12-26T11:55:33Z",
   "upcomingEarnings": [
     {
       "id": "earn_NYSE:BLK_20270121",
@@ -106,26 +106,37 @@
   ],
   "items": [
     {
-      "id": "6904cbc0c90182bb",
-      "theme": "NVIDIA",
-      "tagCls": "b-amber",
-      "title": "SpaceX achèterait pour 250 milliards de puces Nvidia en 2027, selon une indiscrétion - Pasquale Pillitteri",
-      "excerpt": "NVIDIA Corporation est le n° 1 mondial de la conception, du développement et de la commercialisation de processeurs graphiques programmables. Le groupe développe parallèlement des…",
-      "source": "Pasquale Pillitteri",
-      "pubDate": "Fri, 25 Dec 2026 18:48:22 GMT",
-      "pubTs": 1798224502,
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdG5FUUFla2ZBc0pZTm1qa0F5dDBqbGRQLWZWZUtuYUdvM01USVNsYjJrR1pmNmV5U1B2MFdrVjFsR0lUWVVYR3RuZDNhVGxQRDA5OHJwOElSRDFVclFnVlltZlhtN2ZuOWxJMkFWcmJOWF84bVFvcHl1TWFYakpEMk1CZmZienpZUDJ4ZnhLMEJRV2ktODYxeDRIYw?oc=5"
+      "id": "4e9792671ab36857",
+      "theme": "Microsoft",
+      "tagCls": "b-blue",
+      "title": "Microsoft : l'IA rend les cyberattaques à grande échelle moins coûteuses et abaisse le seuil d'accès pour les pirates informatiques - Business AM",
+      "excerpt": "Principaux renseignements Microsoft a récemment décrit une opération dans le cadre de laquelle des agents d’IA ont été déployés sur 25 sites web d’institutions financières à travers…",
+      "source": "Business AM",
+      "pubDate": "Sat, 26 Dec 2026 08:02:00 GMT",
+      "pubTs": 1798272120,
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNcTdnblk0WWhDemxQWFlfcElOUGhFbEZreG9EQVNFajJFbFNFdVotQmRGQWdqMk1FazJGOVBPX2YwSWx1bHhFT3pmQTYtZUJNRXBQQ3AycHBQZklmNFc0UlFTRHhhTUxfdV91ekZRdUxqQm5fQnItWllxTEx2MFE0X2RJdVF3UW4xM0hRTDVTMW1TRlJRcW81QXhtaHV3ZzV5aDdqc0Vaa1pTSDM1dEFfN0lxb0RHbEc1RTdqU3VwUUJsQnJhcUx3Q3FKRzQ3U3BydGhXeW0yTEhiQl9JcGZKSk5UUXNpQVdy?oc=5"
     },
     {
-      "id": "03336f4c07095642",
+      "id": "2522478c5962c83a",
+      "theme": "NVIDIA",
+      "tagCls": "b-purple",
+      "title": "Wall Street prévoit que Nvidia pourrait atteindre une capitalisation boursière de 8 400 milliards de dollars. - Vietnam.vn",
+      "excerpt": "par Saeed Azhar, Purvi Agarwal et Anjana Jayakrishnan Nair Les principaux indices de Wall Street ont terminé en hausse mercredi, portés par les gains des fabricants de puces…",
+      "source": "Vietnam.vn",
+      "pubDate": "Sat, 26 Dec 2026 05:14:01 GMT",
+      "pubTs": 1798262041,
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNb09EekZWTjhZWHBoeV9rME9UU0NGOU1MaEFYMVBWcndLX2l0WkFVRkQ3bE9tM0NOZF9wbTNpOWtDVENlRFU5ZUYzNG5hdlBuNnhrUV85bzVwNjQxcm54dG1WeWdNQ3Yxb3BadFhYVHdtY09DQ29fTDBhc1lUNklabU5HUmRMXzg?oc=5"
+    },
+    {
+      "id": "2f028d4e8d8a854e",
       "theme": "IPO & IA Mondiale",
       "tagCls": "b-purple",
-      "title": "IPO de Watec: les particuliers rivalisent avec les institutionnels - LesEco.ma",
-      "excerpt": "",
-      "source": "LesEco.ma",
-      "pubDate": "Fri, 25 Dec 2026 15:45:48 GMT",
-      "pubTs": 1798213548,
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRG1OSVFoZU1McC1UWk9jTmtkQzVRMzlnMXVjWGxvN0hrRjExYm5IUmNPcjhqUXQ5eC1VeFpQNlpZWW1sM016Z1c5NU9MVnY4NlVHSnZMWXNaTV9FQ3U5TXh3aXZ5NUZiM3BhNWFaSGlVVGFaM0RNVTdlU3NaUHhkaW5JN1RlMk82b0xyZHFhX2I5eHNoV3Fib0ZzUnU0QQ?oc=5"
+      "title": "Comment l’Europe a accueilli plus d’IPO que Wall Street en 2026... pour 16 fois moins d’argent - L'Echo",
+      "excerpt": "Passées à côté de la grande fête boursière de l’intelligence artificielle, les places européennes ont connu l’une de leurs années les plus maigres depuis la crise financière.",
+      "source": "L'Echo",
+      "pubDate": "Sat, 26 Dec 2026 04:05:21 GMT",
+      "pubTs": 1798257921,
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPenNEZlcybGFSWlB4N2d0ejRiQWFIdi0tb3VDeE5mbng2eU4yOUVrMVRWUldsTkFZNS05MVJVRDNMNWE5anhVRFdtYTM5NWlRbjdQV3VYUjB5SFltVEFlSExxZkZyWGpzN0lzUGZKZjVQQUFlLWNGZjRNcTBaNTBUVXhaLUVhMkl1bjBWU2tqUDIwSDItYW85amR6Q1U3a19wSGcwN2ViWVJmYXIweXA0bzZNcnJiVXZOeTN4aFNlMGFmcDE4bkVyY1gxdkRCaHlrWXcyMHFSaGl5dHVveU00?oc=5"
     },
     {
       "id": "9f33d1e67e0b70f8",
@@ -137,6 +148,17 @@
       "pubDate": "Fri, 25 Dec 2026 12:53:00 GMT",
       "pubTs": 1798203180,
       "link": "https://www.cnews.fr/monde/2026-12-25/intelligence-artificielle-des-agents-autonomes-echappent-au-controle-danthropic"
+    },
+    {
+      "id": "2ce5d1f991eb2df4",
+      "theme": "IPO & IA Mondiale",
+      "tagCls": "b-purple",
+      "title": "L'action Shein en baisse de 27 % depuis son introduction en Bourse en septembre - FashionUnited",
+      "excerpt": "",
+      "source": "FashionUnited",
+      "pubDate": "Fri, 25 Dec 2026 01:46:21 GMT",
+      "pubTs": 1798163181,
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOS3YzbVNmaVhwUG9hZVVvTGV3TldhRmUybTdKNFYwSmdzYktHbFR2YVktRlQzcktrMUdZSVVRb0x6UVpYYV9saXVyTFRuaGhlR1JVWEc4TTlwRVZOd1lnRDNsaXhOVDJocWVlZTRUUDNPdERPY085NHBILW1sNm4xWExBdFpSVDBocjY2V1lGbWdOalVIVDZWbUdsaUp1QmgzSEF2MzFjZmNHSUQ0Q3VxY1dJTTF4ODlZdlViMUxmVElCVnZEVl9ZWi1wejg0dFU?oc=5"
     },
     {
       "id": "3e459d192c84077f",
@@ -154,39 +176,14 @@
       "theme": "Macro & Wall Street",
       "tagCls": "b-amber",
       "title": "Inflation PCE : 3,8 % sur un an en novembre, +0,1 % sur un mois - business-times.fr",
-      "excerpt": "L'inflation aux États-Unis est restée stable au mois de novembre, atteignant 3,8 % sur un an, selon l'indice PCE publié mercredi 23 décembre…",
+      "excerpt": "Les prix à la consommation aux États-Unis ont progressé plus que prévu sur un an en novembre , montrent les données publiées mercredi par le département du Commerce. L'indice des…",
       "source": "business-times.fr",
       "pubDate": "Thu, 24 Dec 2026 05:33:00 GMT",
       "pubTs": 1798090380,
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAwdFhraDV2VnFfZmdTbWRVQk1xcTJNS09HNTZBU1ZmLXY3ZzlpLUhXUE1Ycjk1SWFoUTYzZW9NQWxsNWY3NGwxR2l2WEZidGFXSWNHcXRQSWk3WjJ5Um5qTGhxcVMwOEM5cWUycHR5ZjJIYk0?oc=5"
-    },
-    {
-      "id": "b415a9b8edd781cc",
-      "theme": "Macro & Wall Street",
-      "tagCls": "b-amber",
-      "title": "L'indice des prix PCE conforte la perspective d'une hausse de taux - Bourse Direct",
-      "excerpt": "Traditionnellement surveillé de près par la Réserve fédérale pour l'élaboration de sa politique monétaire, l'indice des prix PCE tend à conforter la perspective d'une nouvelle…",
-      "source": "Bourse Direct",
-      "pubDate": "Wed, 23 Dec 2026 15:43:00 GMT",
-      "pubTs": 1798040580,
-      "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQRmlpOGdtOVdUR3MyaEs4YkRBX0tFckkwcGtfNDJYWVE5MGdsX2c4QW9XbHNXUXF1MEQwbmdqa3NCYkhOOGZkR1ZjQUFjLWRFYk9vTjFLTVhkZnpma3FZS2RKaDM5VDJiZGhibGE3Sk51cjdOclgyWkVQS2JCOHBKd05mM3c4ZGVKaDR2T1NWbElLQktKNkxPelZVeW9pX1FkVF9Nd1hKTEc3dU5RZTZmbFd1alE5TV8wb0VhbDh0MG4ySTljY3VuMmxmNGVnSXFfNXk2YWhNeklSTENObklsZFQtVko0LU9LOWkzay16TDh6SjEzZFYtM004R01ZT0VtWnFnOTloeUVTSW1jTEI5aHlqR2d6TlB3S0ZTZGkzMXIxRGpmbXc?oc=5"
-    },
-    {
-      "id": "62d72917c42a8a5e",
-      "theme": "Microsoft",
-      "tagCls": "b-blue",
-      "title": "Na-Young Choi (Microsoft France): « L'enjeu maintenant, c'est de faire rentrer l'IA dans les processus métiers » - Le Monde Informatique",
-      "excerpt": "L'IA générative a beau avoir fait son entrée dans les entreprises, son intégration dans les opérations quotidiennes reste encore limitée. Le passage de l'expérimentation à des…",
-      "source": "Le Monde Informatique",
-      "pubDate": "Wed, 23 Dec 2026 08:00:00 GMT",
-      "pubTs": 1798012800,
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOejRoQll5bzJYRDZnbjA2MC1qb21ucDhacUNKcDNLVXpyNktKY1gxa2p1WXIxX2lheFUtaXJENnN6WXdDekZEZk9JOE5sczN5Mng1UEp1WmIzdmdIaXc1YTZPMmQ2b2JiWFR1RE45VFA0aDFrM2p3Mm9zRktRaWczdEtaLXNiZDVnTlU1cU9YZjlXSk5UdlVUSG1GOHpiOXF0TGVmQzhDQ1I4NmREaUNBVDJuam54cm5zVVBiSUVRZi1VenpodktYQUZrM2ZNZw?oc=5"
     }
   ],
   "notifiedIds": [
-    "4b6f24d7068cfb41",
-    "2c046d9e481efcd4",
-    "43f83e826cfad3f1",
     "f6bb266c178b1e36",
     "bac1643bcded093e",
     "move_jump_NASDAQ:NVDA_20261217",
@@ -333,6 +330,9 @@
     "6904cbc0c90182bb",
     "03336f4c07095642",
     "move_jump_NASDAQ:MSTR_20261226",
-    "9f33d1e67e0b70f8"
+    "9f33d1e67e0b70f8",
+    "4e9792671ab36857",
+    "2522478c5962c83a",
+    "2f028d4e8d8a854e"
   ]
 }
