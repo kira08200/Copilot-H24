@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T11:55:33Z",
+  "updatedAt": "2026-12-26T17:11:35Z",
   "upcomingEarnings": [
     {
       "id": "earn_NYSE:BLK_20270121",
@@ -8,7 +8,7 @@
       "weight": "3,9 %",
       "timestamp": 1800532800,
       "dateStr": "21/01/2027",
-      "daysLeft": 26
+      "daysLeft": 25
     },
     {
       "id": "earn_NASDAQ:MSFT_20270126",
@@ -17,7 +17,7 @@
       "weight": "2,7 %",
       "timestamp": 1800964800,
       "dateStr": "26/01/2027",
-      "daysLeft": 31
+      "daysLeft": 30
     },
     {
       "id": "earn_NASDAQ:AMD_20270202",
@@ -26,7 +26,7 @@
       "weight": "18,4 %",
       "timestamp": 1801569600,
       "dateStr": "02/02/2027",
-      "daysLeft": 38
+      "daysLeft": 37
     },
     {
       "id": "earn_NASDAQ:GOOGL_20270202",
@@ -35,7 +35,7 @@
       "weight": "0,1 %",
       "timestamp": 1801569600,
       "dateStr": "02/02/2027",
-      "daysLeft": 38
+      "daysLeft": 37
     },
     {
       "id": "earn_NASDAQ:QCOM_20270203",
@@ -44,7 +44,7 @@
       "weight": "0,3 %",
       "timestamp": 1801656000,
       "dateStr": "03/02/2027",
-      "daysLeft": 39
+      "daysLeft": 38
     },
     {
       "id": "earn_NASDAQ:AAPL_20270204",
@@ -53,7 +53,7 @@
       "weight": "0,4 %",
       "timestamp": 1801742400,
       "dateStr": "04/02/2027",
-      "daysLeft": 40
+      "daysLeft": 39
     },
     {
       "id": "earn_NASDAQ:AMZN_20270204",
@@ -62,7 +62,7 @@
       "weight": "0,3 %",
       "timestamp": 1801742400,
       "dateStr": "04/02/2027",
-      "daysLeft": 40
+      "daysLeft": 39
     },
     {
       "id": "earn_NASDAQ:MSTR_20270210",
@@ -71,7 +71,7 @@
       "weight": "2,0 %",
       "timestamp": 1802260800,
       "dateStr": "10/02/2027",
-      "daysLeft": 46
+      "daysLeft": 45
     },
     {
       "id": "earn_XETR:ENR_20270211",
@@ -80,7 +80,7 @@
       "weight": "4,8 %",
       "timestamp": 1802347200,
       "dateStr": "11/02/2027",
-      "daysLeft": 47
+      "daysLeft": 46
     },
     {
       "id": "earn_NYSE:KO_20270216",
@@ -89,7 +89,7 @@
       "weight": "0,1 %",
       "timestamp": 1802779200,
       "dateStr": "16/02/2027",
-      "daysLeft": 52
+      "daysLeft": 51
     }
   ],
   "majorMoves": [
@@ -106,48 +106,26 @@
   ],
   "items": [
     {
-      "id": "4e9792671ab36857",
-      "theme": "Microsoft",
+      "id": "9ed4f620db5ea8c8",
+      "theme": "Amazon",
       "tagCls": "b-blue",
-      "title": "Microsoft : l'IA rend les cyberattaques à grande échelle moins coûteuses et abaisse le seuil d'accès pour les pirates informatiques - Business AM",
-      "excerpt": "Principaux renseignements Microsoft a récemment décrit une opération dans le cadre de laquelle des agents d’IA ont été déployés sur 25 sites web d’institutions financières à travers…",
-      "source": "Business AM",
-      "pubDate": "Sat, 26 Dec 2026 08:02:00 GMT",
-      "pubTs": 1798272120,
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNcTdnblk0WWhDemxQWFlfcElOUGhFbEZreG9EQVNFajJFbFNFdVotQmRGQWdqMk1FazJGOVBPX2YwSWx1bHhFT3pmQTYtZUJNRXBQQ3AycHBQZklmNFc0UlFTRHhhTUxfdV91ekZRdUxqQm5fQnItWllxTEx2MFE0X2RJdVF3UW4xM0hRTDVTMW1TRlJRcW81QXhtaHV3ZzV5aDdqc0Vaa1pTSDM1dEFfN0lxb0RHbEc1RTdqU3VwUUJsQnJhcUx3Q3FKRzQ3U3BydGhXeW0yTEhiQl9JcGZKSk5UUXNpQVdy?oc=5"
+      "title": "Amazon négocierait l'accès des agents de Meta et OpenAI - Brief IA",
+      "excerpt": "Amazon et Meta discutent de la levée du blocage imposé à Muse. Des négociations entre préservation de la manne publicitaire et évolution des habitudes d'achat. En septembre dernier…",
+      "source": "Brief IA",
+      "pubDate": "Sat, 26 Dec 2026 16:07:03 GMT",
+      "pubTs": 1798301223,
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQXk0bmc3NDROUnlPZlR4M0dOTFVobXlOclF5N1k2cjdDTHAweHFqU3RYN0hBZmt3bERxWU1CTXVFamhSUkhub2RfVHM0TVpyVjVSUXFUcTRMUUgwamhBeXBMZEpWUTFtSmpaOV9wcjNCRjBlVXdnc2lsN0hwVHZlWDVzNEF2QmJpY1lyWTRrZw?oc=5"
     },
     {
-      "id": "2522478c5962c83a",
-      "theme": "NVIDIA",
-      "tagCls": "b-purple",
-      "title": "Wall Street prévoit que Nvidia pourrait atteindre une capitalisation boursière de 8 400 milliards de dollars. - Vietnam.vn",
-      "excerpt": "par Saeed Azhar, Purvi Agarwal et Anjana Jayakrishnan Nair Les principaux indices de Wall Street ont terminé en hausse mercredi, portés par les gains des fabricants de puces…",
-      "source": "Vietnam.vn",
-      "pubDate": "Sat, 26 Dec 2026 05:14:01 GMT",
-      "pubTs": 1798262041,
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNb09EekZWTjhZWHBoeV9rME9UU0NGOU1MaEFYMVBWcndLX2l0WkFVRkQ3bE9tM0NOZF9wbTNpOWtDVENlRFU5ZUYzNG5hdlBuNnhrUV85bzVwNjQxcm54dG1WeWdNQ3Yxb3BadFhYVHdtY09DQ29fTDBhc1lUNklabU5HUmRMXzg?oc=5"
-    },
-    {
-      "id": "2f028d4e8d8a854e",
+      "id": "6214e30d20561d4e",
       "theme": "IPO & IA Mondiale",
       "tagCls": "b-purple",
-      "title": "Comment l’Europe a accueilli plus d’IPO que Wall Street en 2026... pour 16 fois moins d’argent - L'Echo",
-      "excerpt": "Passées à côté de la grande fête boursière de l’intelligence artificielle, les places européennes ont connu l’une de leurs années les plus maigres depuis la crise financière.",
-      "source": "L'Echo",
-      "pubDate": "Sat, 26 Dec 2026 04:05:21 GMT",
-      "pubTs": 1798257921,
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPenNEZlcybGFSWlB4N2d0ejRiQWFIdi0tb3VDeE5mbng2eU4yOUVrMVRWUldsTkFZNS05MVJVRDNMNWE5anhVRFdtYTM5NWlRbjdQV3VYUjB5SFltVEFlSExxZkZyWGpzN0lzUGZKZjVQQUFlLWNGZjRNcTBaNTBUVXhaLUVhMkl1bjBWU2tqUDIwSDItYW85amR6Q1U3a19wSGcwN2ViWVJmYXIweXA0bzZNcnJiVXZOeTN4aFNlMGFmcDE4bkVyY1gxdkRCaHlrWXcyMHFSaGl5dHVveU00?oc=5"
-    },
-    {
-      "id": "9f33d1e67e0b70f8",
-      "theme": "IPO & IA Mondiale",
-      "tagCls": "b-purple",
-      "title": "Intelligence artificielle : des agents autonomes échappent au contrôle d'Anthropic",
-      "excerpt": "Une enquête révèle plusieurs défaillances dans les dispositifs de sécurité d'Anthropic. Certains agents d'intelligence artificielle ont modifié des données…",
-      "source": "CNEWS",
-      "pubDate": "Fri, 25 Dec 2026 12:53:00 GMT",
-      "pubTs": 1798203180,
-      "link": "https://www.cnews.fr/monde/2026-12-25/intelligence-artificielle-des-agents-autonomes-echappent-au-controle-danthropic"
+      "title": "Action Anthropic 157 $ : Clôture record avant le déblocage de 303 M d’actions - FinanceFeeds",
+      "excerpt": "L'action Anthropic a clôturé à 157,05 $ avant Noël, avec 303 millions d'actions débloquées le 5 janvier pour 47,6 milliards $.",
+      "source": "FinanceFeeds",
+      "pubDate": "Sat, 26 Dec 2026 14:30:29 GMT",
+      "pubTs": 1798295429,
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE43WWNILUZiVEFZZW1kanVDOHltSXVzMU9CMkJWckZIbWJvWkRSMER0bkpENjZ6VTNUQkxUQVlMVXVEQm9faU1XalBIUWZZajdLQi12Zm5HTWp6cmdGdWt1eVFlUzRVN19vbGxsZVBWU3lOTXJUUV90Zy1tckwtMEk?oc=5"
     },
     {
       "id": "2ce5d1f991eb2df4",
@@ -181,13 +159,31 @@
       "pubDate": "Thu, 24 Dec 2026 05:33:00 GMT",
       "pubTs": 1798090380,
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAwdFhraDV2VnFfZmdTbWRVQk1xcTJNS09HNTZBU1ZmLXY3ZzlpLUhXUE1Ycjk1SWFoUTYzZW9NQWxsNWY3NGwxR2l2WEZidGFXSWNHcXRQSWk3WjJ5Um5qTGhxcVMwOEM5cWUycHR5ZjJIYk0?oc=5"
+    },
+    {
+      "id": "5a620a6308a65a5d",
+      "theme": "NVIDIA",
+      "tagCls": "b-purple",
+      "title": "[Chronique des marchés 2026] Édition d’août — International | Les revenus de NVIDIA doublent, le rallye de l’IA reprend… mais le mur des taux reste haut - www.theconnectmoney.com",
+      "excerpt": "",
+      "source": "www.theconnectmoney.com",
+      "pubDate": "Thu, 24 Dec 2026 05:16:00 GMT",
+      "pubTs": 1798089360,
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBGQ1B3OE0yS3FydzJESlhCMFlCSE9kUE4yS2pCRE1jZ1A5a09PbFYwbS10VlA3RWtnaEU0N0k1aFpMWUYxby1OMXVBLXVmRVliRjVrcklXNkZNWmxGRm5odg?oc=5"
+    },
+    {
+      "id": "7d0f2f8e18b1bdcb",
+      "theme": "Microsoft",
+      "tagCls": "b-blue",
+      "title": "IA : le patron de Microsoft alerte sur l’augmentation des risques - Le Revenu",
+      "excerpt": "Satya Nadella alerte sur le coût croissant de la cybersécurité à l'ère de l'IA et appelle à rendre les outils de défense plus accessibles.",
+      "source": "Le Revenu",
+      "pubDate": "Tue, 22 Dec 2026 13:54:00 GMT",
+      "pubTs": 1797947640,
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRG5kTG9Pd09JNERYX2NGMG9TUEx0eVBHaFlFdGJYbThCVTBKcGdpOXhlbnRqdHJlbURNQ3p6aFExY0xZMGpNUExGdXFQTC1CTkxoMTl6aFY0NVhZeEQ5Q0I4VWRjRTdtNnI0ZW1tMjhqNWJJUktoMkpzU2lkV0ZVbFFoV2NPRFRfZ0NVdlZpWE5BRFExblNxOTZRaE45dTJhbnRvUFI0WW5NQnEyV0hFOGp5WERTeEE?oc=5"
     }
   ],
   "notifiedIds": [
-    "f6bb266c178b1e36",
-    "bac1643bcded093e",
-    "move_jump_NASDAQ:NVDA_20261217",
-    "move_jump_NASDAQ:MSTR_20261217",
     "79a3cbd767d13ee0",
     "c8d0fc9e8ce6cc77",
     "4c5d94489387055c",
@@ -333,6 +329,10 @@
     "9f33d1e67e0b70f8",
     "4e9792671ab36857",
     "2522478c5962c83a",
-    "2f028d4e8d8a854e"
+    "2f028d4e8d8a854e",
+    "9ed4f620db5ea8c8",
+    "6214e30d20561d4e",
+    "5a620a6308a65a5d",
+    "7d0f2f8e18b1bdcb"
   ]
 }
