@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T17:11:35Z",
+  "updatedAt": "2026-12-26T20:51:20Z",
   "upcomingEarnings": [
     {
       "id": "earn_NYSE:BLK_20270121",
@@ -106,6 +106,17 @@
   ],
   "items": [
     {
+      "id": "67bc0bdb90198135",
+      "theme": "BYD",
+      "tagCls": "b-green",
+      "title": "Le BYD Tai 7 approche 400 000 ventes, l'UE bannit son jumeau Ti7 - AutoNext.co",
+      "excerpt": "",
+      "source": "AutoNext.co",
+      "pubDate": "Sat, 26 Dec 2026 18:03:59 GMT",
+      "pubTs": 1798308239,
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1GdFlVR2xoTUIyaFA5allIUFhiczZoV0w5NTF3M2lJTnhHME1QeGF5TVVuNU0tTFc2cmdhdEVzZGo4NGFqcHJiMXk2X1BsZzJQMHNOMjhPblJqWnU3QVYtLU1lTGFwUk04Q0hSM3lULVBwY1NXUnh3?oc=5"
+    },
+    {
       "id": "9ed4f620db5ea8c8",
       "theme": "Amazon",
       "tagCls": "b-blue",
@@ -128,6 +139,17 @@
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE43WWNILUZiVEFZZW1kanVDOHltSXVzMU9CMkJWckZIbWJvWkRSMER0bkpENjZ6VTNUQkxUQVlMVXVEQm9faU1XalBIUWZZajdLQi12Zm5HTWp6cmdGdWt1eVFlUzRVN19vbGxsZVBWU3lOTXJUUV90Zy1tckwtMEk?oc=5"
     },
     {
+      "id": "42a9f022f94ceade",
+      "theme": "IPO & IA Mondiale",
+      "tagCls": "b-purple",
+      "title": "IPO de Watec: Attijariwafa bank capte 57% des souscripteurs et conforte son leadership - Le360 - Le média des actualités du Maroc",
+      "excerpt": "À l’occasion de l’introduction en Bourse de Watec, Attijariwafa bank s’est une nouvelle fois imposée comme le premier établissement placeur, avec 57% de part de marché en nombre de…",
+      "source": "Le360 - Le média des actualités du Maroc",
+      "pubDate": "Sat, 26 Dec 2026 10:49:00 GMT",
+      "pubTs": 1798282140,
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQclhQSENHc2ZYNmY4cDNSZHY0bzBOdzFHVDY5Y3gxMzBORzRVdU0tT1hBY1dnQVNyd2xtYVNRdWZiWTMxYW9KOFE0V3ExRTg4aG5YNVdNMUtGQldhdVo4M0R1SE9Ubk5xOHIya1F3MTRaRGdkbXNWWDRKdmgycnhzYWVPQ2VqUzJhMzk3bFFfR0R1MW5xTW5XajdNbHVUXzhwMnhGTGV4TEtCc1R0THhYSHhNeFlDU1NSNTVBZEZ0WU5uUE5DRXgxX1NlNGR6eE5PcXpwdXN1amY?oc=5"
+    },
+    {
       "id": "2ce5d1f991eb2df4",
       "theme": "IPO & IA Mondiale",
       "tagCls": "b-purple",
@@ -137,17 +159,6 @@
       "pubDate": "Fri, 25 Dec 2026 01:46:21 GMT",
       "pubTs": 1798163181,
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOS3YzbVNmaVhwUG9hZVVvTGV3TldhRmUybTdKNFYwSmdzYktHbFR2YVktRlQzcktrMUdZSVVRb0x6UVpYYV9saXVyTFRuaGhlR1JVWEc4TTlwRVZOd1lnRDNsaXhOVDJocWVlZTRUUDNPdERPY085NHBILW1sNm4xWExBdFpSVDBocjY2V1lGbWdOalVIVDZWbUdsaUp1QmgzSEF2MzFjZmNHSUQ0Q3VxY1dJTTF4ODlZdlViMUxmVElCVnZEVl9ZWi1wejg0dFU?oc=5"
-    },
-    {
-      "id": "3e459d192c84077f",
-      "theme": "AMD",
-      "tagCls": "b-purple",
-      "title": "AMD FX : quinze ans après Bulldozer, des optimisations boostent les performances jusqu’à 6,5 fois - GinjFo",
-      "excerpt": "AMD Bulldozer, Piledriver et Excavator profitent de nouvelles optimisations GCC. Sur le FX-8370E, un test affiche un gain de 6,5 fois.",
-      "source": "GinjFo",
-      "pubDate": "Thu, 24 Dec 2026 17:05:11 GMT",
-      "pubTs": 1798131911,
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPelRsR2g2d1otcGU4UU9MdWhUMTczSVlqYTR3M3ZGX29DZXZQQ0RsSHN5UWJaRzdja2xSdEJZOVVtVVNNTlZFUGl2cFpyMW8xU0ZKMlNxRS0yV1pCcUJnUWdqQ0gzOXFHZHJHVkhESXRTbjF2QUE1Rl80UFp5WFZONGJmS21sUm9BM0ZLRDU3emlPVDEyZUQ5eF9uRmt5Z0VvZ1dhUzhTbmxCMDBLZG9ELXdoemptenFZa2c?oc=5"
     },
     {
       "id": "f03accd224605214",
@@ -170,22 +181,9 @@
       "pubDate": "Thu, 24 Dec 2026 05:16:00 GMT",
       "pubTs": 1798089360,
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBGQ1B3OE0yS3FydzJESlhCMFlCSE9kUE4yS2pCRE1jZ1A5a09PbFYwbS10VlA3RWtnaEU0N0k1aFpMWUYxby1OMXVBLXVmRVliRjVrcklXNkZNWmxGRm5odg?oc=5"
-    },
-    {
-      "id": "7d0f2f8e18b1bdcb",
-      "theme": "Microsoft",
-      "tagCls": "b-blue",
-      "title": "IA : le patron de Microsoft alerte sur l’augmentation des risques - Le Revenu",
-      "excerpt": "Satya Nadella alerte sur le coût croissant de la cybersécurité à l'ère de l'IA et appelle à rendre les outils de défense plus accessibles.",
-      "source": "Le Revenu",
-      "pubDate": "Tue, 22 Dec 2026 13:54:00 GMT",
-      "pubTs": 1797947640,
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRG5kTG9Pd09JNERYX2NGMG9TUEx0eVBHaFlFdGJYbThCVTBKcGdpOXhlbnRqdHJlbURNQ3p6aFExY0xZMGpNUExGdXFQTC1CTkxoMTl6aFY0NVhZeEQ5Q0I4VWRjRTdtNnI0ZW1tMjhqNWJJUktoMkpzU2lkV0ZVbFFoV2NPRFRfZ0NVdlZpWE5BRFExblNxOTZRaE45dTJhbnRvUFI0WW5NQnEyV0hFOGp5WERTeEE?oc=5"
     }
   ],
   "notifiedIds": [
-    "79a3cbd767d13ee0",
-    "c8d0fc9e8ce6cc77",
     "4c5d94489387055c",
     "401f6e77b09758c7",
     "47e29452115fdd4a",
@@ -333,6 +331,8 @@
     "9ed4f620db5ea8c8",
     "6214e30d20561d4e",
     "5a620a6308a65a5d",
-    "7d0f2f8e18b1bdcb"
+    "7d0f2f8e18b1bdcb",
+    "67bc0bdb90198135",
+    "42a9f022f94ceade"
   ]
 }
