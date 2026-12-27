@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T20:51:20Z",
+  "updatedAt": "2026-12-27T00:11:18Z",
   "upcomingEarnings": [
     {
       "id": "earn_NYSE:BLK_20270121",
@@ -94,7 +94,7 @@
   ],
   "majorMoves": [
     {
-      "id": "move_jump_NASDAQ:MSTR_20261226",
+      "id": "move_jump_NASDAQ:MSTR_20261227",
       "tv": "NASDAQ:MSTR",
       "name": "Strategy A",
       "weight": "2,0 %",
@@ -132,11 +132,22 @@
       "theme": "IPO & IA Mondiale",
       "tagCls": "b-purple",
       "title": "Action Anthropic 157 $ : Clôture record avant le déblocage de 303 M d’actions - FinanceFeeds",
-      "excerpt": "L'action Anthropic a clôturé à 157,05 $ avant Noël, avec 303 millions d'actions débloquées le 5 janvier pour 47,6 milliards $.",
+      "excerpt": "",
       "source": "FinanceFeeds",
       "pubDate": "Sat, 26 Dec 2026 14:30:29 GMT",
       "pubTs": 1798295429,
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE43WWNILUZiVEFZZW1kanVDOHltSXVzMU9CMkJWckZIbWJvWkRSMER0bkpENjZ6VTNUQkxUQVlMVXVEQm9faU1XalBIUWZZajdLQi12Zm5HTWp6cmdGdWt1eVFlUzRVN19vbGxsZVBWU3lOTXJUUV90Zy1tckwtMEk?oc=5"
+    },
+    {
+      "id": "c4e31e9696ac4bdb",
+      "theme": "Xiaomi",
+      "tagCls": "b-green",
+      "title": "Le smartphone Xiaomi 18 enregistre des ventes élevées au cours de ses 10 premiers jours. - HiTech.Expert",
+      "excerpt": "Le Xiaomi 18 a atteint environ 156 000 activations au total au cours des 10 premiers jours suivant sa sortie sur le marché chinois.",
+      "source": "HiTech.Expert",
+      "pubDate": "Sat, 26 Dec 2026 12:05:36 GMT",
+      "pubTs": 1798286736,
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Ja25fZFVQczNkSHZYSjZoRi1ZOXJQZ3ZiZlZWRHFlUGxndlY0S1VlbzgtY1l5R3dFMHdzakd3WDV5MHE4T3JoVm9nU2RuYTJSaHV5UUZ5bUhGblpWeUt1NFE3ZXk4Tk5DT1NsUFVEcHl0QQ?oc=5"
     },
     {
       "id": "42a9f022f94ceade",
@@ -161,17 +172,6 @@
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOS3YzbVNmaVhwUG9hZVVvTGV3TldhRmUybTdKNFYwSmdzYktHbFR2YVktRlQzcktrMUdZSVVRb0x6UVpYYV9saXVyTFRuaGhlR1JVWEc4TTlwRVZOd1lnRDNsaXhOVDJocWVlZTRUUDNPdERPY085NHBILW1sNm4xWExBdFpSVDBocjY2V1lGbWdOalVIVDZWbUdsaUp1QmgzSEF2MzFjZmNHSUQ0Q3VxY1dJTTF4ODlZdlViMUxmVElCVnZEVl9ZWi1wejg0dFU?oc=5"
     },
     {
-      "id": "f03accd224605214",
-      "theme": "Macro & Wall Street",
-      "tagCls": "b-amber",
-      "title": "Inflation PCE : 3,8 % sur un an en novembre, +0,1 % sur un mois - business-times.fr",
-      "excerpt": "Les prix à la consommation aux États-Unis ont progressé plus que prévu sur un an en novembre , montrent les données publiées mercredi par le département du Commerce. L'indice des…",
-      "source": "business-times.fr",
-      "pubDate": "Thu, 24 Dec 2026 05:33:00 GMT",
-      "pubTs": 1798090380,
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAwdFhraDV2VnFfZmdTbWRVQk1xcTJNS09HNTZBU1ZmLXY3ZzlpLUhXUE1Ycjk1SWFoUTYzZW9NQWxsNWY3NGwxR2l2WEZidGFXSWNHcXRQSWk3WjJ5Um5qTGhxcVMwOEM5cWUycHR5ZjJIYk0?oc=5"
-    },
-    {
       "id": "5a620a6308a65a5d",
       "theme": "NVIDIA",
       "tagCls": "b-purple",
@@ -184,8 +184,6 @@
     }
   ],
   "notifiedIds": [
-    "4c5d94489387055c",
-    "401f6e77b09758c7",
     "47e29452115fdd4a",
     "9c75271b9fd07e61",
     "7228981a52d76452",
@@ -333,6 +331,8 @@
     "5a620a6308a65a5d",
     "7d0f2f8e18b1bdcb",
     "67bc0bdb90198135",
-    "42a9f022f94ceade"
+    "42a9f022f94ceade",
+    "move_jump_NASDAQ:MSTR_20261227",
+    "c4e31e9696ac4bdb"
   ]
 }
