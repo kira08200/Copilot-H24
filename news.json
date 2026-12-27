@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T00:11:18Z",
+  "updatedAt": "2026-12-27T05:39:28Z",
   "upcomingEarnings": [
     {
       "id": "earn_NYSE:BLK_20270121",
@@ -128,17 +128,6 @@
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQXk0bmc3NDROUnlPZlR4M0dOTFVobXlOclF5N1k2cjdDTHAweHFqU3RYN0hBZmt3bERxWU1CTXVFamhSUkhub2RfVHM0TVpyVjVSUXFUcTRMUUgwamhBeXBMZEpWUTFtSmpaOV9wcjNCRjBlVXdnc2lsN0hwVHZlWDVzNEF2QmJpY1lyWTRrZw?oc=5"
     },
     {
-      "id": "6214e30d20561d4e",
-      "theme": "IPO & IA Mondiale",
-      "tagCls": "b-purple",
-      "title": "Action Anthropic 157 $ : Clôture record avant le déblocage de 303 M d’actions - FinanceFeeds",
-      "excerpt": "",
-      "source": "FinanceFeeds",
-      "pubDate": "Sat, 26 Dec 2026 14:30:29 GMT",
-      "pubTs": 1798295429,
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE43WWNILUZiVEFZZW1kanVDOHltSXVzMU9CMkJWckZIbWJvWkRSMER0bkpENjZ6VTNUQkxUQVlMVXVEQm9faU1XalBIUWZZajdLQi12Zm5HTWp6cmdGdWt1eVFlUzRVN19vbGxsZVBWU3lOTXJUUV90Zy1tckwtMEk?oc=5"
-    },
-    {
       "id": "c4e31e9696ac4bdb",
       "theme": "Xiaomi",
       "tagCls": "b-green",
@@ -150,15 +139,15 @@
       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Ja25fZFVQczNkSHZYSjZoRi1ZOXJQZ3ZiZlZWRHFlUGxndlY0S1VlbzgtY1l5R3dFMHdzakd3WDV5MHE4T3JoVm9nU2RuYTJSaHV5UUZ5bUhGblpWeUt1NFE3ZXk4Tk5DT1NsUFVEcHl0QQ?oc=5"
     },
     {
-      "id": "42a9f022f94ceade",
+      "id": "4d32b679e47ed133",
       "theme": "IPO & IA Mondiale",
       "tagCls": "b-purple",
-      "title": "IPO de Watec: Attijariwafa bank capte 57% des souscripteurs et conforte son leadership - Le360 - Le média des actualités du Maroc",
-      "excerpt": "À l’occasion de l’introduction en Bourse de Watec, Attijariwafa bank s’est une nouvelle fois imposée comme le premier établissement placeur, avec 57% de part de marché en nombre de…",
-      "source": "Le360 - Le média des actualités du Maroc",
-      "pubDate": "Sat, 26 Dec 2026 10:49:00 GMT",
-      "pubTs": 1798282140,
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQclhQSENHc2ZYNmY4cDNSZHY0bzBOdzFHVDY5Y3gxMzBORzRVdU0tT1hBY1dnQVNyd2xtYVNRdWZiWTMxYW9KOFE0V3ExRTg4aG5YNVdNMUtGQldhdVo4M0R1SE9Ubk5xOHIya1F3MTRaRGdkbXNWWDRKdmgycnhzYWVPQ2VqUzJhMzk3bFFfR0R1MW5xTW5XajdNbHVUXzhwMnhGTGV4TEtCc1R0THhYSHhNeFlDU1NSNTVBZEZ0WU5uUE5DRXgxX1NlNGR6eE5PcXpwdXN1amY?oc=5"
+      "title": "L’IA empêche-t-elle les élèves de réfléchir ? Même Anthropic commence à s’inquiéter",
+      "excerpt": "Anthropic s’inquiète des effets de l’intelligence artificielle sur les capacités de réflexion des élèves. Le créateur de Claude, qui a sa petite part de responsabilité dans le…",
+      "source": "Journal du Geek",
+      "pubDate": "Sat, 26 Dec 2026 07:00:00 GMT",
+      "pubTs": 1798268400,
+      "link": "https://www.journaldugeek.com/2026/12/26/lia-empeche-t-elle-les-eleves-de-reflechir-meme-anthropic-commence-a-sinquieter/"
     },
     {
       "id": "2ce5d1f991eb2df4",
@@ -170,6 +159,17 @@
       "pubDate": "Fri, 25 Dec 2026 01:46:21 GMT",
       "pubTs": 1798163181,
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOS3YzbVNmaVhwUG9hZVVvTGV3TldhRmUybTdKNFYwSmdzYktHbFR2YVktRlQzcktrMUdZSVVRb0x6UVpYYV9saXVyTFRuaGhlR1JVWEc4TTlwRVZOd1lnRDNsaXhOVDJocWVlZTRUUDNPdERPY085NHBILW1sNm4xWExBdFpSVDBocjY2V1lGbWdOalVIVDZWbUdsaUp1QmgzSEF2MzFjZmNHSUQ0Q3VxY1dJTTF4ODlZdlViMUxmVElCVnZEVl9ZWi1wejg0dFU?oc=5"
+    },
+    {
+      "id": "599b2823fb3286d8",
+      "theme": "Macro & Wall Street",
+      "tagCls": "b-amber",
+      "title": "Wall Street ouvre en hausse avant Noël - Bourse Direct",
+      "excerpt": "PARIS, 24 décembre - La Bourse de New York a ouvert en hausse jeudi à la veille du réveillon de Noël, portée par de faibles volumes d'échanges et l'annonce de la prolongation de la…",
+      "source": "Bourse Direct",
+      "pubDate": "Thu, 24 Dec 2026 14:35:00 GMT",
+      "pubTs": 1798122900,
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOY3dPLVl2blk2cU11SmpKSFpnQzFNOWpqei12UnBTQllzdnM2QXU5QnV4Znlld1dFTXM3cjIza3ZvaUNnQk1TT3ZFNmVicWlvQUNSRWRiVkU2YnN3bnNiQ1Q0N3lzQ0hfQThpYjJ3eWFDN0Z2VGYzUkN3MGVRVDN6QnRPZTFOQW85bXBhSlNyV3AwYm94OWpWei1lM2dMMDJ6OGJycnloazNtNWFCZVd4dHhwNVFpT1lwdm5LNlpIY1dQRUh0WW5tX25lYVUwQUJIN1RV?oc=5"
     },
     {
       "id": "5a620a6308a65a5d",
@@ -184,7 +184,6 @@
     }
   ],
   "notifiedIds": [
-    "47e29452115fdd4a",
     "9c75271b9fd07e61",
     "7228981a52d76452",
     "f7256528ca41be9e",
@@ -333,6 +332,7 @@
     "67bc0bdb90198135",
     "42a9f022f94ceade",
     "move_jump_NASDAQ:MSTR_20261227",
-    "c4e31e9696ac4bdb"
+    "c4e31e9696ac4bdb",
+    "4d32b679e47ed133"
   ]
 }
