@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T12:04:20Z",
+  "updatedAt": "2026-12-27T17:58:43Z",
   "upcomingEarnings": [
     {
       "id": "earn_NYSE:BLK_20270121",
@@ -106,26 +106,37 @@
   ],
   "items": [
     {
-      "id": "b164a7f2edaea381",
+      "id": "9cded2ce6af25f47",
       "theme": "IPO & IA Mondiale",
       "tagCls": "b-purple",
-      "title": "Action Anthropic 157 $ : vaut plus que Meta avec 15 % des ventes - FinanceFeeds",
-      "excerpt": "L'action Anthropic a clôturé à 157,05 dollars le 24 décembre, un record. Le seuil de 3 000 milliards dépend du nombre d'actions retenu pour le calcul.",
-      "source": "FinanceFeeds",
-      "pubDate": "Sun, 27 Dec 2026 11:45:50 GMT",
-      "pubTs": 1798371950,
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBYSVpDeVhrd0ZPT3lxSV8wbER4YkpwY1hCV2dKSUlSVWpDQ0Q5MEd1TG9VdU1MWnpVaG1zelNoeFYyWXFuXzk4SC1IdUo0VHBqVThsOURhREhtQmpOT05leU4xWjBFbFhjSjY4VkpuNGJnXzFTLVRj?oc=5"
+      "title": "SpaceX, Anthropic: 2026, l’année de toutes les démesures pour les IPO, en attendant OpenAI - L'Echo",
+      "excerpt": "Jamais deux sans trois? Après les introductions en bourse historiques de SpaceX et d’Anthropic en 2026, Wall Street devrait accueillir OpenAI en 2027. Mais derrière ces records se…",
+      "source": "L'Echo",
+      "pubDate": "Sun, 27 Dec 2026 17:37:37 GMT",
+      "pubTs": 1798393057,
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUy1nOFdHYkRNYko3LWY0QzN5U2hyYml4X0s0WnM2b2pmMndDOXYta3hPdzczU2ZHNFJmRWQ1Q01vNFlxamx5WEtyb3hKdFhhb1FDMnJWTHpPNW5BeHdhNlktLXozUkxSY0dVNU91M3dCRzJQU1RvRVpyX2ZfTGpnX3hDNjBQMDFud1hDT01kOUJybm40NXdlTmR2Qld0QTNPMjcxN1VyazB3cFM1UWdiNWViNXN1bnFqZzFHWHMzTHlHNmhuNUtuZUN3UVpLZ0tPaFBDVXdSUlE?oc=5"
     },
     {
-      "id": "55fe3115658b3de7",
+      "id": "f10a866ecd55684a",
       "theme": "Microsoft",
       "tagCls": "b-blue",
-      "title": "Microsoft dément avoir créé les nouveaux fonds d’écran Windows XP Bliss avec l’IA - Clubic.com",
-      "excerpt": "Microsoft a-t-il utilisé de l'IA pour produire son nouveau fond d'écran Bliss, fond d'écran historique de Windows XP ? L'entreprise dément formellement.",
-      "source": "Clubic.com",
-      "pubDate": "Sun, 27 Dec 2026 10:25:00 GMT",
-      "pubTs": 1798367100,
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVC10R1pUWnZxVFZaQlBidlBwTlZTdUxDcWNiTEJrcnBvRWY5Y0ZOMlp0SHItaXllMEVMS21XMkRTS1cxQ25YX3VqV0FjZ1FNYWU3dHJMZjdUYmNDZnFiR2ZUSWJNQV9zZE9lQWtZLUVQQzl6WUZlVEpZcDhvN0lxVUtPTTNoRTFEM1lKV3dCOXY0LVVLRzBYNUNoeWd1ZTZleGs2aUdETjVBTWVuMXFCaUcxeE5uNGY1UTV2VmhJSnpSZVpI?oc=5"
+      "title": "L'IA qui fait le ménage : 57 Go de récupérés sur un PC où l'outil de nettoyage de Microsoft n'avait rien signalé - JeChange",
+      "excerpt": "Un agent IA a passé un PC Windows au crible : 57 Go libérés, un démarrage 19 % plus rapide et 2 suppressions évitées de justesse. Méthode, prix et limites.",
+      "source": "JeChange",
+      "pubDate": "Sun, 27 Dec 2026 15:03:00 GMT",
+      "pubTs": 1798383780,
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQT0R0M0FtS29ScFRUcUM5a3piWTd3cGEyZm1ZRXUzbGdtNVV1dkQ4RG05UVdreXJSdi04blBNYkluZWQ0V0NHQnJxYkVZZ3M0YnNiX2c0SlkwcUo1dFVIWnZUQWV5VGt1bGtKV3k1LW9NeFFZZTZycWN1NTUyTl9jek5xdkJLLTg0aVNvcXlkcFdjQmxvNWZ4UGVWa2xvU0R0YklKanVxNnBnVjRGZm9TRUUzbw?oc=5"
+    },
+    {
+      "id": "ea97965925ffe100",
+      "theme": "Macro & Wall Street",
+      "tagCls": "b-amber",
+      "title": "Bourse : l’Europe a raté l’IA, mais elle a battu Wall Street... deux années de suite - Le Revenu",
+      "excerpt": "Malgré sa forte dépendance aux technologies américaines, l’Europe dispose de sérieux atouts dans la bataille mondiale de l’intelligence artificielle. Une étude de Bruegel dessine…",
+      "source": "Le Revenu",
+      "pubDate": "Sun, 27 Dec 2026 12:31:00 GMT",
+      "pubTs": 1798374660,
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQR3B5Y0ZFaWZFaFA0LW1yb2txbWwxN1Izb1Z0NVJzT0l2SU8yQkhpeEtDLVJjcWcxcHdhT3lhaThCaW1Zbk1kNUNOWHFGNlJncEtlUFB4bXVxZTFGazhWWDlkTmF4R0ZLTzItWU90alZPbmJlUEdjbnNNMTctbGN5OURlTzhIMTdpMG8wODhpRmNINjYxYTB2Mmw3UTRWVWN2V0hRaV9XSDhSQ2taWG5zLTR0ZUpwOVozN3RR?oc=5"
     },
     {
       "id": "67bc0bdb90198135",
@@ -137,17 +148,6 @@
       "pubDate": "Sat, 26 Dec 2026 18:03:59 GMT",
       "pubTs": 1798308239,
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1GdFlVR2xoTUIyaFA5allIUFhiczZoV0w5NTF3M2lJTnhHME1QeGF5TVVuNU0tTFc2cmdhdEVzZGo4NGFqcHJiMXk2X1BsZzJQMHNOMjhPblJqWnU3QVYtLU1lTGFwUk04Q0hSM3lULVBwY1NXUnh3?oc=5"
-    },
-    {
-      "id": "c4e31e9696ac4bdb",
-      "theme": "Xiaomi",
-      "tagCls": "b-green",
-      "title": "Le smartphone Xiaomi 18 enregistre des ventes élevées au cours de ses 10 premiers jours. - HiTech.Expert",
-      "excerpt": "Le Xiaomi 18 a atteint environ 156 000 activations au total au cours des 10 premiers jours suivant sa sortie sur le marché chinois.",
-      "source": "HiTech.Expert",
-      "pubDate": "Sat, 26 Dec 2026 12:05:36 GMT",
-      "pubTs": 1798286736,
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Ja25fZFVQczNkSHZYSjZoRi1ZOXJQZ3ZiZlZWRHFlUGxndlY0S1VlbzgtY1l5R3dFMHdzakd3WDV5MHE4T3JoVm9nU2RuYTJSaHV5UUZ5bUhGblpWeUt1NFE3ZXk4Tk5DT1NsUFVEcHl0QQ?oc=5"
     },
     {
       "id": "2ce5d1f991eb2df4",
@@ -184,9 +184,6 @@
     }
   ],
   "notifiedIds": [
-    "bd5147e1696ad8a2",
-    "5b247d3b10640d7f",
-    "122ddddf7bb18ca9",
     "194f9d1195deaec8",
     "27a06c9ec5fd1bc8",
     "move_jump_NASDAQ:NVDA_20261218",
@@ -333,6 +330,9 @@
     "4d32b679e47ed133",
     "b164a7f2edaea381",
     "55fe3115658b3de7",
-    "90fc05a706ec3183"
+    "90fc05a706ec3183",
+    "9cded2ce6af25f47",
+    "f10a866ecd55684a",
+    "ea97965925ffe100"
   ]
 }
