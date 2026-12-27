@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T05:39:28Z",
+  "updatedAt": "2026-12-27T12:04:20Z",
   "upcomingEarnings": [
     {
       "id": "earn_NYSE:BLK_20270121",
@@ -8,7 +8,7 @@
       "weight": "3,9 %",
       "timestamp": 1800532800,
       "dateStr": "21/01/2027",
-      "daysLeft": 25
+      "daysLeft": 24
     },
     {
       "id": "earn_NASDAQ:MSFT_20270126",
@@ -17,7 +17,7 @@
       "weight": "2,7 %",
       "timestamp": 1800964800,
       "dateStr": "26/01/2027",
-      "daysLeft": 30
+      "daysLeft": 29
     },
     {
       "id": "earn_NASDAQ:AMD_20270202",
@@ -26,7 +26,7 @@
       "weight": "18,4 %",
       "timestamp": 1801569600,
       "dateStr": "02/02/2027",
-      "daysLeft": 37
+      "daysLeft": 36
     },
     {
       "id": "earn_NASDAQ:GOOGL_20270202",
@@ -35,7 +35,7 @@
       "weight": "0,1 %",
       "timestamp": 1801569600,
       "dateStr": "02/02/2027",
-      "daysLeft": 37
+      "daysLeft": 36
     },
     {
       "id": "earn_NASDAQ:QCOM_20270203",
@@ -44,7 +44,7 @@
       "weight": "0,3 %",
       "timestamp": 1801656000,
       "dateStr": "03/02/2027",
-      "daysLeft": 38
+      "daysLeft": 37
     },
     {
       "id": "earn_NASDAQ:AAPL_20270204",
@@ -53,7 +53,7 @@
       "weight": "0,4 %",
       "timestamp": 1801742400,
       "dateStr": "04/02/2027",
-      "daysLeft": 39
+      "daysLeft": 38
     },
     {
       "id": "earn_NASDAQ:AMZN_20270204",
@@ -62,7 +62,7 @@
       "weight": "0,3 %",
       "timestamp": 1801742400,
       "dateStr": "04/02/2027",
-      "daysLeft": 39
+      "daysLeft": 38
     },
     {
       "id": "earn_NASDAQ:MSTR_20270210",
@@ -71,7 +71,7 @@
       "weight": "2,0 %",
       "timestamp": 1802260800,
       "dateStr": "10/02/2027",
-      "daysLeft": 45
+      "daysLeft": 44
     },
     {
       "id": "earn_XETR:ENR_20270211",
@@ -80,7 +80,7 @@
       "weight": "4,8 %",
       "timestamp": 1802347200,
       "dateStr": "11/02/2027",
-      "daysLeft": 46
+      "daysLeft": 45
     },
     {
       "id": "earn_NYSE:KO_20270216",
@@ -89,7 +89,7 @@
       "weight": "0,1 %",
       "timestamp": 1802779200,
       "dateStr": "16/02/2027",
-      "daysLeft": 51
+      "daysLeft": 50
     }
   ],
   "majorMoves": [
@@ -106,6 +106,28 @@
   ],
   "items": [
     {
+      "id": "b164a7f2edaea381",
+      "theme": "IPO & IA Mondiale",
+      "tagCls": "b-purple",
+      "title": "Action Anthropic 157 $ : vaut plus que Meta avec 15 % des ventes - FinanceFeeds",
+      "excerpt": "L'action Anthropic a clôturé à 157,05 dollars le 24 décembre, un record. Le seuil de 3 000 milliards dépend du nombre d'actions retenu pour le calcul.",
+      "source": "FinanceFeeds",
+      "pubDate": "Sun, 27 Dec 2026 11:45:50 GMT",
+      "pubTs": 1798371950,
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBYSVpDeVhrd0ZPT3lxSV8wbER4YkpwY1hCV2dKSUlSVWpDQ0Q5MEd1TG9VdU1MWnpVaG1zelNoeFYyWXFuXzk4SC1IdUo0VHBqVThsOURhREhtQmpOT05leU4xWjBFbFhjSjY4VkpuNGJnXzFTLVRj?oc=5"
+    },
+    {
+      "id": "55fe3115658b3de7",
+      "theme": "Microsoft",
+      "tagCls": "b-blue",
+      "title": "Microsoft dément avoir créé les nouveaux fonds d’écran Windows XP Bliss avec l’IA - Clubic.com",
+      "excerpt": "Microsoft a-t-il utilisé de l'IA pour produire son nouveau fond d'écran Bliss, fond d'écran historique de Windows XP ? L'entreprise dément formellement.",
+      "source": "Clubic.com",
+      "pubDate": "Sun, 27 Dec 2026 10:25:00 GMT",
+      "pubTs": 1798367100,
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVC10R1pUWnZxVFZaQlBidlBwTlZTdUxDcWNiTEJrcnBvRWY5Y0ZOMlp0SHItaXllMEVMS21XMkRTS1cxQ25YX3VqV0FjZ1FNYWU3dHJMZjdUYmNDZnFiR2ZUSWJNQV9zZE9lQWtZLUVQQzl6WUZlVEpZcDhvN0lxVUtPTTNoRTFEM1lKV3dCOXY0LVVLRzBYNUNoeWd1ZTZleGs2aUdETjVBTWVuMXFCaUcxeE5uNGY1UTV2VmhJSnpSZVpI?oc=5"
+    },
+    {
       "id": "67bc0bdb90198135",
       "theme": "BYD",
       "tagCls": "b-green",
@@ -115,17 +137,6 @@
       "pubDate": "Sat, 26 Dec 2026 18:03:59 GMT",
       "pubTs": 1798308239,
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1GdFlVR2xoTUIyaFA5allIUFhiczZoV0w5NTF3M2lJTnhHME1QeGF5TVVuNU0tTFc2cmdhdEVzZGo4NGFqcHJiMXk2X1BsZzJQMHNOMjhPblJqWnU3QVYtLU1lTGFwUk04Q0hSM3lULVBwY1NXUnh3?oc=5"
-    },
-    {
-      "id": "9ed4f620db5ea8c8",
-      "theme": "Amazon",
-      "tagCls": "b-blue",
-      "title": "Amazon négocierait l'accès des agents de Meta et OpenAI - Brief IA",
-      "excerpt": "Amazon et Meta discutent de la levée du blocage imposé à Muse. Des négociations entre préservation de la manne publicitaire et évolution des habitudes d'achat. En septembre dernier…",
-      "source": "Brief IA",
-      "pubDate": "Sat, 26 Dec 2026 16:07:03 GMT",
-      "pubTs": 1798301223,
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQXk0bmc3NDROUnlPZlR4M0dOTFVobXlOclF5N1k2cjdDTHAweHFqU3RYN0hBZmt3bERxWU1CTXVFamhSUkhub2RfVHM0TVpyVjVSUXFUcTRMUUgwamhBeXBMZEpWUTFtSmpaOV9wcjNCRjBlVXdnc2lsN0hwVHZlWDVzNEF2QmJpY1lyWTRrZw?oc=5"
     },
     {
       "id": "c4e31e9696ac4bdb",
@@ -139,17 +150,6 @@
       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Ja25fZFVQczNkSHZYSjZoRi1ZOXJQZ3ZiZlZWRHFlUGxndlY0S1VlbzgtY1l5R3dFMHdzakd3WDV5MHE4T3JoVm9nU2RuYTJSaHV5UUZ5bUhGblpWeUt1NFE3ZXk4Tk5DT1NsUFVEcHl0QQ?oc=5"
     },
     {
-      "id": "4d32b679e47ed133",
-      "theme": "IPO & IA Mondiale",
-      "tagCls": "b-purple",
-      "title": "L’IA empêche-t-elle les élèves de réfléchir ? Même Anthropic commence à s’inquiéter",
-      "excerpt": "Anthropic s’inquiète des effets de l’intelligence artificielle sur les capacités de réflexion des élèves. Le créateur de Claude, qui a sa petite part de responsabilité dans le…",
-      "source": "Journal du Geek",
-      "pubDate": "Sat, 26 Dec 2026 07:00:00 GMT",
-      "pubTs": 1798268400,
-      "link": "https://www.journaldugeek.com/2026/12/26/lia-empeche-t-elle-les-eleves-de-reflechir-meme-anthropic-commence-a-sinquieter/"
-    },
-    {
       "id": "2ce5d1f991eb2df4",
       "theme": "IPO & IA Mondiale",
       "tagCls": "b-purple",
@@ -161,17 +161,6 @@
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOS3YzbVNmaVhwUG9hZVVvTGV3TldhRmUybTdKNFYwSmdzYktHbFR2YVktRlQzcktrMUdZSVVRb0x6UVpYYV9saXVyTFRuaGhlR1JVWEc4TTlwRVZOd1lnRDNsaXhOVDJocWVlZTRUUDNPdERPY085NHBILW1sNm4xWExBdFpSVDBocjY2V1lGbWdOalVIVDZWbUdsaUp1QmgzSEF2MzFjZmNHSUQ0Q3VxY1dJTTF4ODlZdlViMUxmVElCVnZEVl9ZWi1wejg0dFU?oc=5"
     },
     {
-      "id": "599b2823fb3286d8",
-      "theme": "Macro & Wall Street",
-      "tagCls": "b-amber",
-      "title": "Wall Street ouvre en hausse avant Noël - Bourse Direct",
-      "excerpt": "PARIS, 24 décembre - La Bourse de New York a ouvert en hausse jeudi à la veille du réveillon de Noël, portée par de faibles volumes d'échanges et l'annonce de la prolongation de la…",
-      "source": "Bourse Direct",
-      "pubDate": "Thu, 24 Dec 2026 14:35:00 GMT",
-      "pubTs": 1798122900,
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOY3dPLVl2blk2cU11SmpKSFpnQzFNOWpqei12UnBTQllzdnM2QXU5QnV4Znlld1dFTXM3cjIza3ZvaUNnQk1TT3ZFNmVicWlvQUNSRWRiVkU2YnN3bnNiQ1Q0N3lzQ0hfQThpYjJ3eWFDN0Z2VGYzUkN3MGVRVDN6QnRPZTFOQW85bXBhSlNyV3AwYm94OWpWei1lM2dMMDJ6OGJycnloazNtNWFCZVd4dHhwNVFpT1lwdm5LNlpIY1dQRUh0WW5tX25lYVUwQUJIN1RV?oc=5"
-    },
-    {
       "id": "5a620a6308a65a5d",
       "theme": "NVIDIA",
       "tagCls": "b-purple",
@@ -181,12 +170,20 @@
       "pubDate": "Thu, 24 Dec 2026 05:16:00 GMT",
       "pubTs": 1798089360,
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBGQ1B3OE0yS3FydzJESlhCMFlCSE9kUE4yS2pCRE1jZ1A5a09PbFYwbS10VlA3RWtnaEU0N0k1aFpMWUYxby1OMXVBLXVmRVliRjVrcklXNkZNWmxGRm5odg?oc=5"
+    },
+    {
+      "id": "90fc05a706ec3183",
+      "theme": "Siemens Energy",
+      "tagCls": "b-purple",
+      "title": "Siemens Energy AG publie ses prévisions de bénéfice pour l’exercice 2027 - Zonebourse Suisse",
+      "excerpt": "Siemens Energy AG a publié ses prévisions de bénéfice pour l’exercice 2027. Pour cette période, le groupe table sur un bénéfice net d’environ 5 milliards d’euros.",
+      "source": "Zonebourse Suisse",
+      "pubDate": "Mon, 21 Dec 2026 17:00:00 GMT",
+      "pubTs": 1797872400,
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPYVBaMllkVU5SNm9vZ1J1eE9VZVJBcWFaMFVRbUZuZmpjanBXNGRBdzA0YXFsWDVWWFhvRlZGeEpRcEhURGJFVFVDVzhuSnFIdHhsODNCZTQ3dzVvRTlGOW1IMzNMZkEzd2FqNWhqeldwc216N0NQZ283UFAtMDZfX0hNd3ZxZXZMSGZ2VnhCQ19PR3BrMlA1VEZxTnVNNllDaUxUamlPUnZEN1JaNHRoSFVxdHVIYmwzTGw4VjJpcUVqSnA4R2VSWVVyYUU2QQ?oc=5"
     }
   ],
   "notifiedIds": [
-    "9c75271b9fd07e61",
-    "7228981a52d76452",
-    "f7256528ca41be9e",
     "bd5147e1696ad8a2",
     "5b247d3b10640d7f",
     "122ddddf7bb18ca9",
@@ -333,6 +330,9 @@
     "42a9f022f94ceade",
     "move_jump_NASDAQ:MSTR_20261227",
     "c4e31e9696ac4bdb",
-    "4d32b679e47ed133"
+    "4d32b679e47ed133",
+    "b164a7f2edaea381",
+    "55fe3115658b3de7",
+    "90fc05a706ec3183"
   ]
 }
