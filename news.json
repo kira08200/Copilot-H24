@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T17:58:43Z",
+  "updatedAt": "2026-12-27T21:56:30Z",
   "upcomingEarnings": [
     {
       "id": "earn_NYSE:BLK_20270121",
@@ -112,9 +112,20 @@
       "title": "SpaceX, Anthropic: 2026, l’année de toutes les démesures pour les IPO, en attendant OpenAI - L'Echo",
       "excerpt": "Jamais deux sans trois? Après les introductions en bourse historiques de SpaceX et d’Anthropic en 2026, Wall Street devrait accueillir OpenAI en 2027. Mais derrière ces records se…",
       "source": "L'Echo",
-      "pubDate": "Sun, 27 Dec 2026 17:37:37 GMT",
-      "pubTs": 1798393057,
+      "pubDate": "Sun, 27 Dec 2026 20:37:40 GMT",
+      "pubTs": 1798403860,
       "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUy1nOFdHYkRNYko3LWY0QzN5U2hyYml4X0s0WnM2b2pmMndDOXYta3hPdzczU2ZHNFJmRWQ1Q01vNFlxamx5WEtyb3hKdFhhb1FDMnJWTHpPNW5BeHdhNlktLXozUkxSY0dVNU91M3dCRzJQU1RvRVpyX2ZfTGpnX3hDNjBQMDFud1hDT01kOUJybm40NXdlTmR2Qld0QTNPMjcxN1VyazB3cFM1UWdiNWViNXN1bnFqZzFHWHMzTHlHNmhuNUtuZUN3UVpLZ0tPaFBDVXdSUlE?oc=5"
+    },
+    {
+      "id": "4aa881e053219558",
+      "theme": "AMD",
+      "tagCls": "b-purple",
+      "title": "AMD Fell 6.2% in a Week on New Chip Curbs. Its $17 Billion Forecast Is the Real Test - TIKR.com",
+      "excerpt": "",
+      "source": "TIKR.com",
+      "pubDate": "Sun, 27 Dec 2026 18:30:53 GMT",
+      "pubTs": 1798396253,
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSnBuQmh1dncwU1JIbHhOWlZQU3hjYmZscTJPbnJackxHWHd0UDU1alZlZjZLRVFHVmFzN3c1OTVSVm50UFNkSmduQmlHakFxTlJDbjU0TmVYNGVFWXZKZWluazR0dWk2WkZYZV9QV2JEWVpHWkh1MUwyb3QzT2Q1b3hSXzlaQ0c3bS1FLTZhSVZpQkJJeW9iRFVhdFJtOUR3Y3pEZFh1Rkp6T0ZfX1Jr?oc=5"
     },
     {
       "id": "f10a866ecd55684a",
@@ -137,17 +148,6 @@
       "pubDate": "Sun, 27 Dec 2026 12:31:00 GMT",
       "pubTs": 1798374660,
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQR3B5Y0ZFaWZFaFA0LW1yb2txbWwxN1Izb1Z0NVJzT0l2SU8yQkhpeEtDLVJjcWcxcHdhT3lhaThCaW1Zbk1kNUNOWHFGNlJncEtlUFB4bXVxZTFGazhWWDlkTmF4R0ZLTzItWU90alZPbmJlUEdjbnNNMTctbGN5OURlTzhIMTdpMG8wODhpRmNINjYxYTB2Mmw3UTRWVWN2V0hRaV9XSDhSQ2taWG5zLTR0ZUpwOVozN3RR?oc=5"
-    },
-    {
-      "id": "67bc0bdb90198135",
-      "theme": "BYD",
-      "tagCls": "b-green",
-      "title": "Le BYD Tai 7 approche 400 000 ventes, l'UE bannit son jumeau Ti7 - AutoNext.co",
-      "excerpt": "",
-      "source": "AutoNext.co",
-      "pubDate": "Sat, 26 Dec 2026 18:03:59 GMT",
-      "pubTs": 1798308239,
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1GdFlVR2xoTUIyaFA5allIUFhiczZoV0w5NTF3M2lJTnhHME1QeGF5TVVuNU0tTFc2cmdhdEVzZGo4NGFqcHJiMXk2X1BsZzJQMHNOMjhPblJqWnU3QVYtLU1lTGFwUk04Q0hSM3lULVBwY1NXUnh3?oc=5"
     },
     {
       "id": "2ce5d1f991eb2df4",
@@ -184,7 +184,6 @@
     }
   ],
   "notifiedIds": [
-    "194f9d1195deaec8",
     "27a06c9ec5fd1bc8",
     "move_jump_NASDAQ:NVDA_20261218",
     "move_jump_NASDAQ:AMD_20261218",
@@ -333,6 +332,7 @@
     "90fc05a706ec3183",
     "9cded2ce6af25f47",
     "f10a866ecd55684a",
-    "ea97965925ffe100"
+    "ea97965925ffe100",
+    "4aa881e053219558"
   ]
 }
