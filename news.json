@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T21:56:30Z",
+  "updatedAt": "2026-12-28T01:54:14Z",
   "upcomingEarnings": [
     {
       "id": "earn_NYSE:BLK_20270121",
@@ -94,7 +94,7 @@
   ],
   "majorMoves": [
     {
-      "id": "move_jump_NASDAQ:MSTR_20261227",
+      "id": "move_jump_NASDAQ:MSTR_20261228",
       "tv": "NASDAQ:MSTR",
       "name": "Strategy A",
       "weight": "2,0 %",
@@ -112,9 +112,20 @@
       "title": "SpaceX, Anthropic: 2026, l’année de toutes les démesures pour les IPO, en attendant OpenAI - L'Echo",
       "excerpt": "Jamais deux sans trois? Après les introductions en bourse historiques de SpaceX et d’Anthropic en 2026, Wall Street devrait accueillir OpenAI en 2027. Mais derrière ces records se…",
       "source": "L'Echo",
-      "pubDate": "Sun, 27 Dec 2026 20:37:40 GMT",
-      "pubTs": 1798403860,
+      "pubDate": "Mon, 28 Dec 2026 01:07:44 GMT",
+      "pubTs": 1798420064,
       "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUy1nOFdHYkRNYko3LWY0QzN5U2hyYml4X0s0WnM2b2pmMndDOXYta3hPdzczU2ZHNFJmRWQ1Q01vNFlxamx5WEtyb3hKdFhhb1FDMnJWTHpPNW5BeHdhNlktLXozUkxSY0dVNU91M3dCRzJQU1RvRVpyX2ZfTGpnX3hDNjBQMDFud1hDT01kOUJybm40NXdlTmR2Qld0QTNPMjcxN1VyazB3cFM1UWdiNWViNXN1bnFqZzFHWHMzTHlHNmhuNUtuZUN3UVpLZ0tPaFBDVXdSUlE?oc=5"
+    },
+    {
+      "id": "0463b831b9fbca09",
+      "theme": "IPO & IA Mondiale",
+      "tagCls": "b-purple",
+      "title": "Ghana : Fidelity Bank signe la plus grosse IPO bancaire de l'histoire avec 137,35 millions USD levés - Financial Afrik",
+      "excerpt": "Fidelity Bank Ghana PLC a fait son entrée sur le marché principal de la Bourse du Ghana (Ghana Stock Exchange, GSE) le 21 décembre 2026, sous le ticker…",
+      "source": "Financial Afrik",
+      "pubDate": "Sun, 27 Dec 2026 22:47:36 GMT",
+      "pubTs": 1798411656,
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMEhaZzg5bURMYWt3c2R2QTZyN3BTcGEwYmlyYjYxMkxKNnVGR1NMOF8tRExmT2FBcG5MRWRMc0FYb3VubkRSSFU2UG1Ub3F3Nk0tOU5FMWtkd0NLdmdnOXY4eE9QdEN0Q2RCeFY3eldSQ08xUl8yaDdialRDcG1Ya2xfcS15dFl0QUhNUTgzdklPa2FBUHFROG9pbTFhdjhxdjY3VEVSTkNRNWJ2a3UxMXBMOVN1TFpjV0c4a2cwOGhBRmY1NldoQjRIaDI0S21VUVdzempB?oc=5"
     },
     {
       "id": "4aa881e053219558",
@@ -150,17 +161,6 @@
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQR3B5Y0ZFaWZFaFA0LW1yb2txbWwxN1Izb1Z0NVJzT0l2SU8yQkhpeEtDLVJjcWcxcHdhT3lhaThCaW1Zbk1kNUNOWHFGNlJncEtlUFB4bXVxZTFGazhWWDlkTmF4R0ZLTzItWU90alZPbmJlUEdjbnNNMTctbGN5OURlTzhIMTdpMG8wODhpRmNINjYxYTB2Mmw3UTRWVWN2V0hRaV9XSDhSQ2taWG5zLTR0ZUpwOVozN3RR?oc=5"
     },
     {
-      "id": "2ce5d1f991eb2df4",
-      "theme": "IPO & IA Mondiale",
-      "tagCls": "b-purple",
-      "title": "L'action Shein en baisse de 27 % depuis son introduction en Bourse en septembre - FashionUnited",
-      "excerpt": "",
-      "source": "FashionUnited",
-      "pubDate": "Fri, 25 Dec 2026 01:46:21 GMT",
-      "pubTs": 1798163181,
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOS3YzbVNmaVhwUG9hZVVvTGV3TldhRmUybTdKNFYwSmdzYktHbFR2YVktRlQzcktrMUdZSVVRb0x6UVpYYV9saXVyTFRuaGhlR1JVWEc4TTlwRVZOd1lnRDNsaXhOVDJocWVlZTRUUDNPdERPY085NHBILW1sNm4xWExBdFpSVDBocjY2V1lGbWdOalVIVDZWbUdsaUp1QmgzSEF2MzFjZmNHSUQ0Q3VxY1dJTTF4ODlZdlViMUxmVElCVnZEVl9ZWi1wejg0dFU?oc=5"
-    },
-    {
       "id": "5a620a6308a65a5d",
       "theme": "NVIDIA",
       "tagCls": "b-purple",
@@ -184,8 +184,6 @@
     }
   ],
   "notifiedIds": [
-    "27a06c9ec5fd1bc8",
-    "move_jump_NASDAQ:NVDA_20261218",
     "move_jump_NASDAQ:AMD_20261218",
     "move_jump_NASDAQ:MSTR_20261218",
     "0fe20fcb97f59d5e",
@@ -333,6 +331,8 @@
     "9cded2ce6af25f47",
     "f10a866ecd55684a",
     "ea97965925ffe100",
-    "4aa881e053219558"
+    "4aa881e053219558",
+    "move_jump_NASDAQ:MSTR_20261228",
+    "0463b831b9fbca09"
   ]
 }
