@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T08:58:31Z",
+  "updatedAt": "2026-12-28T19:49:21Z",
   "upcomingEarnings": [
     {
       "id": "earn_NYSE:BLK_20270121",
@@ -8,7 +8,7 @@
       "weight": "3,9 %",
       "timestamp": 1800532800,
       "dateStr": "21/01/2027",
-      "daysLeft": 24
+      "daysLeft": 23
     },
     {
       "id": "earn_NASDAQ:MSFT_20270126",
@@ -17,7 +17,7 @@
       "weight": "2,7 %",
       "timestamp": 1800964800,
       "dateStr": "26/01/2027",
-      "daysLeft": 29
+      "daysLeft": 28
     },
     {
       "id": "earn_NASDAQ:AMD_20270202",
@@ -26,7 +26,7 @@
       "weight": "18,4 %",
       "timestamp": 1801569600,
       "dateStr": "02/02/2027",
-      "daysLeft": 36
+      "daysLeft": 35
     },
     {
       "id": "earn_NASDAQ:GOOGL_20270202",
@@ -35,7 +35,7 @@
       "weight": "0,1 %",
       "timestamp": 1801569600,
       "dateStr": "02/02/2027",
-      "daysLeft": 36
+      "daysLeft": 35
     },
     {
       "id": "earn_NASDAQ:QCOM_20270203",
@@ -44,7 +44,7 @@
       "weight": "0,3 %",
       "timestamp": 1801656000,
       "dateStr": "03/02/2027",
-      "daysLeft": 37
+      "daysLeft": 36
     },
     {
       "id": "earn_NASDAQ:AAPL_20270204",
@@ -53,7 +53,7 @@
       "weight": "0,4 %",
       "timestamp": 1801742400,
       "dateStr": "04/02/2027",
-      "daysLeft": 38
+      "daysLeft": 37
     },
     {
       "id": "earn_NASDAQ:AMZN_20270204",
@@ -62,7 +62,7 @@
       "weight": "0,3 %",
       "timestamp": 1801742400,
       "dateStr": "04/02/2027",
-      "daysLeft": 38
+      "daysLeft": 37
     },
     {
       "id": "earn_NASDAQ:MSTR_20270210",
@@ -71,7 +71,7 @@
       "weight": "2,0 %",
       "timestamp": 1802260800,
       "dateStr": "10/02/2027",
-      "daysLeft": 44
+      "daysLeft": 43
     },
     {
       "id": "earn_XETR:ENR_20270211",
@@ -80,7 +80,7 @@
       "weight": "4,8 %",
       "timestamp": 1802347200,
       "dateStr": "11/02/2027",
-      "daysLeft": 45
+      "daysLeft": 44
     },
     {
       "id": "earn_NYSE:KO_20270216",
@@ -89,20 +89,10 @@
       "weight": "0,1 %",
       "timestamp": 1802779200,
       "dateStr": "16/02/2027",
-      "daysLeft": 50
+      "daysLeft": 49
     }
   ],
   "majorMoves": [
-    {
-      "id": "move_jump_NASDAQ:MSTR_20261228",
-      "tv": "NASDAQ:MSTR",
-      "name": "Strategy A",
-      "weight": "2,0 %",
-      "changePct": 7.31,
-      "price": 65.9,
-      "currency": "USD",
-      "kind": "jump"
-    },
     {
       "id": "move_drop_HKEX:1810_20261228",
       "tv": "HKEX:1810",
@@ -116,91 +106,84 @@
   ],
   "items": [
     {
-      "id": "185d5cf21681ef57",
-      "theme": "IPO & IA Mondiale",
-      "tagCls": "b-purple",
-      "title": "PRM Technology reporte son introduction en Bourse à Hong Kong et fixe les modalités de remboursement - Unite.AI",
-      "excerpt": "",
-      "source": "Unite.AI",
-      "pubDate": "Mon, 28 Dec 2026 08:36:01 GMT",
-      "pubTs": 1798446961,
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSnE5VTJ5ZGlwZHdYeEh5RXhzNGozWnQyTmRBaGhiLTI2R2tRc1M0alBkYXczeFBfTm5fTEJjcmFJbUVBVVFtWjdmYUdKcGx0Rk84cThfRzdnak0tdzEySWlVcFl4eUhESUJkUG1xaXpnR0VGX2hVeWdrYUVnNUFkUkpsQzM2bE1GU09iNXJ3?oc=5"
+      "id": "895c27196a95b05e",
+      "theme": "Amazon",
+      "tagCls": "b-blue",
+      "title": "Amazon mène des négociations avec Meta et OpenAI - Brief IA",
+      "excerpt": "DÉCRYPTAGE - Ils s’appellent Muse, Dots ou Twin. En l’espace de quelques semaines, ces outils d’IA capables d’agir pour le compte d’un utilisateur sont partis à l’assaut de…",
+      "source": "Brief IA",
+      "pubDate": "Mon, 28 Dec 2026 17:07:09 GMT",
+      "pubTs": 1798477629,
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOanVDNjctamhGbkM4akFjMWU2S1htUHVfZlJ0dUdxTEV0Mlp0QWs1bUhXampYYzhTNFY2QmVNRUFpYk0zVVo0eTdRc3BTZTcwZ2JZRGhWUi1SUm1PV2xnOTBmZUxWcWZpUGFfd3JpTEFQTEw2dk1WbG9xRnpHdzVpamxtTXpadw?oc=5"
     },
     {
-      "id": "b952fbf152dba7b2",
+      "id": "669380968943a219",
       "theme": "IPO & IA Mondiale",
       "tagCls": "b-purple",
-      "title": "OpenAI : un ralentissement confirmé avant l'IPO ? - Boursier.com",
-      "excerpt": "(Boursier.com) — La croissance des revenus d' OpenAI a ralenti et manqué ses objectifs internes pour le 4e trimestre, rapporte encore ce lundi le Financial Times, évoquant une route…",
-      "source": "Boursier.com",
-      "pubDate": "Mon, 28 Dec 2026 07:09:00 GMT",
-      "pubTs": 1798441740,
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQN0Q0UXVGczR6LW5pcmVlQmVkZlBma1pSdW9Ea1djY3p4U3dVaW5SeFk5NTR1eHlzMFJhcEw3MFNoSjN3dFJKclZuUUR6S2FTZVlYMllXOGQ5QnpXN0ozSFo4NkE5cWJFM3VMU0ZRendsalplbFA5ZGp2cWE1a2ZtQ2hsTTJfSTRGVFpzSjdYXzh1dVdfVHlEZ3VDQURZdGtfdFNwWEpaTnBWSUs0dnc4?oc=5"
-    },
-    {
-      "id": "0463b831b9fbca09",
-      "theme": "IPO & IA Mondiale",
-      "tagCls": "b-purple",
-      "title": "Ghana : Fidelity Bank signe la plus grosse IPO bancaire de l'histoire avec 137,35 millions USD levés - Financial Afrik",
-      "excerpt": "Fidelity Bank Ghana PLC a fait son entrée sur le marché principal de la Bourse du Ghana (Ghana Stock Exchange, GSE) le 21 décembre 2026, sous le ticker…",
+      "title": "Ghana : Chai Energy, une IPO à près de 300 millions de dollars en attente du verdict - Financial Afrik",
+      "excerpt": "Chai Energy vise 3,57 milliards de cedis en actions de préférence. L’approbation des résultats de l’offre est prévue le 29 décembre 2026.",
       "source": "Financial Afrik",
-      "pubDate": "Sun, 27 Dec 2026 22:51:49 GMT",
-      "pubTs": 1798411909,
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMEhaZzg5bURMYWt3c2R2QTZyN3BTcGEwYmlyYjYxMkxKNnVGR1NMOF8tRExmT2FBcG5MRWRMc0FYb3VubkRSSFU2UG1Ub3F3Nk0tOU5FMWtkd0NLdmdnOXY4eE9QdEN0Q2RCeFY3eldSQ08xUl8yaDdialRDcG1Ya2xfcS15dFl0QUhNUTgzdklPa2FBUHFROG9pbTFhdjhxdjY3VEVSTkNRNWJ2a3UxMXBMOVN1TFpjV0c4a2cwOGhBRmY1NldoQjRIaDI0S21VUVdzempB?oc=5"
+      "pubDate": "Mon, 28 Dec 2026 15:55:20 GMT",
+      "pubTs": 1798473320,
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUHFwZ0JSX3ROYWtmUjB1QzhTSW94dE5oTkVxSndrdENTSnJkYlRiZ0otM1M0LTBzeXRackp0bm5PMHdadEFSMEhXRy04eENoSFU2NE1oRGhGMVZrOUx3aXEzWF9Bc0RjYVhRVGs4QzEwOXItbEZDUkoydTlrazFrTE85cmZVYzlCUWRkMkVfRmhPcGFqa0FqSW94VWFhZmw0WHFQRmxhOA?oc=5"
     },
     {
-      "id": "4aa881e053219558",
-      "theme": "AMD",
-      "tagCls": "b-purple",
-      "title": "AMD Fell 6.2% in a Week on New Chip Curbs. Its $17 Billion Forecast Is the Real Test - TIKR.com",
-      "excerpt": "",
-      "source": "TIKR.com",
-      "pubDate": "Sun, 27 Dec 2026 18:30:53 GMT",
-      "pubTs": 1798396253,
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSnBuQmh1dncwU1JIbHhOWlZQU3hjYmZscTJPbnJackxHWHd0UDU1alZlZjZLRVFHVmFzN3c1OTVSVm50UFNkSmduQmlHakFxTlJDbjU0TmVYNGVFWXZKZWluazR0dWk2WkZYZV9QV2JEWVpHWkh1MUwyb3QzT2Q1b3hSXzlaQ0c3bS1FLTZhSVZpQkJJeW9iRFVhdFJtOUR3Y3pEZFh1Rkp6T0ZfX1Jr?oc=5"
+      "id": "21259e2a9cd12358",
+      "theme": "Microsoft",
+      "tagCls": "b-blue",
+      "title": "Windows 11 : les agents IA s’attaquent désormais aux applications de Microsoft - PhonAndroid",
+      "excerpt": "Sur Windows 11, Microsoft aurait largement recours aux agents d’IA pour participer au développement de certaines applications propriétaires.",
+      "source": "PhonAndroid",
+      "pubDate": "Mon, 28 Dec 2026 13:14:00 GMT",
+      "pubTs": 1798463640,
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNb3VvQ19mM0tTSlh6X0FYRXdqNGh6YVdnX2pkR3Nya2dSMWxQZzZwNXBCWk1YeXJpaHRiV0tvSDJUOTBWQk9mREZJNGFfTWU0XzMwN0Q0RTFLSW5XaTljSHBtbnQtQW1fVUx2cTFCdVMwMGVxWWltZFYzR2pQZlV0SXpPNXpuX0c3dmRkVjlLZHZveGJwR05HejR5MTZoVjl4bHBPM1VtblhTMDVE?oc=5"
     },
     {
-      "id": "0104d7b632517adf",
-      "theme": "IPO & IA Mondiale",
-      "tagCls": "b-purple",
-      "title": "La fortune issue de l’introduction en Bourse de SpaceX et des start-up d’IA fait bondir la demande de jets privés - Avi-Go",
-      "excerpt": "Le richissime entrepreneur américain est devenu le premier homme au monde à voir sa fortune dépasser, virtuellement, les mille milliards de dollars.",
-      "source": "Avi-Go",
-      "pubDate": "Sun, 27 Dec 2026 18:14:43 GMT",
-      "pubTs": 1798395283,
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE01QU5uSU0tMWZRWWpoUVBLb3F4MVBTZ2ZJc1N5XzlGWFc1cHZFMG1kSXduTFRYaTBDLTV0NmpGUE1TbENURnlJa2xtZDZObzBXMGZTZThwUUVTZWo0OGlOWUt3bEV2WDJVUkJQUHdXMGlwUHozVTRHek5qU0w4UQ?oc=5"
+      "id": "6a4ab9996f5bf3e4",
+      "theme": "BYD",
+      "tagCls": "b-green",
+      "title": "BYD dépasse Tesla aux ventes mondiales de véhicules électriques malgré l'interdiction américaine - Business AM",
+      "excerpt": "Principaux renseignements Bien qu’exclu du marché américain, le géant chinois BYD a dépassé Tesla en termes de ventes mondiales de véhicules électriques (VE). L’entreprise propose…",
+      "source": "Business AM",
+      "pubDate": "Mon, 28 Dec 2026 11:45:00 GMT",
+      "pubTs": 1798458300,
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObWVSQnozSk95bi1oeTVhbURwUElVV2F3cXFSdFp6OUhBS1ZxUWFYYnhfWF9BWmg5a2RidXhnb1VnTlRzUlBUel9TNXFIX2xFRUFwWTlvWmdzSGhuX19mekI2VlpKTDAydVFOVG1OUkFxQjNsTUVvUkk3ZWlmU21DZVdKQmJMaF9LeTlmZjNDNGhCeVZYckFrVVVqbFVyelhiaXlUTHBQaGJBcVVZSjV1QTNGd3RrVUVmdmhOYzln?oc=5"
     },
     {
-      "id": "ea97965925ffe100",
+      "id": "49969161e5835423",
       "theme": "Macro & Wall Street",
       "tagCls": "b-amber",
-      "title": "Bourse : l’Europe a raté l’IA, mais elle a battu Wall Street... deux années de suite - Le Revenu",
-      "excerpt": "Malgré sa forte dépendance aux technologies américaines, l’Europe dispose de sérieux atouts dans la bataille mondiale de l’intelligence artificielle. Une étude de Bruegel dessine…",
-      "source": "Le Revenu",
-      "pubDate": "Sun, 27 Dec 2026 12:31:00 GMT",
-      "pubTs": 1798374660,
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQR3B5Y0ZFaWZFaFA0LW1yb2txbWwxN1Izb1Z0NVJzT0l2SU8yQkhpeEtDLVJjcWcxcHdhT3lhaThCaW1Zbk1kNUNOWHFGNlJncEtlUFB4bXVxZTFGazhWWDlkTmF4R0ZLTzItWU90alZPbmJlUEdjbnNNMTctbGN5OURlTzhIMTdpMG8wODhpRmNINjYxYTB2Mmw3UTRWVWN2V0hRaV9XSDhSQ2taWG5zLTR0ZUpwOVozN3RR?oc=5"
+      "title": "Wall Street en repli, secouée par l'offensive américaine à Cuba",
+      "excerpt": "Plus de 90 minutes après l'ouverture des marchés, les Bourses américaines se replient, plombés par un regain de tensions géopolitiques. Alors que le conflit au Moyen-Orient continue…",
+      "source": "Zonebourse",
+      "pubDate": "Mon, 28 Dec 2026 11:33:00 GMT",
+      "pubTs": 1798457580,
+      "link": "https://www.zonebourse.com/actualite-bourse/wall-street-en-repli-secouee-par-l-offensive-americaine-a-cuba-ce7959dbd180fe27"
     },
     {
-      "id": "94deac6f2f7998bc",
-      "theme": "NVIDIA",
+      "id": "39ed28123343041c",
+      "theme": "NVIDIA • IPO & IA",
       "tagCls": "b-purple",
-      "title": "Les bourses en direct | Wall Street termine en hausse grâce à Nvidia, les chiffres de l’inflation incitent à la prudence - L'Echo",
-      "excerpt": "par Saeed Azhar, Purvi Agarwal et Anjana Jayakrishnan Nair Les principaux indices de Wall Street ont terminé en hausse mercredi, portés par les gains des fabricants de puces…",
-      "source": "L'Echo",
-      "pubDate": "Wed, 23 Dec 2026 22:36:00 GMT",
-      "pubTs": 1798065360,
-      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPWHY4VTUyUjJIa1dqRkkwcGxnbklQWGFNQkVMZDc5WVI5bXpFQnBRdUZJOTFWbzVJQ1l3TmF0Qk1UV1NsYTRqUzYxUDhxZ3RXXzZzbFBUVzlrbEhVaGo3ZlFjcnc1RlpvaWE2RDBIdUN2X2dCcXhjb25yN293TFJTekhZSEFBWGJuaGpGaHlKTGhmMzc1dDhlMkZQTWhWNUl0YTEtV2RPRmRNb3V2RHFFNDhOa2lUMGREdzJpSkNnM3d6MGduZzBvZlMxaVVJQnNhS1l0SjRyQzBZNVhwLWpNN1M3MkFlX1BZSmQyWnlFVlVXY2FXYm56Q000NVB6MjVsNjcweg?oc=5"
+      "title": "Une IPO record, des cyberattaques en série, l'affaire Nvidia : la folle année de l'IA - Les Echos",
+      "excerpt": "Anthropic a réalisé une introduction en Bourse record, tandis que les modèles chinois poursuivent leur percée. Les progrès fulgurants de l'IA font aussi peser de nouvelles menaces.",
+      "source": "Les Echos",
+      "pubDate": "Mon, 28 Dec 2026 11:11:11 GMT",
+      "pubTs": 1798456271,
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNUTVjdUZjVjJaVkhiUmVvSHJWbzl4eWE0MURFTWIzLVpfQzZQbk05cUhPbDNGczU3WUIzbnQ2a3NNMHM3NEUxMXhYOHU2M0FuUnlBOTJ2V09CY09BM2FnWjZSMlB0U2puZS1nYnE4Q1dpMGhDT2hBSTAwLW9KMG1zejFPMjdWSmVFNHRLa3lFamQzN0xodmcwVHhobEdMT2R0ZXo4dmhKNE1pUERVZVY4TmlPZGFwVllkb3dlZ2lNN3luLVRjZ0c4clYzOXMwdTRaS3RWN1VCYVVPNzh5RUtVeWMxUQ?oc=5"
+    },
+    {
+      "id": "cb525b171b80e0fb",
+      "theme": "Macro & Wall Street",
+      "tagCls": "b-amber",
+      "title": "Wall Street recule, crispée par Cuba et les puces électroniques",
+      "excerpt": "La Bourse de New York a ouvert en baisse lundi après les frappes menées par Washington contre Cuba, le marché continuant d'être aussi pénalisé par la faiblesse du secteur des puces…",
+      "source": "France 24",
+      "pubDate": "Mon, 28 Dec 2026 08:33:00 GMT",
+      "pubTs": 1798446780,
+      "link": "https://www.france24.com/fr/info-en-continu/20261228-wall-street-recule-crisp%C3%A9e-par-cuba-et-les-puces-%C3%A9lectroniques"
     }
   ],
   "notifiedIds": [
-    "d3caa8a0b4707023",
-    "3abe43c4a75d45ee",
-    "5c4a8e4d78cfa2b4",
-    "978cfbc86f52af7b",
-    "bf99d153221371e4",
-    "82100696fc0ac471",
-    "1d060943d4e9df37",
     "79ab9afcbe242ddb",
     "6210dbbf5e9a4325",
     "05244586c37ee7b1",
@@ -343,6 +326,13 @@
     "185d5cf21681ef57",
     "b952fbf152dba7b2",
     "0104d7b632517adf",
-    "94deac6f2f7998bc"
+    "94deac6f2f7998bc",
+    "895c27196a95b05e",
+    "669380968943a219",
+    "21259e2a9cd12358",
+    "6a4ab9996f5bf3e4",
+    "49969161e5835423",
+    "39ed28123343041c",
+    "cb525b171b80e0fb"
   ]
 }
