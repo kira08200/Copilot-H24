@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T19:49:21Z",
+  "updatedAt": "2026-12-29T02:37:35Z",
   "upcomingEarnings": [
     {
       "id": "earn_NYSE:BLK_20270121",
@@ -92,84 +92,73 @@
       "daysLeft": 49
     }
   ],
-  "majorMoves": [
-    {
-      "id": "move_drop_HKEX:1810_20261228",
-      "tv": "HKEX:1810",
-      "name": "Xiaomi",
-      "weight": "3,4 %",
-      "changePct": -5.3,
-      "price": 23.94,
-      "currency": "HKD",
-      "kind": "drop"
-    }
-  ],
+  "majorMoves": [],
   "items": [
     {
-      "id": "895c27196a95b05e",
-      "theme": "Amazon",
-      "tagCls": "b-blue",
-      "title": "Amazon mène des négociations avec Meta et OpenAI - Brief IA",
-      "excerpt": "DÉCRYPTAGE - Ils s’appellent Muse, Dots ou Twin. En l’espace de quelques semaines, ces outils d’IA capables d’agir pour le compte d’un utilisateur sont partis à l’assaut de…",
-      "source": "Brief IA",
-      "pubDate": "Mon, 28 Dec 2026 17:07:09 GMT",
-      "pubTs": 1798477629,
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOanVDNjctamhGbkM4akFjMWU2S1htUHVfZlJ0dUdxTEV0Mlp0QWs1bUhXampYYzhTNFY2QmVNRUFpYk0zVVo0eTdRc3BTZTcwZ2JZRGhWUi1SUm1PV2xnOTBmZUxWcWZpUGFfd3JpTEFQTEw2dk1WbG9xRnpHdzVpamxtTXpadw?oc=5"
-    },
-    {
-      "id": "669380968943a219",
-      "theme": "IPO & IA Mondiale",
-      "tagCls": "b-purple",
-      "title": "Ghana : Chai Energy, une IPO à près de 300 millions de dollars en attente du verdict - Financial Afrik",
-      "excerpt": "Chai Energy vise 3,57 milliards de cedis en actions de préférence. L’approbation des résultats de l’offre est prévue le 29 décembre 2026.",
-      "source": "Financial Afrik",
-      "pubDate": "Mon, 28 Dec 2026 15:55:20 GMT",
-      "pubTs": 1798473320,
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUHFwZ0JSX3ROYWtmUjB1QzhTSW94dE5oTkVxSndrdENTSnJkYlRiZ0otM1M0LTBzeXRackp0bm5PMHdadEFSMEhXRy04eENoSFU2NE1oRGhGMVZrOUx3aXEzWF9Bc0RjYVhRVGs4QzEwOXItbEZDUkoydTlrazFrTE85cmZVYzlCUWRkMkVfRmhPcGFqa0FqSW94VWFhZmw0WHFQRmxhOA?oc=5"
-    },
-    {
-      "id": "21259e2a9cd12358",
+      "id": "3b5f15176c647eca",
       "theme": "Microsoft",
       "tagCls": "b-blue",
-      "title": "Windows 11 : les agents IA s’attaquent désormais aux applications de Microsoft - PhonAndroid",
-      "excerpt": "Sur Windows 11, Microsoft aurait largement recours aux agents d’IA pour participer au développement de certaines applications propriétaires.",
-      "source": "PhonAndroid",
-      "pubDate": "Mon, 28 Dec 2026 13:14:00 GMT",
-      "pubTs": 1798463640,
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNb3VvQ19mM0tTSlh6X0FYRXdqNGh6YVdnX2pkR3Nya2dSMWxQZzZwNXBCWk1YeXJpaHRiV0tvSDJUOTBWQk9mREZJNGFfTWU0XzMwN0Q0RTFLSW5XaTljSHBtbnQtQW1fVUx2cTFCdVMwMGVxWWltZFYzR2pQZlV0SXpPNXpuX0c3dmRkVjlLZHZveGJwR05HejR5MTZoVjl4bHBPM1VtblhTMDVE?oc=5"
+      "title": "Le PDG de Microsoft, Satya Nadella, se demande si l'IA aidera les gens. - Quartz en Français",
+      "excerpt": "Nadella lie le boom de l'IA à la Renaissance dans un essai sur X et énumère cinq leçons, notamment le maintien de l'autorité chez les gens.",
+      "source": "Quartz en Français",
+      "pubDate": "Mon, 28 Dec 2026 23:46:11 GMT",
+      "pubTs": 1798501571,
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1EeTNfUFFaMUlGTk83MGJrdVpDTDVQQnc0SHdGbVJTaFVyakJtSndLTl9DTDBMeDg3MEJ1NU1GNTNXZWJ0eFlsQmFEM0V3VFFZQ0xZWjJ0Y0w3aC1NaG9XRTFRMkJqVVpOZHlEMGQ5emdSWVE0TldOU3Zn?oc=5"
     },
     {
-      "id": "6a4ab9996f5bf3e4",
-      "theme": "BYD",
-      "tagCls": "b-green",
-      "title": "BYD dépasse Tesla aux ventes mondiales de véhicules électriques malgré l'interdiction américaine - Business AM",
-      "excerpt": "Principaux renseignements Bien qu’exclu du marché américain, le géant chinois BYD a dépassé Tesla en termes de ventes mondiales de véhicules électriques (VE). L’entreprise propose…",
-      "source": "Business AM",
-      "pubDate": "Mon, 28 Dec 2026 11:45:00 GMT",
-      "pubTs": 1798458300,
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObWVSQnozSk95bi1oeTVhbURwUElVV2F3cXFSdFp6OUhBS1ZxUWFYYnhfWF9BWmg5a2RidXhnb1VnTlRzUlBUel9TNXFIX2xFRUFwWTlvWmdzSGhuX19mekI2VlpKTDAydVFOVG1OUkFxQjNsTUVvUkk3ZWlmU21DZVdKQmJMaF9LeTlmZjNDNGhCeVZYckFrVVVqbFVyelhiaXlUTHBQaGJBcVVZSjV1QTNGd3RrVUVmdmhOYzln?oc=5"
+      "id": "c6bdedc613e3c10a",
+      "theme": "IPO & IA Mondiale",
+      "tagCls": "b-purple",
+      "title": "Edge Total Intelligence Inc. a déposé un dossier d’introduction en bourse (IPO) d’un montant de 30 millions de dollars. - Zonebourse Suisse",
+      "excerpt": "Edge Total Intelligence Inc. a déposé un dossier d’introduction en bourse d’un montant de 30 millions de dollars. Nom du titre : Actions ordinaires Type de titre : Actions ordinaires…",
+      "source": "Zonebourse Suisse",
+      "pubDate": "Mon, 28 Dec 2026 22:21:24 GMT",
+      "pubTs": 1798496484,
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQdDQzR0pxck40NlJrcHJSUWo5dXB0d2Vqbk9QTXQ1RFU1ZWpfQ0pTMmpZaXkyTFQtdVk3VlZydTh1WURsclRKWEdhREVSOVFzSEVQc1RsSlZ4ODRPY2paU3ZGQXVPaHRJVGo5QjFUQXU0ZTc0LWIxU1pDLWVaTEtfSXZ2RVIwSW52QmtQeWs1YmJtTjdiQUJ6NHRVd2t4YTBUSUhXczhfd2FTQVg4d1IzRl9weTc1amozMzRzejhveThqU3I1aDRtWlRFcGFwY1VBc2pSY1dKR19pN2lGeTBsQ0ZRaENjdDlVLVE?oc=5"
     },
     {
-      "id": "49969161e5835423",
+      "id": "3983d705a0b5a347",
+      "theme": "Apple",
+      "tagCls": "b-blue",
+      "title": "Apple obtient des documents d'OpenAI, sous conditions - Brief IA",
+      "excerpt": "La firme à l’origine de ChatGPT accuse Apple d’avoir volé plusieurs secrets industriels par l’entremise d’un ancien salarié, qui aurait transmis des «dizaines» de documents…",
+      "source": "Brief IA",
+      "pubDate": "Mon, 28 Dec 2026 20:06:59 GMT",
+      "pubTs": 1798488419,
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUlVnTWRtS3pIUHl5dklzWU5aVHVpZ2F5aFZ2a29PNWd5STVPYnlFUmpsRzkxb2pOSnRHVjQ4NXpDZVJuMXJkNi1nbVpNQlRUY0dXdERVSzlDM0xfSlFIM3dhd3JSVkY1QnQ4QzFXZFVhQ3Rqc2sxdzdpcENyajJ2cFBCd1dPQXlDWGNB?oc=5"
+    },
+    {
+      "id": "8bcad5d7374d1799",
+      "theme": "NVIDIA",
+      "tagCls": "b-purple",
+      "title": "Nvidia prévoit des modèles d’IA de pointe alors que SpaceX émerge comme rival - Dataconomy",
+      "excerpt": "Le directeur général de Nvidia, Jensen Huang, a déclaré que l'entreprise deviendrait une « entreprise de modèles d'IA de…",
+      "source": "Dataconomy",
+      "pubDate": "Mon, 28 Dec 2026 16:32:29 GMT",
+      "pubTs": 1798475549,
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcFBpWUtmVVZ1bXotTTl3bzc1MzRPOFBwN211ZVduQWppOWZfSWRXVGhNdW5NWEVZT2lfa3pneUxlRHJkajNFd25ybGhDRTNWRDJpY3VMUWpxLTNnYW96d3RBZEJ0a2JBYk45UkhnMkpCSDQ5M1RnRnN1a3RXNzJxYU9LM052WFRuOVlYZGJuV2RfVjlkWnFXa0dpZEJCT0Y3UVRkYjUyNE1tT0Z5b01yd0JySmw?oc=5"
+    },
+    {
+      "id": "5cc02bb23be24683",
+      "theme": "Semi-conducteurs (TSMC / ASML)",
+      "tagCls": "b-blue",
+      "title": "S&P 500 - Les actions en vue lundi: semi-conducteurs, croisières, défense, compagnies aériennes, J&J, UnitedHealth",
+      "excerpt": "Voici un tour d'horizon des valeurs les plus suivies à Wall Street lundi. Les variations correspondent aux cours de clôture. - Nvidia (inchangé),…",
+      "source": "ABC Bourse",
+      "pubDate": "Mon, 28 Dec 2026 14:54:00 GMT",
+      "pubTs": 1798469640,
+      "link": "https://www.abcbourse.com/marches/sp-500--les-actions-en-vue-lundi-semi-conducteurs-croisieres-defense-compa_708168"
+    },
+    {
+      "id": "edeec0fad5027a0d",
       "theme": "Macro & Wall Street",
       "tagCls": "b-amber",
-      "title": "Wall Street en repli, secouée par l'offensive américaine à Cuba",
-      "excerpt": "Plus de 90 minutes après l'ouverture des marchés, les Bourses américaines se replient, plombés par un regain de tensions géopolitiques. Alors que le conflit au Moyen-Orient continue…",
-      "source": "Zonebourse",
-      "pubDate": "Mon, 28 Dec 2026 11:33:00 GMT",
-      "pubTs": 1798457580,
-      "link": "https://www.zonebourse.com/actualite-bourse/wall-street-en-repli-secouee-par-l-offensive-americaine-a-cuba-ce7959dbd180fe27"
-    },
-    {
-      "id": "39ed28123343041c",
-      "theme": "NVIDIA • IPO & IA",
-      "tagCls": "b-purple",
-      "title": "Une IPO record, des cyberattaques en série, l'affaire Nvidia : la folle année de l'IA - Les Echos",
-      "excerpt": "Anthropic a réalisé une introduction en Bourse record, tandis que les modèles chinois poursuivent leur percée. Les progrès fulgurants de l'IA font aussi peser de nouvelles menaces.",
-      "source": "Les Echos",
-      "pubDate": "Mon, 28 Dec 2026 11:11:11 GMT",
-      "pubTs": 1798456271,
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNUTVjdUZjVjJaVkhiUmVvSHJWbzl4eWE0MURFTWIzLVpfQzZQbk05cUhPbDNGczU3WUIzbnQ2a3NNMHM3NEUxMXhYOHU2M0FuUnlBOTJ2V09CY09BM2FnWjZSMlB0U2puZS1nYnE4Q1dpMGhDT2hBSTAwLW9KMG1zejFPMjdWSmVFNHRLa3lFamQzN0xodmcwVHhobEdMT2R0ZXo4dmhKNE1pUERVZVY4TmlPZGFwVllkb3dlZ2lNN3luLVRjZ0c4clYzOXMwdTRaS3RWN1VCYVVPNzh5RUtVeWMxUQ?oc=5"
+      "title": "Wall Street clôture en petite baisse, relativise les frappes américaines contre Cuba",
+      "excerpt": "La Bourse de New York a terminé en léger recul lundi, résistant finalement plutôt bien à l'attaque américaine contre La Havane, mais quelque peu pénalisée par le repli de plusieurs…",
+      "source": "France 24",
+      "pubDate": "Mon, 28 Dec 2026 14:39:00 GMT",
+      "pubTs": 1798468740,
+      "link": "https://www.france24.com/fr/info-en-continu/20261228-wall-street-cl%C3%B4ture-en-petite-baisse-relativise-les-frappes-am%C3%A9ricaines-contre-cuba"
     },
     {
       "id": "cb525b171b80e0fb",
@@ -184,12 +173,6 @@
     }
   ],
   "notifiedIds": [
-    "79ab9afcbe242ddb",
-    "6210dbbf5e9a4325",
-    "05244586c37ee7b1",
-    "62ef0b011387bfc4",
-    "90670aa82948dbec",
-    "13bb6c6a5beb5c8a",
     "22d639989256270d",
     "3626e0af9a283b71",
     "30e47ddf3117f330",
@@ -333,6 +316,12 @@
     "6a4ab9996f5bf3e4",
     "49969161e5835423",
     "39ed28123343041c",
-    "cb525b171b80e0fb"
+    "cb525b171b80e0fb",
+    "3b5f15176c647eca",
+    "c6bdedc613e3c10a",
+    "3983d705a0b5a347",
+    "8bcad5d7374d1799",
+    "5cc02bb23be24683",
+    "edeec0fad5027a0d"
   ]
 }
