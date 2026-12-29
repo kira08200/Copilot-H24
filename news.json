@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T17:45:31Z",
+  "updatedAt": "2026-12-29T22:52:10Z",
   "upcomingEarnings": [
     {
       "id": "earn_NYSE:BLK_20270121",
@@ -95,6 +95,28 @@
   "majorMoves": [],
   "items": [
     {
+      "id": "392cae7d3b9b3761",
+      "theme": "Macro & Wall Street",
+      "tagCls": "b-amber",
+      "title": "USA: Wall Street finit en légère baisse, freinée par la tech et les taux - ABC Bourse",
+      "excerpt": "La Bourse de New York a clôturé dans le rouge mardi, freinée par le compartiment technologique sur fond de remontée des taux d'emprunt. L' indice…",
+      "source": "ABC Bourse",
+      "pubDate": "Tue, 29 Dec 2026 21:27:43 GMT",
+      "pubTs": 1798579663,
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVVZRZ2hiVkN6c01kM2x0dmJTV0Rnd1NBVUs5MGZ5VFZlTnJBMFRoOVdFRFJZekt1SV8zQ0J6d0RPYnBSYzQ3a3VVc3Jydmxta3ZCaHZNRkZHU2JlV0xWRWYxSzd3U2NJcWt3cnpkWjh2R0sxX3JWU2UwRG9jQnVvX3BQUkVlTVpFSFpWaHk2UUhUZlJkanVROXZIOS1YUmM0WGxOc0JOdGtVM2VKc0M3YQ?oc=5"
+    },
+    {
+      "id": "2d13471a79ecdb9f",
+      "theme": "IPO & IA Mondiale",
+      "tagCls": "b-purple",
+      "title": "Souscrire à une introduction en Bourse : comment faire ? - Andlil",
+      "excerpt": "(MT Newswires) — Comment la cotation d’Anthropic se positionne-t-elle sur les marchés asiatiques ? Le directeur général de la gestion de fortune mondiale de Moneta et des…",
+      "source": "Andlil",
+      "pubDate": "Tue, 29 Dec 2026 17:48:15 GMT",
+      "pubTs": 1798566495,
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE45WnR3YlpTT09ONkZEWFEyMVl4cl9mX1k0d3RuTkRNeUlLSjZscGZuMm1lUFBULWRCVmhBSUhuclBuYU9RcjBsN3l6Tldhc1lmMl8tMThwOWlhNzFhMlZvUXhjNDJVQ1NoZkw0VThWOHVrbzBLNEE?oc=5"
+    },
+    {
       "id": "0c7708a829802e36",
       "theme": "Macro & Wall Street",
       "tagCls": "b-amber",
@@ -104,17 +126,6 @@
       "pubDate": "Tue, 29 Dec 2026 15:07:25 GMT",
       "pubTs": 1798556845,
       "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNG1FYUJPVEw4QS1GUm8xQWNmQ3dtUlpoaWxkS3NsZ2xVYmZxZ1hMdl9pR0RncFd4dlVpdDNXMkRZT1ZfMzRhdUR2Qk5ET0ttMFBVU0ZxbDZ0S3Y3THNubFcycWFUUWRKNEMwUTNfQVhncHA4X2tkM291X2V0cUZ3ZEJodzByZTRKbU5TVUdmRG93YnEtd29na1RZMnM3OFZ1bUlzdUZoU2JfUEtRZVVUUkVTb3QtdV9xSXBMQ0NlY3R3T3FySkptbnhKejNSRnZvYVFWRGl5V1A?oc=5"
-    },
-    {
-      "id": "058e9a5dbbc3a23a",
-      "theme": "Macro & Wall Street",
-      "tagCls": "b-amber",
-      "title": "Les stablecoins changent la perception de Wall Street à l’égard des blockchains : le co-PDG de Kraken - TradingView",
-      "excerpt": "Les banques de Wall Street commencent à s’ouvrir aux blockchains publiques, dix ans après l’échec de leurs premières tentatives de création d’alternatives privées, qui n’avaient pas…",
-      "source": "TradingView",
-      "pubDate": "Tue, 29 Dec 2026 15:00:00 GMT",
-      "pubTs": 1798556400,
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBwLVZ6Y0NQVk9pWDM2d2JpMkRqQzVhcUZUbHlIWUlSSlVPeW9USTBUT0YyX2NXOWcxME81blNXRnlDT1JVN01WRldUY3puLVN6M1JXQmcyUjFqZjZKTGNWdHI3Uy1WM0FxUmdxNXltRQ?oc=5"
     },
     {
       "id": "69ea00494bdce691",
@@ -143,22 +154,11 @@
       "theme": "IPO & IA Mondiale",
       "tagCls": "b-purple",
       "title": "Shenzhen Cva Innovation Co., Ltd. a réalisé une introduction en bourse (IPO) d’un montant de 451,1052 millions de HKD. - Zonebourse",
-      "excerpt": "",
+      "excerpt": "Shenzhen Cva Innovation Co., Ltd.: Agenda, historique des publications de résultats et attentes des analystes pour la société Shenzhen Cva Innovation Co., Ltd. | Hong Kong S.E.",
       "source": "Zonebourse",
       "pubDate": "Tue, 29 Dec 2026 14:35:31 GMT",
       "pubTs": 1798554931,
       "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQVExGa2JXcU16dHdUWnhtbklUT251U3Nzai14cHFqSm1qVkxUNnZRSVRTbWlJZ050THE0NV96dTg3V2hZdW90UVFzNEh0cmo0Z1BoQmk3UGcydmtYU3dDMTFMTUlOeUFTV0dxVjI2QXdxOHl5S0s4SGJ5YXZfazI1RElFU0Nlc1NreGdiWVhKWUZ3a2RzZTNUdjNYOUQwN2dEd3FTTmR0aXpBLXRPV3gwXzN4cGNuWU1vemxZRjBBNTE2MlBYODhMRHMxSkoyU0tBbkp3elRBWmM1WmcwQmd5VGhqdGgzLTl4ZjFj?oc=5"
-    },
-    {
-      "id": "6138e487faa4279b",
-      "theme": "IPO & IA Mondiale",
-      "tagCls": "b-purple",
-      "title": "DMINT dépose une demande d’introduction en Bourse sur le Nasdaq et prévoit une scission d’OLB Group - Investing.com France",
-      "excerpt": "Dmint, une filiale d’OLB , a déposé lundi une demande d’introduction en Bourse aux États-Unis, selon un document transmis à la Securities and Exchange Commission , l’autorité…",
-      "source": "Investing.com France",
-      "pubDate": "Tue, 29 Dec 2026 11:16:00 GMT",
-      "pubTs": 1798542960,
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQMW9PLXRPQVIwbndaLVdPVUhkdGNKM0VJYk9iZ3czeU5QZGRxb2Q3NFl0aUt2dVVvYTdsZUdtWTg0UkhIdnZTb3VFUnc1S29JUkxzM1RycC1hazhZRTNMTUlFa1RQcXU2NkV4UGduTkJjdVJJT2J6Ni1UOXAzazZfcWRlaWRmdkt0N3ZXM08taXlhOVdMdDdob3B4aEdkR3RReVh1ODI3Ulh5VDBhY3gyZ0V0TGJWVXNkQzRCd0FxZ0JQUTJqWksyc2FIVkFMWDB5ZUFYWHdvN2JWUG9zdEtoSGJiSHhsUGxkZHpqQ1laOFM?oc=5"
     },
     {
       "id": "a6373ed32b9150e4",
@@ -173,8 +173,6 @@
     }
   ],
   "notifiedIds": [
-    "e8c39af37ed6090f",
-    "bfdb4e914645e6cd",
     "aed180839fb62159",
     "1d9053798c5392af",
     "f31d0cb9bcc5b195",
@@ -322,6 +320,8 @@
     "ddca64c54d4c8106",
     "da2324332e9b7928",
     "6138e487faa4279b",
-    "a6373ed32b9150e4"
+    "a6373ed32b9150e4",
+    "392cae7d3b9b3761",
+    "2d13471a79ecdb9f"
   ]
 }
