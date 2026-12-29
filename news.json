@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T09:58:52Z",
+  "updatedAt": "2026-12-29T17:45:31Z",
   "upcomingEarnings": [
     {
       "id": "earn_NYSE:BLK_20270121",
@@ -8,7 +8,7 @@
       "weight": "3,9 %",
       "timestamp": 1800532800,
       "dateStr": "21/01/2027",
-      "daysLeft": 23
+      "daysLeft": 22
     },
     {
       "id": "earn_NASDAQ:MSFT_20270126",
@@ -17,7 +17,7 @@
       "weight": "2,7 %",
       "timestamp": 1800964800,
       "dateStr": "26/01/2027",
-      "daysLeft": 28
+      "daysLeft": 27
     },
     {
       "id": "earn_NASDAQ:AMD_20270202",
@@ -26,7 +26,7 @@
       "weight": "18,4 %",
       "timestamp": 1801569600,
       "dateStr": "02/02/2027",
-      "daysLeft": 35
+      "daysLeft": 34
     },
     {
       "id": "earn_NASDAQ:GOOGL_20270202",
@@ -35,7 +35,7 @@
       "weight": "0,1 %",
       "timestamp": 1801569600,
       "dateStr": "02/02/2027",
-      "daysLeft": 35
+      "daysLeft": 34
     },
     {
       "id": "earn_NASDAQ:QCOM_20270203",
@@ -44,7 +44,7 @@
       "weight": "0,3 %",
       "timestamp": 1801656000,
       "dateStr": "03/02/2027",
-      "daysLeft": 36
+      "daysLeft": 35
     },
     {
       "id": "earn_NASDAQ:AAPL_20270204",
@@ -53,7 +53,7 @@
       "weight": "0,4 %",
       "timestamp": 1801742400,
       "dateStr": "04/02/2027",
-      "daysLeft": 37
+      "daysLeft": 36
     },
     {
       "id": "earn_NASDAQ:AMZN_20270204",
@@ -62,7 +62,7 @@
       "weight": "0,3 %",
       "timestamp": 1801742400,
       "dateStr": "04/02/2027",
-      "daysLeft": 37
+      "daysLeft": 36
     },
     {
       "id": "earn_NASDAQ:MSTR_20270210",
@@ -71,7 +71,7 @@
       "weight": "2,0 %",
       "timestamp": 1802260800,
       "dateStr": "10/02/2027",
-      "daysLeft": 43
+      "daysLeft": 42
     },
     {
       "id": "earn_XETR:ENR_20270211",
@@ -80,7 +80,7 @@
       "weight": "4,8 %",
       "timestamp": 1802347200,
       "dateStr": "11/02/2027",
-      "daysLeft": 44
+      "daysLeft": 43
     },
     {
       "id": "earn_NYSE:KO_20270216",
@@ -89,97 +89,90 @@
       "weight": "0,1 %",
       "timestamp": 1802779200,
       "dateStr": "16/02/2027",
-      "daysLeft": 49
+      "daysLeft": 48
     }
   ],
   "majorMoves": [],
   "items": [
     {
-      "id": "da65ae6478137153",
-      "theme": "Microsoft",
-      "tagCls": "b-blue",
-      "title": "Microsoft : une campagne d'agents IA à 30 $ a touché 25 noms d'hôtes financiers - OrcaRouter",
-      "excerpt": "",
-      "source": "OrcaRouter",
-      "pubDate": "Tue, 29 Dec 2026 09:07:43 GMT",
-      "pubTs": 1798535263,
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUHFXYmVzUm1WaVpmZEtLMzk3OTBjOW9pNEk3bWhpdzllUWVacGd1VkJxbWR5a2t3NTRMM1VlZF8tUVZqV1JXS2M0V1MyR18xelk5b3N2T1FzSFlJdy12ME03NGFpUU1qUWR0X1hCOXY2a2dZMzU4dVRKeGR1eFZUNmlKc0FueFdvcUNZ?oc=5"
-    },
-    {
-      "id": "386f22e4bfc124ab",
-      "theme": "IPO & IA Mondiale",
-      "tagCls": "b-purple",
-      "title": "OpenAI : au moins 90 milliards de calcul possibles en 2027 - Brief IA",
-      "excerpt": "",
-      "source": "Brief IA",
-      "pubDate": "Tue, 29 Dec 2026 09:07:22 GMT",
-      "pubTs": 1798535242,
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUWU3amZ4QzhzVWo3RTJSN01iR0M4YXJHbUNYZkRaemotc0xvSVlERkEyN0xxLWlKM2FTbTFTWWgwYXJaSWJVSy12YmxQMTFuMVhzWTRBLUphQzBHUV9GSERYZjRSNjZwTkpFb3hfU3JHM1gzVjNEQkdCT0Jybm5BdWM1cm9nT1ZObW5UXzJLd2E?oc=5"
-    },
-    {
-      "id": "8ce402482418d785",
-      "theme": "IPO & IA Mondiale",
-      "tagCls": "b-purple",
-      "title": "Databricks, Stripe… les décacornes aux poches pleines de dollars qui repoussent l'échéance d'une introduction en Bourse - Les Echos",
-      "excerpt": "Même si elles ont des valorisations qui dépassent celles de géants de Wall Street, ces entreprises préfèrent le confort ouaté des sociétés privées aux contraintes des marchés…",
-      "source": "Les Echos",
-      "pubDate": "Tue, 29 Dec 2026 09:00:10 GMT",
-      "pubTs": 1798534810,
-      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPMEY4VTJ0UVYtSDY1ZFF6ZzV6OGs4R3BGNUYtYkx3VDJYeXhORnlHRmdsdThHVzBKZkhpdXVWMWxTUi1oNElXVDQyNnlXZENJZGdPekIxTkhBaE5iNFdLbzh0S3ZTb2xUWG5DUUFzaUxLZmx6akZxU2NGTDgtWmNiOE1Pbkxod3ZmOFBLb2dmZ1pMazNaSGVwTGF4OUwzQTZETlMzRktZZUVqNnFNN2p3YThKdlVuRzVvYXNmY185dDA4bXNCMkp4R3ZkOGExTEhfSE9Xcm1rejdpWlVKXzFXQ3BZd0p6Qlp4cERBa25nTXdSQ1hZLWwzU3gySVU?oc=5"
-    },
-    {
-      "id": "edeec0fad5027a0d",
+      "id": "0c7708a829802e36",
       "theme": "Macro & Wall Street",
       "tagCls": "b-amber",
-      "title": "Wall Street clôture en petite baisse, relativise les frappes américaines contre Cuba - Bourse Direct",
-      "excerpt": "La Bourse de New York a terminé en léger recul lundi, résistant finalement plutôt bien à l'attaque américaine contre La Havane, mais quelque peu pénalisée par le repli de plusieurs…",
-      "source": "Bourse Direct",
-      "pubDate": "Tue, 29 Dec 2026 08:49:00 GMT",
-      "pubTs": 1798534140,
-      "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPaXE5X05pemlMNE5TN0pqWXNLRUY0Zm1saE9NSFRmb29fSG9Xa3RLTEFNczVXTkFad2dhVFB3aFQ3b1QwbFdvRVoycnB4LTVxcXRLWjZOMWRCa2lsTTRLMkZqMXR0UnMyUktOMW9iM3BwYXdvbTRmT2gyYXp4TUszM3d3Ri13X212VTBUeEVPZEN6RnVwNDg5akk1SFhzOGtHNENOR3pjMHU4Y1RySEZGaDBRXzVPXzloM21Lc2pRcWt4cWtKY3M3YlgzR0dJN0ZmdEtRLURWUTFNZFVyYzhaRjBmaGswdFQ3NVZmVzBjSXQ2RERPQWF3VDZoMnkzd2VkcFJyMEh5N2l5enBCVlZ3aTdzcEVyMEdi?oc=5"
+      "title": "L'ouverture de Wall Street ne sort pas la Bourse de Paris de sa torpeur - Investir Les Echos",
+      "excerpt": "par Purvi Agarwal et Anjana Jayakrishnan Nair Les principaux indices de Wall Street s’apprêtaient à ouvrir en baisse mardi, les restrictions imminentes sur les exportations de puces…",
+      "source": "Investir Les Echos",
+      "pubDate": "Tue, 29 Dec 2026 15:07:25 GMT",
+      "pubTs": 1798556845,
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNG1FYUJPVEw4QS1GUm8xQWNmQ3dtUlpoaWxkS3NsZ2xVYmZxZ1hMdl9pR0RncFd4dlVpdDNXMkRZT1ZfMzRhdUR2Qk5ET0ttMFBVU0ZxbDZ0S3Y3THNubFcycWFUUWRKNEMwUTNfQVhncHA4X2tkM291X2V0cUZ3ZEJodzByZTRKbU5TVUdmRG93YnEtd29na1RZMnM3OFZ1bUlzdUZoU2JfUEtRZVVUUkVTb3QtdV9xSXBMQ0NlY3R3T3FySkptbnhKejNSRnZvYVFWRGl5V1A?oc=5"
     },
     {
-      "id": "30a7ff0957806707",
+      "id": "058e9a5dbbc3a23a",
       "theme": "Macro & Wall Street",
       "tagCls": "b-amber",
-      "title": "Fed : avant les minutes, une hausse de taux en janvier jugée à 85 % - XTB.com",
-      "excerpt": "La Réserve fédérale devrait relever ses taux pour la deuxième fois en trois mois, l'inflation américaine restant au-dessus de son objectif de 2 %. Les responsables de la Fed sont…",
-      "source": "XTB.com",
-      "pubDate": "Tue, 29 Dec 2026 08:31:00 GMT",
-      "pubTs": 1798533060,
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOd2tvQ3ZRZGNWcVNvODVmbWpVMkRIUXQxWW5OUl9YZUhJSl94ZmhuZlZrVXVQMUZMZTFfQlFLT29CUEZqWU53OGNfVjUxeUdqYkNTMWpmN0dNcF9fa2xNb19RTXpOdG1FSkdySzJ1UUt3M0hMUk1YRE9sMjNZM25nckVuUWo0dEk?oc=5"
+      "title": "Les stablecoins changent la perception de Wall Street à l’égard des blockchains : le co-PDG de Kraken - TradingView",
+      "excerpt": "Les banques de Wall Street commencent à s’ouvrir aux blockchains publiques, dix ans après l’échec de leurs premières tentatives de création d’alternatives privées, qui n’avaient pas…",
+      "source": "TradingView",
+      "pubDate": "Tue, 29 Dec 2026 15:00:00 GMT",
+      "pubTs": 1798556400,
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBwLVZ6Y0NQVk9pWDM2d2JpMkRqQzVhcUZUbHlIWUlSSlVPeW9USTBUT0YyX2NXOWcxME81blNXRnlDT1JVN01WRldUY3puLVN6M1JXQmcyUjFqZjZKTGNWdHI3Uy1WM0FxUmdxNXltRQ?oc=5"
     },
     {
-      "id": "fae2767257863656",
+      "id": "69ea00494bdce691",
       "theme": "IPO & IA Mondiale",
       "tagCls": "b-purple",
-      "title": "Piazza Affari mise sur le retour des grandes introductions en Bourse (IPO) en 2027 - Zonebourse Suisse",
-      "excerpt": "Après une année 2026 marquée par de nombreux retraits de la cote et l’absence d’introductions d’envergure, Piazza Affari se prépare à une reprise des introductions en Bourse de moyenne…",
-      "source": "Zonebourse Suisse",
-      "pubDate": "Tue, 29 Dec 2026 05:38:18 GMT",
-      "pubTs": 1798522698,
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZnhMRVJxZWlXN2t4TGtadTJDaFY1bS1TUVl4TGtRSFcwaU9qejBBVHF3ZEZSRzhvMWVpYzYtZElmWTJoNGNtYmdUaDRrQ18wNXpMazRYYl8xTGpfenhrWjhIbXFxSjRGclQwUS1XTWU5VmFzR0dzd2pzQ09tYk1kVG00OVhIZ2lkUGdoM3l3WWN5RGRFSmZCRk9aT0xtM3lNUFJ6WGNWbXg5VjNCMG9HS3VxUlNXVFRzXzMzREpReFBaTWRWQkNacERaTU5TVDFVOGVlYlpQcw?oc=5"
+      "title": "Pourquoi la valorisation d’Anthropic pourrait sembler attrayante rétrospectivement - Invezz",
+      "excerpt": "",
+      "source": "Invezz",
+      "pubDate": "Tue, 29 Dec 2026 14:58:00 GMT",
+      "pubTs": 1798556280,
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdWxtTXlFczcwaWRFTXZEekdYT0Y2b3M4Wk9XWFBkclBLQmlQSmNKeWkweVdyam1aNVpUUkU5WEZsUDNONHpHbHBmWDRha2JydUdFa3c4aWRqcGVKRGlsbUp2NDBQcFNZdDNkUGRON0VUVGtzMEFmN29TR3pTREdvS044eFBJVjhJZnpPQXREN2VHM1VhdXdqMGVmeHB0bUptRE5ObEhWNW1vaGtVNzFYZEZxZzRSdkdmcmd2ZzBLUWtMY0tJ?oc=5"
     },
     {
-      "id": "8bcad5d7374d1799",
+      "id": "ddca64c54d4c8106",
       "theme": "NVIDIA",
       "tagCls": "b-purple",
-      "title": "Nvidia prévoit des modèles d’IA de pointe alors que SpaceX émerge comme rival - Dataconomy",
-      "excerpt": "Le directeur général de Nvidia, Jensen Huang, a déclaré que l'entreprise deviendrait une « entreprise de modèles d'IA de…",
-      "source": "Dataconomy",
-      "pubDate": "Mon, 28 Dec 2026 16:32:29 GMT",
-      "pubTs": 1798475549,
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcFBpWUtmVVZ1bXotTTl3bzc1MzRPOFBwN211ZVduQWppOWZfSWRXVGhNdW5NWEVZT2lfa3pneUxlRHJkajNFd25ybGhDRTNWRDJpY3VMUWpxLTNnYW96d3RBZEJ0a2JBYk45UkhnMkpCSDQ5M1RnRnN1a3RXNzJxYU9LM052WFRuOVlYZGJuV2RfVjlkWnFXa0dpZEJCT0Y3UVRkYjUyNE1tT0Z5b01yd0JySmw?oc=5"
+      "title": "Opinion: AI Guidance Gets “Reined In” When Earnings Season Starts, per Dan Niles. Nvidia Has the Most to Lose - TIKR.com",
+      "excerpt": "",
+      "source": "TIKR.com",
+      "pubDate": "Tue, 29 Dec 2026 14:37:30 GMT",
+      "pubTs": 1798555050,
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTW5HVWZubU50NllnRnd3a0xqZlF0WjRYMVhpQ0loSWlNSk1YdF9xTEFyOHpTanVXTW5idVl3WkpzZmI3eDBxcGRKeEtfUUQtMmJvMlkxZWVIbVdxVXFXdHFudm5PVXdWVUEyWXMxbmFnUF94RlF4MlJaTlFrRXptT3NEYUg3TXJXY3BJZHFHNnNUTF94dFV2WkpZXzdjb01KU1F5RlF5a3pYVGxhYUpXN3JDTGlBaHdnQXk1R2hvRWxKbzZKdmppSkptSVpoZw?oc=5"
+    },
+    {
+      "id": "da2324332e9b7928",
+      "theme": "IPO & IA Mondiale",
+      "tagCls": "b-purple",
+      "title": "Shenzhen Cva Innovation Co., Ltd. a réalisé une introduction en bourse (IPO) d’un montant de 451,1052 millions de HKD. - Zonebourse",
+      "excerpt": "",
+      "source": "Zonebourse",
+      "pubDate": "Tue, 29 Dec 2026 14:35:31 GMT",
+      "pubTs": 1798554931,
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQVExGa2JXcU16dHdUWnhtbklUT251U3Nzai14cHFqSm1qVkxUNnZRSVRTbWlJZ050THE0NV96dTg3V2hZdW90UVFzNEh0cmo0Z1BoQmk3UGcydmtYU3dDMTFMTUlOeUFTV0dxVjI2QXdxOHl5S0s4SGJ5YXZfazI1RElFU0Nlc1NreGdiWVhKWUZ3a2RzZTNUdjNYOUQwN2dEd3FTTmR0aXpBLXRPV3gwXzN4cGNuWU1vemxZRjBBNTE2MlBYODhMRHMxSkoyU0tBbkp3elRBWmM1WmcwQmd5VGhqdGgzLTl4ZjFj?oc=5"
+    },
+    {
+      "id": "6138e487faa4279b",
+      "theme": "IPO & IA Mondiale",
+      "tagCls": "b-purple",
+      "title": "DMINT dépose une demande d’introduction en Bourse sur le Nasdaq et prévoit une scission d’OLB Group - Investing.com France",
+      "excerpt": "Dmint, une filiale d’OLB , a déposé lundi une demande d’introduction en Bourse aux États-Unis, selon un document transmis à la Securities and Exchange Commission , l’autorité…",
+      "source": "Investing.com France",
+      "pubDate": "Tue, 29 Dec 2026 11:16:00 GMT",
+      "pubTs": 1798542960,
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQMW9PLXRPQVIwbndaLVdPVUhkdGNKM0VJYk9iZ3czeU5QZGRxb2Q3NFl0aUt2dVVvYTdsZUdtWTg0UkhIdnZTb3VFUnc1S29JUkxzM1RycC1hazhZRTNMTUlFa1RQcXU2NkV4UGduTkJjdVJJT2J6Ni1UOXAzazZfcWRlaWRmdkt0N3ZXM08taXlhOVdMdDdob3B4aEdkR3RReVh1ODI3Ulh5VDBhY3gyZ0V0TGJWVXNkQzRCd0FxZ0JQUTJqWksyc2FIVkFMWDB5ZUFYWHdvN2JWUG9zdEtoSGJiSHhsUGxkZHpqQ1laOFM?oc=5"
+    },
+    {
+      "id": "a6373ed32b9150e4",
+      "theme": "Apple",
+      "tagCls": "b-blue",
+      "title": "Apple Vision Pro : Skydive d'OpenAI booste les possibilités de l'IA en environnement immersif - iPhoneAddict.fr",
+      "excerpt": "Vice-président en charge du casque Vision Pro et des futures lunettes connectées d'Apple, Paul Meade quitte l'entreprise pour rejoindre OpenAI, qui renforce ses ambitions dans le…",
+      "source": "iPhoneAddict.fr",
+      "pubDate": "Tue, 29 Dec 2026 10:50:43 GMT",
+      "pubTs": 1798541443,
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOU3Uzamx2bC1CSVQ4Mjh6OFp3bVlFUFFydjNVYXZPTGFsT09ZX2tjY0xGdGZ6ZTVYc0lMUnhNeE4yNmgwWmZzMVhBSlg3UGxIZndCbEJZX3l1NklnWkV2QUpnXzROZVpFRTY5WkhBa0JIdk1vSERoc0ptNnBoa0VUSGxuTno5RTd2TGxQWXk0NFNKLXZiNWVWTTV1RmY5VS00dXc1OFZ5UXl3YzJkOUdYVXpJelUtQXdHdjRURA?oc=5"
     }
   ],
   "notifiedIds": [
-    "b9bf8a2aa91c2281",
-    "fb348d7d50c1a736",
-    "edd86942946d7913",
-    "895ec543d02e171b",
-    "7b132090d061c9ae",
-    "5b0e4cbd9256430d",
-    "d1cc0683717952d7",
     "e8c39af37ed6090f",
     "bfdb4e914645e6cd",
     "aed180839fb62159",
@@ -322,6 +315,13 @@
     "386f22e4bfc124ab",
     "8ce402482418d785",
     "30a7ff0957806707",
-    "fae2767257863656"
+    "fae2767257863656",
+    "0c7708a829802e36",
+    "058e9a5dbbc3a23a",
+    "69ea00494bdce691",
+    "ddca64c54d4c8106",
+    "da2324332e9b7928",
+    "6138e487faa4279b",
+    "a6373ed32b9150e4"
   ]
 }
