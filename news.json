@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T02:37:35Z",
+  "updatedAt": "2026-12-29T09:58:52Z",
   "upcomingEarnings": [
     {
       "id": "earn_NYSE:BLK_20270121",
@@ -95,37 +95,70 @@
   "majorMoves": [],
   "items": [
     {
-      "id": "3b5f15176c647eca",
+      "id": "da65ae6478137153",
       "theme": "Microsoft",
       "tagCls": "b-blue",
-      "title": "Le PDG de Microsoft, Satya Nadella, se demande si l'IA aidera les gens. - Quartz en Français",
-      "excerpt": "Nadella lie le boom de l'IA à la Renaissance dans un essai sur X et énumère cinq leçons, notamment le maintien de l'autorité chez les gens.",
-      "source": "Quartz en Français",
-      "pubDate": "Mon, 28 Dec 2026 23:46:11 GMT",
-      "pubTs": 1798501571,
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1EeTNfUFFaMUlGTk83MGJrdVpDTDVQQnc0SHdGbVJTaFVyakJtSndLTl9DTDBMeDg3MEJ1NU1GNTNXZWJ0eFlsQmFEM0V3VFFZQ0xZWjJ0Y0w3aC1NaG9XRTFRMkJqVVpOZHlEMGQ5emdSWVE0TldOU3Zn?oc=5"
+      "title": "Microsoft : une campagne d'agents IA à 30 $ a touché 25 noms d'hôtes financiers - OrcaRouter",
+      "excerpt": "",
+      "source": "OrcaRouter",
+      "pubDate": "Tue, 29 Dec 2026 09:07:43 GMT",
+      "pubTs": 1798535263,
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUHFXYmVzUm1WaVpmZEtLMzk3OTBjOW9pNEk3bWhpdzllUWVacGd1VkJxbWR5a2t3NTRMM1VlZF8tUVZqV1JXS2M0V1MyR18xelk5b3N2T1FzSFlJdy12ME03NGFpUU1qUWR0X1hCOXY2a2dZMzU4dVRKeGR1eFZUNmlKc0FueFdvcUNZ?oc=5"
     },
     {
-      "id": "c6bdedc613e3c10a",
+      "id": "386f22e4bfc124ab",
       "theme": "IPO & IA Mondiale",
       "tagCls": "b-purple",
-      "title": "Edge Total Intelligence Inc. a déposé un dossier d’introduction en bourse (IPO) d’un montant de 30 millions de dollars. - Zonebourse Suisse",
-      "excerpt": "Edge Total Intelligence Inc. a déposé un dossier d’introduction en bourse d’un montant de 30 millions de dollars. Nom du titre : Actions ordinaires Type de titre : Actions ordinaires…",
-      "source": "Zonebourse Suisse",
-      "pubDate": "Mon, 28 Dec 2026 22:21:24 GMT",
-      "pubTs": 1798496484,
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQdDQzR0pxck40NlJrcHJSUWo5dXB0d2Vqbk9QTXQ1RFU1ZWpfQ0pTMmpZaXkyTFQtdVk3VlZydTh1WURsclRKWEdhREVSOVFzSEVQc1RsSlZ4ODRPY2paU3ZGQXVPaHRJVGo5QjFUQXU0ZTc0LWIxU1pDLWVaTEtfSXZ2RVIwSW52QmtQeWs1YmJtTjdiQUJ6NHRVd2t4YTBUSUhXczhfd2FTQVg4d1IzRl9weTc1amozMzRzejhveThqU3I1aDRtWlRFcGFwY1VBc2pSY1dKR19pN2lGeTBsQ0ZRaENjdDlVLVE?oc=5"
+      "title": "OpenAI : au moins 90 milliards de calcul possibles en 2027 - Brief IA",
+      "excerpt": "",
+      "source": "Brief IA",
+      "pubDate": "Tue, 29 Dec 2026 09:07:22 GMT",
+      "pubTs": 1798535242,
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUWU3amZ4QzhzVWo3RTJSN01iR0M4YXJHbUNYZkRaemotc0xvSVlERkEyN0xxLWlKM2FTbTFTWWgwYXJaSWJVSy12YmxQMTFuMVhzWTRBLUphQzBHUV9GSERYZjRSNjZwTkpFb3hfU3JHM1gzVjNEQkdCT0Jybm5BdWM1cm9nT1ZObW5UXzJLd2E?oc=5"
     },
     {
-      "id": "3983d705a0b5a347",
-      "theme": "Apple",
-      "tagCls": "b-blue",
-      "title": "Apple obtient des documents d'OpenAI, sous conditions - Brief IA",
-      "excerpt": "La firme à l’origine de ChatGPT accuse Apple d’avoir volé plusieurs secrets industriels par l’entremise d’un ancien salarié, qui aurait transmis des «dizaines» de documents…",
-      "source": "Brief IA",
-      "pubDate": "Mon, 28 Dec 2026 20:06:59 GMT",
-      "pubTs": 1798488419,
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUlVnTWRtS3pIUHl5dklzWU5aVHVpZ2F5aFZ2a29PNWd5STVPYnlFUmpsRzkxb2pOSnRHVjQ4NXpDZVJuMXJkNi1nbVpNQlRUY0dXdERVSzlDM0xfSlFIM3dhd3JSVkY1QnQ4QzFXZFVhQ3Rqc2sxdzdpcENyajJ2cFBCd1dPQXlDWGNB?oc=5"
+      "id": "8ce402482418d785",
+      "theme": "IPO & IA Mondiale",
+      "tagCls": "b-purple",
+      "title": "Databricks, Stripe… les décacornes aux poches pleines de dollars qui repoussent l'échéance d'une introduction en Bourse - Les Echos",
+      "excerpt": "Même si elles ont des valorisations qui dépassent celles de géants de Wall Street, ces entreprises préfèrent le confort ouaté des sociétés privées aux contraintes des marchés…",
+      "source": "Les Echos",
+      "pubDate": "Tue, 29 Dec 2026 09:00:10 GMT",
+      "pubTs": 1798534810,
+      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPMEY4VTJ0UVYtSDY1ZFF6ZzV6OGs4R3BGNUYtYkx3VDJYeXhORnlHRmdsdThHVzBKZkhpdXVWMWxTUi1oNElXVDQyNnlXZENJZGdPekIxTkhBaE5iNFdLbzh0S3ZTb2xUWG5DUUFzaUxLZmx6akZxU2NGTDgtWmNiOE1Pbkxod3ZmOFBLb2dmZ1pMazNaSGVwTGF4OUwzQTZETlMzRktZZUVqNnFNN2p3YThKdlVuRzVvYXNmY185dDA4bXNCMkp4R3ZkOGExTEhfSE9Xcm1rejdpWlVKXzFXQ3BZd0p6Qlp4cERBa25nTXdSQ1hZLWwzU3gySVU?oc=5"
+    },
+    {
+      "id": "edeec0fad5027a0d",
+      "theme": "Macro & Wall Street",
+      "tagCls": "b-amber",
+      "title": "Wall Street clôture en petite baisse, relativise les frappes américaines contre Cuba - Bourse Direct",
+      "excerpt": "La Bourse de New York a terminé en léger recul lundi, résistant finalement plutôt bien à l'attaque américaine contre La Havane, mais quelque peu pénalisée par le repli de plusieurs…",
+      "source": "Bourse Direct",
+      "pubDate": "Tue, 29 Dec 2026 08:49:00 GMT",
+      "pubTs": 1798534140,
+      "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPaXE5X05pemlMNE5TN0pqWXNLRUY0Zm1saE9NSFRmb29fSG9Xa3RLTEFNczVXTkFad2dhVFB3aFQ3b1QwbFdvRVoycnB4LTVxcXRLWjZOMWRCa2lsTTRLMkZqMXR0UnMyUktOMW9iM3BwYXdvbTRmT2gyYXp4TUszM3d3Ri13X212VTBUeEVPZEN6RnVwNDg5akk1SFhzOGtHNENOR3pjMHU4Y1RySEZGaDBRXzVPXzloM21Lc2pRcWt4cWtKY3M3YlgzR0dJN0ZmdEtRLURWUTFNZFVyYzhaRjBmaGswdFQ3NVZmVzBjSXQ2RERPQWF3VDZoMnkzd2VkcFJyMEh5N2l5enBCVlZ3aTdzcEVyMEdi?oc=5"
+    },
+    {
+      "id": "30a7ff0957806707",
+      "theme": "Macro & Wall Street",
+      "tagCls": "b-amber",
+      "title": "Fed : avant les minutes, une hausse de taux en janvier jugée à 85 % - XTB.com",
+      "excerpt": "La Réserve fédérale devrait relever ses taux pour la deuxième fois en trois mois, l'inflation américaine restant au-dessus de son objectif de 2 %. Les responsables de la Fed sont…",
+      "source": "XTB.com",
+      "pubDate": "Tue, 29 Dec 2026 08:31:00 GMT",
+      "pubTs": 1798533060,
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOd2tvQ3ZRZGNWcVNvODVmbWpVMkRIUXQxWW5OUl9YZUhJSl94ZmhuZlZrVXVQMUZMZTFfQlFLT29CUEZqWU53OGNfVjUxeUdqYkNTMWpmN0dNcF9fa2xNb19RTXpOdG1FSkdySzJ1UUt3M0hMUk1YRE9sMjNZM25nckVuUWo0dEk?oc=5"
+    },
+    {
+      "id": "fae2767257863656",
+      "theme": "IPO & IA Mondiale",
+      "tagCls": "b-purple",
+      "title": "Piazza Affari mise sur le retour des grandes introductions en Bourse (IPO) en 2027 - Zonebourse Suisse",
+      "excerpt": "Après une année 2026 marquée par de nombreux retraits de la cote et l’absence d’introductions d’envergure, Piazza Affari se prépare à une reprise des introductions en Bourse de moyenne…",
+      "source": "Zonebourse Suisse",
+      "pubDate": "Tue, 29 Dec 2026 05:38:18 GMT",
+      "pubTs": 1798522698,
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZnhMRVJxZWlXN2t4TGtadTJDaFY1bS1TUVl4TGtRSFcwaU9qejBBVHF3ZEZSRzhvMWVpYzYtZElmWTJoNGNtYmdUaDRrQ18wNXpMazRYYl8xTGpfenhrWjhIbXFxSjRGclQwUS1XTWU5VmFzR0dzd2pzQ09tYk1kVG00OVhIZ2lkUGdoM3l3WWN5RGRFSmZCRk9aT0xtM3lNUFJ6WGNWbXg5VjNCMG9HS3VxUlNXVFRzXzMzREpReFBaTWRWQkNacERaTU5TVDFVOGVlYlpQcw?oc=5"
     },
     {
       "id": "8bcad5d7374d1799",
@@ -137,47 +170,9 @@
       "pubDate": "Mon, 28 Dec 2026 16:32:29 GMT",
       "pubTs": 1798475549,
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcFBpWUtmVVZ1bXotTTl3bzc1MzRPOFBwN211ZVduQWppOWZfSWRXVGhNdW5NWEVZT2lfa3pneUxlRHJkajNFd25ybGhDRTNWRDJpY3VMUWpxLTNnYW96d3RBZEJ0a2JBYk45UkhnMkpCSDQ5M1RnRnN1a3RXNzJxYU9LM052WFRuOVlYZGJuV2RfVjlkWnFXa0dpZEJCT0Y3UVRkYjUyNE1tT0Z5b01yd0JySmw?oc=5"
-    },
-    {
-      "id": "5cc02bb23be24683",
-      "theme": "Semi-conducteurs (TSMC / ASML)",
-      "tagCls": "b-blue",
-      "title": "S&P 500 - Les actions en vue lundi: semi-conducteurs, croisières, défense, compagnies aériennes, J&J, UnitedHealth",
-      "excerpt": "Voici un tour d'horizon des valeurs les plus suivies à Wall Street lundi. Les variations correspondent aux cours de clôture. - Nvidia (inchangé),…",
-      "source": "ABC Bourse",
-      "pubDate": "Mon, 28 Dec 2026 14:54:00 GMT",
-      "pubTs": 1798469640,
-      "link": "https://www.abcbourse.com/marches/sp-500--les-actions-en-vue-lundi-semi-conducteurs-croisieres-defense-compa_708168"
-    },
-    {
-      "id": "edeec0fad5027a0d",
-      "theme": "Macro & Wall Street",
-      "tagCls": "b-amber",
-      "title": "Wall Street clôture en petite baisse, relativise les frappes américaines contre Cuba",
-      "excerpt": "La Bourse de New York a terminé en léger recul lundi, résistant finalement plutôt bien à l'attaque américaine contre La Havane, mais quelque peu pénalisée par le repli de plusieurs…",
-      "source": "France 24",
-      "pubDate": "Mon, 28 Dec 2026 14:39:00 GMT",
-      "pubTs": 1798468740,
-      "link": "https://www.france24.com/fr/info-en-continu/20261228-wall-street-cl%C3%B4ture-en-petite-baisse-relativise-les-frappes-am%C3%A9ricaines-contre-cuba"
-    },
-    {
-      "id": "cb525b171b80e0fb",
-      "theme": "Macro & Wall Street",
-      "tagCls": "b-amber",
-      "title": "Wall Street recule, crispée par Cuba et les puces électroniques",
-      "excerpt": "La Bourse de New York a ouvert en baisse lundi après les frappes menées par Washington contre Cuba, le marché continuant d'être aussi pénalisé par la faiblesse du secteur des puces…",
-      "source": "France 24",
-      "pubDate": "Mon, 28 Dec 2026 08:33:00 GMT",
-      "pubTs": 1798446780,
-      "link": "https://www.france24.com/fr/info-en-continu/20261228-wall-street-recule-crisp%C3%A9e-par-cuba-et-les-puces-%C3%A9lectroniques"
     }
   ],
   "notifiedIds": [
-    "22d639989256270d",
-    "3626e0af9a283b71",
-    "30e47ddf3117f330",
-    "1784d7ab44381919",
-    "5acedbf78b7aa842",
     "b9bf8a2aa91c2281",
     "fb348d7d50c1a736",
     "edd86942946d7913",
@@ -322,6 +317,11 @@
     "3983d705a0b5a347",
     "8bcad5d7374d1799",
     "5cc02bb23be24683",
-    "edeec0fad5027a0d"
+    "edeec0fad5027a0d",
+    "da65ae6478137153",
+    "386f22e4bfc124ab",
+    "8ce402482418d785",
+    "30a7ff0957806707",
+    "fae2767257863656"
   ]
 }
