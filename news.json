@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T03:06:02Z",
+  "updatedAt": "2026-12-30T10:34:54Z",
   "upcomingEarnings": [
     {
       "id": "earn_NYSE:BLK_20270121",
@@ -95,6 +95,72 @@
   "majorMoves": [],
   "items": [
     {
+      "id": "966ef891b2e9f500",
+      "theme": "Macro & Wall Street",
+      "tagCls": "b-amber",
+      "title": "La Bourse bulgare surclasse Wall Street, l'Europe brille en 2026 - Yahoo Finance France",
+      "excerpt": "Une bourse européenne a presque doublé en 2026, tandis que Wall Street n'a gagné que 8 %. Euronews a classé 24 marchés européens, avec deux voisins sur le Danube en tête. View on…",
+      "source": "Yahoo Finance France",
+      "pubDate": "Wed, 30 Dec 2026 09:50:03 GMT",
+      "pubTs": 1798624203,
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVmZmU2N6SjRCTEVscUkzWVpTNWRsZ0pPeE81TVk0NnpESFUxcnhuSDRqY3dWOUFmOXl2WnhjRmlScTdCWnYwYVp5eEhvbzdEM3JBM3h5OGJ0ZXJ4RS1hMkFMZ3ZoTlUzZTNqcFFCbFkwUWlmS0g3RlFmdGdjVllTaU9rbzRMaWMyeDV2VEJ3UmdabGMtRnc?oc=5"
+    },
+    {
+      "id": "89cf502075aa79a9",
+      "theme": "Alphabet (A)",
+      "tagCls": "b-amber",
+      "title": "Wall Street : Google joue les trouble-fêtes en cette fin d'année - Le Revenu",
+      "excerpt": "Wall Street recule le 29 décembre, pénalisée par les valeurs technologiques, après la révélation d'un piratage chez Google et la hausse des rendements obligataires.",
+      "source": "Le Revenu",
+      "pubDate": "Wed, 30 Dec 2026 08:54:00 GMT",
+      "pubTs": 1798620840,
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMzJpRmI0OXVycnRXOXozeWMtMTNoTGtxUW9PWTAtb2dFT0w3TGRzMDJmTTJXU0NLcGw0OUVsb3JrVUMxTUJRTmR2T0MtVmlpS3N0c1lhLUtZWnM3c3U1UDN5bFdmZU9Xcm1XLUtOUmpvMWZBRHJCVGRYR0xGX2ExZzlHdFBuODRLUHVSX0VVSVBQbEVPdXJjeVFPS0IyVS04SGRDWkZCVG85NmNlS3M1bm9TWmVENXZ0ZVE?oc=5"
+    },
+    {
+      "id": "189a347a606232ce",
+      "theme": "Semi-conducteurs (TSMC / ASML)",
+      "tagCls": "b-blue",
+      "title": "SK Hynix va acheter 6,9 milliards $ de scanners DUV à ASML d’ici 2028 - Investing.com France",
+      "excerpt": "Investing.com - SK Hynix, entreprise de Corée du Sud, prévoit d’acquérir des scanners à ultraviolets profonds (DUV) auprès du fabricant néerlandais d’équipements pour…",
+      "source": "Investing.com France",
+      "pubDate": "Wed, 30 Dec 2026 08:41:00 GMT",
+      "pubTs": 1798620060,
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ3MwSS0yRGtDLXROQmtaTDZmeE5meURsN0VIVzU1WjFHNTlKSU9kTHhHOUtFZHpHOTl2blgzczlwbFFTWU53UC1mbU1uUW41ZzM5Rm5LTlBsTWtSczRYcXY4LTEtemctclZJakFiSEpjcjFhSkh0OTVJYTFUQVlpSktlZGxqd19BTXRubjh3eVlaUGxyM1RsYmFxdXdDblRNQU5iM3h5bWtxS2IyYXNwT29YNlhYd0hLZjRBd0Jndw?oc=5"
+    },
+    {
+      "id": "7d642cd5002cc5fe",
+      "theme": "IPO & IA Mondiale",
+      "tagCls": "b-purple",
+      "title": "Oracle pourrait emprunter 15,7 milliards de dollars à Broadcom pour fournir OpenAI en puces - ABC Bourse",
+      "excerpt": "",
+      "source": "ABC Bourse",
+      "pubDate": "Wed, 30 Dec 2026 07:36:01 GMT",
+      "pubTs": 1798616161,
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRWMxeTRhdlhiRTBCS3laUnMzYV9nRWhhakdyRE1TMEJIa1ZsN2phNXJwT3lpNkd1Wnp2cWw1X2ZNM25BM2piUkpPT0VNc3hkRWZoRzhoZERoTWl3cHdXYjhDTUZ2RWllaFZDenBwQ0hOWklXeHRfbWtESTFmOGk4blJQV0JhWmY2S1h3QnRCTW9lYmNrX0lNdmIwOW9DdGhnWGZpM0tyLUl3akF0Rm1oVUtDcTQyT2liZ0pCb0V3?oc=5"
+    },
+    {
+      "id": "b588f452e329877b",
+      "theme": "Semi-conducteurs (TSMC / ASML)",
+      "tagCls": "b-blue",
+      "title": "Bourse aujourd'hui : Wall Street recule avec les semi-conducteurs, Hong Kong grimpe et Séoul décroche - Coin Academy",
+      "excerpt": "Le Nasdaq 100 a cédé 0,60 % hier, entraîné par Micron et Astera Labs. Ce matin, Hong Kong gagne plus de 1 %, Séoul recule et les contrats à terme américains sont légèrement positifs.",
+      "source": "Coin Academy",
+      "pubDate": "Wed, 30 Dec 2026 07:30:56 GMT",
+      "pubTs": 1798615856,
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQb2hKVmp2TmsyeFZ3bWdPdHF2RnY3RnFBd2pPVy1seUp1bXptTUgxdEc0RU5jQ3BlZGxFb2NtRUNfTGhLNm1FWHNzNVY1WlRzNjc3M3Nid3BYQ3dtQUxfakdSM0pGTnh5bV9yMGFpdS1TVzE1NEtYQVVWVUhfR0NvS1p4QlFXYmhoMVg0eF9JRGV5WWp1OHpaSg?oc=5"
+    },
+    {
+      "id": "781ce80efa649a17",
+      "theme": "NVIDIA",
+      "tagCls": "b-purple",
+      "title": "Nvidia Is “a True Show Me Story.” Its Low Multiple Won’t Lift Until Next Year’s Estimates Show Up in Earnings - TIKR.com",
+      "excerpt": "Nvidia earned $2.68 a share on a non-GAAP basis in the quarter ended Oct. 25, 2026, up 111% from a year earlier. Revenue rose 103% to $115.8 billion. And management guides the…",
+      "source": "TIKR.com",
+      "pubDate": "Wed, 30 Dec 2026 02:55:05 GMT",
+      "pubTs": 1798599305,
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZkZxWkVybkVmRGZvblNGZ0xVT2x2VlFjTXgxRV9PajdST2RCamFrWTdFaHMtbEFXS1NOZFg2TjJVWk1NbGdzenczMmFKRGR3QkdQWlZreUg2WlB3LXJmM001b2NpbWFmU1gyY1pmeG9JQkJBT2FBckNLWlNiUHdiX1V0SUI0eW1SaHUybkhKMnY4YUdtNURTSF8yV29VYWxHdkd2WHZMZFV5NFhockJKWlZsVGZEUE5sOUNJRjh5VXdiWWQ2RDJsNHJnTEcwQQ?oc=5"
+    },
+    {
       "id": "0e700e9278836103",
       "theme": "Macro & Wall Street",
       "tagCls": "b-amber",
@@ -104,81 +170,9 @@
       "pubDate": "Tue, 29 Dec 2026 21:42:51 GMT",
       "pubTs": 1798580571,
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVnk5YTNNekFYR3E2aHYta0ZMU04tODRsdVUtS3BKTE5xLUY1ZE5Yd0hWMVNULTNCcnRnZWFJV0ZpcTNORmVhc1hITHBZODBlcmxGSUxydVVOcXVmOU1xNUxBQ2Rwc2ZRYmJJRGlyZ1ZodFZtWTlYMkVpRzBURWpEamlKODRJSGtsdXg4WVJDbzVTdldoV19HZV93Zw?oc=5"
-    },
-    {
-      "id": "da23ab57da6e6b48",
-      "theme": "Microsoft",
-      "tagCls": "b-blue",
-      "title": "Microsoft teste le discernement des agents de codage - Brief IA",
-      "excerpt": "",
-      "source": "Brief IA",
-      "pubDate": "Tue, 29 Dec 2026 20:09:04 GMT",
-      "pubTs": 1798574944,
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSHZaRjFaZWlPemtRMW5uYTg0aXVzQzEwVHVuazNkZDNEYW1yOGkxZHUycU9XRlhXUDBVUmYxVzZmbklfeFlFajJtcmhua19pc1dFZWkxaWlhRnVmM1ozV0NKWjNnc01maVQ1TzJFTkwzVmZqWGNqVHdKQmNNcFdiWEZkelhWYktKc1Jz?oc=5"
-    },
-    {
-      "id": "8fa36a1a23311683",
-      "theme": "IPO & IA Mondiale",
-      "tagCls": "b-purple",
-      "title": "Introduction en Bourse : les étapes et qui fixe le prix - Andlil",
-      "excerpt": "09:28 Les ventes d’immobilier commercial en Allemagne devraient reculer de jusqu’à 10 % en 2027, selon JLL RE 09:28 L'Europe ouvre en légère baisse, la \"tech\" freine les gains RE…",
-      "source": "Andlil",
-      "pubDate": "Tue, 29 Dec 2026 17:48:13 GMT",
-      "pubTs": 1798566493,
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBacVQxemhTSGkxV1pQWWdMUVVsZEpfSmN3RW8xZWd5b1dMUGpSeFV4VnY1My1MajF1X2J1T2E5VExXTWJueVlrZTQ5U2lTTTExVXplZEJJWnFrOUlobFZHR0h3bFhFNnlNN04tVm9LTTFMUQ?oc=5"
-    },
-    {
-      "id": "0c7708a829802e36",
-      "theme": "Macro & Wall Street",
-      "tagCls": "b-amber",
-      "title": "L'ouverture de Wall Street ne sort pas la Bourse de Paris de sa torpeur - Investir Les Echos",
-      "excerpt": "par Purvi Agarwal et Anjana Jayakrishnan Nair Les principaux indices de Wall Street s’apprêtaient à ouvrir en baisse mardi, les restrictions imminentes sur les exportations de puces…",
-      "source": "Investir Les Echos",
-      "pubDate": "Tue, 29 Dec 2026 15:07:25 GMT",
-      "pubTs": 1798556845,
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNG1FYUJPVEw4QS1GUm8xQWNmQ3dtUlpoaWxkS3NsZ2xVYmZxZ1hMdl9pR0RncFd4dlVpdDNXMkRZT1ZfMzRhdUR2Qk5ET0ttMFBVU0ZxbDZ0S3Y3THNubFcycWFUUWRKNEMwUTNfQVhncHA4X2tkM291X2V0cUZ3ZEJodzByZTRKbU5TVUdmRG93YnEtd29na1RZMnM3OFZ1bUlzdUZoU2JfUEtRZVVUUkVTb3QtdV9xSXBMQ0NlY3R3T3FySkptbnhKejNSRnZvYVFWRGl5V1A?oc=5"
-    },
-    {
-      "id": "ddca64c54d4c8106",
-      "theme": "NVIDIA",
-      "tagCls": "b-purple",
-      "title": "Opinion: AI Guidance Gets “Reined In” When Earnings Season Starts, per Dan Niles. Nvidia Has the Most to Lose - TIKR.com",
-      "excerpt": "",
-      "source": "TIKR.com",
-      "pubDate": "Tue, 29 Dec 2026 14:37:30 GMT",
-      "pubTs": 1798555050,
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTW5HVWZubU50NllnRnd3a0xqZlF0WjRYMVhpQ0loSWlNSk1YdF9xTEFyOHpTanVXTW5idVl3WkpzZmI3eDBxcGRKeEtfUUQtMmJvMlkxZWVIbVdxVXFXdHFudm5PVXdWVUEyWXMxbmFnUF94RlF4MlJaTlFrRXptT3NEYUg3TXJXY3BJZHFHNnNUTF94dFV2WkpZXzdjb01KU1F5RlF5a3pYVGxhYUpXN3JDTGlBaHdnQXk1R2hvRWxKbzZKdmppSkptSVpoZw?oc=5"
-    },
-    {
-      "id": "da2324332e9b7928",
-      "theme": "IPO & IA Mondiale",
-      "tagCls": "b-purple",
-      "title": "Shenzhen Cva Innovation Co., Ltd. a réalisé une introduction en bourse (IPO) d’un montant de 451,1052 millions de HKD. - Zonebourse",
-      "excerpt": "Shenzhen CVA Innovation devrait percevoir 389,6 millions de dollars de Hong Kong de produit net après son introduction en Bourse à Hong Kong, les actions ayant été fixées au prix…",
-      "source": "Zonebourse",
-      "pubDate": "Tue, 29 Dec 2026 14:35:31 GMT",
-      "pubTs": 1798554931,
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQVExGa2JXcU16dHdUWnhtbklUT251U3Nzai14cHFqSm1qVkxUNnZRSVRTbWlJZ050THE0NV96dTg3V2hZdW90UVFzNEh0cmo0Z1BoQmk3UGcydmtYU3dDMTFMTUlOeUFTV0dxVjI2QXdxOHl5S0s4SGJ5YXZfazI1RElFU0Nlc1NreGdiWVhKWUZ3a2RzZTNUdjNYOUQwN2dEd3FTTmR0aXpBLXRPV3gwXzN4cGNuWU1vemxZRjBBNTE2MlBYODhMRHMxSkoyU0tBbkp3elRBWmM1WmcwQmd5VGhqdGgzLTl4ZjFj?oc=5"
-    },
-    {
-      "id": "a6373ed32b9150e4",
-      "theme": "Apple",
-      "tagCls": "b-blue",
-      "title": "Apple Vision Pro : Skydive d'OpenAI booste les possibilités de l'IA en environnement immersif - iPhoneAddict.fr",
-      "excerpt": "Vice-président en charge du casque Vision Pro et des futures lunettes connectées d'Apple, Paul Meade quitte l'entreprise pour rejoindre OpenAI, qui renforce ses ambitions dans le…",
-      "source": "iPhoneAddict.fr",
-      "pubDate": "Tue, 29 Dec 2026 10:50:43 GMT",
-      "pubTs": 1798541443,
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOU3Uzamx2bC1CSVQ4Mjh6OFp3bVlFUFFydjNVYXZPTGFsT09ZX2tjY0xGdGZ6ZTVYc0lMUnhNeE4yNmgwWmZzMVhBSlg3UGxIZndCbEJZX3l1NklnWkV2QUpnXzROZVpFRTY5WkhBa0JIdk1vSERoc0ptNnBoa0VUSGxuTno5RTd2TGxQWXk0NFNKLXZiNWVWTTV1RmY5VS00dXc1OFZ5UXl3YzJkOUdYVXpJelUtQXdHdjRURA?oc=5"
     }
   ],
   "notifiedIds": [
-    "6050e1bec00b7cea",
-    "b34a26f0e455bcf3",
-    "8e31112796abab81",
-    "b41710fcd9cc8612",
-    "298a7b4400f2f405",
-    "b4f91ff2d8418117",
     "7f54af7d4b9777f4",
     "e669e9d19208f817",
     "2bfce8ecff237eaa",
@@ -322,6 +316,12 @@
     "2d13471a79ecdb9f",
     "0e700e9278836103",
     "da23ab57da6e6b48",
-    "8fa36a1a23311683"
+    "8fa36a1a23311683",
+    "966ef891b2e9f500",
+    "89cf502075aa79a9",
+    "189a347a606232ce",
+    "7d642cd5002cc5fe",
+    "b588f452e329877b",
+    "781ce80efa649a17"
   ]
 }
