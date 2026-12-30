@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T10:34:54Z",
+  "updatedAt": "2026-12-30T17:57:24Z",
   "upcomingEarnings": [
     {
       "id": "earn_NYSE:BLK_20270121",
@@ -8,7 +8,7 @@
       "weight": "3,9 %",
       "timestamp": 1800532800,
       "dateStr": "21/01/2027",
-      "daysLeft": 22
+      "daysLeft": 21
     },
     {
       "id": "earn_NASDAQ:MSFT_20270126",
@@ -17,7 +17,7 @@
       "weight": "2,7 %",
       "timestamp": 1800964800,
       "dateStr": "26/01/2027",
-      "daysLeft": 27
+      "daysLeft": 26
     },
     {
       "id": "earn_NASDAQ:AMD_20270202",
@@ -26,7 +26,7 @@
       "weight": "18,4 %",
       "timestamp": 1801569600,
       "dateStr": "02/02/2027",
-      "daysLeft": 34
+      "daysLeft": 33
     },
     {
       "id": "earn_NASDAQ:GOOGL_20270202",
@@ -35,7 +35,7 @@
       "weight": "0,1 %",
       "timestamp": 1801569600,
       "dateStr": "02/02/2027",
-      "daysLeft": 34
+      "daysLeft": 33
     },
     {
       "id": "earn_NASDAQ:QCOM_20270203",
@@ -44,7 +44,7 @@
       "weight": "0,3 %",
       "timestamp": 1801656000,
       "dateStr": "03/02/2027",
-      "daysLeft": 35
+      "daysLeft": 34
     },
     {
       "id": "earn_NASDAQ:AAPL_20270204",
@@ -53,7 +53,7 @@
       "weight": "0,4 %",
       "timestamp": 1801742400,
       "dateStr": "04/02/2027",
-      "daysLeft": 36
+      "daysLeft": 35
     },
     {
       "id": "earn_NASDAQ:AMZN_20270204",
@@ -62,7 +62,7 @@
       "weight": "0,3 %",
       "timestamp": 1801742400,
       "dateStr": "04/02/2027",
-      "daysLeft": 36
+      "daysLeft": 35
     },
     {
       "id": "earn_NASDAQ:MSTR_20270210",
@@ -71,7 +71,7 @@
       "weight": "2,0 %",
       "timestamp": 1802260800,
       "dateStr": "10/02/2027",
-      "daysLeft": 42
+      "daysLeft": 41
     },
     {
       "id": "earn_XETR:ENR_20270211",
@@ -80,7 +80,7 @@
       "weight": "4,8 %",
       "timestamp": 1802347200,
       "dateStr": "11/02/2027",
-      "daysLeft": 43
+      "daysLeft": 42
     },
     {
       "id": "earn_NYSE:KO_20270216",
@@ -89,54 +89,76 @@
       "weight": "0,1 %",
       "timestamp": 1802779200,
       "dateStr": "16/02/2027",
-      "daysLeft": 48
+      "daysLeft": 47
     }
   ],
   "majorMoves": [],
   "items": [
     {
-      "id": "966ef891b2e9f500",
-      "theme": "Macro & Wall Street",
-      "tagCls": "b-amber",
-      "title": "La Bourse bulgare surclasse Wall Street, l'Europe brille en 2026 - Yahoo Finance France",
-      "excerpt": "Une bourse européenne a presque doublé en 2026, tandis que Wall Street n'a gagné que 8 %. Euronews a classé 24 marchés européens, avec deux voisins sur le Danube en tête. View on…",
-      "source": "Yahoo Finance France",
-      "pubDate": "Wed, 30 Dec 2026 09:50:03 GMT",
-      "pubTs": 1798624203,
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVmZmU2N6SjRCTEVscUkzWVpTNWRsZ0pPeE81TVk0NnpESFUxcnhuSDRqY3dWOUFmOXl2WnhjRmlScTdCWnYwYVp5eEhvbzdEM3JBM3h5OGJ0ZXJ4RS1hMkFMZ3ZoTlUzZTNqcFFCbFkwUWlmS0g3RlFmdGdjVllTaU9rbzRMaWMyeDV2VEJ3UmdabGMtRnc?oc=5"
+      "id": "ebe7e28e13a0116e",
+      "theme": "NVIDIA",
+      "tagCls": "b-purple",
+      "title": "SpaceX Is “the Largest Single Customer of NVIDIA,” per David Faber. One Buyer Now Swings Nvidia’s Estimates - TIKR.com",
+      "excerpt": "Key TakeawaysSpaceX is reportedly on track to buy about $250 billion of Nvidia’s chips in 2027, and CNBC’s David Faber called it Nvidia’s largest single customer. That’s about a…",
+      "source": "TIKR.com",
+      "pubDate": "Wed, 30 Dec 2026 17:26:15 GMT",
+      "pubTs": 1798651575,
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVXlFOEVCald3di1rVU9hekNMRUx3UmhxNHRmQ0JVT2ZBclhIbEg2QkI2XzJyZWRQVzZHeTVIcjFQb1lkbWEtb1VBNzNEbnZuYjU5WkRULWFrNjI4OTFPZTNlMXFPTzN4MHJWd0ppbHEwTHd2VG1xTXpZdjRVS1RDMWlzWEdwZ1BHNDdkbll6OWNPQ0hDT3BJSkZuWHhMcVRUazNBdnNtcTZNOFl5OE04MXpKUFlSVnJjbjMtbjZCNjQ1Ml9LbDBEcFVhdw?oc=5"
     },
     {
-      "id": "89cf502075aa79a9",
-      "theme": "Alphabet (A)",
+      "id": "20967c9cc4487a76",
+      "theme": "Macro & Wall Street",
       "tagCls": "b-amber",
-      "title": "Wall Street : Google joue les trouble-fêtes en cette fin d'année - Le Revenu",
-      "excerpt": "Wall Street recule le 29 décembre, pénalisée par les valeurs technologiques, après la révélation d'un piratage chez Google et la hausse des rendements obligataires.",
+      "title": "Bourse: Wall Street ouvre sans élan avant le Nouvel an - Les Affaires",
+      "excerpt": "La Bourse de New York évoluait sans grand entrain mercredi, dans un marché peu animé à l'approche du Nouvel an et dans l'attente de la publication du compte rendu (\"minutes\") de la…",
+      "source": "Les Affaires",
+      "pubDate": "Wed, 30 Dec 2026 15:21:33 GMT",
+      "pubTs": 1798644093,
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYkVPaDNZTmtlOVYxNHg5OVZ4dHBIZm1WUF9mRHMzYVd6RWNKaU9uMXVxQlYtak5TRzljem1tYlptdE83dXl0MmVCQ3A0OTN4dFh4eGV4dDE2cC1kMUF3ZjUwa2R4M3EwbVJ5cG9BNXA4TzlqTkFwck5xRzZ3cXRnUzVoSWRCTjIwdEVSc21OOUdCdjJ3ZXRBN2RRMkk2WGs?oc=5"
+    },
+    {
+      "id": "3a2e37f415a5ec2c",
+      "theme": "Microsoft, Amazon",
+      "tagCls": "b-blue",
+      "title": "Amazon, Alphabet, Meta, Microsoft et Oracle investiraient 1.200 milliards dans l'IA en 2027... - Fortuneo",
+      "excerpt": "(Boursier.com) — Amazon, Alphabet, Meta, Microsoft et Oracle devraient consacrer un total cumulé de 1.200 milliards de dollars à l'IA en 2027, dépassant ainsi le reste des…",
+      "source": "Fortuneo",
+      "pubDate": "Wed, 30 Dec 2026 14:44:00 GMT",
+      "pubTs": 1798641840,
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQeHhSZE5BWHBodERDLUhVMVJIU09VcU9OVDR6cHMxTlVTSlBlSGg3OXZLVkc2alF1XzU0eUpsMnFYdVA4ZFhrR3F6a2RBOVh4RFV0a3JQTnBxVEJvQmtTRDdFelJjcl8wdmxwWmUzWU1mM0MyNDJuc21EVnVJOUl1QTItS3FyNHp5MjlPdWpZVEozd1RpMXBiRkE1NmYwWWswb1ZUTTNPS3hiZkNFTE5lREEtUXFYaV9HazJRLTFPdzJ4dE1FODVkUTVlNnRYQdIB0wFBVV95cUxPLVctdjYzMlFfVVkxSEE3cF80Q2pjbnVaQjZXa0dFYnJjUGt6cGI0WjF1bjBWc3NHcmlrUnF2TjhYeExsZEhPWGF4NkZkbl90RnI1Q0YxaFhmQ1NEd3laYTZ6ZGUyQmRzQUVYNms5YU1DU0FSNWFsZFVvRE5TNUtJdEx0OUVVV1ZiQTVQdDNCVjV5Z1hHRFFPRFhOSTJxUnRmTWQ0WC05SW1FMXJKdi1wVmpfc1NNQVAxLWZmcC1ZWnFEOU0yczd1d3RlZmtUWXpMRUow?oc=5"
+    },
+    {
+      "id": "3810f03724bed02b",
+      "theme": "Macro & Wall Street",
+      "tagCls": "b-amber",
+      "title": "Wall Street : cybersécurité, SharonAI et NRG Energy animent les marchés - Le Revenu",
+      "excerpt": "Les valeurs de la cybersécurité, SharonAI et NRG Energy animent Wall Street grâce aux investissements dans l’intelligence artificielle.",
       "source": "Le Revenu",
-      "pubDate": "Wed, 30 Dec 2026 08:54:00 GMT",
-      "pubTs": 1798620840,
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMzJpRmI0OXVycnRXOXozeWMtMTNoTGtxUW9PWTAtb2dFT0w3TGRzMDJmTTJXU0NLcGw0OUVsb3JrVUMxTUJRTmR2T0MtVmlpS3N0c1lhLUtZWnM3c3U1UDN5bFdmZU9Xcm1XLUtOUmpvMWZBRHJCVGRYR0xGX2ExZzlHdFBuODRLUHVSX0VVSVBQbEVPdXJjeVFPS0IyVS04SGRDWkZCVG85NmNlS3M1bm9TWmVENXZ0ZVE?oc=5"
+      "pubDate": "Wed, 30 Dec 2026 14:28:00 GMT",
+      "pubTs": 1798640880,
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTjh5SkxPQmpGUC1SVjdzZkpmWHI4dkwydHF5cFVfUmN0NFRHYUhxbWRGbU5waUhrSkQ2YmMzRW5GZUJOREhzdHJ4Z29YTDBCS3NrMnBqQWN1c2hPV0J6Q29HZlFEdXRQMno1ZW9tdnRRUDlJY0k5akZfbTZBQ1B1OEN4WUg2dDBadWltemJ1ZkNhRFhxU2JYTFFua2EteFBNclFmdmloYTFIbFZSamUtWTdadjRnZTRwc2ZkVEU5ZkM5LWhaejNoVFVnVTBMTk93X1hfZA?oc=5"
+    },
+    {
+      "id": "b7a173d4c7b881f2",
+      "theme": "BYD",
+      "tagCls": "b-green",
+      "title": "BYD : l’hybride rechargeable domine ses ventes en France - Frandroid",
+      "excerpt": "BYD a dévoilé la première image officielle de son prochain monospace taille XXL pour les familles. Après la Dolphin (\"Dauphin\" dans la langue de Molière), le constructeur chinois…",
+      "source": "Frandroid",
+      "pubDate": "Wed, 30 Dec 2026 12:18:47 GMT",
+      "pubTs": 1798633127,
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMTZrOEpJbF9DeFg0UTA1Zk80ODJOYUlVTElnNG5oTVdrbjBabTJURVFKcDFiX0NVbkV4M1p3TEFSZUdXLXRwVWU4UTlhWFN5Q3VYaVNwRzhqOUg2N0JURmktUHVhLXhVeWR3Q3d0UXV5YzVuQW5IdVJldUlDdm5yMkQyS19udTJwSG9VX3lZSXdaLVRUMXZGSXRfVG8tVlpsS3k2MHBDYlVCSVM0ak0xVnRwZkJWQml2Tk5DLXpUbHd5cDY2NEI3bzhDNA?oc=5"
     },
     {
       "id": "189a347a606232ce",
       "theme": "Semi-conducteurs (TSMC / ASML)",
       "tagCls": "b-blue",
       "title": "SK Hynix va acheter 6,9 milliards $ de scanners DUV à ASML d’ici 2028 - Investing.com France",
-      "excerpt": "Investing.com - SK Hynix, entreprise de Corée du Sud, prévoit d’acquérir des scanners à ultraviolets profonds (DUV) auprès du fabricant néerlandais d’équipements pour…",
+      "excerpt": "SK Hynix prévoit d’acheter à ASML des équipements de lithographie à ultraviolets profonds d’une valeur de 6,53 milliards d’euros, a rapporté Reuters mercredi, citant une déclaration…",
       "source": "Investing.com France",
       "pubDate": "Wed, 30 Dec 2026 08:41:00 GMT",
       "pubTs": 1798620060,
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ3MwSS0yRGtDLXROQmtaTDZmeE5meURsN0VIVzU1WjFHNTlKSU9kTHhHOUtFZHpHOTl2blgzczlwbFFTWU53UC1mbU1uUW41ZzM5Rm5LTlBsTWtSczRYcXY4LTEtemctclZJakFiSEpjcjFhSkh0OTVJYTFUQVlpSktlZGxqd19BTXRubjh3eVlaUGxyM1RsYmFxdXdDblRNQU5iM3h5bWtxS2IyYXNwT29YNlhYd0hLZjRBd0Jndw?oc=5"
-    },
-    {
-      "id": "7d642cd5002cc5fe",
-      "theme": "IPO & IA Mondiale",
-      "tagCls": "b-purple",
-      "title": "Oracle pourrait emprunter 15,7 milliards de dollars à Broadcom pour fournir OpenAI en puces - ABC Bourse",
-      "excerpt": "",
-      "source": "ABC Bourse",
-      "pubDate": "Wed, 30 Dec 2026 07:36:01 GMT",
-      "pubTs": 1798616161,
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRWMxeTRhdlhiRTBCS3laUnMzYV9nRWhhakdyRE1TMEJIa1ZsN2phNXJwT3lpNkd1Wnp2cWw1X2ZNM25BM2piUkpPT0VNc3hkRWZoRzhoZERoTWl3cHdXYjhDTUZ2RWllaFZDenBwQ0hOWklXeHRfbWtESTFmOGk4blJQV0JhWmY2S1h3QnRCTW9lYmNrX0lNdmIwOW9DdGhnWGZpM0tyLUl3akF0Rm1oVUtDcTQyT2liZ0pCb0V3?oc=5"
     },
     {
       "id": "b588f452e329877b",
@@ -148,36 +170,9 @@
       "pubDate": "Wed, 30 Dec 2026 07:30:56 GMT",
       "pubTs": 1798615856,
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQb2hKVmp2TmsyeFZ3bWdPdHF2RnY3RnFBd2pPVy1seUp1bXptTUgxdEc0RU5jQ3BlZGxFb2NtRUNfTGhLNm1FWHNzNVY1WlRzNjc3M3Nid3BYQ3dtQUxfakdSM0pGTnh5bV9yMGFpdS1TVzE1NEtYQVVWVUhfR0NvS1p4QlFXYmhoMVg0eF9JRGV5WWp1OHpaSg?oc=5"
-    },
-    {
-      "id": "781ce80efa649a17",
-      "theme": "NVIDIA",
-      "tagCls": "b-purple",
-      "title": "Nvidia Is “a True Show Me Story.” Its Low Multiple Won’t Lift Until Next Year’s Estimates Show Up in Earnings - TIKR.com",
-      "excerpt": "Nvidia earned $2.68 a share on a non-GAAP basis in the quarter ended Oct. 25, 2026, up 111% from a year earlier. Revenue rose 103% to $115.8 billion. And management guides the…",
-      "source": "TIKR.com",
-      "pubDate": "Wed, 30 Dec 2026 02:55:05 GMT",
-      "pubTs": 1798599305,
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZkZxWkVybkVmRGZvblNGZ0xVT2x2VlFjTXgxRV9PajdST2RCamFrWTdFaHMtbEFXS1NOZFg2TjJVWk1NbGdzenczMmFKRGR3QkdQWlZreUg2WlB3LXJmM001b2NpbWFmU1gyY1pmeG9JQkJBT2FBckNLWlNiUHdiX1V0SUI0eW1SaHUybkhKMnY4YUdtNURTSF8yV29VYWxHdkd2WHZMZFV5NFhockJKWlZsVGZEUE5sOUNJRjh5VXdiWWQ2RDJsNHJnTEcwQQ?oc=5"
-    },
-    {
-      "id": "0e700e9278836103",
-      "theme": "Macro & Wall Street",
-      "tagCls": "b-amber",
-      "title": "Bourse: Wall Street clôture en baisse, les géants de la tech sont boudés - Les Affaires",
-      "excerpt": "La Bourse de New York a clôturé dans le rouge mardi, au terme d'une séance peu animée à l'approche du Nouvel an, sur fond de faiblesse persistante des valeurs liées à l'intelligence…",
-      "source": "Les Affaires",
-      "pubDate": "Tue, 29 Dec 2026 21:42:51 GMT",
-      "pubTs": 1798580571,
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVnk5YTNNekFYR3E2aHYta0ZMU04tODRsdVUtS3BKTE5xLUY1ZE5Yd0hWMVNULTNCcnRnZWFJV0ZpcTNORmVhc1hITHBZODBlcmxGSUxydVVOcXVmOU1xNUxBQ2Rwc2ZRYmJJRGlyZ1ZodFZtWTlYMkVpRzBURWpEamlKODRJSGtsdXg4WVJDbzVTdldoV19HZV93Zw?oc=5"
     }
   ],
   "notifiedIds": [
-    "7f54af7d4b9777f4",
-    "e669e9d19208f817",
-    "2bfce8ecff237eaa",
-    "806d743be35d2ef4",
-    "0d1caabb4d22210d",
     "move_jump_ASX:DRO_20261221",
     "afd423a8345e98e2",
     "dde4b5a5212c6f96",
@@ -322,6 +317,11 @@
     "189a347a606232ce",
     "7d642cd5002cc5fe",
     "b588f452e329877b",
-    "781ce80efa649a17"
+    "781ce80efa649a17",
+    "ebe7e28e13a0116e",
+    "20967c9cc4487a76",
+    "3a2e37f415a5ec2c",
+    "3810f03724bed02b",
+    "b7a173d4c7b881f2"
   ]
 }
