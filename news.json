@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T17:57:24Z",
+  "updatedAt": "2026-12-30T23:15:34Z",
   "upcomingEarnings": [
     {
       "id": "earn_NYSE:BLK_20270121",
@@ -95,26 +95,48 @@
   "majorMoves": [],
   "items": [
     {
-      "id": "ebe7e28e13a0116e",
+      "id": "6af71784963a30e3",
       "theme": "NVIDIA",
-      "tagCls": "b-purple",
-      "title": "SpaceX Is “the Largest Single Customer of NVIDIA,” per David Faber. One Buyer Now Swings Nvidia’s Estimates - TIKR.com",
-      "excerpt": "Key TakeawaysSpaceX is reportedly on track to buy about $250 billion of Nvidia’s chips in 2027, and CNBC’s David Faber called it Nvidia’s largest single customer. That’s about a…",
-      "source": "TIKR.com",
-      "pubDate": "Wed, 30 Dec 2026 17:26:15 GMT",
-      "pubTs": 1798651575,
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVXlFOEVCald3di1rVU9hekNMRUx3UmhxNHRmQ0JVT2ZBclhIbEg2QkI2XzJyZWRQVzZHeTVIcjFQb1lkbWEtb1VBNzNEbnZuYjU5WkRULWFrNjI4OTFPZTNlMXFPTzN4MHJWd0ppbHEwTHd2VG1xTXpZdjRVS1RDMWlzWEdwZ1BHNDdkbll6OWNPQ0hDT3BJSkZuWHhMcVRUazNBdnNtcTZNOFl5OE04MXpKUFlSVnJjbjMtbjZCNjQ1Ml9LbDBEcFVhdw?oc=5"
+      "tagCls": "b-amber",
+      "title": "S&P 500 - Les actions en vue mercredi: SpaceX, Nvidia, Oracle, Broadcom, NRG, SK Hynix, American Airlines - ABC Bourse",
+      "excerpt": "Voici un tour d'horizon des valeurs les plus suivies à Wall Street mercredi. Les variations correspondent aux cours de clôture. -SPACEX (-2,3%):…",
+      "source": "ABC Bourse",
+      "pubDate": "Wed, 30 Dec 2026 21:53:15 GMT",
+      "pubTs": 1798667595,
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOU42UTVZWExiREdlS1lfblNVbXFUUUhJTHZqdlN4U1RMYTRJRlFxbGZFN2o0ZHJMNGpVTzF6R2VsZG1yZ09nMHROd0V0b1p4ZWhKemxRSjVYN1BtMEhWaVg4eW9MWVFyUUZhallON2E1UFYxRmdpZ1luZTc4QWRCMWlMeHlnX0Q3TDNhVVZrVUFaM3dfbjR3MVExZmdXdzAyMVFuMldya3NneHpGbHo5cm5Hcw?oc=5"
     },
     {
-      "id": "20967c9cc4487a76",
+      "id": "a929152ed1e5b0fa",
       "theme": "Macro & Wall Street",
       "tagCls": "b-amber",
-      "title": "Bourse: Wall Street ouvre sans élan avant le Nouvel an - Les Affaires",
-      "excerpt": "La Bourse de New York évoluait sans grand entrain mercredi, dans un marché peu animé à l'approche du Nouvel an et dans l'attente de la publication du compte rendu (\"minutes\") de la…",
+      "title": "Bourse: Wall Street termine en baisse, mais la cybersécurité résiste - Les Affaires",
+      "excerpt": "La Bourse de New York a clôturé dans le rouge mercredi, minée par un mouvement de vente assez inhabituel à cette période de l'année, qui a touché l'essentiel du marché à l'exception…",
       "source": "Les Affaires",
-      "pubDate": "Wed, 30 Dec 2026 15:21:33 GMT",
-      "pubTs": 1798644093,
+      "pubDate": "Wed, 30 Dec 2026 21:41:35 GMT",
+      "pubTs": 1798666895,
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYkVPaDNZTmtlOVYxNHg5OVZ4dHBIZm1WUF9mRHMzYVd6RWNKaU9uMXVxQlYtak5TRzljem1tYlptdE83dXl0MmVCQ3A0OTN4dFh4eGV4dDE2cC1kMUF3ZjUwa2R4M3EwbVJ5cG9BNXA4TzlqTkFwck5xRzZ3cXRnUzVoSWRCTjIwdEVSc21OOUdCdjJ3ZXRBN2RRMkk2WGs?oc=5"
+    },
+    {
+      "id": "b30806ef3377ceb7",
+      "theme": "Macro & Wall Street",
+      "tagCls": "b-amber",
+      "title": "Wall Street ouvre sans élan avant le Nouvel an - Bourse Direct",
+      "excerpt": "La Bourse de New York évoluait sans grand entrain mercredi, dans un marché peu animé à l'approche du Nouvel an et dans l'attente de la publication du compte rendu (\"minutes\") de la…",
+      "source": "Bourse Direct",
+      "pubDate": "Wed, 30 Dec 2026 21:06:00 GMT",
+      "pubTs": 1798664760,
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQMk1ZMXJpc05yU2dFRHJOcFktcXlhMHFFOVpyWkc4SUdhcTV1aDJKdFYxcmZGNjRKZTJQOGlfUXZHWGJrR0tESzl2Tjl6SktULUZRckhhX0pDQ0JvQTZxV3NVRjRZUUpKV05IeldwYklsZnoteXFBZlEtLVRVSDBnOWY4QkpSU1NvNzB4eDJSbWNxQ1VNLW5FTkdkT3NxQzZKMW5RWE9URmh6a1pxQldDSThpckdvbFlLZFNVV05BZ0ZBNExFcmlkRnZObEd3UGk4VlVwOUdOLVNNOWp3bklsTUFFR3czLVk?oc=5"
+    },
+    {
+      "id": "f84b6dad959f695e",
+      "theme": "IPO & IA Mondiale",
+      "tagCls": "b-purple",
+      "title": "Oura réduit la fourchette de prix de l'IPO après que les investisseurs se soient rétractés face à la valorisation. - Quartz en Français",
+      "excerpt": "Oura avait cherché jusqu'à 2,2 milliards de dollars à 40 à 44 dollars par action en septembre ; sa déclaration modifiée laisse maintenant la fourchette de prix vide.",
+      "source": "Quartz en Français",
+      "pubDate": "Wed, 30 Dec 2026 20:40:58 GMT",
+      "pubTs": 1798663258,
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB0d3pycUJXME80dENBd1NqTHpQbm15UVREa1kwUV91WHR3d2ZYZFVpQy0tVDdtTWxmQ1JWcGE0MjNvMTlHbkpSVXV2a043T0NhbzYyeXVvX2VqRTdwaG00MU5CX21lVXBvd1pjckpub1JFRjQ?oc=5"
     },
     {
       "id": "3a2e37f415a5ec2c",
@@ -128,55 +150,18 @@
       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQeHhSZE5BWHBodERDLUhVMVJIU09VcU9OVDR6cHMxTlVTSlBlSGg3OXZLVkc2alF1XzU0eUpsMnFYdVA4ZFhrR3F6a2RBOVh4RFV0a3JQTnBxVEJvQmtTRDdFelJjcl8wdmxwWmUzWU1mM0MyNDJuc21EVnVJOUl1QTItS3FyNHp5MjlPdWpZVEozd1RpMXBiRkE1NmYwWWswb1ZUTTNPS3hiZkNFTE5lREEtUXFYaV9HazJRLTFPdzJ4dE1FODVkUTVlNnRYQdIB0wFBVV95cUxPLVctdjYzMlFfVVkxSEE3cF80Q2pjbnVaQjZXa0dFYnJjUGt6cGI0WjF1bjBWc3NHcmlrUnF2TjhYeExsZEhPWGF4NkZkbl90RnI1Q0YxaFhmQ1NEd3laYTZ6ZGUyQmRzQUVYNms5YU1DU0FSNWFsZFVvRE5TNUtJdEx0OUVVV1ZiQTVQdDNCVjV5Z1hHRFFPRFhOSTJxUnRmTWQ0WC05SW1FMXJKdi1wVmpfc1NNQVAxLWZmcC1ZWnFEOU0yczd1d3RlZmtUWXpMRUow?oc=5"
     },
     {
-      "id": "3810f03724bed02b",
-      "theme": "Macro & Wall Street",
-      "tagCls": "b-amber",
-      "title": "Wall Street : cybersécurité, SharonAI et NRG Energy animent les marchés - Le Revenu",
-      "excerpt": "Les valeurs de la cybersécurité, SharonAI et NRG Energy animent Wall Street grâce aux investissements dans l’intelligence artificielle.",
-      "source": "Le Revenu",
-      "pubDate": "Wed, 30 Dec 2026 14:28:00 GMT",
-      "pubTs": 1798640880,
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTjh5SkxPQmpGUC1SVjdzZkpmWHI4dkwydHF5cFVfUmN0NFRHYUhxbWRGbU5waUhrSkQ2YmMzRW5GZUJOREhzdHJ4Z29YTDBCS3NrMnBqQWN1c2hPV0J6Q29HZlFEdXRQMno1ZW9tdnRRUDlJY0k5akZfbTZBQ1B1OEN4WUg2dDBadWltemJ1ZkNhRFhxU2JYTFFua2EteFBNclFmdmloYTFIbFZSamUtWTdadjRnZTRwc2ZkVEU5ZkM5LWhaejNoVFVnVTBMTk93X1hfZA?oc=5"
-    },
-    {
       "id": "b7a173d4c7b881f2",
       "theme": "BYD",
       "tagCls": "b-green",
       "title": "BYD : l’hybride rechargeable domine ses ventes en France - Frandroid",
-      "excerpt": "BYD a dévoilé la première image officielle de son prochain monospace taille XXL pour les familles. Après la Dolphin (\"Dauphin\" dans la langue de Molière), le constructeur chinois…",
+      "excerpt": "En novembre 2026, les voitures électriques ont dépassé un tiers des ventes en Europe, écrasant le thermique grâce à la France et au sursaut de Tesla.",
       "source": "Frandroid",
       "pubDate": "Wed, 30 Dec 2026 12:18:47 GMT",
       "pubTs": 1798633127,
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMTZrOEpJbF9DeFg0UTA1Zk80ODJOYUlVTElnNG5oTVdrbjBabTJURVFKcDFiX0NVbkV4M1p3TEFSZUdXLXRwVWU4UTlhWFN5Q3VYaVNwRzhqOUg2N0JURmktUHVhLXhVeWR3Q3d0UXV5YzVuQW5IdVJldUlDdm5yMkQyS19udTJwSG9VX3lZSXdaLVRUMXZGSXRfVG8tVlpsS3k2MHBDYlVCSVM0ak0xVnRwZkJWQml2Tk5DLXpUbHd5cDY2NEI3bzhDNA?oc=5"
-    },
-    {
-      "id": "189a347a606232ce",
-      "theme": "Semi-conducteurs (TSMC / ASML)",
-      "tagCls": "b-blue",
-      "title": "SK Hynix va acheter 6,9 milliards $ de scanners DUV à ASML d’ici 2028 - Investing.com France",
-      "excerpt": "SK Hynix prévoit d’acheter à ASML des équipements de lithographie à ultraviolets profonds d’une valeur de 6,53 milliards d’euros, a rapporté Reuters mercredi, citant une déclaration…",
-      "source": "Investing.com France",
-      "pubDate": "Wed, 30 Dec 2026 08:41:00 GMT",
-      "pubTs": 1798620060,
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ3MwSS0yRGtDLXROQmtaTDZmeE5meURsN0VIVzU1WjFHNTlKSU9kTHhHOUtFZHpHOTl2blgzczlwbFFTWU53UC1mbU1uUW41ZzM5Rm5LTlBsTWtSczRYcXY4LTEtemctclZJakFiSEpjcjFhSkh0OTVJYTFUQVlpSktlZGxqd19BTXRubjh3eVlaUGxyM1RsYmFxdXdDblRNQU5iM3h5bWtxS2IyYXNwT29YNlhYd0hLZjRBd0Jndw?oc=5"
-    },
-    {
-      "id": "b588f452e329877b",
-      "theme": "Semi-conducteurs (TSMC / ASML)",
-      "tagCls": "b-blue",
-      "title": "Bourse aujourd'hui : Wall Street recule avec les semi-conducteurs, Hong Kong grimpe et Séoul décroche - Coin Academy",
-      "excerpt": "Le Nasdaq 100 a cédé 0,60 % hier, entraîné par Micron et Astera Labs. Ce matin, Hong Kong gagne plus de 1 %, Séoul recule et les contrats à terme américains sont légèrement positifs.",
-      "source": "Coin Academy",
-      "pubDate": "Wed, 30 Dec 2026 07:30:56 GMT",
-      "pubTs": 1798615856,
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQb2hKVmp2TmsyeFZ3bWdPdHF2RnY3RnFBd2pPVy1seUp1bXptTUgxdEc0RU5jQ3BlZGxFb2NtRUNfTGhLNm1FWHNzNVY1WlRzNjc3M3Nid3BYQ3dtQUxfakdSM0pGTnh5bV9yMGFpdS1TVzE1NEtYQVVWVUhfR0NvS1p4QlFXYmhoMVg0eF9JRGV5WWp1OHpaSg?oc=5"
     }
   ],
   "notifiedIds": [
-    "move_jump_ASX:DRO_20261221",
-    "afd423a8345e98e2",
-    "dde4b5a5212c6f96",
-    "f5fc0505996eedd1",
     "0852eef9523b459b",
     "48f10845d547e0cb",
     "a68482c7f68c1778",
@@ -322,6 +307,10 @@
     "20967c9cc4487a76",
     "3a2e37f415a5ec2c",
     "3810f03724bed02b",
-    "b7a173d4c7b881f2"
+    "b7a173d4c7b881f2",
+    "6af71784963a30e3",
+    "a929152ed1e5b0fa",
+    "b30806ef3377ceb7",
+    "f84b6dad959f695e"
   ]
 }
