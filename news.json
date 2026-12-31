@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T03:43:54Z",
+  "updatedAt": "2026-12-31T11:37:03Z",
   "upcomingEarnings": [
     {
       "id": "earn_NYSE:BLK_20270121",
@@ -95,48 +95,70 @@
   "majorMoves": [],
   "items": [
     {
-      "id": "b30806ef3377ceb7",
-      "theme": "Macro & Wall Street",
-      "tagCls": "b-amber",
-      "title": "Wall Street ouvre sans élan avant le Nouvel an - Bourse Direct",
-      "excerpt": "",
-      "source": "Bourse Direct",
-      "pubDate": "Thu, 31 Dec 2026 01:18:00 GMT",
-      "pubTs": 1798679880,
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQMk1ZMXJpc05yU2dFRHJOcFktcXlhMHFFOVpyWkc4SUdhcTV1aDJKdFYxcmZGNjRKZTJQOGlfUXZHWGJrR0tESzl2Tjl6SktULUZRckhhX0pDQ0JvQTZxV3NVRjRZUUpKV05IeldwYklsZnoteXFBZlEtLVRVSDBnOWY4QkpSU1NvNzB4eDJSbWNxQ1VNLW5FTkdkT3NxQzZKMW5RWE9URmh6a1pxQldDSThpckdvbFlLZFNVV05BZ0ZBNExFcmlkRnZObEd3UGk4VlVwOUdOLVNNOWp3bklsTUFFR3czLVk?oc=5"
-    },
-    {
-      "id": "6af71784963a30e3",
-      "theme": "NVIDIA",
-      "tagCls": "b-amber",
-      "title": "S&P 500 - Les actions en vue mercredi: SpaceX, Nvidia, Oracle, Broadcom, NRG, SK Hynix, American Airlines - ABC Bourse",
-      "excerpt": "Voici un tour d'horizon des valeurs les plus suivies à Wall Street mercredi. Les variations correspondent aux cours de clôture. -SPACEX (-2,3%):…",
-      "source": "ABC Bourse",
-      "pubDate": "Wed, 30 Dec 2026 21:53:15 GMT",
-      "pubTs": 1798667595,
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOU42UTVZWExiREdlS1lfblNVbXFUUUhJTHZqdlN4U1RMYTRJRlFxbGZFN2o0ZHJMNGpVTzF6R2VsZG1yZ09nMHROd0V0b1p4ZWhKemxRSjVYN1BtMEhWaVg4eW9MWVFyUUZhallON2E1UFYxRmdpZ1luZTc4QWRCMWlMeHlnX0Q3TDNhVVZrVUFaM3dfbjR3MVExZmdXdzAyMVFuMldya3NneHpGbHo5cm5Hcw?oc=5"
-    },
-    {
-      "id": "a929152ed1e5b0fa",
-      "theme": "Macro & Wall Street",
-      "tagCls": "b-amber",
-      "title": "Bourse: Wall Street termine en baisse, mais la cybersécurité résiste - Les Affaires",
-      "excerpt": "",
-      "source": "Les Affaires",
-      "pubDate": "Wed, 30 Dec 2026 21:41:35 GMT",
-      "pubTs": 1798666895,
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYkVPaDNZTmtlOVYxNHg5OVZ4dHBIZm1WUF9mRHMzYVd6RWNKaU9uMXVxQlYtak5TRzljem1tYlptdE83dXl0MmVCQ3A0OTN4dFh4eGV4dDE2cC1kMUF3ZjUwa2R4M3EwbVJ5cG9BNXA4TzlqTkFwck5xRzZ3cXRnUzVoSWRCTjIwdEVSc21OOUdCdjJ3ZXRBN2RRMkk2WGs?oc=5"
-    },
-    {
-      "id": "f84b6dad959f695e",
+      "id": "ee95cfd7f16d5381",
       "theme": "IPO & IA Mondiale",
       "tagCls": "b-purple",
-      "title": "Oura réduit la fourchette de prix de l'IPO après que les investisseurs se soient rétractés face à la valorisation. - Quartz en Français",
-      "excerpt": "",
-      "source": "Quartz en Français",
-      "pubDate": "Wed, 30 Dec 2026 20:40:58 GMT",
-      "pubTs": 1798663258,
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB0d3pycUJXME80dENBd1NqTHpQbm15UVREa1kwUV91WHR3d2ZYZFVpQy0tVDdtTWxmQ1JWcGE0MjNvMTlHbkpSVXV2a043T0NhbzYyeXVvX2VqRTdwaG00MU5CX21lVXBvd1pjckpub1JFRjQ?oc=5"
+      "title": "SpaceX devrait clôturer sa première année en hausse après une introduction en Bourse retentissante - Boursorama",
+      "excerpt": "(BFM Bourse) - Après plusieurs années de disette, le marché mondial des introductions en Bourse a renoué avec des montants records en 2026, porté par les opérations hors norme de…",
+      "source": "Boursorama",
+      "pubDate": "Thu, 31 Dec 2026 10:38:20 GMT",
+      "pubTs": 1798713500,
+      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNcHJvclUtZjl3WGFZUkgyX0FIS2JrWVVMLVZraUNnUjNfMklwaVdkZVNJVmltWThrNDBKbFpjZDV5dFNUckJEQmdJRlBpamNNU29zTGRXQ1NyV1NCNGcyb2VxU2EzaVhrMHBFVlp1QUwtTGRwaVUzeDE4VFk3dGtiVHVFZmJIb3pSQzQtaFJNS2dwenJINVJCbXI2YmZzd1J5a2VUMUtEZ2RJbDljWjItSjJCRmJZUEZyZ2dhbWRqbk85SnZTYUszUGoydUdoamtZd0JyTzNvUWpQX0c4WmQ5MFk2OTA0c2tVSXFVbW9sNTZuM28wX01fclVXZmZTVHI5VWF1VDByd9IBjAJBVV95cUxNNWhaVVVxNnNHNjcwaDRMalltVFJFNHVIMjRYY1R1Wjc3YUM5VnBKYlRFb2hiQnplWkdrM1pGRmgxTGZVd3ZSTXlRM2ZOZVpXS2hXaDJSZ0JGYVE3anBWNEhfRjZMcVFZVlFoTjdlWThyNTRSVDZKWVFHUUpNN05PRnRUR2xaSGRRQ0czR0RQaEQzOEg1aXJ0Vi01bUxQZzFDVnI2cXdTT3c2ZW9DWlRhOW94bVk4QlZtd1d1N3AxOXgwYkdTN0dKVmp4LXpOSW4wNW1yaU1pZzA1dEFNQ1ZQVVBac0hIc0s2cEhXWlZHNEFLNGo5VnJjSTRQdDBIYzc5VGxmSC1WemFYQkIy?oc=5"
+    },
+    {
+      "id": "29b79daf8640334e",
+      "theme": "IPO & IA Mondiale",
+      "tagCls": "b-purple",
+      "title": "Le concepteur des modèles Claude, Anthropic, vole de sommet en sommet, surpassant désormais les 2.000 milliards de dollars de valorisation - Investir Les Echos",
+      "excerpt": "A peine plus d'un mois après son introduction en fanfare à Wall Street, le concepteur de la famille de grands modèles d'IA, Claude, a vu sa valorisation presque doubler depuis le 19…",
+      "source": "Investir Les Echos",
+      "pubDate": "Thu, 31 Dec 2026 09:18:49 GMT",
+      "pubTs": 1798708729,
+      "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQVXRUamV0UV9mc1lYUS1CeFFvaVRYSG5wbG9FdDYyQ1l1M3dJWUwzaGNXUEFLN3QwbzR3Ul85b3ZDSTQyZmFUVExZTlNjcUV0TXlmZFdwUmZnOU92R0t6ZG5ZYTN0WjQ4SG5oaFhGSVoySzRlOURPNGs2QlpQWFFKLW1pU1V2QTVxZWNXOTlSUEJMcWw3Z19PS1BsZkdHMFhVcHZUSUR1N3UzdFVtWTN5YTNibWhNM1pLUjFUQTQ2dk1fYm01a29faXVIT3I3eEJaMmJnSDRqQUw2SzRaOWFFdE1VbTJZbl9PTkJfS0tWRmZ4QnVkQTg3NzlBTHlJb3dvX2tuZE9YWDBYMUhjUlZwaE90RWlnMFp3TlZVbUY0M2FsbHIyYjc4alVMclFkYl9K?oc=5"
+    },
+    {
+      "id": "1b230ec830a3f4b3",
+      "theme": "Macro & Wall Street",
+      "tagCls": "b-amber",
+      "title": "Wall Street termine en baisse, mais la cybersécurité résiste - Bourse Direct",
+      "excerpt": "La Bourse de New York a clôturé dans le rouge mercredi, minée par un mouvement de vente assez inhabituel à cette période de l'année, qui a touché l'essentiel du marché à l'exception…",
+      "source": "Bourse Direct",
+      "pubDate": "Thu, 31 Dec 2026 09:09:00 GMT",
+      "pubTs": 1798708140,
+      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOWWp3TWNVTVl6LVFsREJuU1NXY0xLdFpRd0NnMUlaaXMxZGJ1azhzNDVjU193NUpHbXZtRTd6SGtwY3lSZk5rV3lpSVltZjhzcEM2VHRUNzZLbFR3bXg0di1EVzJzTnlOMGxqbDRDYnM4d0Voa0JzYk1PSmJUZV9HVTQtWGFob0kyNXg1QVc1OHVBM0RTTzNTN2xkb2w5cjlUUFZITEtjeUtyR0dzV3NvR3ZwUktnTHQ5MklDMTZCRGc4VGJhTl9CVUNPaXFwMFNsazJ1a25wUGtMTUozRjNnTzVfd0RPekkxNlVaRldnOHFKRG0tNHlORA?oc=5"
+    },
+    {
+      "id": "60693b392a2b331a",
+      "theme": "Macro & Wall Street",
+      "tagCls": "b-amber",
+      "title": "Bourse aujourd'hui : Wall Street recule après les minutes de la Fed, les contrats à terme baissent - Coin Academy",
+      "excerpt": "Bourse aujourd'hui : Wall Street a cédé 0,84 % hier après les minutes de la Fed. Les contrats à terme baissent encore ce matin et le pétrole bondit.",
+      "source": "Coin Academy",
+      "pubDate": "Thu, 31 Dec 2026 07:32:39 GMT",
+      "pubTs": 1798702359,
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdjZKZVRva2w0dGxWczJLNGdRbWJ5bnFiVHZzSjhabG1aMmRYc0FkM0hoS29tWmNzMV83WDNHZHpOaFl3czl2ZDhkWVJsOEVtZnR1MHVRU1ItNDQ5NnBNVGQyUWc5dUdMdHRlbkVRQ0o1bUFsMDh0UXc0TnhLRXRDamhuZlpoVzZDUk1oT3E5UHA4SGQ2cTVLOQ?oc=5"
+    },
+    {
+      "id": "c04126d7108694e8",
+      "theme": "IPO & IA Mondiale",
+      "tagCls": "b-purple",
+      "title": "Oracle emprunterait jusqu’à 15,7 milliards de dollars à Broadcom pour des puces d’OpenAI - ITdaily.",
+      "excerpt": "Oracle emprunterait jusqu'à 15,7 milliards de dollars à Broadcom pour acheter des puces OpenAI. Les deux firmes signalent un prêt sans se nommer.",
+      "source": "ITdaily.",
+      "pubDate": "Thu, 31 Dec 2026 07:24:00 GMT",
+      "pubTs": 1798701840,
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUFVYSDVGdEQxT19XdDF4cVlaQjlHdzA0cm5iOWhRRTF6T0RFaUtkWFJJSks3ZS1SaUdNQUVsc1ctcXFNUXVmaGRxeWZiZ1Rhcmh2R3ExZHVUUjlhalQ3bWNDWkUxYUk0VHFzUmlrWk5yNFdhZmtHaHljODBiRnlvY183VS11WTRF?oc=5"
+    },
+    {
+      "id": "20487d35d8167d9b",
+      "theme": "Semi-conducteurs (TSMC / ASML)",
+      "tagCls": "b-blue",
+      "title": "ASML reçoit une commande gigantesque de 6,5 milliards d'euros de la part SK Hynix, pour des machines DUV - Clubic.com",
+      "excerpt": "Le secteur des semi-conducteurs est toujours en plein boom. En atteste cette commande géante faite par SK Hynix auprès d'ASML.",
+      "source": "Clubic.com",
+      "pubDate": "Thu, 31 Dec 2026 06:29:00 GMT",
+      "pubTs": 1798698540,
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNYTlDbGZHNWtvNmtneFJUTERrX0MtTjJ0WkdFY2FMNW1FdXhPd3dGd0FtSEoyeFYwcEJ5OTZYM3hkaFl4V3pIbk5yOVY3RWR0WGl2MUstS2RNQzl3MXpOdVdVd3ozSEhBWUtoaTNJY1MtRS1SN2p6aUFKeUhRSkYwSzByZ2NJZHlwZU5qY2xZY1N2ZDhzU3hqWHlaWDc0VkdITTJrV1pWQTR4Q1J4OGVtb0lQR3NUbGtLc3dkVHg4Q3UwVTVaeUVTMk91WDNLanZNVDVzNlpiZw?oc=5"
     },
     {
       "id": "3a2e37f415a5ec2c",
@@ -148,26 +170,9 @@
       "pubDate": "Wed, 30 Dec 2026 14:44:00 GMT",
       "pubTs": 1798641840,
       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQeHhSZE5BWHBodERDLUhVMVJIU09VcU9OVDR6cHMxTlVTSlBlSGg3OXZLVkc2alF1XzU0eUpsMnFYdVA4ZFhrR3F6a2RBOVh4RFV0a3JQTnBxVEJvQmtTRDdFelJjcl8wdmxwWmUzWU1mM0MyNDJuc21EVnVJOUl1QTItS3FyNHp5MjlPdWpZVEozd1RpMXBiRkE1NmYwWWswb1ZUTTNPS3hiZkNFTE5lREEtUXFYaV9HazJRLTFPdzJ4dE1FODVkUTVlNnRYQdIB0wFBVV95cUxPLVctdjYzMlFfVVkxSEE3cF80Q2pjbnVaQjZXa0dFYnJjUGt6cGI0WjF1bjBWc3NHcmlrUnF2TjhYeExsZEhPWGF4NkZkbl90RnI1Q0YxaFhmQ1NEd3laYTZ6ZGUyQmRzQUVYNms5YU1DU0FSNWFsZFVvRE5TNUtJdEx0OUVVV1ZiQTVQdDNCVjV5Z1hHRFFPRFhOSTJxUnRmTWQ0WC05SW1FMXJKdi1wVmpfc1NNQVAxLWZmcC1ZWnFEOU0yczd1d3RlZmtUWXpMRUow?oc=5"
-    },
-    {
-      "id": "b7a173d4c7b881f2",
-      "theme": "BYD",
-      "tagCls": "b-green",
-      "title": "BYD : l’hybride rechargeable domine ses ventes en France - Frandroid",
-      "excerpt": "Avec 12 167 immatriculations sur 11 mois de 2026, le BYD Atto 2 devient la voiture chinoise la plus vendue en France, devant les MG. DM-i dès 23 690 €.",
-      "source": "Frandroid",
-      "pubDate": "Wed, 30 Dec 2026 12:18:47 GMT",
-      "pubTs": 1798633127,
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMTZrOEpJbF9DeFg0UTA1Zk80ODJOYUlVTElnNG5oTVdrbjBabTJURVFKcDFiX0NVbkV4M1p3TEFSZUdXLXRwVWU4UTlhWFN5Q3VYaVNwRzhqOUg2N0JURmktUHVhLXhVeWR3Q3d0UXV5YzVuQW5IdVJldUlDdm5yMkQyS19udTJwSG9VX3lZSXdaLVRUMXZGSXRfVG8tVlpsS3k2MHBDYlVCSVM0ak0xVnRwZkJWQml2Tk5DLXpUbHd5cDY2NEI3bzhDNA?oc=5"
     }
   ],
   "notifiedIds": [
-    "0852eef9523b459b",
-    "48f10845d547e0cb",
-    "a68482c7f68c1778",
-    "690226a640a7d23e",
-    "60ee73c58ab4fa57",
-    "43c812c0265d4c28",
     "6e69e6758d0424c1",
     "82d60775a46dfd3c",
     "607926386c1fd6ed",
@@ -311,6 +316,12 @@
     "6af71784963a30e3",
     "a929152ed1e5b0fa",
     "b30806ef3377ceb7",
-    "f84b6dad959f695e"
+    "f84b6dad959f695e",
+    "ee95cfd7f16d5381",
+    "29b79daf8640334e",
+    "1b230ec830a3f4b3",
+    "60693b392a2b331a",
+    "c04126d7108694e8",
+    "20487d35d8167d9b"
   ]
 }
