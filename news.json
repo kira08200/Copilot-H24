@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T23:15:34Z",
+  "updatedAt": "2026-12-31T03:43:54Z",
   "upcomingEarnings": [
     {
       "id": "earn_NYSE:BLK_20270121",
@@ -95,6 +95,17 @@
   "majorMoves": [],
   "items": [
     {
+      "id": "b30806ef3377ceb7",
+      "theme": "Macro & Wall Street",
+      "tagCls": "b-amber",
+      "title": "Wall Street ouvre sans élan avant le Nouvel an - Bourse Direct",
+      "excerpt": "",
+      "source": "Bourse Direct",
+      "pubDate": "Thu, 31 Dec 2026 01:18:00 GMT",
+      "pubTs": 1798679880,
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQMk1ZMXJpc05yU2dFRHJOcFktcXlhMHFFOVpyWkc4SUdhcTV1aDJKdFYxcmZGNjRKZTJQOGlfUXZHWGJrR0tESzl2Tjl6SktULUZRckhhX0pDQ0JvQTZxV3NVRjRZUUpKV05IeldwYklsZnoteXFBZlEtLVRVSDBnOWY4QkpSU1NvNzB4eDJSbWNxQ1VNLW5FTkdkT3NxQzZKMW5RWE9URmh6a1pxQldDSThpckdvbFlLZFNVV05BZ0ZBNExFcmlkRnZObEd3UGk4VlVwOUdOLVNNOWp3bklsTUFFR3czLVk?oc=5"
+    },
+    {
       "id": "6af71784963a30e3",
       "theme": "NVIDIA",
       "tagCls": "b-amber",
@@ -110,29 +121,18 @@
       "theme": "Macro & Wall Street",
       "tagCls": "b-amber",
       "title": "Bourse: Wall Street termine en baisse, mais la cybersécurité résiste - Les Affaires",
-      "excerpt": "La Bourse de New York a clôturé dans le rouge mercredi, minée par un mouvement de vente assez inhabituel à cette période de l'année, qui a touché l'essentiel du marché à l'exception…",
+      "excerpt": "",
       "source": "Les Affaires",
       "pubDate": "Wed, 30 Dec 2026 21:41:35 GMT",
       "pubTs": 1798666895,
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYkVPaDNZTmtlOVYxNHg5OVZ4dHBIZm1WUF9mRHMzYVd6RWNKaU9uMXVxQlYtak5TRzljem1tYlptdE83dXl0MmVCQ3A0OTN4dFh4eGV4dDE2cC1kMUF3ZjUwa2R4M3EwbVJ5cG9BNXA4TzlqTkFwck5xRzZ3cXRnUzVoSWRCTjIwdEVSc21OOUdCdjJ3ZXRBN2RRMkk2WGs?oc=5"
     },
     {
-      "id": "b30806ef3377ceb7",
-      "theme": "Macro & Wall Street",
-      "tagCls": "b-amber",
-      "title": "Wall Street ouvre sans élan avant le Nouvel an - Bourse Direct",
-      "excerpt": "La Bourse de New York évoluait sans grand entrain mercredi, dans un marché peu animé à l'approche du Nouvel an et dans l'attente de la publication du compte rendu (\"minutes\") de la…",
-      "source": "Bourse Direct",
-      "pubDate": "Wed, 30 Dec 2026 21:06:00 GMT",
-      "pubTs": 1798664760,
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQMk1ZMXJpc05yU2dFRHJOcFktcXlhMHFFOVpyWkc4SUdhcTV1aDJKdFYxcmZGNjRKZTJQOGlfUXZHWGJrR0tESzl2Tjl6SktULUZRckhhX0pDQ0JvQTZxV3NVRjRZUUpKV05IeldwYklsZnoteXFBZlEtLVRVSDBnOWY4QkpSU1NvNzB4eDJSbWNxQ1VNLW5FTkdkT3NxQzZKMW5RWE9URmh6a1pxQldDSThpckdvbFlLZFNVV05BZ0ZBNExFcmlkRnZObEd3UGk4VlVwOUdOLVNNOWp3bklsTUFFR3czLVk?oc=5"
-    },
-    {
       "id": "f84b6dad959f695e",
       "theme": "IPO & IA Mondiale",
       "tagCls": "b-purple",
       "title": "Oura réduit la fourchette de prix de l'IPO après que les investisseurs se soient rétractés face à la valorisation. - Quartz en Français",
-      "excerpt": "Oura avait cherché jusqu'à 2,2 milliards de dollars à 40 à 44 dollars par action en septembre ; sa déclaration modifiée laisse maintenant la fourchette de prix vide.",
+      "excerpt": "",
       "source": "Quartz en Français",
       "pubDate": "Wed, 30 Dec 2026 20:40:58 GMT",
       "pubTs": 1798663258,
@@ -154,7 +154,7 @@
       "theme": "BYD",
       "tagCls": "b-green",
       "title": "BYD : l’hybride rechargeable domine ses ventes en France - Frandroid",
-      "excerpt": "En novembre 2026, les voitures électriques ont dépassé un tiers des ventes en Europe, écrasant le thermique grâce à la France et au sursaut de Tesla.",
+      "excerpt": "Avec 12 167 immatriculations sur 11 mois de 2026, le BYD Atto 2 devient la voiture chinoise la plus vendue en France, devant les MG. DM-i dès 23 690 €.",
       "source": "Frandroid",
       "pubDate": "Wed, 30 Dec 2026 12:18:47 GMT",
       "pubTs": 1798633127,
