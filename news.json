@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T11:37:03Z",
+  "updatedAt": "2026-12-31T18:59:17Z",
   "upcomingEarnings": [
     {
       "id": "earn_NYSE:BLK_20270121",
@@ -8,7 +8,7 @@
       "weight": "3,9 %",
       "timestamp": 1800532800,
       "dateStr": "21/01/2027",
-      "daysLeft": 21
+      "daysLeft": 20
     },
     {
       "id": "earn_NASDAQ:MSFT_20270126",
@@ -17,7 +17,7 @@
       "weight": "2,7 %",
       "timestamp": 1800964800,
       "dateStr": "26/01/2027",
-      "daysLeft": 26
+      "daysLeft": 25
     },
     {
       "id": "earn_NASDAQ:AMD_20270202",
@@ -26,7 +26,7 @@
       "weight": "18,4 %",
       "timestamp": 1801569600,
       "dateStr": "02/02/2027",
-      "daysLeft": 33
+      "daysLeft": 32
     },
     {
       "id": "earn_NASDAQ:GOOGL_20270202",
@@ -35,7 +35,7 @@
       "weight": "0,1 %",
       "timestamp": 1801569600,
       "dateStr": "02/02/2027",
-      "daysLeft": 33
+      "daysLeft": 32
     },
     {
       "id": "earn_NASDAQ:QCOM_20270203",
@@ -44,7 +44,7 @@
       "weight": "0,3 %",
       "timestamp": 1801656000,
       "dateStr": "03/02/2027",
-      "daysLeft": 34
+      "daysLeft": 33
     },
     {
       "id": "earn_NASDAQ:AAPL_20270204",
@@ -53,7 +53,7 @@
       "weight": "0,4 %",
       "timestamp": 1801742400,
       "dateStr": "04/02/2027",
-      "daysLeft": 35
+      "daysLeft": 34
     },
     {
       "id": "earn_NASDAQ:AMZN_20270204",
@@ -62,7 +62,7 @@
       "weight": "0,3 %",
       "timestamp": 1801742400,
       "dateStr": "04/02/2027",
-      "daysLeft": 35
+      "daysLeft": 34
     },
     {
       "id": "earn_NASDAQ:MSTR_20270210",
@@ -71,7 +71,7 @@
       "weight": "2,0 %",
       "timestamp": 1802260800,
       "dateStr": "10/02/2027",
-      "daysLeft": 41
+      "daysLeft": 40
     },
     {
       "id": "earn_XETR:ENR_20270211",
@@ -80,7 +80,7 @@
       "weight": "4,8 %",
       "timestamp": 1802347200,
       "dateStr": "11/02/2027",
-      "daysLeft": 42
+      "daysLeft": 41
     },
     {
       "id": "earn_NYSE:KO_20270216",
@@ -89,76 +89,76 @@
       "weight": "0,1 %",
       "timestamp": 1802779200,
       "dateStr": "16/02/2027",
-      "daysLeft": 47
+      "daysLeft": 46
     }
   ],
   "majorMoves": [],
   "items": [
     {
-      "id": "ee95cfd7f16d5381",
+      "id": "ed97f026874ef88d",
+      "theme": "Macro & Wall Street",
+      "tagCls": "b-amber",
+      "title": "Bourse: Wall Street en baisse durant sa dernière séance de l’année - Les Affaires",
+      "excerpt": "La Bourse de New York a ouvert dans le rouge jeudi, s'apprêtant à mettre un terme à une année chahutée dans un contexte de bond des prix du pétrole et d'inquiétudes autour des…",
+      "source": "Les Affaires",
+      "pubDate": "Thu, 31 Dec 2026 17:37:21 GMT",
+      "pubTs": 1798738641,
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPa2ZaMG5UR0RveXVqam53TW1QSUxYcXhVemlXdzZLcFBkXy1HLWVXUXBGT2pndHgyUDJtRmdzTXhIOEh2cXhFakRITUJac1VxQW41TW00TjNQMlZjZ0lqYmthTXlkWGwzUk1YUDJsMUZ3a3J6RWs4MmFPakdWWFI4d1ZHYmhQVHBTUWY3X2JQU3A5Y2ZLSVI3WDRxdw?oc=5"
+    },
+    {
+      "id": "940e618ec51660eb",
+      "theme": "Macro & Wall Street",
+      "tagCls": "b-amber",
+      "title": "De Wall Street à la menace quantique : une année de krach et de premières historiques pour le bitcoin - Les Echos",
+      "excerpt": "Pour la première fois de son histoire, le bitcoin s'apprête à boucler deux années consécutives de baisse. Retour en sept chiffres sur l'année 2026.",
+      "source": "Les Echos",
+      "pubDate": "Thu, 31 Dec 2026 17:31:10 GMT",
+      "pubTs": 1798738270,
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQYlNWWEZKVTdWQ1RQd3ZhTm1pQmZyaFlTaVctc3F0UlRtWWN5bGZyMVloaTE1Znh0S1JOTkdkWkVJRDZjOXVuY1V4Rlo0MFlRRkxJX2VGYnRLbk9xQ2U0Q25sZEUwaXdnYnYtNURHMjhoQXFMSHlieGdqa3ByUHVld19ORWRHUmstei16bVg2aXBNWWVhQlYyaGE3Ni1SVF9qS3hDOTlUZlR3aC1DQ1o1SzRWWmhXTUsycnlvc3dVaUwwZGVXRnJTR2ZLV1U4WUFKMm5rNzNpMzc1WWpKeVRUS2xuR0w2T1J4d3RXZFFXRnRuT0FoN0ZOeWZB?oc=5"
+    },
+    {
+      "id": "496247bee43ed1b5",
+      "theme": "NVIDIA",
+      "tagCls": "b-purple",
+      "title": "Nvidia, Micron and Others Are “About Two-Thirds of the Expected Earnings Growth” in the S&P 500, per Dan Nathan - TIKR.com",
+      "excerpt": "Key TakeawaysDan Nathan said on the RiskReversal Pod that Nvidia, Micron and a few other stocks make up about two-thirds of the S&P 500’s expected earnings growth. Whether the real…",
+      "source": "TIKR.com",
+      "pubDate": "Thu, 31 Dec 2026 14:37:30 GMT",
+      "pubTs": 1798727850,
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZHNKTTdmeVJGOE1QQzlXaVMzMHp2N0dUQUxCek5IY2RJMHl1elZDeUpuOWxvZ21zOUEzb29hdlVFYi05WlF1N3p1cHY0a3dvZTJnUjJjYjdjdl80SzJ1UzdVdHdmdHNlVFYyb29Vc2xwYWhUZEUyRHJKS3V0ajBMMXluX3FRZTFwOVg0N0dZeVhEQk9vb3RPc0VwWkFOWk9KT3p1alpEdjJfdFJUUVlBaEVBQTdlOUxaR083Z3pvZ1VZX3RLRnczVW4tODhZamxu?oc=5"
+    },
+    {
+      "id": "7d3dec0c97e4a8d0",
       "theme": "IPO & IA Mondiale",
       "tagCls": "b-purple",
-      "title": "SpaceX devrait clôturer sa première année en hausse après une introduction en Bourse retentissante - Boursorama",
-      "excerpt": "(BFM Bourse) - Après plusieurs années de disette, le marché mondial des introductions en Bourse a renoué avec des montants records en 2026, porté par les opérations hors norme de…",
+      "title": "Action SpaceX : un sommet à 225 dollars, un creux à 105, le bilan d’une première année folle en Bourse - SpaceX France",
+      "excerpt": "Action SpaceX : introduite à 135 dollars, montée à 225, tombée à 105, elle vaut 151 dollars avant la dernière séance de 2026. Le bilan en chiffres.",
+      "source": "SpaceX France",
+      "pubDate": "Thu, 31 Dec 2026 14:00:00 GMT",
+      "pubTs": 1798725600,
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUHd2ZHcwYnR3ck5oZ0VnMjdkd2R0a3cxQldNY2F1MTJkSXJTZm5Oanc4ZmNDR3ZGekM5RmFGb3M3bmJFY2FCa2VYTHJmakRNR2xmczExcFNmcEQ0d2lQODJuZl96SDZSMDgxcjVhT3BITUFuM0hnVTZldnBwU25INEtldjViNWJf?oc=5"
+    },
+    {
+      "id": "9033ed28d227075f",
+      "theme": "IPO & IA Mondiale",
+      "tagCls": "b-purple",
+      "title": "Anthropic devrait clôturer sa première année en nette hausse après une introduction en Bourse record - Boursorama",
+      "excerpt": "L'action d'Anthropic, laboratoire d'IA de pointe, devrait clôturer sa première année en hausse après une introduction en Bourse record sur le Nasdaq en novembre ** À sa dernière…",
       "source": "Boursorama",
-      "pubDate": "Thu, 31 Dec 2026 10:38:20 GMT",
-      "pubTs": 1798713500,
-      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNcHJvclUtZjl3WGFZUkgyX0FIS2JrWVVMLVZraUNnUjNfMklwaVdkZVNJVmltWThrNDBKbFpjZDV5dFNUckJEQmdJRlBpamNNU29zTGRXQ1NyV1NCNGcyb2VxU2EzaVhrMHBFVlp1QUwtTGRwaVUzeDE4VFk3dGtiVHVFZmJIb3pSQzQtaFJNS2dwenJINVJCbXI2YmZzd1J5a2VUMUtEZ2RJbDljWjItSjJCRmJZUEZyZ2dhbWRqbk85SnZTYUszUGoydUdoamtZd0JyTzNvUWpQX0c4WmQ5MFk2OTA0c2tVSXFVbW9sNTZuM28wX01fclVXZmZTVHI5VWF1VDByd9IBjAJBVV95cUxNNWhaVVVxNnNHNjcwaDRMalltVFJFNHVIMjRYY1R1Wjc3YUM5VnBKYlRFb2hiQnplWkdrM1pGRmgxTGZVd3ZSTXlRM2ZOZVpXS2hXaDJSZ0JGYVE3anBWNEhfRjZMcVFZVlFoTjdlWThyNTRSVDZKWVFHUUpNN05PRnRUR2xaSGRRQ0czR0RQaEQzOEg1aXJ0Vi01bUxQZzFDVnI2cXdTT3c2ZW9DWlRhOW94bVk4QlZtd1d1N3AxOXgwYkdTN0dKVmp4LXpOSW4wNW1yaU1pZzA1dEFNQ1ZQVVBac0hIc0s2cEhXWlZHNEFLNGo5VnJjSTRQdDBIYzc5VGxmSC1WemFYQkIy?oc=5"
+      "pubDate": "Thu, 31 Dec 2026 13:35:00 GMT",
+      "pubTs": 1798724100,
+      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOR0RRS0lDR3RjRWpWbUZ4QjhrS3dEYjlSR0E5V081b2JlY1lVcmJJcWQ4djRBdl9lQW51dEF2RVQxNGZQLTQtN1RoWUF5NWJONTNmOTh0WkZDZW54VlA4OXpmWTUxeVZ0WXBqNWU5ZHQ5czZrb2NWcnJOaGpMcUhPekJ3alRUNHlvWmpOQ2JKbjZ4RC1sZUZQWjdYeEpTRmg5SUNKSU5vMzVJbFR2ZmRjM2lUb1FYc2JiY3FvWi1tT3l5ZlMxREFTNXVueDFNZW9mWmFkMW9kWGNuc0k5SnAtTDAtS3U0UEFUSEU1VlM1U2lGUkZQaGpMWjBKNVl2dWdNcTVUMFhzRWdzd9IBjwJBVV95cUxObWIxWFVRc3RJclZzVERJTjV4emd6Z2F5RFNtOWd2emlLUjFoZWx5VUFtbE8tbDlobW5ncnJFQUlxTjdENnFtMmJtdkUyamROYk1RdjBvdTFmZG5mcGRjOWNqalhNeU96Vi1uRy1XQ0V5bFF4Ukgzbm5rMnVURHpkNGt2YmNRMVlYajJpWnBtRTRqYUh5ajVlZnBjSU80U3FXRFJmRDlDRGMxVVJfLXVLbzFaZXJxNnBfeDJlNnlFc0hPdjFPcnN6SVpoU0k3WlJ5Zl9ZNmJQTlNzQ0N2ZWFlR3lwX2VVNm50VHYwWS1jUlBUaHZmb0VmR29ka0JoM1BuWGlFNVluQmExS2xpMHk0?oc=5"
     },
     {
-      "id": "29b79daf8640334e",
-      "theme": "IPO & IA Mondiale",
-      "tagCls": "b-purple",
-      "title": "Le concepteur des modèles Claude, Anthropic, vole de sommet en sommet, surpassant désormais les 2.000 milliards de dollars de valorisation - Investir Les Echos",
-      "excerpt": "A peine plus d'un mois après son introduction en fanfare à Wall Street, le concepteur de la famille de grands modèles d'IA, Claude, a vu sa valorisation presque doubler depuis le 19…",
-      "source": "Investir Les Echos",
-      "pubDate": "Thu, 31 Dec 2026 09:18:49 GMT",
-      "pubTs": 1798708729,
-      "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQVXRUamV0UV9mc1lYUS1CeFFvaVRYSG5wbG9FdDYyQ1l1M3dJWUwzaGNXUEFLN3QwbzR3Ul85b3ZDSTQyZmFUVExZTlNjcUV0TXlmZFdwUmZnOU92R0t6ZG5ZYTN0WjQ4SG5oaFhGSVoySzRlOURPNGs2QlpQWFFKLW1pU1V2QTVxZWNXOTlSUEJMcWw3Z19PS1BsZkdHMFhVcHZUSUR1N3UzdFVtWTN5YTNibWhNM1pLUjFUQTQ2dk1fYm01a29faXVIT3I3eEJaMmJnSDRqQUw2SzRaOWFFdE1VbTJZbl9PTkJfS0tWRmZ4QnVkQTg3NzlBTHlJb3dvX2tuZE9YWDBYMUhjUlZwaE90RWlnMFp3TlZVbUY0M2FsbHIyYjc4alVMclFkYl9K?oc=5"
-    },
-    {
-      "id": "1b230ec830a3f4b3",
-      "theme": "Macro & Wall Street",
-      "tagCls": "b-amber",
-      "title": "Wall Street termine en baisse, mais la cybersécurité résiste - Bourse Direct",
-      "excerpt": "La Bourse de New York a clôturé dans le rouge mercredi, minée par un mouvement de vente assez inhabituel à cette période de l'année, qui a touché l'essentiel du marché à l'exception…",
-      "source": "Bourse Direct",
-      "pubDate": "Thu, 31 Dec 2026 09:09:00 GMT",
-      "pubTs": 1798708140,
-      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOWWp3TWNVTVl6LVFsREJuU1NXY0xLdFpRd0NnMUlaaXMxZGJ1azhzNDVjU193NUpHbXZtRTd6SGtwY3lSZk5rV3lpSVltZjhzcEM2VHRUNzZLbFR3bXg0di1EVzJzTnlOMGxqbDRDYnM4d0Voa0JzYk1PSmJUZV9HVTQtWGFob0kyNXg1QVc1OHVBM0RTTzNTN2xkb2w5cjlUUFZITEtjeUtyR0dzV3NvR3ZwUktnTHQ5MklDMTZCRGc4VGJhTl9CVUNPaXFwMFNsazJ1a25wUGtMTUozRjNnTzVfd0RPekkxNlVaRldnOHFKRG0tNHlORA?oc=5"
-    },
-    {
-      "id": "60693b392a2b331a",
-      "theme": "Macro & Wall Street",
-      "tagCls": "b-amber",
-      "title": "Bourse aujourd'hui : Wall Street recule après les minutes de la Fed, les contrats à terme baissent - Coin Academy",
-      "excerpt": "Bourse aujourd'hui : Wall Street a cédé 0,84 % hier après les minutes de la Fed. Les contrats à terme baissent encore ce matin et le pétrole bondit.",
-      "source": "Coin Academy",
-      "pubDate": "Thu, 31 Dec 2026 07:32:39 GMT",
-      "pubTs": 1798702359,
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdjZKZVRva2w0dGxWczJLNGdRbWJ5bnFiVHZzSjhabG1aMmRYc0FkM0hoS29tWmNzMV83WDNHZHpOaFl3czl2ZDhkWVJsOEVtZnR1MHVRU1ItNDQ5NnBNVGQyUWc5dUdMdHRlbkVRQ0o1bUFsMDh0UXc0TnhLRXRDamhuZlpoVzZDUk1oT3E5UHA4SGQ2cTVLOQ?oc=5"
-    },
-    {
-      "id": "c04126d7108694e8",
-      "theme": "IPO & IA Mondiale",
-      "tagCls": "b-purple",
-      "title": "Oracle emprunterait jusqu’à 15,7 milliards de dollars à Broadcom pour des puces d’OpenAI - ITdaily.",
-      "excerpt": "Oracle emprunterait jusqu'à 15,7 milliards de dollars à Broadcom pour acheter des puces OpenAI. Les deux firmes signalent un prêt sans se nommer.",
-      "source": "ITdaily.",
-      "pubDate": "Thu, 31 Dec 2026 07:24:00 GMT",
-      "pubTs": 1798701840,
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUFVYSDVGdEQxT19XdDF4cVlaQjlHdzA0cm5iOWhRRTF6T0RFaUtkWFJJSks3ZS1SaUdNQUVsc1ctcXFNUXVmaGRxeWZiZ1Rhcmh2R3ExZHVUUjlhalQ3bWNDWkUxYUk0VHFzUmlrWk5yNFdhZmtHaHljODBiRnlvY183VS11WTRF?oc=5"
-    },
-    {
-      "id": "20487d35d8167d9b",
-      "theme": "Semi-conducteurs (TSMC / ASML)",
+      "id": "2c8fb849cec05fe6",
+      "theme": "Apple",
       "tagCls": "b-blue",
-      "title": "ASML reçoit une commande gigantesque de 6,5 milliards d'euros de la part SK Hynix, pour des machines DUV - Clubic.com",
-      "excerpt": "Le secteur des semi-conducteurs est toujours en plein boom. En atteste cette commande géante faite par SK Hynix auprès d'ASML.",
-      "source": "Clubic.com",
-      "pubDate": "Thu, 31 Dec 2026 06:29:00 GMT",
-      "pubTs": 1798698540,
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNYTlDbGZHNWtvNmtneFJUTERrX0MtTjJ0WkdFY2FMNW1FdXhPd3dGd0FtSEoyeFYwcEJ5OTZYM3hkaFl4V3pIbk5yOVY3RWR0WGl2MUstS2RNQzl3MXpOdVdVd3ozSEhBWUtoaTNJY1MtRS1SN2p6aUFKeUhRSkYwSzByZ2NJZHlwZU5qY2xZY1N2ZDhzU3hqWHlaWDc0VkdITTJrV1pWQTR4Q1J4OGVtb0lQR3NUbGtLc3dkVHg4Q3UwVTVaeUVTMk91WDNLanZNVDVzNlpiZw?oc=5"
+      "title": "iMessage : la NSA alerte sur le chiffrement utilisé par Apple face aux progrès de l’IA - iPhoneAddict.fr",
+      "excerpt": "La sécurité d'iMessage pourrait nécessiter de nouvelles adaptations. Dans un communiqué publié le 30 décembre, la NSA et quatre autres agences américaines…",
+      "source": "iPhoneAddict.fr",
+      "pubDate": "Thu, 31 Dec 2026 11:40:22 GMT",
+      "pubTs": 1798717222,
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQ1V0Y01hbjMzZFRWcjktdFNtNGNHYzFsUHdENWVsUkJBem55eDVVUFhhQlFoWVYyRlF0MTBjU1pwZi12dnBjdTdydFBuc0k5YVUzYjFTLTI1Ql9CUnh0U0NhMG5QcUNoT3FRR3hfSTgxWERlUVhvSFItVDNnWE9kR1dRaF91bm44NTF3RjdabE51QWoyN0UzNGlDTXY4QzBIWjV1VUtR?oc=5"
     },
     {
       "id": "3a2e37f415a5ec2c",
@@ -173,12 +173,6 @@
     }
   ],
   "notifiedIds": [
-    "6e69e6758d0424c1",
-    "82d60775a46dfd3c",
-    "607926386c1fd6ed",
-    "28578c7675af6fee",
-    "c9652981ec29d26c",
-    "d8652145e026ab7f",
     "fd0f4b3036c80701",
     "196e7ce632932489",
     "e696d4712f1381de",
@@ -322,6 +316,12 @@
     "1b230ec830a3f4b3",
     "60693b392a2b331a",
     "c04126d7108694e8",
-    "20487d35d8167d9b"
+    "20487d35d8167d9b",
+    "ed97f026874ef88d",
+    "940e618ec51660eb",
+    "496247bee43ed1b5",
+    "7d3dec0c97e4a8d0",
+    "9033ed28d227075f",
+    "2c8fb849cec05fe6"
   ]
 }
