@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T18:59:17Z",
+  "updatedAt": "2027-01-01T00:05:39Z",
   "upcomingEarnings": [
     {
       "id": "earn_NYSE:BLK_20270121",
@@ -95,37 +95,48 @@
   "majorMoves": [],
   "items": [
     {
-      "id": "ed97f026874ef88d",
+      "id": "79e71a1e18b9cc6a",
       "theme": "Macro & Wall Street",
       "tagCls": "b-amber",
-      "title": "Bourse: Wall Street en baisse durant sa dernière séance de l’année - Les Affaires",
-      "excerpt": "La Bourse de New York a ouvert dans le rouge jeudi, s'apprêtant à mettre un terme à une année chahutée dans un contexte de bond des prix du pétrole et d'inquiétudes autour des…",
+      "title": "USA: Wall Street clôture en baisse face à la remontée des taux et du pétrole - ABC Bourse",
+      "excerpt": "La Bourse de New York a clôturé en baisse jeudi pour la dernière séance de l'année, alors que les \"minutes\" de la dernière réunion de la Réserve…",
+      "source": "ABC Bourse",
+      "pubDate": "Thu, 31 Dec 2026 22:33:10 GMT",
+      "pubTs": 1798756390,
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaEV4QnZaZTNxcTZBd3J3a1FCSmc5MlZpZUZOdS01RmZiVUNJc01GSmJvSkpDZnViLUxMLW1RYTZCV2k4UWN0Y1JTWWl3SU5KM3ZMbHpUb1QzZVUtOWFicEEyUmJCRXRWZTNnUVltSkF5LWJEU2lFdFM1TmNvbE9WVFpfLVppclV5WWxtRU5hcS1xa2JqdU9uQVpaVnQ4eXE2N1lvUml3Tm1jMjF2d3FUSnUwSUNJZ0U?oc=5"
+    },
+    {
+      "id": "916e53e4c53302a8",
+      "theme": "Macro & Wall Street",
+      "tagCls": "b-amber",
+      "title": "Bourse: Wall Street sort gagnante, mais pas indemne, d’une année 2026 mouvementée - Les Affaires",
+      "excerpt": "Washington - Chahutée mais pas abattue, la Bourse de New York a résisté aux secousses de l'intelligence artificielle et à la flambée des prix du pétrole en 2026, terminant sur un gain…",
       "source": "Les Affaires",
-      "pubDate": "Thu, 31 Dec 2026 17:37:21 GMT",
-      "pubTs": 1798738641,
+      "pubDate": "Thu, 31 Dec 2026 22:10:29 GMT",
+      "pubTs": 1798755029,
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPa2ZaMG5UR0RveXVqam53TW1QSUxYcXhVemlXdzZLcFBkXy1HLWVXUXBGT2pndHgyUDJtRmdzTXhIOEh2cXhFakRITUJac1VxQW41TW00TjNQMlZjZ0lqYmthTXlkWGwzUk1YUDJsMUZ3a3J6RWs4MmFPakdWWFI4d1ZHYmhQVHBTUWY3X2JQU3A5Y2ZLSVI3WDRxdw?oc=5"
     },
     {
-      "id": "940e618ec51660eb",
-      "theme": "Macro & Wall Street",
-      "tagCls": "b-amber",
-      "title": "De Wall Street à la menace quantique : une année de krach et de premières historiques pour le bitcoin - Les Echos",
-      "excerpt": "Pour la première fois de son histoire, le bitcoin s'apprête à boucler deux années consécutives de baisse. Retour en sept chiffres sur l'année 2026.",
-      "source": "Les Echos",
-      "pubDate": "Thu, 31 Dec 2026 17:31:10 GMT",
-      "pubTs": 1798738270,
-      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQYlNWWEZKVTdWQ1RQd3ZhTm1pQmZyaFlTaVctc3F0UlRtWWN5bGZyMVloaTE1Znh0S1JOTkdkWkVJRDZjOXVuY1V4Rlo0MFlRRkxJX2VGYnRLbk9xQ2U0Q25sZEUwaXdnYnYtNURHMjhoQXFMSHlieGdqa3ByUHVld19ORWRHUmstei16bVg2aXBNWWVhQlYyaGE3Ni1SVF9qS3hDOTlUZlR3aC1DQ1o1SzRWWmhXTUsycnlvc3dVaUwwZGVXRnJTR2ZLV1U4WUFKMm5rNzNpMzc1WWpKeVRUS2xuR0w2T1J4d3RXZFFXRnRuT0FoN0ZOeWZB?oc=5"
+      "id": "005dca2574c33d1a",
+      "theme": "Apple",
+      "tagCls": "b-blue",
+      "title": "Apple conteste le délai supplémentaire demandé par OpenAI - Brief IA",
+      "excerpt": "Apple demande à la justice de rejeter le délai supplémentaire sollicité par OpenAI pour communiquer des documents dans leur litige.",
+      "source": "Brief IA",
+      "pubDate": "Thu, 31 Dec 2026 21:06:57 GMT",
+      "pubTs": 1798751217,
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTU1QdF9hbC00ZW9vc1dvWXJvU1lPMzRhR3BnQjFfMVV0Z2pkcG9wT1R4WFVMclBwOW1meEtMeUN0VE11aVRycjFxWldJTVNvSXFBVkc0amNoSFZWYjd6Mk5zeHlnaU1oUmNhRXA4amhSQnpZRWlzMTNLX1ZSakx4OGg3SXdBV2ZWRUs0eGpBMFZHZw?oc=5"
     },
     {
-      "id": "496247bee43ed1b5",
-      "theme": "NVIDIA",
+      "id": "eaa0ec1c6d8a68ad",
+      "theme": "AMD, NVIDIA",
       "tagCls": "b-purple",
-      "title": "Nvidia, Micron and Others Are “About Two-Thirds of the Expected Earnings Growth” in the S&P 500, per Dan Nathan - TIKR.com",
-      "excerpt": "Key TakeawaysDan Nathan said on the RiskReversal Pod that Nvidia, Micron and a few other stocks make up about two-thirds of the S&P 500’s expected earnings growth. Whether the real…",
-      "source": "TIKR.com",
-      "pubDate": "Thu, 31 Dec 2026 14:37:30 GMT",
-      "pubTs": 1798727850,
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZHNKTTdmeVJGOE1QQzlXaVMzMHp2N0dUQUxCek5IY2RJMHl1elZDeUpuOWxvZ21zOUEzb29hdlVFYi05WlF1N3p1cHY0a3dvZTJnUjJjYjdjdl80SzJ1UzdVdHdmdHNlVFYyb29Vc2xwYWhUZEUyRHJKS3V0ajBMMXluX3FRZTFwOVg0N0dZeVhEQk9vb3RPc0VwWkFOWk9KT3p1alpEdjJfdFJUUVlBaEVBQTdlOUxaR083Z3pvZ1VZX3RLRnczVW4tODhZamxu?oc=5"
+      "title": "Les actions AMD rebondissent tandis que Nvidia clôture à l’équilibre avant les restrictions sur les puces d’IA - WEEX",
+      "excerpt": "Les actions ont progressé en début de séance en Asie jeudi, après que la Réserve fédérale américaine a relevé ses taux d’intérêt comme prévu et que Nvidia a publié un rapport…",
+      "source": "WEEX",
+      "pubDate": "Thu, 31 Dec 2026 20:23:23 GMT",
+      "pubTs": 1798748603,
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUVdzYkxLVXo2Z3JnUkRmME90dXBRMUp0Q3FFMllydzEzSmNoVzVaLWhSMzV0eHU0ZHpOeFVRekRvVmlyNWxzWmlTVGZaUm9USlpOSGdqWmRzRXhSTzh2eGhuVVozVWMtWGc0SzFHc09KWndUYXYyTWV2R00yckI4ajhzMDd4enpIWUtxaHpkQkxXZEJJOWZTNVd3WTNrTUw2a3J0WlNtQjhsQ3RpSld4aWVROXZETHVhOEN1WkZNclJ6TEU?oc=5"
     },
     {
       "id": "7d3dec0c97e4a8d0",
@@ -150,17 +161,6 @@
       "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOR0RRS0lDR3RjRWpWbUZ4QjhrS3dEYjlSR0E5V081b2JlY1lVcmJJcWQ4djRBdl9lQW51dEF2RVQxNGZQLTQtN1RoWUF5NWJONTNmOTh0WkZDZW54VlA4OXpmWTUxeVZ0WXBqNWU5ZHQ5czZrb2NWcnJOaGpMcUhPekJ3alRUNHlvWmpOQ2JKbjZ4RC1sZUZQWjdYeEpTRmg5SUNKSU5vMzVJbFR2ZmRjM2lUb1FYc2JiY3FvWi1tT3l5ZlMxREFTNXVueDFNZW9mWmFkMW9kWGNuc0k5SnAtTDAtS3U0UEFUSEU1VlM1U2lGUkZQaGpMWjBKNVl2dWdNcTVUMFhzRWdzd9IBjwJBVV95cUxObWIxWFVRc3RJclZzVERJTjV4emd6Z2F5RFNtOWd2emlLUjFoZWx5VUFtbE8tbDlobW5ncnJFQUlxTjdENnFtMmJtdkUyamROYk1RdjBvdTFmZG5mcGRjOWNqalhNeU96Vi1uRy1XQ0V5bFF4Ukgzbm5rMnVURHpkNGt2YmNRMVlYajJpWnBtRTRqYUh5ajVlZnBjSU80U3FXRFJmRDlDRGMxVVJfLXVLbzFaZXJxNnBfeDJlNnlFc0hPdjFPcnN6SVpoU0k3WlJ5Zl9ZNmJQTlNzQ0N2ZWFlR3lwX2VVNm50VHYwWS1jUlBUaHZmb0VmR29ka0JoM1BuWGlFNVluQmExS2xpMHk0?oc=5"
     },
     {
-      "id": "2c8fb849cec05fe6",
-      "theme": "Apple",
-      "tagCls": "b-blue",
-      "title": "iMessage : la NSA alerte sur le chiffrement utilisé par Apple face aux progrès de l’IA - iPhoneAddict.fr",
-      "excerpt": "La sécurité d'iMessage pourrait nécessiter de nouvelles adaptations. Dans un communiqué publié le 30 décembre, la NSA et quatre autres agences américaines…",
-      "source": "iPhoneAddict.fr",
-      "pubDate": "Thu, 31 Dec 2026 11:40:22 GMT",
-      "pubTs": 1798717222,
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQ1V0Y01hbjMzZFRWcjktdFNtNGNHYzFsUHdENWVsUkJBem55eDVVUFhhQlFoWVYyRlF0MTBjU1pwZi12dnBjdTdydFBuc0k5YVUzYjFTLTI1Ql9CUnh0U0NhMG5QcUNoT3FRR3hfSTgxWERlUVhvSFItVDNnWE9kR1dRaF91bm44NTF3RjdabE51QWoyN0UzNGlDTXY4QzBIWjV1VUtR?oc=5"
-    },
-    {
       "id": "3a2e37f415a5ec2c",
       "theme": "Microsoft, Amazon",
       "tagCls": "b-blue",
@@ -173,10 +173,6 @@
     }
   ],
   "notifiedIds": [
-    "fd0f4b3036c80701",
-    "196e7ce632932489",
-    "e696d4712f1381de",
-    "d47b81ed3ca62871",
     "7a75843fe0ab0813",
     "4ecd5b9beeb61c3a",
     "8e318db9ea83d5c7",
@@ -322,6 +318,10 @@
     "496247bee43ed1b5",
     "7d3dec0c97e4a8d0",
     "9033ed28d227075f",
-    "2c8fb849cec05fe6"
+    "2c8fb849cec05fe6",
+    "79e71a1e18b9cc6a",
+    "916e53e4c53302a8",
+    "005dca2574c33d1a",
+    "eaa0ec1c6d8a68ad"
   ]
 }
