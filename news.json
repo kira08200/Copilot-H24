@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T02:14:31Z",
+  "updatedAt": "2027-01-02T09:11:46Z",
   "upcomingEarnings": [
     {
       "id": "earn_NYSE:BLK_20270121",
@@ -95,6 +95,39 @@
   "majorMoves": [],
   "items": [
     {
+      "id": "f4577a8e5e732ae9",
+      "theme": "IPO & IA Mondiale",
+      "tagCls": "b-purple",
+      "title": "«Cyberapocalypse», IA hors de contrôle, OpenAI en Bourse… Les dossiers chauds de la tech à suivre en 2027 - Le Figaro",
+      "excerpt": "Nous générons pour vous un résumé de l’article grâce à une IA et nous le vérifions afin de nous assurer qu’il n’y ait aucune erreur, pour garantir l’authenticité de l’info. OpenAI…",
+      "source": "Le Figaro",
+      "pubDate": "Sat, 02 Jan 2027 09:00:00 GMT",
+      "pubTs": 1798880400,
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNb1NfcG1iLXRlX2VlcWJSY01HQkRJdlo3N3ExUEtkeFpZUHhfVGRWWFRlOVAzcmpoY25EaTJ0WFo2eGExeElQTURkbkpPWS1tNUFLLUFqMTZWZGFVOFZrT0NBY3BUZUhvTGdDOTMxclpUbUlwN0FOTEJhWG9xcTVmUVVzRmNjX0JQdGg1M1ZndUNseHZBbXNneFpYNXB3cEhtelQ2SEpEellwcDlCV1hzbnAxZmJZaUVaU1RMbk1yczBMTi10SEdpbWp1VmtLRFZxZGhkRzZkQ05MR3lzSHBjbUFJQkhhQQ?oc=5"
+    },
+    {
+      "id": "d082df0e5d597085",
+      "theme": "IPO & IA Mondiale",
+      "tagCls": "b-purple",
+      "title": "Action SpaceX : l'effet de la guerre en Iran lundi - SpaceX France",
+      "excerpt": "L'action SpaceX rouvre lundi 4 janvier à 15h30 (Paris), après la reprise de la guerre en Iran. Pétrole, taux, contrats militaires : ce qui peut peser sur SPCX.",
+      "source": "SpaceX France",
+      "pubDate": "Sat, 02 Jan 2027 07:30:00 GMT",
+      "pubTs": 1798875000,
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVE0ycGpTOHNldUhoNUVZcHVWa0pabkdwa3FXQTNId04wTGE5bTgyT1VOM1pfVG5UWUIyNVhEd3Rha256d0NEQ1VKNE5OTUxja2U0UGxRWW13MFo5RU5jN0JRQVZPb28tbW1TbHdPVkhob2NjQ1huelB4eHhjZUt3eS1RdmtRYXc5amRtTUVNY0JZUEE?oc=5"
+    },
+    {
+      "id": "3f9d9ae783dfca23",
+      "theme": "Macro & Wall Street",
+      "tagCls": "b-amber",
+      "title": "CAC 40 : alors que l'Europe triomphe de Wall Street, Paris est toujours à la traîne - Le Revenu",
+      "excerpt": "(Boursier.com) — La tendance s'affiche nettement dans le rouge en début de séance sur les places européennes. Le CAC 40 trébuche de 1,31% à 7.818 pts, effaçant aussi vite ses gains…",
+      "source": "Le Revenu",
+      "pubDate": "Sat, 02 Jan 2027 06:54:00 GMT",
+      "pubTs": 1798872840,
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQURlR3NjREp6XzdZQVctM1N0aHVFX09DVjVTbEZkRUxFeFJuZGRrSk5heWdSbjEwQU5FVXloN2dEb2QtZElNal9hSHBJSHBPazRYNEthZ2RCUUFrUjFBVjdpblhNeXRXNnRLRjlicklmZjlUYklNRjVlTkRoanlyT0FEcl94eVRvQWVyQ01nT2R2QkZBUHVEWkJwUW1pcEw5bkx5N1UtS2Naa2ozbTdnYmM0Q1E4N2JHMF9kZWtB?oc=5"
+    },
+    {
       "id": "74fc8d0fb3a06a89",
       "theme": "NVIDIA, Apple",
       "tagCls": "b-purple",
@@ -106,37 +139,15 @@
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSFI0NEFvTnQzNVhvcTFUR1pjQ2RrNFBTNnZUdnRjUkxhd0FPQS13aVlqa2k2bnZZWWl6WFoxWXIzWG5sSmE5RWtZMEFyOWJfMWEtelBNci1kSVFwMnpNR0pTb0Y5Um1GNGlGS0MzNXluMnlDRWpYVlZXNFlWVEhTdFZpYWFudFdE?oc=5"
     },
     {
-      "id": "c152a23ca6369d47",
-      "theme": "IPO & IA Mondiale",
-      "tagCls": "b-purple",
-      "title": "Action SpaceX 152 $ : clôture 2026 à 13 % au-dessus du prix d’IPO de 135 $ - FinanceFeeds",
-      "excerpt": "(BFM Bourse) - Après plusieurs années de disette, le marché mondial des introductions en Bourse a renoué avec des montants records en 2026, porté par les opérations hors norme de…",
-      "source": "FinanceFeeds",
-      "pubDate": "Fri, 01 Jan 2027 14:36:02 GMT",
-      "pubTs": 1798814162,
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE95Tk5jdk5aVVpRamVJUEpjaUptVmJtMUZSMUMzSkw0V3U3amtwZkI0UXVCbGhXVGdiUlJPaXZiUVQyTGU4dXoyd3g0WEZSMTdJLWhKeV9oSTZ4R19acFM2MklyemI3OGNteEltN1JrYzZvQQ?oc=5"
-    },
-    {
       "id": "d2e212eb1c9ec206",
       "theme": "Macro & Wall Street",
       "tagCls": "b-amber",
       "title": "Inflation à 3,8 %, taux en hausse, Bitcoin à 48 500 $ : 2027 commence mal pour la crypto - Cointribune",
       "excerpt": "Malgré les pressions du président des Etats-Unis, la Réserve fédérale a augmenté ses taux directeurs d’un quart de point, mercredi, et précisé que d’autres hausses risquaient…",
       "source": "Cointribune",
-      "pubDate": "Fri, 01 Jan 2027 14:02:46 GMT",
-      "pubTs": 1798812166,
+      "pubDate": "Fri, 01 Jan 2027 14:00:00 GMT",
+      "pubTs": 1798812000,
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPT05sYjBIeWNIRS1Ldjd2ZzAyZzEzMHFwSzMtdHpyMkdRNDg1czZyd3hOZ3pkbkkwSVNHSG5uMkIxRTJpOGczR3F4M3p1Vk9KX0NkQXZJamQ5UFVZX19rY3BLajdKM2xrYjBiQnZYNmtjRnluRGhNOFBXVXQzSENGVW90QkxncjB3cmxKTkFR?oc=5"
-    },
-    {
-      "id": "b523e9a66618d39a",
-      "theme": "Macro & Wall Street",
-      "tagCls": "b-amber",
-      "title": "Marché : Il y en a trois fois plus qu'à la Bourse de Paris... Quel est le calendrier des jours fériés à Wall Street en 2027? - BFM Bourse",
-      "excerpt": "(BFM Bourse) - Les marchés américains connaîtront à dix reprises une fermeture exceptionnelle au cours de l’année…",
-      "source": "BFM Bourse",
-      "pubDate": "Fri, 01 Jan 2027 13:00:00 GMT",
-      "pubTs": 1798808400,
-      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQWmZaaUZnWU8tczFWeUNzbXhORlBlRjhIbjRiMFBHdTRVRjJiWkp1QUJOdmR1cnhUcHgxcnZxTXo1ZWE5Z05ESG1WNzB0MjgyNHhEd0dQTlU4RDJMWE14S3NNa216clZJYVh1cXB5bE1sQVlCdFBIX1hHRUs3MDJSc3g0VldXaWtnSV9BSkxaT0NiQ3RtVUppVFo0T3ZIMV9XbWxDT0llbDRPdk1uaUhYcWFIR2NJSWpVU3YwZzFpd2Rjc3hieV9XT2VsWDlVUkpUT3FvSkNQOURHV2xUWWJZbzdMei1jQlBHQW55OWh5cWVKc1FGVVhORE5qNVFTSHNZMktxdWU3YzZ5TWVFcFE?oc=5"
     },
     {
       "id": "51ad48cf12bfc52e",
@@ -148,17 +159,6 @@
       "pubDate": "Fri, 01 Jan 2027 12:28:03 GMT",
       "pubTs": 1798806483,
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE05NGR5SnpjbHhaeFNIeWJCVm1rTmdGSDE3S3Y2Z2dUQ2lsT0ZTNGZXN2pXTnBBNTdnQjhhQ0EwckhET1BKc1picVQyUUVENktUb0FObnYyb2tRNjZWWFZIRXZQTHMwN0FFNkRWUWNveVFtcEpYck5Ia2o5RQ?oc=5"
-    },
-    {
-      "id": "e0d55e89b7871360",
-      "theme": "BYD",
-      "tagCls": "b-green",
-      "title": "BYD enregistre sa plus faible croissance des ventes en six ans, sur fond d’intensification de la concurrence - Zonebourse Suisse",
-      "excerpt": "Le constructeur chinois de véhicules électriques BYD a enregistré sa plus faible croissance de ses ventes mondiales en six ans en 2026, avec 4,6 millions de véhicules vendus, un…",
-      "source": "Zonebourse Suisse",
-      "pubDate": "Fri, 01 Jan 2027 10:30:16 GMT",
-      "pubTs": 1798799416,
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNcjJqMmp3TTUtZEhib2p1LUU1OG12V3JoNkgxWFFGWnhGNmRJVTVFb2dGazA5empnVG5ZQWFfLW8zbTVadUNPV1pydUhJT0lwdmlRZmZjRDF1ajNJejFndXRJYnFNZWRIdVUyUnlLNGJRNG5YeFFJS0tHTWZBREUwSDJuOTNaend1bTJxOHZWc2I2aVhFYkhyeVhrcU0weHJzeFBYTnYxYWRJY2VzRXQzaVo0YzhHM3dfV1FGMUJONC1uc2dLQnRLT1h0a2NZbzlmMHRoTGVrT2VqbHNwUWZ3R3lsWVdiZzZvekhoMHVtNkM?oc=5"
     },
     {
       "id": "3a2e37f415a5ec2c",
@@ -173,9 +173,6 @@
     }
   ],
   "notifiedIds": [
-    "40e0421a0aaf6e9c",
-    "30fc8f05304c61cd",
-    "01be053b616f410c",
     "3ec2fac1e6e913c5",
     "move_drop_NASDAQ:AMD_20261223",
     "35c16362bfecd883",
@@ -322,6 +319,9 @@
     "2b676bfa6b0ffd69",
     "e0d55e89b7871360",
     "74fc8d0fb3a06a89",
-    "b523e9a66618d39a"
+    "b523e9a66618d39a",
+    "f4577a8e5e732ae9",
+    "d082df0e5d597085",
+    "3f9d9ae783dfca23"
   ]
 }
