@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T21:44:36Z",
+  "updatedAt": "2027-01-02T02:14:31Z",
   "upcomingEarnings": [
     {
       "id": "earn_NYSE:BLK_20270121",
@@ -95,6 +95,17 @@
   "majorMoves": [],
   "items": [
     {
+      "id": "74fc8d0fb3a06a89",
+      "theme": "NVIDIA, Apple",
+      "tagCls": "b-purple",
+      "title": "Bourse : les Sept Magnifiques en 2026, Apple s’envole et Nvidia décroche - Économie Matin",
+      "excerpt": "Apple gagne 24,1 %, Nvidia perd 27,7 % et seulement trois des sept géants technologiques américains battent le S&P 500. Voici leur classement définitif en 2026.",
+      "source": "Économie Matin",
+      "pubDate": "Fri, 01 Jan 2027 22:16:49 GMT",
+      "pubTs": 1798841809,
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSFI0NEFvTnQzNVhvcTFUR1pjQ2RrNFBTNnZUdnRjUkxhd0FPQS13aVlqa2k2bnZZWWl6WFoxWXIzWG5sSmE5RWtZMEFyOWJfMWEtelBNci1kSVFwMnpNR0pTb0Y5Um1GNGlGS0MzNXluMnlDRWpYVlZXNFlWVEhTdFZpYWFudFdE?oc=5"
+    },
+    {
       "id": "c152a23ca6369d47",
       "theme": "IPO & IA Mondiale",
       "tagCls": "b-purple",
@@ -117,26 +128,26 @@
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPT05sYjBIeWNIRS1Ldjd2ZzAyZzEzMHFwSzMtdHpyMkdRNDg1czZyd3hOZ3pkbkkwSVNHSG5uMkIxRTJpOGczR3F4M3p1Vk9KX0NkQXZJamQ5UFVZX19rY3BLajdKM2xrYjBiQnZYNmtjRnluRGhNOFBXVXQzSENGVW90QkxncjB3cmxKTkFR?oc=5"
     },
     {
+      "id": "b523e9a66618d39a",
+      "theme": "Macro & Wall Street",
+      "tagCls": "b-amber",
+      "title": "Marché : Il y en a trois fois plus qu'à la Bourse de Paris... Quel est le calendrier des jours fériés à Wall Street en 2027? - BFM Bourse",
+      "excerpt": "(BFM Bourse) - Les marchés américains connaîtront à dix reprises une fermeture exceptionnelle au cours de l’année…",
+      "source": "BFM Bourse",
+      "pubDate": "Fri, 01 Jan 2027 13:00:00 GMT",
+      "pubTs": 1798808400,
+      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQWmZaaUZnWU8tczFWeUNzbXhORlBlRjhIbjRiMFBHdTRVRjJiWkp1QUJOdmR1cnhUcHgxcnZxTXo1ZWE5Z05ESG1WNzB0MjgyNHhEd0dQTlU4RDJMWE14S3NNa216clZJYVh1cXB5bE1sQVlCdFBIX1hHRUs3MDJSc3g0VldXaWtnSV9BSkxaT0NiQ3RtVUppVFo0T3ZIMV9XbWxDT0llbDRPdk1uaUhYcWFIR2NJSWpVU3YwZzFpd2Rjc3hieV9XT2VsWDlVUkpUT3FvSkNQOURHV2xUWWJZbzdMei1jQlBHQW55OWh5cWVKc1FGVVhORE5qNVFTSHNZMktxdWU3YzZ5TWVFcFE?oc=5"
+    },
+    {
       "id": "51ad48cf12bfc52e",
       "theme": "IPO & IA Mondiale",
       "tagCls": "b-purple",
       "title": "Wall Street finit 2026 en baisse : les puces reculent, Anthropic perd 5,7 % - InformatiqueNews",
-      "excerpt": "(Boursier.com) — Wall Street s'enfonçait dans le rouge ce jeudi, pour sa dernière séance boursière de l'année 2026, le S&P 500 abandonnant 0,90% à 7.265 pts, le Dow Jones 0,88% à…",
+      "excerpt": "Les 15 valeurs des semi-conducteurs ont reculé jeudi à New York. Anthropic cède 5,7 %, le Brent gagne 7,1 % et le cuivre 10,1 %.",
       "source": "InformatiqueNews",
       "pubDate": "Fri, 01 Jan 2027 12:28:03 GMT",
       "pubTs": 1798806483,
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE05NGR5SnpjbHhaeFNIeWJCVm1rTmdGSDE3S3Y2Z2dUQ2lsT0ZTNGZXN2pXTnBBNTdnQjhhQ0EwckhET1BKc1picVQyUUVENktUb0FObnYyb2tRNjZWWFZIRXZQTHMwN0FFNkRWUWNveVFtcEpYck5Ia2o5RQ?oc=5"
-    },
-    {
-      "id": "2b676bfa6b0ffd69",
-      "theme": "NVIDIA",
-      "tagCls": "b-purple",
-      "title": "Nvidia signe sa première année de baisse depuis 2022 - TradingView",
-      "excerpt": "Les ventes de Nvidia ont doublé, mais son action perd 28 % en 2026, sa première année de baisse depuis 2022. Un analyste vise 95 dollars.",
-      "source": "TradingView",
-      "pubDate": "Fri, 01 Jan 2027 11:00:00 GMT",
-      "pubTs": 1798801200,
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE53eDZOUms5RXNrNU9UNnVZVHhBanA1SENJRVBST1FSbDdxRjF0em5qaTJ1LWJHXzJVYVp4QXZ6YVkyWmVaakY1U1pRZjB4dmRPY2lzQ3JfQVNfUFlnWFdOcVp2MjBlM2JvWmZnWA?oc=5"
     },
     {
       "id": "e0d55e89b7871360",
@@ -148,17 +159,6 @@
       "pubDate": "Fri, 01 Jan 2027 10:30:16 GMT",
       "pubTs": 1798799416,
       "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNcjJqMmp3TTUtZEhib2p1LUU1OG12V3JoNkgxWFFGWnhGNmRJVTVFb2dGazA5empnVG5ZQWFfLW8zbTVadUNPV1pydUhJT0lwdmlRZmZjRDF1ajNJejFndXRJYnFNZWRIdVUyUnlLNGJRNG5YeFFJS0tHTWZBREUwSDJuOTNaend1bTJxOHZWc2I2aVhFYkhyeVhrcU0weHJzeFBYTnYxYWRJY2VzRXQzaVo0YzhHM3dfV1FGMUJONC1uc2dLQnRLT1h0a2NZbzlmMHRoTGVrT2VqbHNwUWZ3R3lsWVdiZzZvekhoMHVtNkM?oc=5"
-    },
-    {
-      "id": "916e53e4c53302a8",
-      "theme": "Macro & Wall Street",
-      "tagCls": "b-amber",
-      "title": "Bourse: Wall Street sort gagnante, mais pas indemne, d’une année 2026 mouvementée - Les Affaires",
-      "excerpt": "Washington - Chahutée mais pas abattue, la Bourse de New York a résisté aux secousses de l'intelligence artificielle et à la flambée des prix du pétrole en 2026, terminant sur un gain…",
-      "source": "Les Affaires",
-      "pubDate": "Thu, 31 Dec 2026 21:49:57 GMT",
-      "pubTs": 1798753797,
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPa2ZaMG5UR0RveXVqam53TW1QSUxYcXhVemlXdzZLcFBkXy1HLWVXUXBGT2pndHgyUDJtRmdzTXhIOEh2cXhFakRITUJac1VxQW41TW00TjNQMlZjZ0lqYmthTXlkWGwzUk1YUDJsMUZ3a3J6RWs4MmFPakdWWFI4d1ZHYmhQVHBTUWY3X2JQU3A5Y2ZLSVI3WDRxdw?oc=5"
     },
     {
       "id": "3a2e37f415a5ec2c",
@@ -173,8 +173,6 @@
     }
   ],
   "notifiedIds": [
-    "da24492bb86e4621",
-    "00ab36373301bb5b",
     "40e0421a0aaf6e9c",
     "30fc8f05304c61cd",
     "01be053b616f410c",
@@ -322,6 +320,8 @@
     "c152a23ca6369d47",
     "51ad48cf12bfc52e",
     "2b676bfa6b0ffd69",
-    "e0d55e89b7871360"
+    "e0d55e89b7871360",
+    "74fc8d0fb3a06a89",
+    "b523e9a66618d39a"
   ]
 }
